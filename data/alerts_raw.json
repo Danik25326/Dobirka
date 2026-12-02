@@ -1,0 +1,378 @@
+{
+ "alerts": [
+  {
+   "id": 8757,
+   "location_title": "Луганська область",
+   "location_type": "oblast",
+   "started_at": "2022-04-04T16:45:39.000Z",
+   "finished_at": null,
+   "updated_at": "2026-11-02T03:20:31.578Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Луганська область",
+   "location_uid": "16",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Luhansk Oblast",
+   "location_oblast_uid": 16
+  },
+  {
+   "id": 28288,
+   "location_title": "Автономна Республіка Крим",
+   "location_type": "oblast",
+   "started_at": "2022-12-10T22:22:00.000Z",
+   "finished_at": null,
+   "updated_at": "2023-10-29T16:56:12.340Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Автономна Республіка Крим",
+   "location_uid": "29",
+   "notes": "Згідно інформації з Офіційних карт тривог",
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Autonomous Republic of Crimea",
+   "location_oblast_uid": 29
+  },
+  {
+   "id": 76016,
+   "location_title": "Вовчанська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2024-05-20T09:31:37.000Z",
+   "finished_at": null,
+   "updated_at": "2024-05-20T09:31:39.351Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Харківська область",
+   "location_uid": "1313",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Vovchanska terytorialna hromada",
+   "location_raion": "Чугуївський район",
+   "location_oblast_uid": 1313
+  },
+  {
+   "id": 76017,
+   "location_title": "Вовчанська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2024-05-20T09:31:41.000Z",
+   "finished_at": null,
+   "updated_at": "2024-05-20T09:31:44.929Z",
+   "alert_type": "urban_fights",
+   "location_oblast": "Харківська область",
+   "location_uid": "1313",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Vovchanska terytorialna hromada",
+   "location_raion": "Чугуївський район",
+   "location_oblast_uid": 1313
+  },
+  {
+   "id": 185413,
+   "location_title": "Липецька територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-03-10T14:01:38.000Z",
+   "finished_at": null,
+   "updated_at": "2026-09-30T23:06:47.976Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Харківська область",
+   "location_uid": "1284",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Lypetska terytorialna hromada",
+   "location_raion": "Харківський район",
+   "location_oblast_uid": 1284
+  },
+  {
+   "id": 252904,
+   "location_title": "Покровська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-08-29T12:30:13.395Z",
+   "finished_at": null,
+   "updated_at": "2026-08-29T12:30:16.572Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "353",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Pokrovska terytorialna hromada",
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 353
+  },
+  {
+   "id": 257385,
+   "location_title": "Червоногригорівська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-09-07T07:26:02.439Z",
+   "finished_at": null,
+   "updated_at": "2026-09-07T07:26:08.649Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "356",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Chervonohryhorivska terytorialna hromada",
+   "threats": [
+    {
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-09-07T07:26:02.439Z"
+    }
+   ],
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 356
+  },
+  {
+   "id": 258032,
+   "location_title": "Липецька територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-09-08T07:11:48.117Z",
+   "finished_at": null,
+   "updated_at": "2026-09-08T07:11:49.701Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Харківська область",
+   "location_uid": "1284",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Lypetska terytorialna hromada",
+   "threats": [
+    {
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-09-08T07:11:48.117Z"
+    }
+   ],
+   "location_raion": "Харківський район",
+   "location_oblast_uid": 1284
+  },
+  {
+   "id": 262473,
+   "location_title": "Покровська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-09-17T10:06:09.000Z",
+   "finished_at": null,
+   "updated_at": "2026-09-30T20:37:33.660Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "353",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Pokrovska terytorialna hromada",
+   "threats": [
+    {
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-09-17T10:06:09.751Z"
+    }
+   ],
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 353
+  },
+  {
+   "id": 262474,
+   "location_title": "Червоногригорівська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-09-17T10:06:55.000Z",
+   "finished_at": null,
+   "updated_at": "2026-09-30T20:37:36.325Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "356",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Chervonohryhorivska terytorialna hromada",
+   "threats": [
+    {
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-09-17T10:06:55.083Z"
+    }
+   ],
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 356
+  },
+  {
+   "id": 317032,
+   "location_title": "м. Марганець",
+   "location_type": "city",
+   "started_at": "2026-11-03T06:38:45.581Z",
+   "finished_at": null,
+   "updated_at": "2026-11-03T06:38:49.040Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "5349",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Marhanets city",
+   "threats": [
+    {
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-11-03T06:38:45.581Z"
+    }
+   ],
+   "location_oblast_uid": 349
+  },
+  {
+   "id": 317033,
+   "location_title": "Марганецька територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-11-03T06:38:45.581Z",
+   "finished_at": null,
+   "updated_at": "2026-11-03T06:38:49.049Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "349",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Marhanetska terytorialna hromada",
+   "threats": [
+    {
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-11-03T06:38:45.581Z"
+    }
+   ],
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 349
+  },
+  {
+   "id": 338338,
+   "location_title": "м. Нікополь",
+   "location_type": "city",
+   "started_at": "2026-12-02T15:09:33.213Z",
+   "finished_at": null,
+   "updated_at": "2026-12-02T15:09:37.240Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "5351",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Nikopol city",
+   "threats": [
+    {
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-02T15:09:33.213Z"
+    }
+   ],
+   "location_oblast_uid": 351
+  },
+  {
+   "id": 338339,
+   "location_title": "Нікопольська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-12-02T15:09:33.213Z",
+   "finished_at": null,
+   "updated_at": "2026-12-02T15:09:37.256Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "351",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Nikopolska terytorialna hromada",
+   "threats": [
+    {
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-02T15:09:33.213Z"
+    }
+   ],
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 351
+  },
+  {
+   "id": 338442,
+   "location_title": "Шосткинський район",
+   "location_type": "raion",
+   "started_at": "2026-12-02T19:29:52.231Z",
+   "finished_at": null,
+   "updated_at": "2026-12-02T19:29:56.080Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Сумська область",
+   "location_uid": "115",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Shostka raion",
+   "location_oblast_uid": 115
+  },
+  {
+   "id": 338453,
+   "location_title": "м. Нікополь",
+   "location_type": "city",
+   "started_at": "2026-12-02T19:57:09.020Z",
+   "finished_at": null,
+   "updated_at": "2026-12-02T19:57:10.907Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "5351",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Nikopol city",
+   "threats": [
+    {
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-02T19:57:09.020Z"
+    }
+   ],
+   "location_oblast_uid": 351
+  },
+  {
+   "id": 338454,
+   "location_title": "Нікопольська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-12-02T19:57:09.020Z",
+   "finished_at": null,
+   "updated_at": "2026-12-02T19:57:10.931Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "351",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Nikopolska terytorialna hromada",
+   "threats": [
+    {
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-02T19:57:09.020Z"
+    }
+   ],
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 351
+  },
+  {
+   "id": 338461,
+   "location_title": "Сумський район",
+   "location_type": "raion",
+   "started_at": "2026-12-02T21:03:31.568Z",
+   "finished_at": null,
+   "updated_at": "2026-12-02T21:03:34.477Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Сумська область",
+   "location_uid": "114",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Sumy raion",
+   "location_oblast_uid": 114
+  }
+ ],
+ "meta": {
+  "last_updated_at": "2026/12/02 21:13:41 +0000",
+  "type": "full"
+ },
+ "disclaimer": "If you use python try our official alerts_in_ua PiP package."
+}
