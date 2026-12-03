@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:40:40+00:00",
+ "updated": "2026-12-03T10:50:40+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -266,6 +266,27 @@
    "d": "2026-12-03T09:24:00+00:00"
   },
   {
+   "t": "Україна визначила заходи для посилення протидії реактивним «шахедам» за допомогою F-16 — Зеленський",
+   "u": "https://zn.ua/ukr/war/ukrajina-viznachila-zakhodi-dlja-posilennja-protidiji-reaktivnim-shakhedam-za-dopomohoju-f-16-zelenskij.html",
+   "i": "https://zn.ua/img/article/7076/85_main.webp",
+   "n": 3,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/ukrajina-viznachila-zakhodi-dlja-posilennja-protidiji-reaktivnim-shakhedam-za-dopomohoju-f-16-zelenskij.html"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1246531.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1460677-vidpovidni-vidomstva-viznacili-sistemu-zahodiv-dla-posilenna-spromoznostej-f-16-protidiati-reaktivnim-bpla-zelenskij/"
+    }
+   ],
+   "d": "2026-12-03T10:44:00+00:00"
+  },
+  {
    "t": "Мерц після удару російського дрона поруч з посольством Німеччини запевнив у підтримці України",
    "u": "https://www.pravda.com.ua/news/2026/12/03/8065784/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/7/969746/f7a3242718937ad1f47a73a260b6827e.jpeg",
@@ -329,23 +350,6 @@
    "d": "2026-12-02T21:18:38+00:00"
   },
   {
-   "t": "Україна визначила кроки для посилення ефективності F-16 у протидії реактивним дронам — Зеленський",
-   "u": "https://suspilne.media/1460677-vidpovidni-vidomstva-viznacili-sistemu-zahodiv-dla-posilenna-spromoznostej-f-16-protidiati-reaktivnim-bpla-zelenskij/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 2,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1460677-vidpovidni-vidomstva-viznacili-sistemu-zahodiv-dla-posilenna-spromoznostej-f-16-protidiati-reaktivnim-bpla-zelenskij/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1246531.html"
-    }
-   ],
-   "d": "2026-12-03T10:09:42+00:00"
-  },
-  {
    "t": "Без росіян: Вірменія з 2029 року самостійно охоронятиме кордон з Іраном і Туреччиною",
    "u": "https://www.pravda.com.ua/news/2026/12/03/8065799/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/6/969844/966e823d22c4cdeb9f2048163ed8d014.jpeg",
@@ -382,6 +386,146 @@
  ],
  "items": [
   {
+   "t": "У Польщі є місто, яке заснував Ярослав Мудрий: де воно розташоване",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/trends24/yaroslav-mudriy-zasnuvav-misto-polshhi-de-roztashovane-misto_n3219244",
+   "x": "У Польщі є місто, історія якого пов'язана з одним із найвідоміших правителів Київської Русі – Ярославом Мудрим. Київський князь заснував його ще в XI столітті.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219244.jpg?v=1796291437000&q=100",
+   "d": "2026-12-03T10:49:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Кличко звернувся до союзників України після моторошних ударів по Києву",
+   "s": "24 Канал",
+   "u": "https://sportnews.24tv.ua/volodimir-klichko-vidreaguvav-obstril-rosiyanami-posolstva-nimechchini_n3219338",
+   "x": "Росіяни обстріляли Київ ударними безпілотниками, внаслідок чого постраждала будівля посольства Німеччини. На цинічну атаку відреагував колишній чемпіон світу з боксу Володимир Кличко.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219338.jpg?v=1796293700000&q=100",
+   "d": "2026-12-03T10:48:00+00:00",
+   "c": [
+    "holovne",
+    "sport"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Сім років ув'язнення отримав чоловік, якого обвинувачували у смертельному побитті односельця на Закарпатті",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1460719-sim-rokiv-uvaznenna-otrimav-colovik-akogo-obvinuvacuvali-u-smertelnomu-pobitti-odnoselca-na-zakarpatti/",
+   "x": "Суд засудив до семи років позбавлення волі 44-річного жителя села Ганичі Тячівського району. Його обвинувачували в тому, що під час сварки за алкоголем він побив 49-річного односельця, який через три дні помер.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:46:40+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zakarpattia"
+   ]
+  },
+  {
+   "t": "У селі на Волині мотоцикліст наїхав на двох пішоходів",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1460707-u-seli-na-volini-motociklist-naihav-na-dvoh-pisohodiv/",
+   "x": "У селі Тоболи Камінь-Каширського району мотоцикліст наїхав на двох пішоходів. Унаслідок аварії травмувалися четверо людей — водій мотоцикла, його пасажир та двоє пішоходів",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:46:06+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
+   ]
+  },
+  {
+   "t": "Олень Борис із Рівненщини відновлюється після гону і потребує спокою",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/rivne/1460682-olen-boris-iz-rivnensini-vidnovluetsa-pisla-gonu-i-potrebue-spokou/",
+   "x": "Після завершення гону олень Борис із Рівненщини відновлюється і поки не хоче спілкуватися. Працівники центру порятунку диких тварин не турбують його та дають побути наодинці",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:45:21+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "rivne"
+   ]
+  },
+  {
+   "t": "Одна українка фінішувала у заліковій зоні короткої індивідуальної гонки на Кубку IBU з біатлону",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1460700-odna-ukrainka-finisuvala-u-zalikovij-zoni-korotkoi-individualnoi-gonki-na-kubku-ibu-z-biatlonu/",
+   "x": "Кубок IBU з біатлону: другий етап, результати короткої індивідуальної гонки, як виступили українські біатлоністки, коли наступний старт",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:44:44+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Україна визначила заходи для посилення протидії реактивним «шахедам» за допомогою F-16 — Зеленський",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/ukrajina-viznachila-zakhodi-dlja-posilennja-protidiji-reaktivnim-shakhedam-za-dopomohoju-f-16-zelenskij.html",
+   "x": "Президент повідомив про рішення щодо повного використання потенціалу винищувачів, а також доручив допомогти постраждалим від російської атаки та поповнити енергетичні резерви.",
+   "i": "https://zn.ua/img/article/7076/85_main.webp",
+   "d": "2026-12-03T10:44:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Сортування сміття та обмін речами – наступного року у Чернівцях може з'явитися Центр управління відходами",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernivtsi/1460709-sortuvanna-smitta-ta-obmin-recami-nastupnogo-roku-u-cernivcah-moze-zavitisa-centr-upravlinna-vidhodami/",
+   "x": "У Чернівцях у 2027 році планують створити Центр управління відходами. Там можна буде залишати непотрібний одяг і безплатно забирати речі, а дітей навчатимуть сортувати сміття. Що відомо про проєкт",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:43:29+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "chernivtsi"
+   ]
+  },
+  {
+   "t": "Призначенці Трампа залишають Держдеп США, поки демократи готують низку розслідувань — AP",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/usa/priznachentsi-trampa-zalishajut-derzhdep-ssha-poki-demokrati-hotujut-nizku-rozsliduvan-ap.html",
+   "x": "У січні Конгрес США контролюватимуть демократи, які анонсували розслідування щодо рішень адміністрації Трампа.",
+   "i": "https://zn.ua/img/article/7076/87_main.webp",
+   "d": "2026-12-03T10:43:15+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "«Можна залишити не тільки колеса, а й дно автомобіля»: на Вінниччині жителі скаржаться на розбиту дорогу",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/vinnytsia/1460658-mozna-zalisiti-ne-tilki-kolesa-a-j-dno-avtomobila-na-vinniccini-ziteli-skarzatsa-na-rozbitu-dorogu/",
+   "x": "Жителі Кисляка на Вінниччині просять відремонтувати розбиту дорогу між селом і Гайсином. Через ями пошкоджуються автомобілі, а місцеві скаржаться на тріщини в будинках. Після зйомок Суспільного частину ям засипали…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:41:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "vinnytsia"
+   ]
+  },
+  {
+   "t": "Травмовану жительку Хутора-Михайлівського доправили з прикордоння до столичної лікарні",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1460716-travmovanu-zitelku-hutora-mihajlivskogo-dopravili-z-prikordonna-do-stolicnoi-likarni/",
+   "x": "Жителька Хутора-Михайлівського Шосткинського району травмувалася після падіння з велосипеда наприкінці листопада. Через травму вона майже не могла самостійно пересуватися. Жінці була потрібна операція",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:40:38+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Окупанти влучили в незаселену 25-поверхівку в Києві – мер",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1246573.html",
@@ -398,9 +542,9 @@
    "t": "\"Нова пошта\" готується до виходу в Китай: коли запрацює доставка",
    "s": "24 Канал",
    "u": "https://24tv.ua/business/nova-poshta-zapratsyuye-kitayi-pro-plani-grupi-nova-shhodo-dostavki_n3219347",
-   "x": "Група Nova планує розпочати роботу на материковому Китаї у 2027 році. Компанія розглядає цей напрям як частину масштабної міжнародної експансії, яка має допомогти збільшити обсяги бізнесу та налагодити пряме доставлення…",
+   "x": "Група Nova планує розпочати роботу у материковому Китаї у 2027 році. Компанія розглядає цей напрям як частину масштабної міжнародної експансії, яка має допомогти збільшити обсяги бізнесу та налагодити пряме доставлення…",
    "i": "https://24tv.ua/resources/photos/news/202612/3219347.jpg?v=1796294111000&q=100",
-   "d": "2026-12-03T10:39:45+00:00",
+   "d": "2026-12-03T10:39:00+00:00",
    "c": [
     "holovne"
    ]
@@ -411,7 +555,7 @@
    "u": "https://24tv.ua/sibiga-obsye-zrobiv-nizku-gostrih-zayav-shhodo-viyni-ukrayini_n3219340",
    "x": "Міністр закордонних справ України Андрій Сибіга 3 грудня виступив на міністерській раді ОБСЄ в Лугано. Він закликав до жорсткого тиску на Москву та вказав на загрозу для сусідніх держав.",
    "i": "https://24tv.ua/resources/photos/news/202612/3219340.jpg?v=1796294227000&q=100",
-   "d": "2026-12-03T10:39:19+00:00",
+   "d": "2026-12-03T10:39:00+00:00",
    "c": [
     "holovne",
     "viyna"
@@ -449,6 +593,17 @@
    ]
   },
   {
+   "t": "В РФ вважають, що Європа намагається вдатися до \"блокади та можливої анексії\" Калінінградської області",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/03/8065811/",
+   "x": "Міністерство оборони Росії опублікувало заяву про те, що Європа начебто хоче спробувати \"дестабілізувати ситуацію\" навколо Калінінградської області РФ.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/2/969860/82c5c63992e1d41671ea2f3dcdd56b69.jpeg",
+   "d": "2026-12-03T10:37:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Михайло Семікін очолив відділення Національного олімпійського комітету України в Запорізькій області",
    "s": "Суспільне",
    "u": "https://suspilne.media/zaporizhzhia/1460577-mihajlo-semikin-ocoliv-viddilenna-nacionalnogo-olimpijskogo-komitetu-ukraini-v-zaporizkij-oblasti/",
@@ -460,6 +615,20 @@
    ],
    "r": [
     "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Відомо про одного травмованого, горять будинки: РФ атакувала Сновськ на Чернігівщині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernihiv/1460714-vidomo-pro-odnogo-travmovanogo-gorat-budinki-rf-atakuvala-snovsk-na-cernigivsini/",
+   "x": "Російські війська вдень 3 грудня атакували місто Сновськ на Чернігівщині. Внаслідок атаки загорілися жилі будинки. Також відомо про одного травмованого",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:35:55+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "chernihiv"
    ]
   },
   {
@@ -925,17 +1094,6 @@
    "x": "Американський нафтовий гігант розглядає можливість повернення до Венесуели, де раніше його активи були експропрійовані. Увагу компанії привернув масштабний проєкт із видобутку, часткою в якому нині володіє російське…",
    "i": "https://24tv.ua/resources/photos/news/202612/3219246.jpg?v=1796288267000&q=100",
    "d": "2026-12-03T10:10:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Україна визначила кроки для посилення ефективності F-16 у протидії реактивним дронам — Зеленський",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1460677-vidpovidni-vidomstva-viznacili-sistemu-zahodiv-dla-posilenna-spromoznostej-f-16-protidiati-reaktivnim-bpla-zelenskij/",
-   "x": "ЗСУ та Міноборони України визначили рішення та систему заходів для посилення спроможностей F-16 протидіяти реактивним російським дронам",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-03T10:09:42+00:00",
    "c": [
     "holovne"
    ]
@@ -1490,20 +1648,6 @@
    ]
   },
   {
-   "t": "У Гайвороні на Кіровоградщині засудили підприємця, в пекарні якого працівнику відірвало частину руки",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kropyvnytskiy/1460639-u-gajvoroni-na-kirovogradsini-zasudili-pidpriemca-v-pekarni-akogo-pracivniku-vidirvalo-castinu-ruki/",
-   "x": "Гайворонський районний суд на Кіровоградщині призначив рік іспитового строку підприємцю за порушення правил безпеки на виробництві, внаслідок чого працівнику відірвало частину руки в тістоподільній машині",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-03T09:41:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kirovohrad"
-   ]
-  },
-  {
    "t": "Будинки, мости, ТЦ й енергетика в 7 областях: Зеленський і Корецький розкрили деталі атаки Росії",
    "s": "24 Канал",
    "u": "https://24tv.ua/ataka-po-7-oblastyah-ukrayini-udari-po-mostah-energetitsi-zaliznitsi_n3219284",
@@ -1519,6 +1663,20 @@
    ]
   },
   {
+   "t": "У Гайвороні на Кіровоградщині засудили підприємця, в пекарні якого працівнику відірвало частину руки",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kropyvnytskiy/1460639-u-gajvoroni-na-kirovogradsini-zasudili-pidpriemca-v-pekarni-akogo-pracivniku-vidirvalo-castinu-ruki/",
+   "x": "Гайворонський районний суд на Кіровоградщині призначив рік іспитового строку підприємцю за порушення правил безпеки на виробництві, внаслідок чого працівнику відірвало частину руки в тістоподільній машині",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T09:41:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kirovohrad"
+   ]
+  },
+  {
    "t": "😱РАШКИН: ДВОЙНИКА Путина ЗАСЕКЛИ на Аляске! Трамп ПРИГОТОВИЛ Кремлю ОТРАВУ. Рубио ПОНЕСЛО по РФ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=MylVPXjNpTI",
@@ -1531,17 +1689,6 @@
    "v": 1
   },
   {
-   "t": "«Хочу повернутися до Межової, якої вже ніколи не буде»: про життя під обстрілами, евакуацію та надію знову жити вдома",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1456817-hocu-povernutisa-do-mezovoi-akoi-vze-nikoli-ne-bude-pro-zitta-pid-obstrilami-evakuaciu-ta-nadiu-povernutisa-dodomu/",
-   "x": "Російські обстріли змусили значну частину жителів Межової евакуюватися. Ті, хто виїхав, і ті, хто залишився, розповіли про життя в селищі, небезпеку та надію повернутися",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-03T09:40:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Без росіян: Вірменія з 2029 року самостійно охоронятиме кордон з Іраном і Туреччиною",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/03/8065799/",
@@ -1551,6 +1698,17 @@
    "c": [
     "holovne",
     "polityka"
+   ]
+  },
+  {
+   "t": "«Хочу повернутися до Межової, якої вже ніколи не буде»: про життя під обстрілами, евакуацію та надію знову жити вдома",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1456817-hocu-povernutisa-do-mezovoi-akoi-vze-nikoli-ne-bude-pro-zitta-pid-obstrilami-evakuaciu-ta-nadiu-povernutisa-dodomu/",
+   "x": "Російські обстріли змусили значну частину жителів Межової евакуюватися. Ті, хто виїхав, і ті, хто залишився, розповіли про життя в селищі, небезпеку та надію повернутися",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T09:40:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2486,8 +2644,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3219209.jpg?v=1796286151000&q=100",
    "d": "2026-12-03T08:51:00+00:00",
    "c": [
-    "holovne",
-    "sport"
+    "sport",
+    "holovne"
    ]
   },
   {
@@ -2510,8 +2668,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3219225.jpg?v=1796287129000&q=100",
    "d": "2026-12-03T08:48:00+00:00",
    "c": [
-    "holovne",
-    "ekonomika"
+    "ekonomika",
+    "holovne"
    ]
   },
   {
@@ -2728,20 +2886,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Відомо про одного травмованого, горять будинки: РФ атакувала Сновськ на Чернігівщині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1460714-vidomo-pro-odnogo-travmovanogo-gorat-budinki-rf-atakuvala-snovsk-na-cernigivsini/",
-   "x": "Російські війська вдень 3 грудня атакували місто Сновськ на Чернігівщині. Внаслідок атаки загорілися жилі будинки. Також відомо про одного травмованого",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-03T08:35:55+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
    ]
   },
   {
@@ -3235,6 +3379,17 @@
    "d": "2026-12-03T08:10:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Україна визначила кроки для посилення ефективності F-16 у протидії реактивним дронам — Зеленський",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1460677-vidpovidni-vidomstva-viznacili-sistemu-zahodiv-dla-posilenna-spromoznostej-f-16-protidiati-reaktivnim-bpla-zelenskij/",
+   "x": "ЗСУ та Міноборони України визначили рішення та систему заходів для посилення спроможностей F-16 протидіяти реактивним російським дронам",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T08:09:42+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -5932,8 +6087,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/c/2/969698/c21800c1f47dee7f9d8d445249b890b8.jpeg",
    "d": "2026-12-03T02:05:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
