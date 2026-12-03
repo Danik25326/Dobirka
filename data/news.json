@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:31:02+00:00",
+ "updated": "2026-12-03T10:40:40+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -161,7 +161,7 @@
    "t": "Понад 30 конгресменів вимагають замінити Віткоффа на переговорах щодо завершення війни в Україні",
    "u": "https://www.pravda.com.ua/news/2026/12/03/8065808/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/9/969858/391777d2b3a465bce08c0d2b63370c64.jpeg",
-   "n": 4,
+   "n": 5,
    "l": [
     {
      "s": "Українська правда",
@@ -170,6 +170,10 @@
     {
      "s": "24 Канал",
      "u": "https://24tv.ua/geopolitics/vitkoffa-vimagayut-zaminiti-mirnih-peregovorah-yaka-prichina_n3219300"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/POLITICS/konhresmeni-ssha-vimahajut-u-trampa-usunuti-vitkoffa-vid-mirnikh-perehovoriv-shchodo-ukrajini.html"
     },
     {
      "s": "Суспільне",
@@ -181,6 +185,35 @@
     }
    ],
    "d": "2026-12-03T10:24:00+00:00"
+  },
+  {
+   "t": "Німеччина викличе посла РФ через пошкодження посольства в Києві",
+   "u": "https://suspilne.media/1460648-nimeccina-viklice-posla-rf-cerez-poskodzenna-posolstva-v-kievi/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 5,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1460648-nimeccina-viklice-posla-rf-cerez-poskodzenna-posolstva-v-kievi/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251318/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/v-jevropi-vidreahuvali-na-poshkodzhennja-posolstva-nimechchini-v-kijevi.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/geopolitics/merts-vidreaguvav-poshkodzhennya-posolstva-nimechchini-kiyevi_n3219175"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/02/8065748/"
+    }
+   ],
+   "d": "2026-12-03T09:23:42+00:00"
   },
   {
    "t": "У Житомирі вибухнув автомобіль, загинув офіцер військового інституту – джерела",
@@ -231,31 +264,6 @@
     }
    ],
    "d": "2026-12-03T09:24:00+00:00"
-  },
-  {
-   "t": "\"Нас не виштовхнуть з Києва\": посол Німеччини відповів Захаровій щодо евакуації",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251318/",
-   "i": "https://img.eurointegration.com.ua/images/doc/0/e/0ed911c---.jpg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251318/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/geopolitics/merts-vidreaguvav-poshkodzhennya-posolstva-nimechchini-kiyevi_n3219175"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1460588-posol-nimeccini-rozpoviv-ak-berlin-vidpovist-rf-za-poskodzenna-posolstva-v-kievi/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/02/8065748/"
-    }
-   ],
-   "d": "2026-12-03T09:20:00+00:00"
   },
   {
    "t": "Мерц після удару російського дрона поруч з посольством Німеччини запевнив у підтримці України",
@@ -374,6 +382,184 @@
  ],
  "items": [
   {
+   "t": "Окупанти влучили в незаселену 25-поверхівку в Києві – мер",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1246573.html",
+   "x": "Мер Києва Віталій Кличко повідомив про влучання в незаселену багатоповерхівку в Шевченківському районі столиці під час російської атаки в четвер.",
+   "d": "2026-12-03T10:39:49+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "\"Нова пошта\" готується до виходу в Китай: коли запрацює доставка",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/business/nova-poshta-zapratsyuye-kitayi-pro-plani-grupi-nova-shhodo-dostavki_n3219347",
+   "x": "Група Nova планує розпочати роботу на материковому Китаї у 2027 році. Компанія розглядає цей напрям як частину масштабної міжнародної експансії, яка має допомогти збільшити обсяги бізнесу та налагодити пряме доставлення…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219347.jpg?v=1796294111000&q=100",
+   "d": "2026-12-03T10:39:45+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "\"Чотири підписи – чотири брехні\": Сибіга в ОБСЄ попередив про плани Москви",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/sibiga-obsye-zrobiv-nizku-gostrih-zayav-shhodo-viyni-ukrayini_n3219340",
+   "x": "Міністр закордонних справ України Андрій Сибіга 3 грудня виступив на міністерській раді ОБСЄ в Лугано. Він закликав до жорсткого тиску на Москву та вказав на загрозу для сусідніх держав.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219340.jpg?v=1796294227000&q=100",
+   "d": "2026-12-03T10:39:19+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ],
+   "r": [
+    "luhansk"
+   ]
+  },
+  {
+   "t": "У Сумах витратили понад 230 млн грн на компенсацію вартості проїзду в автобусах і тролейбусах та пільгові перевезення",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1460580-u-sumah-vitratili-ponad-230-mln-grn-na-kompensaciu-vartosti-proizdu-v-avtobusah-i-trolejbusah-ta-pilgovi-perevezenna/",
+   "x": "У 2026 році в бюджеті Сум передбачили понад 232 мільйони гривень на компенсацію різниці між економічно обґрунтованою собівартістю перевезень і дійсним тарифом у автобусах та тролейбусах, а також на пільговий проїзд",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:37:58+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
+   ]
+  },
+  {
+   "t": "«Він завжди думав про безпеку інших»: історія загиблого військового з Миколаївщини Івана Гураля",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1459520-vin-zavzdi-dumav-pro-bezpeku-insih-istoria-zagiblogo-vijskovogo-z-mikolaivsini-ivana-gurala/",
+   "x": "Іван Гураль із Миколаївщини служив у морській піхоті та підрозділі важких ударних безпілотників. Військовий загинув 24 вересня 2026 року. Його сестра Ганна розповіла про бойовий шлях брата",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:37:41+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "mykolaiv"
+   ]
+  },
+  {
+   "t": "Михайло Семікін очолив відділення Національного олімпійського комітету України в Запорізькій області",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1460577-mihajlo-semikin-ocoliv-viddilenna-nacionalnogo-olimpijskogo-komitetu-ukraini-v-zaporizkij-oblasti/",
+   "x": "Т.в.о. очільника Запорізької ОВА Михайло Семікін був обраний головою регіонального відділення Національного олімпійського комітету України до 2030 року",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:36:03+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "🚨КРУТИХИН: Всё КУДА ХУЖЕ! Такого в РФ ДАВНО НЕ БЫЛО. Тактика ВСУ СРАБОТАЛА и вот ЧТО БУДЕТ ДАЛЬШЕ",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=fLVTyoWDYN0",
+   "x": "Эксперт нефтегазового рынка Михаил Крутихин на канале @i_gryanul_grem прокомментировал последние актуальные новости. Так, российская нефтяная отрасль уже столкнулась с проблемами от ударов ВСУ по НПЗ. При этом, Москва…",
+   "i": "https://i3.ytimg.com/vi/fLVTyoWDYN0/hqdefault.jpg",
+   "d": "2026-12-03T10:35:39+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
+   "t": "Відновлення бізнесу після обстрілів: скільки компенсацій погодили в Одесі у 2026 році",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/odesa/1460357-vidnovlenna-biznesu-pisla-obstriliv-skilki-kompensacij-pogodili-v-odesi-u-2026-roci/",
+   "x": "У 2026 році в Одесі чотирьом підприємцям погодили компенсації за пошкоджене атаками РФ майно. Двоє вже отримали загалом 1 млн грн. Місто також компенсує витрати на ремонт нерухомості та обладнання",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:35:09+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "odesa"
+   ]
+  },
+  {
+   "t": "Центр видачі допомоги ВПО із Золочівщини запрацював у Харкові: чому в ньому виникла потреба та яку допомогу вже надають",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1458553-kharkiv-khab-dopomohy-pereselentsyam-z-zolochivshchyny/",
+   "x": "У Харкові відкрили центр видачі гуманітарної допомоги для переселенців із Золочівської громади. Які продукти та речі видають і хто може звернутися",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:35:07+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
+   "t": "У Нововоронцовській громаді на Херсонщині дрон РФ атакував мотоцикліста",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1460713-u-novovoroncovskij-gromadi-na-hersonsini-dron-rf-atakuvav-motociklista/",
+   "x": "Російські військові безпілотником атакували мотоцикліста у Нововоскресенському на Херсонщині. Він отримав вибухову травму та контузію",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:33:33+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
+   "t": "У селі Хворостовому на Харківщині підтвердили сказ у собаки: запровадили карантин",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1460706-u-seli-hvorostovomu-na-harkivsini-pidtverdili-skaz-u-sobaki-zaprovadili-karantin/",
+   "x": "У селі Хворостове Валківської громади підтвердили сказ у собаки. Власник тварини звернувся до медиків, у населеному пункті запровадили карантин",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:32:55+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
+   "t": "Чоловіка врятували під час пожежі на Хмельниччині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/khmelnytskiy/1460629-colovika-vratuvali-pid-cas-pozezi-na-hmelniccini/",
+   "x": "Вчора, 2 грудня, на Хмельниччині сталось чотири пожежі. Під час однієї з них надзвичайники врятували чоловіка. Про це повідомили у ГУ ДСНС у Хмельницькій області",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T10:31:21+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "khmelnytskyi"
+   ]
+  },
+  {
+   "t": "😳СПОРЯДЖЕННЯ ДОСІ ЧОЛОВІЧЕ 🤯Командирка РОЗНЕСЛА армійські стандарти🚨ЖІНОК НА ФРОНТІ ВСЕ БІЛЬШЕ",
+   "s": "5 канал · відео",
+   "u": "https://www.youtube.com/watch?v=8opfYVyOWrU",
+   "x": "«Роль жінок задля досягнення миру: майбутнє творять ті, хто його захищає!» — під такою назвою у Києві провели третій міжнародний форум, присвячений участі жінок у секторі безпеки й оборони. Представники Сил оборони…",
+   "i": "https://i1.ytimg.com/vi/8opfYVyOWrU/hqdefault.jpg",
+   "d": "2026-12-03T10:30:37+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1,
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
    "t": "Цей улюблений \"бабусин\" светр принцеси Діани знову став головним хітом зими",
    "s": "24 Канал",
    "u": "https://24tv.ua/lady24/svetr-fair-isle-golovniy-trend-zimi-2027-chim-nositi-yak-vin_n3219165",
@@ -382,6 +568,17 @@
    "d": "2026-12-03T10:30:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Українські військові \"зачистили\" Добропілля від окупантів",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/ukrajinski-vijskovi-zachistili-dobropillja-vid-okupantiv-.html",
+   "x": "Росіяни не припиняють тиснути на це місто.",
+   "i": "https://zn.ua/img/article/7076/79_main.webp",
+   "d": "2026-12-03T10:30:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -525,6 +722,18 @@
    ]
   },
   {
+   "t": "🤯К Соловьёву ПРОРВАЛИСЬ в эфир ИЗ КРЫМА! Там ТРЕШ: ШТОРМ СНОСИТ полуостров. Люди ШТУРМУЮТ ПЕРЕПРАВУ",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=wu7EO49FquQ",
+   "x": "На Крым надвигается мощный шторм: волны, ветер, коллапс энергосетей и лютый холод в домах. Топливный кризис накрыл полуостров и Россию, паромы стоят, а сухопутный коридор под огневым контролем Украины. Тем временем, в…",
+   "i": "https://i4.ytimg.com/vi/wu7EO49FquQ/hqdefault.jpg",
+   "d": "2026-12-03T10:20:11+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
    "t": "Роботи на київських об'єктах інфраструктури мають бути завершені з випередженням графіка – Федоров",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/economic/1246561.html",
@@ -660,6 +869,17 @@
    "x": "Що дивитися на великому екрані у грудні 2026, 12 головних фільмів грудня, нова «Дюна» та нові «Месники», серед фільмів місяця – комедії, документальні стрічки і повернення Angry Birds",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2026-12-03T10:11:50+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "За добу від обстрілів РФ загинуло троє та постраждали ще 10 працівників енергогалузі – перший заступник глави Міненерго",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1246538.html",
+   "x": "Внаслідок ударів РФ за останню добу загинуло троє та постраждали ще десятеро працівників підприємств енергетичної інфраструктури, повідомив перший заступник міністра енергетики України Артем Некрасов.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2025/11/jamee/8Xfv5IC1mdkD.jpg",
+   "d": "2026-12-03T10:11:49+00:00",
    "c": [
     "holovne"
    ]
@@ -837,6 +1057,16 @@
    "d": "2026-12-03T10:03:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Конгресмени США вимагають у Трампа усунути Віткоффа від мирних переговорів щодо України",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/POLITICS/konhresmeni-ssha-vimahajut-u-trampa-usunuti-vitkoffa-vid-mirnikh-perehovoriv-shchodo-ukrajini.html",
+   "i": "https://zn.ua/img/article/7076/81_main.webp",
+   "d": "2026-12-03T10:03:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -1049,6 +1279,20 @@
    ]
   },
   {
+   "t": "Окупанти завдали ударів по Харкову: є поранені",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/okupanti-zavdali-udariv-po-kharkovu-je-poraneni-.html",
+   "x": "Пошкоджено будинки.",
+   "i": "https://zn.ua/img/article/7076/57_main.webp",
+   "d": "2026-12-03T09:53:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
    "t": "Зеленський: «Резервного обладнання та сил для ремонту енергосистеми в Україні достатньо»",
    "s": "Суспільне",
    "u": "https://suspilne.media/1460678-zelenskij-rezervnogo-obladnanna-ta-sil-dla-remontu-energosistemi-v-ukraini-dostatno/",
@@ -1082,6 +1326,31 @@
    "d": "2026-12-03T09:50:45+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Швидша реакція та покращений переклад: Google випустила нові аудіомоделі Gemini 4 Live",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/TECHNOLOGIES/shvidsha-reaktsija-ta-pokrashchenij-pereklad-google-vipustila-novi-audiomodeli-gemini-4-live.html",
+   "x": "Моделі підтримують переклад понад 70 мовами, включно з українською, та аналізують відео з камери.",
+   "i": "https://zn.ua/img/article/7076/63_main.webp",
+   "d": "2026-12-03T09:50:26+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Відключення світла в Києві: експерт розповів, скільки триватимуть жорсткі графіки",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/ECONOMICS/vidkljuchennja-svitla-v-kijevi-ekspert-rozpoviv-skilki-trivatimut-zhorstki-hrafiki.html",
+   "x": "Росіяни свідомо затягують відновлення енергопостачання.",
+   "i": "https://zn.ua/img/article/7076/75_main.webp",
+   "d": "2026-12-03T09:49:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
    ]
   },
   {
@@ -1135,6 +1404,17 @@
    ]
   },
   {
+   "t": "\"Барселона\" перемогла \"Атлетіко\" та пішла у відрив у чемпіонаті Іспанії",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/SPORT/barselona-peremohla-atletiko-ta-vidirvalasja-u-chempionati-ispaniji.html",
+   "x": "Каталонці здобули перемогу на своєму полі.",
+   "i": "https://zn.ua/img/article/7076/73_main.webp",
+   "d": "2026-12-03T09:44:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Врятували сім будівель: на Тернопільщині за добу трапилося чотири пожежі",
    "s": "Суспільне",
    "u": "https://suspilne.media/ternopil/1460665-vdalosa-vratuvati-sim-budivel-na-ternopilsini-za-dobu-trapilosa-cotiri-pozezi/",
@@ -1171,6 +1451,20 @@
    ],
    "r": [
     "kharkiv"
+   ]
+  },
+  {
+   "t": "Дрони влучили біля ще одного ТЦ у Києві",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/droni-vluchili-bilja-shche-odnoho-tts-u-kijevi-.html",
+   "x": "Пошкоджено будинок у Чабанах.",
+   "i": "https://zn.ua/img/article/7076/65_main.webp",
+   "d": "2026-12-03T09:42:03+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
    ]
   },
   {
@@ -1237,7 +1531,7 @@
    "v": 1
   },
   {
-   "t": "«Хочу повернутися до Межової, якої вже ніколи не буде»: про життя під обстрілами, евакуацію та надію повернутися додому",
+   "t": "«Хочу повернутися до Межової, якої вже ніколи не буде»: про життя під обстрілами, евакуацію та надію знову жити вдома",
    "s": "Суспільне",
    "u": "https://suspilne.media/dnipro/1456817-hocu-povernutisa-do-mezovoi-akoi-vze-nikoli-ne-bude-pro-zitta-pid-obstrilami-evakuaciu-ta-nadiu-povernutisa-dodomu/",
    "x": "Російські обстріли змусили значну частину жителів Межової евакуюватися. Ті, хто виїхав, і ті, хто залишився, розповіли про життя в селищі, небезпеку та надію повернутися",
@@ -1368,6 +1662,17 @@
    ],
    "r": [
     "kherson"
+   ]
+  },
+  {
+   "t": "«Кожна війна закінчується переговорами»: Каллас припустила можливу відмову України від частини територій",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/WORLD/virishuvati-jim-kallas-pripustila-teritorialni-postupki-ukrajini-ale-napoljahaje-na-vidpovidalnosti-rf.html",
+   "x": "Висока представниця ЄС також сумнівається, що відхід Владіміра Путіна від влади сам по собі змінить Росію.",
+   "i": "https://zn.ua/img/article/7076/69_main.webp",
+   "d": "2026-12-03T09:32:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -1514,6 +1819,17 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Притягнення Росії до відповідальності є запорукою миру в Європі — Каллас",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/pritjahnennja-rosiji-do-vidpovidalnosti-je-zaporukoju-miru-v-jevropi-kallas.html",
+   "x": "Безкарність РФ може заохотити інших агресорів.",
+   "i": "https://zn.ua/img/article/7076/71_main.webp",
+   "d": "2026-12-03T09:25:00+00:00",
+   "c": [
+    "statti"
+   ]
   },
   {
    "t": "Удар по Національній опері під час репетицій",
@@ -1725,6 +2041,17 @@
    ]
   },
   {
+   "t": "У Кабміні відреагували на заяву Білорусі щодо транзиту українського зерна",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/ECONOMICS/u-kabmini-vidreahuvali-na-zajavu-bilorusi-shchodo-tranzitu-ukrajinskoho-zerna.html",
+   "x": "У Кабміні прокоментували інформацію Reuters.",
+   "i": "https://zn.ua/img/article/7076/61_main.webp",
+   "d": "2026-12-03T09:14:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "🔥ПЕРША РЕАКЦІЯ НІМЕЧЧИНИ на УДАР біля посольства. Ось що заявили в Берліні ПРЯМО МОСКВІ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=jQnD682OaRI",
@@ -1814,6 +2141,16 @@
    "d": "2026-12-03T09:06:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "Рада Європи оприлюднила звіт щодо нацменшин в Україні: які застереження та рекомендації дала українській владі",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/europe/rada-jevropi-opriljudnila-zvit-shchodo-natsmenshin-v-ukrajini-jaki-zasterezhennja-ta-rekomendatsiji-dala-ukrajinskij-vladi.html",
+   "i": "https://zn.ua/img/article/7075/85_main.webp",
+   "d": "2026-12-03T09:06:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -2118,6 +2455,20 @@
    ]
   },
   {
+   "t": "Росія знову атакувала енергетику Києва, тисячі абонентів без світла",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/energetics/rosija-znovu-atakuvala-enerhetiku-kijeva-tisjachi-abonentiv-bez-svitla.html",
+   "x": "Частину абонентів намагаються перепідключити за резервними схемами.",
+   "i": "https://zn.ua/img/article/7076/59_main.webp",
+   "d": "2026-12-03T08:52:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
    "t": "Як пройти корпоративи, дедлайни та передсвяткову метушню без вигорання",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251314/",
@@ -2239,6 +2590,17 @@
    ]
   },
   {
+   "t": "Українська Прем'єр-ліга: результати всіх матчів 15-го туру, відео голів (оновлюється)",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/SPORT/707591-ukrajinska-premjer-liha-rezultati-vsikh-matchiv-15-ho-turu-video-holiv-onovljujetsja.html",
+   "x": "В Україні триває футбольний сезон.",
+   "i": "https://zn.ua/img/article/7075/91_main.webp",
+   "d": "2026-12-03T08:42:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Організували нарколабораторію в гаражі. Двох жителів Дніпропетровщини засудили за виготовлення і збут психотропів",
    "s": "Суспільне",
    "u": "https://suspilne.media/dnipro/1460591-organizuvali-narkolaboratoriu-v-garazi-dvoh-ziteliv-dnipropetrovsini-zasudili-za-vigotovlenna-i-zbut-psihotropiv/",
@@ -2292,6 +2654,17 @@
    ]
   },
   {
+   "t": "Собор Пресвятої Богородиці 2026: коли будемо відзначати",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/sobor-presvjatoji-bohoroditsi-2026-koli-budemo-vidznachati.html",
+   "x": "Дата свята змінилася.",
+   "i": "https://zn.ua/img/article/7072/97_main.webp",
+   "d": "2026-12-03T08:40:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "🚨СТРАТЕГІЧНА АВІАЦІЯ ГОТОВА БИТИ!✈️💥Іскандери та кораблі СПОРЯДЖЕНІ!📢Ворог готує ПЕКЛО| НОВИНИ 03.12",
    "s": "5 канал · відео",
    "u": "https://www.youtube.com/watch?v=tW6w-3gx5XY",
@@ -2342,6 +2715,34 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Європейські політики відреагували на пошкодження посольства Німеччини в Києві",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/v-jevropi-vidreahuvali-na-poshkodzhennja-posolstva-nimechchini-v-kijevi.html",
+   "x": "Канцлер заявив, що Німеччина продовжуватиме підтримувати Україну.",
+   "i": "https://zn.ua/img/article/7076/43_main.webp",
+   "d": "2026-12-03T08:37:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Відомо про одного травмованого, горять будинки: РФ атакувала Сновськ на Чернігівщині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernihiv/1460714-vidomo-pro-odnogo-travmovanogo-gorat-budinki-rf-atakuvala-snovsk-na-cernigivsini/",
+   "x": "Російські війська вдень 3 грудня атакували місто Сновськ на Чернігівщині. Внаслідок атаки загорілися жилі будинки. Також відомо про одного травмованого",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T08:35:55+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "chernihiv"
+   ]
   },
   {
    "t": "Жителя окупованої Феодосії судитимуть через коментарі у соціальних мережах",
@@ -2422,6 +2823,17 @@
    ]
   },
   {
+   "t": "США не запросили очільників МВФ і Світового банку на саміт G20 — Bloomberg",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/ECONOMICS/ssha-ne-zaprosili-ochilnikiv-mvf-i-svitovoho-banku-na-samit-g20-bloomberg.html",
+   "x": "Керівники Світового банку та МВФ традиційно брали участь у зустрічах лідерів країн групи.",
+   "i": "https://zn.ua/img/article/7076/53_main.webp",
+   "d": "2026-12-03T08:33:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Цієї зими нам усім потрібен манікюр Тільди Свінтон: ось \"морозний\" колір, який вона обрала",
    "s": "24 Канал",
    "u": "https://24tv.ua/lady24/manikyur-tildi-svinton-modniy-perlamutroviy-vidtinok-yak-vidtvoriti_n3219185",
@@ -2430,6 +2842,17 @@
    "d": "2026-12-03T08:33:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "ШІ-лабораторії попередили уряд США про нові вразливості шифрування: АНБ закликало оновити захист",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/TECHNOLOGIES/shi-laboratoriji-poperedili-urjad-ssha-pro-novi-vrazlivosti-shifruvannja-anb-zaklikalo-onoviti-zakhist.html",
+   "x": "Під загрозою в найближчі роки можуть опинитися конфіденційні файли та інтернет-листування користувачів.",
+   "i": "https://zn.ua/img/article/7076/47_main.webp",
+   "d": "2026-12-03T08:32:16+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -2519,6 +2942,17 @@
    ]
   },
   {
+   "t": "Загроза не зменшиться, доки Путін не змінить цілей у війні проти України: прем’єр Естонії про закритий кордон із РФ",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/WORLD/zahroza-ne-zmenshitsja-doki-putin-ne-zminit-tsilej-u-vijni-proti-ukrajini-premjer-estoniji-pro-zakritij-kordon-iz-rf.html",
+   "x": "За словами Крістена Міхала, Росія не розуміє натяків.",
+   "i": "https://zn.ua/img/article/7076/49_main.webp",
+   "d": "2026-12-03T08:27:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Постраждалих в Києві в четвер уже 12 – мер",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1246475.html",
@@ -2583,6 +3017,17 @@
    ],
    "r": [
     "lviv"
+   ]
+  },
+  {
+   "t": "Дука на ТСК міг говорити неправду: йому загрожує ще одна кримінальна справа",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/POLITICS/duka-na-tsk-mih-hovoriti-nepravdu-honcharenko-podav-zajavu-do-pravookhoronnikh-orhaniv.html",
+   "x": "Гончаренко подав заяву до правоохоронних органів.",
+   "i": "https://zn.ua/img/article/7076/51_main.webp",
+   "d": "2026-12-03T08:23:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -2779,6 +3224,17 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "Нацбанк перетворив українські банки на \"тепличних рантьє\" – Гетманцев",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/ECONOMICS/natsbank-peretvoriv-ukrajinski-banki-na-teplichnikh-rantje-hetmantsev.html",
+   "x": "Банки заробляють на Нацбанку замість фінансування економіки.",
+   "i": "https://zn.ua/img/article/7076/39_main.webp",
+   "d": "2026-12-03T08:10:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -3072,6 +3528,17 @@
    "d": "2026-12-03T07:47:00+00:00",
    "c": [
     "vazhlyve"
+   ]
+  },
+  {
+   "t": "Свідчення керівників Nvidia в Конгресі щодо зв’язків із Китаєм розійшлися",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/TECHNOLOGIES/svidchennja-kerivnikiv-nvidia-v-konhresi-shchodo-zvjazkiv-iz-kitajem-rozijshlisja.html",
+   "x": "Законодавці виявили суперечності в заявах гендиректора Дженсена Хуанга та головного юрисконсульта Тіма Тетера.",
+   "i": "https://zn.ua/img/article/7076/33_main.webp",
+   "d": "2026-12-03T07:46:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -3377,6 +3844,17 @@
    ]
   },
   {
+   "t": "Демократи у США готують нові ініціативи на підтримку України: з якими перешкодами вони зіткнуться — The Economist",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/demokrati-u-ssha-hotujut-novi-initsiativi-na-pidtrimku-ukrajini-z-jakimi-pereshkodami-voni-zitknutsja-the-economist.html",
+   "x": "Надія на американську допомогу відроджується, але поки що незрозуміло, як ця підтримка матеріалізується.",
+   "i": "https://zn.ua/img/article/7076/35_main.webp",
+   "d": "2026-12-03T07:22:49+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Естонія готує обмеження на купівлю нерухомості для росіян і білорусів",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251307/",
@@ -3398,6 +3876,17 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Резервуарний парк Новошахтинського НПЗ майже повністю знищено: з’явилися супутникові знімки",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/rezervuarnij-park-novoshakhtinskoho-npz-majzhe-povnistju-znishcheno-zjavilisja-suputnikovi-znimki.html",
+   "x": "Новошахтинський завод нафтопродуктів — одне з найбільших нафтопереробних підприємств на півдні Росії.",
+   "i": "https://zn.ua/img/article/7076/27_main.webp",
+   "d": "2026-12-03T07:20:00+00:00",
+   "c": [
+    "statti"
+   ]
   },
   {
    "t": "Кабмін виділяє 15 млрд грн на іпотечну програму \"єОселя\" для нових родин",
@@ -3537,6 +4026,17 @@
    "c": [
     "viyna",
     "holovne"
+   ]
+  },
+  {
+   "t": "Одні виходять на пенсію у 35 років, інші – у 65: що відбувається з пенсійною системою України",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/ECONOMICS/odni-vikhodjat-na-pensiju-u-35-rokiv-inshi-u-65-shcho-vidbuvajetsja-z-pensijnoju-sistemoju-ukrajini.html",
+   "x": "За десять років Україна може втратити ще два мільйони пенсіонерів.",
+   "i": "https://zn.ua/img/article/7076/25_main.webp",
+   "d": "2026-12-03T07:07:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -3761,6 +4261,20 @@
    "d": "2026-12-03T07:00:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "У Києві БпЛА вдарив по ТЦ на Оболоні, є загиблі",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/u-kijevi-bpla-vdariv-po-tts-na-oboloni-je-zahibli.html",
+   "x": "Вибух пролунав уже після відбою повітряної загрози.",
+   "i": "https://zn.ua/img/article/7076/31_main.webp",
+   "d": "2026-12-03T07:00:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
    ]
   },
   {
@@ -11090,17 +11604,6 @@
    "t": "Сили оборони знищили МіГ-31 і уразили завод, що працює на виробництво \"Іскандерів\"",
    "s": "24 Канал",
    "u": "https://24tv.ua/znishheno-mig-31-urazheno-zavod-iskanderiv-genshtab-pro-udari_n3217940",
-   "x": "У ніч на 1 грудня Сили оборони України завдали ударів по двох військових об'єктах Росії. Зокрема, у Ленінградській області уразили завод імені Морозова, який виробляє вибухові речовини та твердопаливні заряди для…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3217940.jpg?v=1796121697000&q=100",
-   "d": "2026-12-01T10:37:00+00:00",
-   "c": [
-    "vazhlyve"
-   ]
-  },
-  {
-   "t": "Сили оборони знищили МіГ-31 і уразили завод, що працює на виробництво \"Іскандерів\"",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/unichtozhen-mig-31-i-nanesen-udar-po-zavodu-iskanderov-genshtab-ob-udarah-po-rossii_n3217953",
    "x": "У ніч на 1 грудня Сили оборони України завдали ударів по двох військових об'єктах Росії. Зокрема, у Ленінградській області уразили завод імені Морозова, який виробляє вибухові речовини та твердопаливні заряди для…",
    "i": "https://24tv.ua/resources/photos/news/202612/3217940.jpg?v=1796121697000&q=100",
    "d": "2026-12-01T10:37:00+00:00",
