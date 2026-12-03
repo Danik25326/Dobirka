@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:31:03+00:00",
+ "updated": "2026-12-03T14:40:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -158,6 +158,35 @@
  ],
  "top": [
   {
+   "t": "Під час російської атаки на Київ загинули архітекторка Дарина Недозим та її донька Руслана Залізняк",
+   "u": "https://suspilne.media/culture/1460832-pid-cas-rosijskoi-ataki-na-kiiv-zaginuli-arhitektorka-darina-nedozim-ta-ii-donka-ruslana-zaliznak/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 5,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/culture/1460832-pid-cas-rosijskoi-ataki-na-kiiv-zaginuli-arhitektorka-darina-nedozim-ta-ii-donka-ruslana-zaliznak/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/udar-po-tsentru-kiyeva-zaginula-arhitektorka-darina-nedozim-iz_n3219435"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/03/8065823/"
+    },
+    {
+     "s": "Українська правда. Життя",
+     "u": "https://life.pravda.com.ua/society/u-kiyevi-zaginula-arhitektorka-darina-nedozim-ta-jiji-donka-319497/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1246594.html"
+    }
+   ],
+   "d": "2026-12-03T14:39:55+00:00"
+  },
+  {
    "t": "Трамп відкрив Сирії доступ до американської військової допомоги",
    "u": "https://zn.ua/ukr/WORLD/tramp-vidkriv-siriji-dostup-do-amerikanskoji-vijskovoji-dopomohi.html",
    "i": "https://zn.ua/img/article/7077/17_main.webp",
@@ -274,18 +303,18 @@
    "d": "2026-12-03T10:24:00+00:00"
   },
   {
-   "t": "Від січня 2029 року прикордонники РФ більше не охоронятимуть Вірменію на кордоні з Іраном і Туреччиною",
-   "u": "https://suspilne.media/1460786-vid-sicna-2029-roku-prikordonniki-rf-bilse-ne-ohoronatimut-virmeniu-na-kordoni-z-iranom-i-tureccinou/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "t": "Без Росії: Вірменія самостійно охоронятиме кордони з Іраном і Туреччиною з 2029 року",
+   "u": "https://24tv.ua/geopolitics/virmeniya-vivede-fsb-rosiyi-kordoniv-iz-turechchinoyu-iranom_n3219377",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219377.jpg?v=1796302036000&q=100",
    "n": 4,
    "l": [
     {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1460786-vid-sicna-2029-roku-prikordonniki-rf-bilse-ne-ohoronatimut-virmeniu-na-kordoni-z-iranom-i-tureccinou/"
-    },
-    {
      "s": "24 Канал",
      "u": "https://24tv.ua/geopolitics/virmeniya-vivede-fsb-rosiyi-kordoniv-iz-turechchinoyu-iranom_n3219377"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1460786-vid-sicna-2029-roku-prikordonniki-rf-bilse-ne-ohoronatimut-virmeniu-na-kordoni-z-iranom-i-tureccinou/"
     },
     {
      "s": "Українська правда",
@@ -296,7 +325,7 @@
      "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251315/"
     }
    ],
-   "d": "2026-12-03T13:24:22+00:00"
+   "d": "2026-12-03T12:47:00+00:00"
   },
   {
    "t": "У Києві кількість постраждалих від російської атаки зросла до 31 – мер",
@@ -324,29 +353,25 @@
    "d": "2026-12-03T12:40:03+00:00"
   },
   {
-   "t": "Удар дрона по центру Києва: загинула архітекторка Дарина Недозим і її 16-річна донька",
-   "u": "https://24tv.ua/udar-po-tsentru-kiyeva-zaginula-arhitektorka-darina-nedozim-iz_n3219435",
-   "i": "https://24tv.ua/resources/photos/news/202612/3219435.jpg?v=1796298589000&q=100",
-   "n": 4,
+   "t": "Пісторіус звернувся до Путіна російською після удару по Києву: відео звернення міністра",
+   "u": "https://24tv.ua/udar-po-posolstvu-nimechchini-kiyevi-pistorius-zvernuvsya-do_n3219579",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219579.jpg?v=1796308118000&q=100",
+   "n": 3,
    "l": [
     {
      "s": "24 Канал",
-     "u": "https://24tv.ua/udar-po-tsentru-kiyeva-zaginula-arhitektorka-darina-nedozim-iz_n3219435"
+     "u": "https://24tv.ua/udar-po-posolstvu-nimechchini-kiyevi-pistorius-zvernuvsya-do_n3219579"
     },
     {
      "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/03/8065823/"
+     "u": "https://www.pravda.com.ua/news/2026/12/03/8065848/"
     },
     {
-     "s": "Українська правда. Життя",
-     "u": "https://life.pravda.com.ua/society/u-kiyevi-zaginula-arhitektorka-darina-nedozim-ta-jiji-donka-319497/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1246594.html"
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251338/"
     }
    ],
-   "d": "2026-12-03T11:52:00+00:00"
+   "d": "2026-12-03T14:32:00+00:00"
   },
   {
    "t": "Росія відправила на орбіту ще одну партію супутників \"Рассвєт\"",
@@ -389,30 +414,63 @@
     }
    ],
    "d": "2026-12-03T13:38:15+00:00"
-  },
-  {
-   "t": "У Києві демонтували радянський танк Т-34-85 і передадуть його музею",
-   "u": "https://zn.ua/ukr/UKRAINE/u-kijevi-demontuvali-radjanskij-tank-t-34-85-i-peredadut-joho-muzeju.html",
-   "i": "https://zn.ua/img/article/7077/47_main.webp",
-   "n": 3,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/UKRAINE/u-kijevi-demontuvali-radjanskij-tank-t-34-85-i-peredadut-joho-muzeju.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/03/8065828/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1246626.html"
-    }
-   ],
-   "d": "2026-12-03T13:34:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Під час російської атаки на Київ загинули архітекторка Дарина Недозим та її донька Руслана Залізняк",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/culture/1460832-pid-cas-rosijskoi-ataki-na-kiiv-zaginuli-arhitektorka-darina-nedozim-ta-ii-donka-ruslana-zaliznak/",
+   "x": "Російський дрон 2 грудня вбив у центрі Києва архітекторку, захисницю історичної спадщини Дарину Недозим та її доньку 11-класницю Руслану Залізняк.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T14:39:55+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Найточніша карта Чумацького Шляху видала найближчу до Землі чорну діру: як далеко вона від нас",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/tech/23-novi-chorni-diri-sered-yakih-nayblizhcha-do-zemli-znayshli_n3219286",
+   "x": "Європейське космічне агентство оприлюднило четвертий реліз даних місії Gaia. Він охоплює 1,5 трильйона спостережень, 2,8 мільярда об'єктів і приховує 23 нові чорні діри, серед яких найближча до Землі.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219286.jpg?v=1796291244000&q=100",
+   "d": "2026-12-03T14:39:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Пісторіус звернувся до Путіна російською після удару по Києву: відео звернення міністра",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/udar-po-posolstvu-nimechchini-kiyevi-pistorius-zvernuvsya-do_n3219579",
+   "x": "Міністр оборони Німеччини Борис Пісторіус звернувся до російського диктатора Володимира Путіна російською мовою після російської атаки на Київ, унаслідок якої було пошкоджено будівлю німецького посольства.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219579.jpg?v=1796308118000&q=100",
+   "d": "2026-12-03T14:32:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Був у списках зниклих безвісти: у Черкасах поховали захисника",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/cherkasy/1460252-buv-u-spiskah-zniklih-bezvisti-u-cerkasah-pohovali-zahisnika/",
+   "x": "Громада Черкас 3 грудня провела в останню путь полеглого 31-річного військовослужбовця ЗСУ Ігоря Міщанюка, якого вважали зниклим безвісти на Донеччині",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T14:31:21+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "cherkasy"
+   ]
+  },
   {
    "t": "На Херсонщині поліг майор Василь Костик з Надвірної",
    "s": "Суспільне",
@@ -457,6 +515,21 @@
    "d": "2026-12-03T14:27:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "🔥МЕГАПОМСТА ЗА КИЇВ! “Сапсан” ЗСУ ВПЕРШЕ ВДАРИВ по Росії. Масштаби атаки НЕМИСЛИМІ. Новини 3 грудня",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=W8O85MeDqOQ",
+   "x": "Анастасія Норіцина та Інна Набок збирають на пікап Isuzu D-MAX для 116-ї окремої бригади територіальної оборони. Серед усіх, хто задонатить 200 грн і більше розіграємо новий крутий iPhone 17 256GB Ціль: 580 000.00 ₴…",
+   "i": "https://i4.ytimg.com/vi/W8O85MeDqOQ/hqdefault.jpg",
+   "d": "2026-12-03T14:25:34+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1,
+   "r": [
+    "kyiv"
    ]
   },
   {
@@ -1684,17 +1757,6 @@
    ]
   },
   {
-   "t": "Від січня 2029 року прикордонники РФ більше не охоронятимуть Вірменію на кордоні з Іраном і Туреччиною",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1460786-vid-sicna-2029-roku-prikordonniki-rf-bilse-ne-ohoronatimut-virmeniu-na-kordoni-z-iranom-i-tureccinou/",
-   "x": "За словами вірменського премʼєра, відповідних домовленостей він досягнув під час зустрічі з очільником Кремля Володимиром Путіним напередодні",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-03T13:24:22+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Головні претенденти на президентство у Франції зробили Німеччину мішенню передвиборчої кампанії — Reuters",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/europe/holovni-pretendenti-na-prezidentstvo-u-frantsiji-zrobili-nimechchinu-mishennju-peredviborchoji-kampaniji-reuters.html",
@@ -2144,6 +2206,16 @@
    ]
   },
   {
+   "t": "Різдвяний адвент-календар у Мій Київстар: 25 днів подарунків та сюрпризів",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/rizdvyaniy-advent-kalendar-u-miy-kijivstar-25-dniv-podarunkiv-ta-syurpriziv-319492/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/0/d/151879/0db8879c591817c8d1502a9770095746.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-03T13:00:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
    "t": "Сибіга і Каллас поспілкувалися щодо подальшої підтримки України",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251339/",
@@ -2155,16 +2227,6 @@
    ],
    "r": [
     "luhansk"
-   ]
-  },
-  {
-   "t": "Різдвяний адвент-календар у Мій Київстар: 25 днів подарунків та сюрпризів",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/rizdvyaniy-advent-kalendar-u-miy-kijivstar-25-dniv-podarunkiv-ta-syurpriziv-319492/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/0/d/151879/0db8879c591817c8d1502a9770095746.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-03T13:00:00+00:00",
-   "c": [
-    "zhyttia"
    ]
   },
   {
@@ -2460,8 +2522,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3219456.jpg?v=1796299299000&q=100",
    "d": "2026-12-03T12:41:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "kyiv"
@@ -2591,17 +2653,6 @@
    ]
   },
   {
-   "t": "Дослідник OpenAI заявив, що ціна золота впаде до мінімуму через надрозумний ШІ",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/tech/kolishniy-doslidnik-openai-prognozuye-znetsinennya-zolota-cherez_n3219254",
-   "x": "Колишній дослідник OpenAI Леопольд Ашенбреннер радить продавати золото. У листі до інвесторів він попередив, що суперінтелектуальний ШІ незабаром знецінить навіть активи, які досі вважалися надійними.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3219254.jpg?v=1796288897000&q=100",
-   "d": "2026-12-03T12:31:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Самі вигадали, самі образилися: росіяни невідомо звідки взяли «витік розмови» про блокаду Калінінграда й прокоментували його",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/WORLD/sami-vihadali-sami-obrazilisja-rosijani-nevidomo-zvidki-vzjali-vitik-rozmovi-pro-blokadu-kalininhrada-j-prokomentuvali-joho.html",
@@ -2610,6 +2661,17 @@
    "d": "2026-12-03T12:31:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Дослідник OpenAI заявив, що ціна золота впаде до мінімуму через надрозумний ШІ",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/tech/kolishniy-doslidnik-openai-prognozuye-znetsinennya-zolota-cherez_n3219254",
+   "x": "Колишній дослідник OpenAI Леопольд Ашенбреннер радить продавати золото. У листі до інвесторів він попередив, що суперінтелектуальний ШІ незабаром знецінить навіть активи, які досі вважалися надійними.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219254.jpg?v=1796288897000&q=100",
+   "d": "2026-12-03T12:31:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -4008,6 +4070,17 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Від січня 2029 року прикордонники РФ більше не охоронятимуть Вірменію на кордоні з Іраном і Туреччиною",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1460786-vid-sicna-2029-roku-prikordonniki-rf-bilse-ne-ohoronatimut-virmeniu-na-kordoni-z-iranom-i-tureccinou/",
+   "x": "За словами вірменського премʼєра, відповідних домовленостей він досягнув під час зустрічі з очільником Кремля Володимиром Путіним напередодні",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T11:24:22+00:00",
+   "c": [
+    "holovne"
+   ]
   },
   {
    "t": "У Києві через удар РФ 2 грудня загинули архітекторка Дарина Недозим та її 16-річна донька Руслана",
@@ -15336,61 +15409,6 @@
    "d": "2026-12-02T11:11:00+00:00",
    "c": [
     "viyna"
-   ]
-  },
-  {
-   "t": "\"Поширюється, немов метастази\": Рубіо попередив про ризик виходу війни за межі України",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/rubio-poperediv-pro-vihid-viyni-za-mezhi-ukrayini_n3218688",
-   "x": "Очільник Держдепартаменту США Марко Рубіо 2 грудня у Брюсселі заявив про зростання загрози поширення війни Росії. За його словами, конфлікт, немов метастази, розростається на інші держави й уже зачіпає територію НАТО.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3218688.jpg?v=1796209529000&q=100",
-   "d": "2026-12-02T11:10:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "Дефіцит бензину в Росії: ще одна компанія ввела жорсткі ліміти на заправках",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/palivna-kriza-rosiyi-chomu-gazpromneft-obmezhuye-prodazh-benzinu_n3218656",
-   "x": "Паливна криза в країні-агресорці набирає небачених обертів. Черговий удар по внутрішньому ринку залишає місцевих водіїв перед загрозою порожніх баків.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3218656.jpg?v=1796209710000&q=100",
-   "d": "2026-12-02T11:09:44+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "Дефіцит бензину в Росії: ще одна компанія ввела жорсткі ліміти на заправках",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/toplivnyj-krizis-v-rossii-pochemu-gazpromneft-ogranichivaet-prodazhu-benzina_n3218693",
-   "x": "Паливна криза в країні-агресорці набирає небачених обертів. Черговий удар по внутрішньому ринку залишає місцевих водіїв перед загрозою порожніх баків.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3218656.jpg?v=1796209710000&q=100",
-   "d": "2026-12-02T11:09:44+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "Дрони працюють: виробництво бензину в Росії обвалилося лише за місяць",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/defitsit-benzinu-rosiyi-yak-udari-ukrayinskih-droniv-zupinyayut_n3218661",
-   "x": "Удари українських безпілотників по нафтопереробці Росії дають цілком відчутні економічні наслідки. Паливний ринок країни зіткнувся з серйозними викликами, які вже змушують російських водіїв затягувати паски.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3218661.jpg?v=1796207736000&q=100",
-   "d": "2026-12-02T11:04:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "Пішов стопами батька: 17-річний син Джейсона Момоа дебютував у великому кіно",
-   "s": "24 Канал",
-   "u": "https://kino.24tv.ua/dzheyson-momoa-bilshe-ne-yediniy-aktor-rodini-yogo-sin-debyutuvav_n3218619",
-   "x": "17-річний син Джейсона Момоа Накоа-Вулф пішов стопами знаменитого батька й отримав свою першу кінороль одразу в масштабному блокбастері.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3218619.jpg?v=1796205966000&q=100",
-   "d": "2026-12-02T11:04:00+00:00",
-   "c": [
-    "kino"
    ]
   }
  ]
