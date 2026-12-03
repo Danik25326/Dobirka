@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:50:41+00:00",
+ "updated": "2026-12-03T12:01:17+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -158,6 +158,35 @@
  ],
  "top": [
   {
+   "t": "У центрі Житомира вибухнув автомобіль",
+   "u": "https://zn.ua/ukr/UKRAINE/u-tsentri-zhitomira-vibukhnuv-avtomobil.html",
+   "i": "https://zn.ua/img/article/7077/11_main.webp",
+   "n": 5,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/UKRAINE/u-tsentri-zhitomira-vibukhnuv-avtomobil.html"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1246567.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/vibuh-avto-zhitomiri-zaginuv-ofitser-viyskovogo-institutu-oleksandr_n3219275"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/03/8065794/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/zhytomyr/1460595-u-zitomiri-vibuhnuv-avtomobil-poperedno-vodij-zaginuv/"
+    }
+   ],
+   "d": "2026-12-03T11:57:31+00:00"
+  },
+  {
    "t": "Посол Німеччини про заклики Захарової до евакуації іноземних дипмісій: «Нас не виштовхнуть із Києва»",
    "u": "https://zn.ua/ukr/UKRAINE/posol-nimechchini-pro-zakliki-zakharovoji-do-evakuatsiji-inozemnikh-dipmisij-nas-ne-vishtovkhnut-iz-kijeva.html",
    "i": "https://zn.ua/img/article/7077/3_main.webp",
@@ -241,31 +270,6 @@
    "d": "2026-12-03T11:36:00+00:00"
   },
   {
-   "t": "У Житомирі вибухнув автомобіль, загинув офіцер військового інституту – джерела",
-   "u": "https://interfax.com.ua/news/general/1246567.html",
-   "i": "https://24tv.ua/resources/photos/news/202612/3219275.jpg?v=1796289995000&q=100",
-   "n": 4,
-   "l": [
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1246567.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/vibuh-avto-zhitomiri-zaginuv-ofitser-viyskovogo-institutu-oleksandr_n3219275"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/03/8065794/"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/zhytomyr/1460595-u-zitomiri-vibuhnuv-avtomobil-poperedno-vodij-zaginuv/"
-    }
-   ],
-   "d": "2026-12-03T10:20:33+00:00"
-  },
-  {
    "t": "Відповідає нацбезпеці США: Трамп дозволив військову допомогу Сирії",
    "u": "https://24tv.ua/geopolitics/ssha-dozvolili-viyskovu-dopomogu-siriyi-yaka-prichina_n3219222",
    "i": "https://24tv.ua/resources/photos/news/202612/3219222.jpg?v=1796289817000&q=100",
@@ -289,6 +293,27 @@
     }
    ],
    "d": "2026-12-03T09:24:00+00:00"
+  },
+  {
+   "t": "Удар дрона по центру Києва: загинула архітекторка Дарина Недозим і її донька",
+   "u": "https://24tv.ua/udar-po-tsentru-kiyeva-zaginula-arhitektorka-darina-nedozim-iz_n3219435",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219435.jpg?v=1796298589000&q=100",
+   "n": 3,
+   "l": [
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/udar-po-tsentru-kiyeva-zaginula-arhitektorka-darina-nedozim-iz_n3219435"
+    },
+    {
+     "s": "Українська правда. Життя",
+     "u": "https://life.pravda.com.ua/society/u-kiyevi-zaginula-arhitektorka-darina-nedozim-ta-jiji-donka-319497/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1246594.html"
+    }
+   ],
+   "d": "2026-12-03T11:52:57+00:00"
   },
   {
    "t": "Україна визначила заходи для посилення протидії реактивним «шахедам» за допомогою F-16 — Зеленський",
@@ -373,37 +398,196 @@
     }
    ],
    "d": "2026-12-02T23:00:20+00:00"
-  },
-  {
-   "t": "Загинув заслужений артист України Олександр Мельник, який працював у Національній опері",
-   "u": "https://24tv.ua/show24/oleksandr-melnik-zaginuv-vnaslidok-rosiyskogo-obstrilu-2-grudnya_n3219046",
-   "i": "https://24tv.ua/resources/photos/news/202612/3219046.jpg?v=1796238775000&q=100",
-   "n": 3,
-   "l": [
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/show24/oleksandr-melnik-zaginuv-vnaslidok-rosiyskogo-obstrilu-2-grudnya_n3219046"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/02/8065735/"
-    },
-    {
-     "s": "Українська правда. Життя",
-     "u": "https://life.pravda.com.ua/culture/unaslidok-ataki-na-kijiv-zaginuv-artist-oleksandr-melnik-319488/"
-    }
-   ],
-   "d": "2026-12-02T19:18:59+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Через 15 років після фіналу \"Гаррі Поттера\": Руперт Грінт знову зіграє Рона Візлі",
+   "s": "24 Канал",
+   "u": "https://kino.24tv.ua/rupert-grint-povertayetsya-do-roli-rona-vizli-brodveyi-shho-pro_n3219223",
+   "x": "Зірка чарівної франшизи Руперт Грінт офіційно повертається до ролі Рона Візлі у виставі \"Гаррі Поттер і прокляте дитя\". Актор вийде на бродвейську сцену на початку 2027 року, щоб зіграти дорослу версію культового…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219223.jpg?v=1796287065000&q=100",
+   "d": "2026-12-03T12:01:00+00:00",
+   "c": [
+    "holovne",
+    "kino"
+   ]
+  },
+  {
+   "t": "Росія втрачає нафту, авіацію та логістику: як Україна руйнує воєнну машину Кремля",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ukrayina-visnazhuye-armiyu-rosiyi-lakiychuk-poyasniv-yak-udari_n3219187",
+   "x": "Україна системно б'є по найважливіших ресурсах Росії – від нафтопереробних заводів і транспортних маршрутів до стратегічної авіації. Керівник безпекових програм Центру глобалістики \"Стратегія XXI\" Павло Лакійчук пояснив…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219187.jpg?v=1796289577000&q=100",
+   "d": "2026-12-03T12:00:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Доставили до ТЦК примусово: Верховний Суд дозволив судитися з поліцією за компенсацію",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/law/zatrimannya-ttsk-bez-protokolu-rishennya-verhovnogo-sudu-shhodo_n3219404",
+   "x": "Верховний Суд ухвалив прецедентне рішення, дозволивши українцям оскаржувати в адміністративних судах примусове доставлення до ТЦК навіть за повної відсутності протоколу затримання. Показовим стало рішення щодо киянина…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219404.jpg?v=1796296439000&q=100",
+   "d": "2026-12-03T11:59:37+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У центрі Житомира вибухнув автомобіль",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/u-tsentri-zhitomira-vibukhnuv-avtomobil.html",
+   "x": "Водій загинув на місці.",
+   "i": "https://zn.ua/img/article/7077/11_main.webp",
+   "d": "2026-12-03T11:57:31+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "zhytomyr"
+   ]
+  },
+  {
+   "t": "Інформаційні кампанії та державні заходи є важливими складовими переходу з російського ПЗ – засновник IT-Enterprise",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/telecom/1246654.html",
+   "x": "В Україні для переходу від російського програмного забезпечення (ПЗ) до альтернативних рішень необхідно проводити інформаційні кампанії та застосовувати механізми державного примусу, вважає CEO та засновник української…",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/brhnv/7-xenOcSvO_t.jpg",
+   "d": "2026-12-03T11:55:51+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Атака РФ на Київщину: загинула людина, серед поранених – двоє дітей",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/03/8065829/",
+   "x": "Внаслідок російської атаки 3 грудня у Фастівському районі Київської області загинула людина, поранено ще 10 осіб.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/5/969930/753a8f8cb4816f592f2b8f4c5c492718.jpeg",
+   "d": "2026-12-03T11:55:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyivska"
+   ]
+  },
+  {
+   "t": "Поки НАТО радиться, як дерева у Толкіна, ЗСУ вибивають військову еліту РФ, – Тимочко",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/timochko-pro-nerishuchist-nato-zbittya-raket-rf-yakisni-vtrati_n3219427",
+   "x": "Країни НАТО лише на третьому році повномасштабної війни почали неквапливо дискутувати про захист свого неба, що дуже нагадує поведінку повільних дерев із відомої саги Толкіна.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219427.jpg?v=1796298807000&q=100",
+   "d": "2026-12-03T11:55:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Національна опера розраховує відновити повноцінну роботу за тиждень",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/culture/1246645.html",
+   "x": "У Національній опері України тривають роботи з прибирання, заклад розраховує відновити повноцінну роботу протягом тижня, прем'єра \"Щедрик.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/emdkj/yeakhDjytK8U.jpg",
+   "d": "2026-12-03T11:54:51+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "«Не ігноруйте це»: техногіганти закликали терміново оновити шифрування",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/TECHNOLOGIES/ne-ihnorujte-tse-tekhnohihanti-zaklikali-terminovo-onoviti-shifruvannja.html",
+   "x": "Компанії попереджають про серйозні загрози для захисту даних на тлі нерозкритих відкриттів у сфері ШІ.",
+   "i": "https://zn.ua/img/article/7076/99_main.webp",
+   "d": "2026-12-03T11:53:41+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Удар дрона по центру Києва: загинула архітекторка Дарина Недозим і її донька",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/udar-po-tsentru-kiyeva-zaginula-arhitektorka-darina-nedozim-iz_n3219435",
+   "x": "Російський реактивний дрон 2 грудня поцілив по Національній науковій медичній бібліотеці у центрі Києва. Внаслідок атаки загинули архітекторка Дарина Недозим та її 16-річна донька Руслана Залізняк.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219435.jpg?v=1796298589000&q=100",
+   "d": "2026-12-03T11:52:57+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "У Києві на Берестейському проспекті демонтували радянський танк Т-34",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/03/8065828/",
+   "x": "Об'єкт транспортують та реставрують за участі Українського військово-історичного музею. Танк перемістять до спеціалізованої майстерні.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/4/969927/842a8ed23bbbced634eb93c280e12384.jpeg",
+   "d": "2026-12-03T11:52:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Фонд підтримки енергетики у листопаді отримав EUR73,2 млн при загальній сумі внесків EUR2,481 млрд",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/economic/1246644.html",
+   "x": "До Фонду підтримки енергетики України у листопаді надійшли грантові внески від Норвегії у розмірі EUR46,3 млн, Ірландії – EUR25 млн, Польщі – EUR1,8 млн та Естонії – EUR50 тис.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2021/05/A0k56b2eXiBy.jpg",
+   "d": "2026-12-03T11:51:25+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "\"Життя на межі\" Огаркової та Єрмоленка відзначили французькою премією Робера де Сорбона",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/culture/kniga-zhittya-na-mezhi-otrimala-premiyu-robera-de-sorbona-u-franciji-319495/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/9/6/151918/96db32a81668569f3a5e251bf490d01c.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-03T11:51:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
+   "t": "Підроблені українські паспорти для в'їзду до ЄС та Канади: БЕБ завершило розслідування",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/ECONOMICS/pidrobleni-ukrajinski-pasporti-dlja-vjizdu-do-jes-ta-kanadi-beb-zavershilo-rozsliduvannja.html",
+   "x": "В Україні викрили міжнародний тіньовий бізнес.",
+   "i": "https://zn.ua/img/article/7077/5_main.webp",
+   "d": "2026-12-03T11:51:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Бути собою за Сковородою: у чому унікальність української філософської традиції?",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/culture/shcho-naspravdi-govorit-filosofiya-skovorodi-pro-shchastya-ta-samopiznannya-319499/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/5/b/151910/5b481255065cb4c378ca3b13edbb9979.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-03T11:50:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
   {
    "t": "Міністри культури України, Італії та Литви закликали до міжнародної відповіді на знищення спадщини",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/CULTURE/ministri-kulturi-ukrajini-italiji-ta-litvi-zaklikali-do-mizhnarodnoji-vidpovidi-na-znishchennja-spadshchini.html",
    "x": "Спільну заяву оприлюднили після російської атаки поблизу Національної опери в Києві. Міністри наголосили, що українська культурна спадщина має таку саму цінність, як і спадщина інших європейських країн.",
    "i": "https://zn.ua/img/article/7077/7_main.webp",
-   "d": "2026-12-03T11:47:19+00:00",
+   "d": "2026-12-03T11:47:00+00:00",
    "c": [
     "statti"
    ],
@@ -426,9 +610,11 @@
    "t": "Рівень бідності у Франції сягнув найвищого показника за 20 років",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/03/8065827/",
+   "i": "https://img.eurointegration.com.ua/images/doc/3/9/39b8224----------------.jpg",
    "d": "2026-12-03T11:45:00+00:00",
    "c": [
-    "holovne"
+    "holovne",
+    "polityka"
    ]
   },
   {
@@ -504,10 +690,11 @@
    "s": "24 Канал",
    "u": "https://24tv.ua/minoboroni-rosiyi-vigadalo-zmovu-cherez-feyk-shhodo-kaliningradskoyi_n3219429",
    "x": "Міноборони Росії 3 грудня звинуватило Велику Британію та Францію у підготовці ізоляції Калінінградської області до 2027 року. Приводом для гучних заяв Кремля стала публікація сумнівної \"стенограми\" в японському блозі.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3219429.jpg?v=1796297945000&q=100",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219429.jpg?v=1796298959000&q=100",
    "d": "2026-12-03T11:41:00+00:00",
    "c": [
-    "holovne"
+    "holovne",
+    "vazhlyve"
    ]
   },
   {
@@ -523,6 +710,17 @@
    "v": 1,
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "Польща затримала підлітка, який міг планувати напад з використанням вибухівки",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251331/",
+   "x": "У польському місті Ченстохова затримали 14-річного підлітка, який міг планувати терористичний напад із використанням вибухівки.",
+   "i": "https://img.eurointegration.com.ua/images/doc/0/4/0490500-----------------.jpg",
+   "d": "2026-12-03T11:40:00+00:00",
+   "c": [
+    "polityka"
    ]
   },
   {
@@ -613,6 +811,17 @@
    ],
    "r": [
     "poltava"
+   ]
+  },
+  {
+   "t": "Польська прокуратура вимагає від Нацбанку документи фонду дружини Навроцького",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251330/",
+   "x": "Польська прокуратура звернулася до Національного банку Польщі (NBP) з вимогою надати фінансову документацію фонду Марти Навроцької, дружини президента Польщі Кароля Навроцького.",
+   "i": "https://img.eurointegration.com.ua/images/doc/8/b/8b81c65-----.jpg",
+   "d": "2026-12-03T11:35:00+00:00",
+   "c": [
+    "polityka"
    ]
   },
   {
@@ -937,6 +1146,17 @@
    ]
   },
   {
+   "t": "Заступник Гегсета каже, що США мають право радити Україні, як вести війну",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251327/",
+   "x": "Заступник міністра оборони США Елбрідж Колбі заявляє, що \"категорично не згоден\" з британським міністром оборони Весом Стрітінгом щодо того, що США не повинні вказувати Україні, як вести війну.",
+   "i": "https://img.eurointegration.com.ua/images/doc/c/6/c6996a4----.jpg",
+   "d": "2026-12-03T11:14:00+00:00",
+   "c": [
+    "polityka"
+   ]
+  },
+  {
    "t": "У столиці у п'ятницю оголосили День жалоби за жертвами масованих атак РФ 2-3 грудня – Кличко",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1246605.html",
@@ -1023,7 +1243,8 @@
    "d": "2026-12-03T11:10:00+00:00",
    "c": [
     "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "viyna"
    ]
   },
   {
@@ -1400,16 +1621,6 @@
    ]
   },
   {
-   "t": "Боти страшать європейців: у мережі поширили фейк про токсичні продукти з України",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/food/u-merezhi-poshiryuyut-feyk-pro-toksichni-ukrajinski-produkti-319496/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/c/1/151898/c171b9e755a22ce8252ad0c3d77a6d91.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-03T10:51:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "57% поляків вважають вшанування членів ОУН і УПА перешкодою для примирення з Україною",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251326/",
@@ -1429,6 +1640,16 @@
    "d": "2026-12-03T10:51:00+00:00",
    "c": [
     "polityka"
+   ]
+  },
+  {
+   "t": "Боти страшать європейців: у мережі поширили фейк про токсичні продукти з України",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/food/u-merezhi-poshiryuyut-feyk-pro-toksichni-ukrajinski-produkti-319496/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/c/1/151898/c171b9e755a22ce8252ad0c3d77a6d91.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-03T10:51:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
@@ -2309,6 +2530,16 @@
    ]
   },
   {
+   "t": "МОН затвердило оновлену форму шкільного табеля для учнів 5-9 класів: що зміниться",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/mon-onovilo-shkilni-tabeli-dlya-uchniv-5-9-klasiv-319493/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/a/f/151884/af50aa0da91485ab43e5425422bbf6ad.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-03T10:05:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
    "t": "\"Повинна була вибачитись\": Світоліна відверто прокоментувала поведінку Соболенко на WTA Finals",
    "s": "24 Канал",
    "u": "https://24tv.ua/sporttopnews/elina-svitolina-pro-skandal-arinoyu-sobolenko-shho-stalosya-wta_n3219252",
@@ -2317,16 +2548,6 @@
    "d": "2026-12-03T10:05:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "МОН затвердило оновлену форму шкільного табеля для учнів 5-9 класів: що зміниться",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/mon-onovilo-shkilni-tabeli-dlya-uchniv-5-9-klasiv-319493/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/a/f/151884/af50aa0da91485ab43e5425422bbf6ad.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-03T10:05:00+00:00",
-   "c": [
-    "zhyttia"
    ]
   },
   {
@@ -2478,8 +2699,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3219142.jpg?v=1796283869000&q=100",
    "d": "2026-12-03T10:00:00+00:00",
    "c": [
-    "holovne",
     "viyna",
+    "holovne",
     "vazhlyve"
    ],
    "r": [
@@ -6218,8 +6439,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/f/969745/fff88048f27e481c0e4712797f754f81.jpeg",
    "d": "2026-12-03T06:12:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -6755,7 +6976,7 @@
    ]
   },
   {
-   "t": "Ціни на пальне пригальмували: що відбувається на АЗС України",
+   "t": "Ціни на дизель продовжують падати: що відбувається на АЗС України",
    "s": "24 Канал",
    "u": "https://24tv.ua/economy/tsini-palne-skilki-koshtuye-benzin-dizel-gaz-zapravkah-okko-wog_n3172282",
    "x": "Після загострення ситуації на Близькому Сході ціни на пальне в Україні суттєво піднялися. Задля стабілізації ринку уряд запровадив комплекс заходів, однак чи вдалося стримати подорожчання, читайте далі.",
@@ -10399,8 +10620,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3218925.jpg?v=1796228927000&q=100",
    "d": "2026-12-02T18:05:00+00:00",
    "c": [
-    "viyna",
-    "ekonomika"
+    "ekonomika",
+    "viyna"
    ],
    "r": [
     "kyiv"
@@ -13227,31 +13448,6 @@
    "d": "2026-12-01T12:05:00+00:00",
    "c": [
     "ekonomika"
-   ]
-  },
-  {
-   "t": "\"Можуть бути повторні удари, ціль – зламати Україну\": Зеленський розповів деталі атаки",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/zelenskiy-poperediv-pro-povtorni-udari-rosiyi-vorog-hoche-zlamati_n3217981",
-   "x": "Росія може повторити удари по Україні, зокрема по логістиці та транспортному сполученню в містах. Мета ворога – зламати Україну, скориставшись дефіцитом засобів протиповітряної оборони та затримками постачання від…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3217981.jpg?v=1796124400000&q=100",
-   "d": "2026-12-01T11:34:00+00:00",
-   "c": [
-    "vazhlyve"
-   ]
-  },
-  {
-   "t": "У Черкасах окупанти влучили в один із мостових переходів: рух дамбою перекрили",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/cherkashhini-cherez-masovanu-ataku-rosiyi-perekrili-ruh-damboyu_n3217964",
-   "x": "Під час масованої російської атаки 1 грудня на Черкащину було влучання в один із мостових переходів у Черкасах. Наразі організовують схеми об'їзду та встановлюють ступінь руйнувань і терміни відновлення споруди.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3217964.jpg?v=1796124042000&q=100",
-   "d": "2026-12-01T11:14:00+00:00",
-   "c": [
-    "vazhlyve"
-   ],
-   "r": [
-    "cherkasy"
    ]
   },
   {
