@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:01:14+00:00",
+ "updated": "2026-12-03T23:10:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -282,35 +282,6 @@
    "d": "2026-12-03T18:25:34+00:00"
   },
   {
-   "t": "Німеччина викликала посла РФ через російські удари по Києву, через що постраждало німецьке посольство",
-   "u": "https://interfax.com.ua/news/general/1246878.html",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/11/pcztq/Agfv34PsDozk.jpg",
-   "n": 5,
-   "l": [
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1246878.html"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/UKRAINE/posol-nimechchini-pro-zakliki-zakharovoji-do-evakuatsiji-inozemnikh-dipmisij-nas-ne-vishtovkhnut-iz-kijeva.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1460648-nimeccina-viklice-posla-rf-cerez-poskodzenna-posolstva-v-kievi/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251318/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/geopolitics/merts-vidreaguvav-poshkodzhennya-posolstva-nimechchini-kiyevi_n3219175"
-    }
-   ],
-   "d": "2026-12-03T16:50:10+00:00"
-  },
-  {
    "t": "Під час російської атаки на Київ загинули архітекторка Дарина Недозим та її донька Руслана Залізняк",
    "u": "https://suspilne.media/culture/1460832-pid-cas-rosijskoi-ataki-na-kiiv-zaginuli-arhitektorka-darina-nedozim-ta-ii-donka-ruslana-zaliznak/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -415,6 +386,31 @@
    "d": "2026-12-03T17:31:00+00:00"
   },
   {
+   "t": "Німеччина викликала посла РФ через російські удари по Києву, через що постраждало німецьке посольство",
+   "u": "https://interfax.com.ua/news/general/1246878.html",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/11/pcztq/Agfv34PsDozk.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1246878.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1460648-nimeccina-viklice-posla-rf-cerez-poskodzenna-posolstva-v-kievi/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251312/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/v-jevropi-vidreahuvali-na-poshkodzhennja-posolstva-nimechchini-v-kijevi.html"
+    }
+   ],
+   "d": "2026-12-03T16:50:10+00:00"
+  },
+  {
    "t": "У Києві демонтували пам’ятник радянському танку Т-34",
    "u": "https://life.pravda.com.ua/culture/u-kiyevi-demontuvali-radyanskiy-tank-t-34-85-319518/",
    "i": "https://imglife.pravda.com.ua/life/images/doc/d/f/151996/df431fccb667155378d89c8f30d67f6b.jpeg?w=390&q=90&f=jpeg",
@@ -442,6 +438,17 @@
  ],
  "items": [
   {
+   "t": "Найкращий бомбардир сезону серед українців: Степанов забив черговий гол у Нідерландах",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/SPORT/najkrashchij-bombardir-sezonu-sered-ukrajintsiv-stepanov-zabiv-cherhovij-hol-u-niderlandakh.html",
+   "x": "Нападник набрав фантастичну форму.",
+   "i": "https://zn.ua/img/article/7078/65_main.webp",
+   "d": "2026-12-03T23:08:14+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Біатлон: онлайн-трансляція Кубка світу в Гохфільцені",
    "s": "24 Канал",
    "u": "https://sportnews.24tv.ua/gohfiltsen-drugiy-etap-kubka-svitu-biatlonu-20262027-onlayn-translyatsiya_n3217229",
@@ -465,6 +472,31 @@
    "v": 1
   },
   {
+   "t": "ЗМІ: Єврокомісія консультуватиметься з депутатами центристських партій щодо пропозицій законів",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/04/8065992/",
+   "i": "https://img.eurointegration.com.ua/images/doc/a/c/ac7c1bd-european-commission.png",
+   "d": "2026-12-03T22:58:00+00:00",
+   "c": [
+    "holovne",
+    "polityka"
+   ]
+  },
+  {
+   "t": "Чи планує РФ наступ на Харківщині: оцінка військових",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/chi-hotuje-rosija-masshtabnij-nastup-na-kharkivshchini-vidpovid-rechnika-osu.html",
+   "x": "Росіяни не змогли провести мобілізацію після виборів.",
+   "i": "https://zn.ua/img/article/7078/63_main.webp",
+   "d": "2026-12-03T22:58:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
    "t": "Випитував дані у підписників: СБУ судитиме блогера, який наводив удари на Краматорськ",
    "s": "24 Канал",
    "u": "https://24tv.ua/sbu-zatrimala-blogera-yakiy-koriguvav-obstrili-kramatorska_n3219221",
@@ -476,6 +508,21 @@
    ],
    "r": [
     "donetsk"
+   ]
+  },
+  {
+   "t": "Росіяни атакували житлові будинки та підприємства на Одещині: двоє постраждалих",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/04/8065991/",
+   "x": "Унаслідок обстрілу Одещини пошкоджено приватні будинки, підприємства харчової промисловості, поранено двох людей.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/b/970257/7b2f9187e1dca0ddef1f9059ced335d9.jpeg",
+   "d": "2026-12-03T22:45:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ],
+   "r": [
+    "odesa"
    ]
   },
   {
@@ -2369,6 +2416,18 @@
    ]
   },
   {
+   "t": "⚡СКАНДАЛ РОЗРИВАЄ Вашингтон! Конгресмени НЕГАЙНО ЗВЕРНУЛИСЬ до Трампа. Не повірите, що ВИМАГАЮТЬ",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=EjkWJxnNnKI",
+   "x": "Ведуча 24 Каналу Ольга Білан розповіла головні новини за 3 грудня. Зокрема, 38 членів Палати представників США офіційно звернулися до президента Дональда Трампа та держсекретаря Марко Рубіо із закликом змінити підхід до…",
+   "i": "https://i2.ytimg.com/vi/EjkWJxnNnKI/hqdefault.jpg",
+   "d": "2026-12-03T19:20:02+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
    "t": "До кінця 2026 року аграрії Херсонщини мають отримати більш ніж 138 млн грн бюджетної субсидії — Прокудін",
    "s": "Суспільне",
    "u": "https://suspilne.media/kherson/1460979-do-kinca-2026-roku-agrarii-hersonsini-maut-otrimati-bils-niz-138-mln-grn-budzetnoi-subsidii-prokudin/",
@@ -2381,18 +2440,6 @@
    "r": [
     "kherson"
    ]
-  },
-  {
-   "t": "⚡СКАНДАЛ РОЗРИВАЄ Вашингтон! Конгресмени НЕГАЙНО ЗВЕРНУЛИСЬ до Трампа. Не повірите, що ВИМАГАЮТЬ",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=EjkWJxnNnKI",
-   "x": "Ведуча 24 Каналу Ольга Білан розповіла головні новини за 3 грудня. Зокрема, 38 членів Палати представників США офіційно звернулися до президента Дональда Трампа та держсекретаря Марко Рубіо із закликом змінити підхід до…",
-   "i": "https://i2.ytimg.com/vi/EjkWJxnNnKI/hqdefault.jpg",
-   "d": "2026-12-03T19:20:02+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
   },
   {
    "t": "Зникають з радарів на низькій висоті: у ЗСУ пояснили нову тактику атак на Київ",
@@ -4046,8 +4093,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/c/9/970143/c9f9c29bb68d0770ebc4ca75cfb3610c.jpeg",
    "d": "2026-12-03T17:31:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ],
    "r": [
     "kyiv"
@@ -15300,57 +15347,6 @@
    "d": "2026-12-03T07:43:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Посол Німеччини розповів, як Берлін відповість РФ за пошкодження посольства в Києві",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1460588-posol-nimeccini-rozpoviv-ak-berlin-vidpovist-rf-za-poskodzenna-posolstva-v-kievi/",
-   "x": "Унаслідок російського удару по Києву 2 грудня пошкоджено будівлю посольства Німеччини, однак ніхто з працівників не постраждав і диппредставництво продовжує роботу. У відповідь Берлін пообіцяв і надалі посилювати…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-03T07:41:57+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Війна до 2029 року і втрата Калінінграда: у Росії поширили фейкову \"розмову\" Макрона",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/feykova-rozmova-makrona-rosiyski-media-poshirili-vigadku-pro_n3219163",
-   "x": "Російські медіа 2 грудня оприлюднили вигадану бесіду між Емманюелем Макроном та Енді Бернемом щодо протистояння з Москвою. У ній ідеться про затягування війни в Україні на роки та зміну геополітичного контролю над…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3219163.jpg?v=1796283663000&q=100",
-   "d": "2026-12-03T07:41:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Посол Німеччини оцінив, чи був удар РФ біля посольства цілеспрямованим",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/3/7251309/",
-   "x": "Посол Німеччини в Україні Борис Руге заявив про відсутність можливості наразі визначити, чи був російський дроновий удар 2 грудня поблизу німецького посольства цілеспрямованим.",
-   "i": "https://img.eurointegration.com.ua/images/doc/1/0/103d3be---.jpg",
-   "d": "2026-12-03T07:41:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "Обстріл Дніпровського району Запоріжжя 2 грудня: на місці триває ліквідація наслідків — фоторепортаж",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1460563-obstril-dniprovskogo-rajonu-zaporizza-2-grudna-na-misci-trivae-likvidacia-naslidkiv-fotoreportaz/",
-   "x": "На місці вчорашнього російського авіаудару по триповерхівці у Дніпровському районі Запоріжжя тривають роботи з ліквідації наслідків обстрілу",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-03T07:40:53+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
    ]
   }
  ]
