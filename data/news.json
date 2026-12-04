@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:40:46+00:00",
+ "updated": "2026-12-04T03:50:48+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -557,7 +557,7 @@
    ]
   },
   {
-   "t": "В англійському Глостері зірвали прапор України перед міськрадою",
+   "t": "В англійському Глостері вандали зірвали прапор України біля міськради",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/04/8065998/",
    "x": "Невідомі у британському Глостері зірвали прапор України біля міськради, перерізали мотузку, ускладнивши встановлення нового прапора.",
@@ -1853,20 +1853,6 @@
    ]
   },
   {
-   "t": "Укрзалізниця отримала перші автобуси від Франції для перевезень на Сумщині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1460995-ukrzaliznica-otrimala-persi-avtobusi-vid-francii-dla-perevezen-na-sumsini/",
-   "x": "«Укрзалізниця» отримала перші чотири автобуси від французького регіону Іль-де-Франс для проєкту «УЗ довезе». Їх залучать і на маршрутах Сумщини",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-03T20:28:43+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
-   ]
-  },
-  {
    "t": "Польський генерал попередив союзників: бракує ППО проти російських загроз — Reuters",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/europe/polskij-heneral-poperediv-sojuznikiv-shcho-nato-brakuje-ppo-proti-rosijskikh-zahroz-reuters.html",
@@ -2293,20 +2279,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Погодинні відключення електроенергії в Запорізькій області: графік на 4 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1460895-pogodinni-vidklucenna-elektroenergii-v-zaporizkij-oblasti-grafik-na-4-grudna/",
-   "x": "4 грудня в Запоріжжі та області діятимуть графіки погодинних вимкнень світла. Обмеження триватимуть цілодобово для усіх 12 підчерг",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-03T19:54:28+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
    ]
   },
   {
@@ -3721,6 +3693,20 @@
    ]
   },
   {
+   "t": "Укрзалізниця отримала перші автобуси від Франції для перевезень на Сумщині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1460995-ukrzaliznica-otrimala-persi-avtobusi-vid-francii-dla-perevezen-na-sumsini/",
+   "x": "«Укрзалізниця» отримала перші чотири автобуси від французького регіону Іль-де-Франс для проєкту «УЗ довезе». Їх залучать і на маршрутах Сумщини",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T18:28:43+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
+   ]
+  },
+  {
    "t": "«Це наше життя»: Зеленський закликав партнерів прискорити постачання засобів ППО",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/war/tse-nashe-zhittja-zelenskij-zaklikav-partneriv-priskoriti-postachannja-zasobiv-ppo.html",
@@ -4216,6 +4202,20 @@
    "d": "2026-12-03T17:55:00+00:00",
    "c": [
     "polityka"
+   ]
+  },
+  {
+   "t": "Погодинні відключення електроенергії в Запорізькій області: графік на 4 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1460895-pogodinni-vidklucenna-elektroenergii-v-zaporizkij-oblasti-grafik-na-4-grudna/",
+   "x": "4 грудня в Запоріжжі та області діятимуть графіки погодинних вимкнень світла. Обмеження триватимуть цілодобово для усіх 12 підчерг",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-03T17:54:28+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
    ]
   },
   {
