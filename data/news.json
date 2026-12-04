@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:40:40+00:00",
+ "updated": "2026-12-04T21:50:40+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -158,35 +158,6 @@
  ],
  "top": [
   {
-   "t": "МАГАТЕ слідкує за ситуацією з вибухом у російському ядерному центрі у Сарові",
-   "u": "https://suspilne.media/1461442-magate-slidkue-za-situacieu-z-vibuhom-u-rosijskomu-adernomu-centri-u-sarovi/",
-   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
-   "n": 5,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1461442-magate-slidkue-za-situacieu-z-vibuhom-u-rosijskomu-adernomu-centri-u-sarovi/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/WORLD/u-rosijskomu-tsentri-rozrobki-jadernoji-zbroji-stalasja-neshtatna-situatsija-z-vazhkimi-naslidkami.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/avariya-yadernomu-tsentri-rosiyi-sarovi-shho-vidomo-pro-neshtatnu_n3219895"
-    },
-    {
-     "s": "Економічна правда",
-     "u": "https://epravda.com.ua/svit/rosiyskiy-yaderniy-centr-u-sarovi-zayaviv-pro-neshtatnu-situaciyu-z-tyazhkimi-naslidkami-828340/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/04/8066019/"
-    }
-   ],
-   "d": "2026-12-04T17:51:26+00:00"
-  },
-  {
    "t": "Трамп заявив, що Польща сама має вирішити щодо перехоплення російських ракет над Україною",
    "u": "https://suspilne.media/1461399-tramp-polsa-sama-mae-prijnati-risenna-sodo-perehoplenna-rosijskih-raket-nad-ukrainou/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -264,6 +235,31 @@
     }
    ],
    "d": "2026-12-04T19:25:00+00:00"
+  },
+  {
+   "t": "МАГАТЕ слідкує за ситуацією з вибухом у російському ядерному центрі у Сарові",
+   "u": "https://suspilne.media/1461442-magate-slidkue-za-situacieu-z-vibuhom-u-rosijskomu-adernomu-centri-u-sarovi/",
+   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1461442-magate-slidkue-za-situacieu-z-vibuhom-u-rosijskomu-adernomu-centri-u-sarovi/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/WORLD/u-rosijskomu-tsentri-rozrobki-jadernoji-zbroji-stalasja-neshtatna-situatsija-z-vazhkimi-naslidkami.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/avariya-yadernomu-tsentri-rosiyi-sarovi-shho-vidomo-pro-neshtatnu_n3219895"
+    },
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/svit/rosiyskiy-yaderniy-centr-u-sarovi-zayaviv-pro-neshtatnu-situaciyu-z-tyazhkimi-naslidkami-828340/"
+    }
+   ],
+   "d": "2026-12-04T17:51:26+00:00"
   },
   {
    "t": "Трамп заявив, що не очікує на приїзд Путіна на саміт G20",
@@ -406,6 +402,49 @@
  ],
  "items": [
   {
+   "t": "25 хвилин мовчання, рекордні обійми та пристрасні поцілунки: що сталося у \"Холостяку 15\"",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/show24/shho-stalosya-8-epizodi-holostyaka-15-rekordi-potsilunki-tseremoniya_n3220551",
+   "x": "Восьмий випуск \"Холостяка-15\" здивував рекордами, несподіваними поцілунками та відвертими зізнаннями. На учасниць чекали романтичні побачення, емоційна церемонія троянд і непросте прощання.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3220551.jpg?v=1796420609000&q=100",
+   "d": "2026-12-04T21:50:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Колишній міністр оборони Федоров хоче залучити 1 млрд доларів у свою оборонну компанію — Forbes",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/TECHNOLOGIES/kolishnij-ministr-oboroni-fedorov-khoche-zaluchiti-1-mlrd-dolariv-u-svoju-oboronnu-kompaniju-forbes.html",
+   "x": "Інвестиційний раунд має очолити американська Palantir, а Mission Defense Partners можуть оцінити більш ніж у 5 млрд доларів.",
+   "i": "https://zn.ua/img/article/7080/97_main.webp",
+   "d": "2026-12-04T21:49:35+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Мали 22 власні оселі: подружжя в Нідерландах виселяють із соціального житла",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/realestate24/niderlandah-podruzhzhya-22-vlasnimi-oselyami-viselyayut-iz-sotsialnogo_n3220547",
+   "x": "У Нідерландах подружжя понад 25 років орендувало соціальну квартиру й за цей час придбало десятки інших осель. Тепер суд зобов'язав пару звільнити соціальне житло.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3220547.jpg?v=1796419809000&q=100",
+   "d": "2026-12-04T21:46:54+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Бережна закликала посилити тиск на Росію після атаки на офіс \"Суспільного\"",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1247538.html",
+   "x": "Віцепрем'єр-міністерка з гуманітарної політики – міністерка культури України Тетяна Бережна засудила атаки Росії на медіа та закликала міжнародну спільноту посилити тиск на РФ і притягнути її до відповідальності після…",
+   "d": "2026-12-04T21:43:30+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Майк Тайсон визначився з фаворитом бою Ф'юрі – Джошуа",
    "s": "24 Канал",
    "u": "https://fight.24tv.ua/fyuri-dzhoshua-mayk-tayson-zrobiv-prognoz-biy_n3220229",
@@ -422,7 +461,7 @@
    "u": "https://zn.ua/ukr/war/zelenskij-anonsuvav-novi-dalekobijni-udari-po-rosiji.html",
    "x": "Два військові об'єкти в Росії уражені українськими силами.",
    "i": "https://zn.ua/img/article/7080/95_main.webp",
-   "d": "2026-12-04T21:38:01+00:00",
+   "d": "2026-12-04T21:38:00+00:00",
    "c": [
     "statti"
    ]
@@ -14936,51 +14975,6 @@
    "x": "У Городенківській громаді, що на Франківщині, перенесли святкові заходи — прощатимуться із військовослужбовцем Степаном Абрамиком. Він загинув у листопаді 2026",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2026-12-04T07:41:29+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У світі налічують понад три тисячі людей з мільярдними статками — швейцарський банк UBS",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1461050-u-sviti-nalicuetsa-ponad-tri-tisaci-ludej-z-milardnimi-statkami-svejcarskij-bank-ubs/",
-   "x": "У доповіді Billionaires Ambitions Report 2026 йдеться, що Азійсько-Тихоокеанський регіон має найбільшу кількість мільярдерів (1200 людей), за ним йдуть США, на які припадає близько третини від загальної кількості…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-04T07:41:08+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Після \"нештатної ситуації\" в російському центрі розробки ядерної зброї заявили про загибель 5 працівників",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/04/8066019/",
-   "x": "У ядерному центрі Росатома в Сарові стався інцидент під час робіт.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/c/970416/6c8a77b9ba6357c8484c2e7ae06dd331.jpeg",
-   "d": "2026-12-04T07:41:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ]
-  },
-  {
-   "t": "«Світ стає чистішим від цієї нечисті». Як артилеристи 31-ї ОМБр працюють на Олександрівському напрямку",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1290129-svit-stae-cistisim-vid-ciei-necisti-ak-artileristi-31-i-ombr-pracuut-na-oleksandrivskomu-napramku/",
-   "x": "Артилеристи 31-ї окремої механізованої бригади боронять фронт на Олександрівському напрямку. Розрахунок гармати працює по особовому складу, позиціях та техніці російської армії",
-   "i": "https://cdn4.suspilne.media/images/1b17dbeb3b18a319.png",
-   "d": "2026-12-04T07:38:14+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Магучіх проти Оліслагерс і Паттерсон: де пройде дуель стрибунок у висоту у 2027 році",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1461031-magucih-proti-olislagers-i-patterson-de-projde-duel-stribunok-u-visotu-u-2027-roci/",
-   "x": "Українська стрибунка у висоту Ярослава Магучіх змагатиметься на старті в словацькій Банській Бистриці у сезоні-2027: її головні суперниці",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-04T07:38:01+00:00",
    "c": [
     "holovne"
    ]
