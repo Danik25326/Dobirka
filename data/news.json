@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:40:49+00:00",
+ "updated": "2026-12-05T19:50:43+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -274,35 +274,6 @@
    "d": "2026-12-05T13:05:00+00:00"
   },
   {
-   "t": "Посол США при НАТО назвав «абсолютною нісенітницею» заяви РФ про блокаду Калінінградської області",
-   "u": "https://zn.ua/ukr/WORLD/posol-ssha-pri-nato-nazvav-absoljutnoju-nisenitnitseju-zajavi-rf-pro-blokadu-kalininhradskoji-oblasti.html",
-   "i": "https://zn.ua/img/article/7081/23_main.webp",
-   "n": 5,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/WORLD/posol-ssha-pri-nato-nazvav-absoljutnoju-nisenitnitseju-zajavi-rf-pro-blokadu-kalininhradskoji-oblasti.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/geopolitics/rozmova-makrona-bernema-pro-kaliningrad-yak-vidreaguvav-posol_n3220525"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1461457-nisenitnica-posol-ssa-pri-nato-pro-zaavi-rosii-pro-zagrozi-dla-kaliningrada/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/04/8066118/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/4/7251442/"
-    }
-   ],
-   "d": "2026-12-05T03:47:00+00:00"
-  },
-  {
    "t": "ЗАЕС відновила зовнішнє електропостачання від енергосистеми України",
    "u": "https://zn.ua/ukr/energetics/zaes-vidnovila-zovnishnje-elektropostachannja-vid-enerhosistemi-ukrajini.html",
    "i": "https://zn.ua/img/article/7082/43_main.webp",
@@ -426,9 +397,80 @@
     }
    ],
    "d": "2026-12-05T09:20:00+00:00"
+  },
+  {
+   "t": "Трамп призначив нового речника Білого дому – ексрадника, відомого за \"Signal-гейтом\"",
+   "u": "https://www.pravda.com.ua/news/2026/12/05/8066160/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/e/971041/dee4f0896a1a44b71a6422e2157fd093.jpeg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/05/8066160/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/5/7251457/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1247564.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/geopolitics/tramp-priznachiv-posla-oon-maykla-voltsa-novim-pressekretarem_n3220574"
+    }
+   ],
+   "d": "2026-12-05T07:19:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Командир «Вовків Да Вінчі» Сергій Філімонов очолив 59-ту бригаду",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/komandir-vovkiv-da-vinchi-serhij-filimonov-ocholiv-59-tu-brihadu.html",
+   "x": "На новій посаді він планує розвивати бойові спроможності бригади та зберегти її результативність.",
+   "i": "https://zn.ua/img/article/7082/45_main.webp",
+   "d": "2026-12-05T19:48:16+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "\"Вічну\" свічку можна зробити за кілька хвилин: горітиме десятки годин",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/lifehacks24/yak-zrobiti-samorobnu-svichku-vdoma-shho-dlya-tsogo-potribno_n3220797",
+   "x": "Через часті відключення світла українцям доводиться шукати альтернативні джерела світла. І свічки – це найпростіший варіант, а часто ще й найдешевший.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3220797.jpg?v=1796486349000&q=100",
+   "d": "2026-12-05T19:46:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "⚡У ЦІ ГОДИНИ! Лавров ЛЯПНУВ ЗАЙВОГО на камеру: УВАГА на РЕАКЦІЮ. Трамп НЕ ПРОБАЧИТЬ Москві ТАКОГО",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=RIwpo-LRAWg",
+   "x": "Міністр закордонних справ РФ Сергій Лавров вирішив говорити від імені президента США Дональда Трампа та відхрещуватися від військового альянсу з Китаєм. Поки очільник Кремля Володимир Путін боягузливо тримається за…",
+   "i": "https://i3.ytimg.com/vi/RIwpo-LRAWg/hqdefault.jpg",
+   "d": "2026-12-05T19:45:12+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
+   "t": "Тарифи на опалення можуть злетіти вдвічі: чому варто готувати гаманці вже зараз",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/economy/tarif-opalennya-novomu-rotsi-chomu-platizhki-mozhut-zrosti-2027_n3220409",
+   "x": "Наступний рік може принести українцям вкрай неприємні сюрпризи у квитанціях за житлово-комунальні послуги. Виконання міжнародних зобов'язань ризикує запустити ланцюгову реакцію, яка боляче вдарить по гаманцях мільйонів…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3220409.jpg?v=1796469247000&q=100",
+   "d": "2026-12-05T19:43:00+00:00",
+   "c": [
+    "holovne",
+    "ekonomika"
+   ]
+  },
   {
    "t": "Прильоти в Каневі, Хмельницькому, Подольську та Києві: головне про масовану атаку",
    "s": "24 Канал",
@@ -474,7 +516,7 @@
    "u": "https://24tv.ua/geopolitics/viyna-yevropi-medvedyev-rizko-vidreaguvav-slova-britaniyi-pro_n3220850",
    "x": "Дмитро Медведєв 5 грудня виступив зі звинуваченнями на адресу керівництва Великої Британії. Російський посадовець заявив, що слова про небажання війни з Москвою нібито доводять справжність скандальної стенограми.",
    "i": "https://24tv.ua/resources/photos/news/202612/3220850.jpg?v=1796498857000&q=100",
-   "d": "2026-12-05T19:36:29+00:00",
+   "d": "2026-12-05T19:36:00+00:00",
    "c": [
     "holovne"
    ]
@@ -520,6 +562,18 @@
    "r": [
     "chernihiv"
    ]
+  },
+  {
+   "t": "⚡НАКИ: ПОДОБНОГО не видели ЗА ВСЮ ИСТОРИЮ ВОЙНЫ! ТАЙНАЯ операция \"Кит\" ВСУ. Крупнейший УСПЕХ",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=qs2YCSZie-A",
+   "x": "Украина освободила населённые пункты на стыке Запорожской, Донецкой и Днепропетровской областей. Операция \"Кит\" продолжалась 10 месяцев. В ходе её проведения, по данным ДШВ, было уничтожено около 16 000 военных и более…",
+   "i": "https://i2.ytimg.com/vi/qs2YCSZie-A/hqdefault.jpg",
+   "d": "2026-12-05T19:30:37+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
   },
   {
    "t": "ОПЕРАЦІЯ «КИТ» ЗАВЕРШЕНА❗️ВИБУХ у Сарові💥ЯДЕРНИЙ ІНЦИДЕНТ?🤔Скандальна “Стенограма” Макрона і Бернема",
@@ -651,17 +705,6 @@
    ]
   },
   {
-   "t": "Дорожчий за квартиру: Костюк засвітила Rolex із рожевого золота за шалені гроші",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/marta-kostyuk-zasvitila-sviy-godinnik-skilki-vin-koshtuye_n3220838",
-   "x": "Марта Костюк засвітила свій дуже дорогий годинник. Він коштує кілька мільйонів.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3220838.jpg?v=1796498029000&q=100",
-   "d": "2026-12-05T19:17:41+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Передав військовим допомоги на понад 51 млн грн: волонтера з Вінниччини відзначили «Золотим серцем»",
    "s": "Суспільне",
    "u": "https://suspilne.media/vinnytsia/1461779-peredav-vijskovim-dopomogi-na-ponad-51-mln-grn-volontera-z-vinniccini-vidznacili-zolotim-sercem/",
@@ -701,6 +744,17 @@
    ],
    "r": [
     "khmelnytskyi"
+   ]
+  },
+  {
+   "t": "Дорожчий за квартиру: Костюк засвітила Rolex з рожевого золота за шалені гроші",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/sporttopnews/marta-kostyuk-zasvitila-sviy-godinnik-skilki-vin-koshtuye_n3220838",
+   "x": "Марта Костюк засвітила свій дуже дорогий годинник. Він коштує кілька мільйонів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3220838.jpg?v=1796498029000&q=100",
+   "d": "2026-12-05T19:17:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2869,8 +2923,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3220792.jpg?v=1796485757000&q=100",
    "d": "2026-12-05T15:57:52+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -15281,59 +15335,6 @@
    "d": "2026-12-04T17:29:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "«Нова норма»: після ударів України паливна криза в Росії охопила майже всі регіони",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/energetics/nova-norma-pislja-udariv-ukrajini-palivna-kriza-v-rosiji-okhopila-majzhe-vsi-rehioni.html",
-   "x": "У листопаді виробництво бензину в РФ скоротилося на 24% і впало нижче за внутрішній попит.",
-   "i": "https://zn.ua/img/article/7080/59_main.webp",
-   "d": "2026-12-04T17:27:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "У total black образі: дружина Остапчука на сьомому місяці вагітності вразила ефектною фотосесією",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/show24/vagitna-katerina-ostapchuk-pokazala-figuru-7-misyatsi-foto_n3220407",
-   "x": "Дружина українського шоумена Володимира Остапчука Катерина потішила прихильників новою атмосферною фотосесією.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3220407.jpg?v=1796402742000&q=100",
-   "d": "2026-12-04T17:27:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У total black образі: дружина Остапчука на сьомому місяці вагітності вразила ефектною фотосесією",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/show24/ru/beremennaja-ekaterina-ostapchuk-prodemonstrirovala-figuru-na-7-m-mesjace-foto_n3220435",
-   "x": "Дружина українського шоумена Володимира Остапчука Катерина потішила прихильників новою атмосферною фотосесією.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3220407.jpg?v=1796402742000&q=100",
-   "d": "2026-12-04T17:27:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Посол США при НАТО: заяви Росії про загрози для Калінінградської області - це нонсенс",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/4/7251442/",
-   "x": "Заяви Росії про те, що західні країни планують і обговорюють блокаду російської Калінінградської області, є \"повним нонсенсом\".",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/c/3c9a573---.jpg",
-   "d": "2026-12-04T17:26:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "РФ подвоїла знижки на нафту, щоб не віддати індійський ринок саудитам",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/svit/rf-zbilshila-znizhki-na-urals-ale-indiya-kupuye-saudivsku-naftu-828373/",
-   "d": "2026-12-04T17:25:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   }
  ]
