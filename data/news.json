@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:40:40+00:00",
+ "updated": "2026-12-05T03:50:40+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -158,6 +158,35 @@
  ],
  "top": [
   {
+   "t": "Посол США при НАТО назвав «абсолютною нісенітницею» заяви РФ про блокаду Калінінградської області",
+   "u": "https://zn.ua/ukr/WORLD/posol-ssha-pri-nato-nazvav-absoljutnoju-nisenitnitseju-zajavi-rf-pro-blokadu-kalininhradskoji-oblasti.html",
+   "i": "https://zn.ua/img/article/7081/23_main.webp",
+   "n": 5,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/WORLD/posol-ssha-pri-nato-nazvav-absoljutnoju-nisenitnitseju-zajavi-rf-pro-blokadu-kalininhradskoji-oblasti.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/geopolitics/rozmova-makrona-bernema-pro-kaliningrad-yak-vidreaguvav-posol_n3220525"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1461457-nisenitnica-posol-ssa-pri-nato-pro-zaavi-rosii-pro-zagrozi-dla-kaliningrada/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/04/8066118/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/4/7251442/"
+    }
+   ],
+   "d": "2026-12-05T03:47:00+00:00"
+  },
+  {
    "t": "Трамп заявив, що Польща сама має вирішити щодо перехоплення російських ракет над Україною",
    "u": "https://suspilne.media/1461399-tramp-polsa-sama-mae-prijnati-risenna-sodo-perehoplenna-rosijskih-raket-nad-ukrainou/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -210,31 +239,6 @@
     }
    ],
    "d": "2026-12-04T21:51:34+00:00"
-  },
-  {
-   "t": "\"Це повний нонсенс\": посол США при НАТО відкинув заяви Росії щодо загрози для Калінінграда",
-   "u": "https://24tv.ua/geopolitics/rozmova-makrona-bernema-pro-kaliningrad-yak-vidreaguvav-posol_n3220525",
-   "i": "https://24tv.ua/resources/photos/news/202612/3220525.jpg?v=1796416504000&q=100",
-   "n": 4,
-   "l": [
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/geopolitics/rozmova-makrona-bernema-pro-kaliningrad-yak-vidreaguvav-posol_n3220525"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1461457-nisenitnica-posol-ssa-pri-nato-pro-zaavi-rosii-pro-zagrozi-dla-kaliningrada/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/04/8066118/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/4/7251442/"
-    }
-   ],
-   "d": "2026-12-04T20:41:55+00:00"
   },
   {
    "t": "Росія вдарила по Києву: є постраждалі, пошкоджено приміщення офісу Суспільного",
@@ -401,6 +405,28 @@
   }
  ],
  "items": [
+  {
+   "t": "Посол США при НАТО назвав «абсолютною нісенітницею» заяви РФ про блокаду Калінінградської області",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/WORLD/posol-ssha-pri-nato-nazvav-absoljutnoju-nisenitnitseju-zajavi-rf-pro-blokadu-kalininhradskoji-oblasti.html",
+   "x": "Метью Вітакер підкреслив, що саме дії Росії змушують країни НАТО нарощувати оборонний потенціал і посилювати заходи стримування.",
+   "i": "https://zn.ua/img/article/7081/23_main.webp",
+   "d": "2026-12-05T03:47:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Росія атакує дронами, є загроза балістики та крилатих ракет: де зараз небезпечно",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/rosiya-zapustila-novi-grupi-bpla-dlya-yakih-oblastey-ye-zagroza_n3220481",
+   "x": "У суботу, 5 грудня, росіяни запустили нові групи ударних та реактивних безпілотників у напрямку України. У зв'язку з цим у частині областей оголосили повітряну тривогу.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3220481.jpg?v=1796410291000&q=100",
+   "d": "2026-12-05T03:42:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Атака по Києву: пошкоджена будівля, є постраждалі",
    "s": "Українська правда",
@@ -601,17 +627,6 @@
    "x": "Російська верхівка активно нагнітає істерію довкола нібито підготовки блокади Калінінградської області та знову вимахує ядерним кийком. За голосними заявами Кремля ховається масштабна спецоперація, яка має на меті…",
    "i": "https://24tv.ua/resources/photos/news/202612/3219924.jpg?v=1796370944000&q=100",
    "d": "2026-12-05T01:43:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Росія запустила нові групи БпЛА, є загроза балістики: де зараз небезпечно",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/rosiya-zapustila-novi-grupi-bpla-dlya-yakih-oblastey-ye-zagroza_n3220481",
-   "x": "У суботу, 5 грудня, росіяни запустили нові групи ударних та реактивних безпілотників у напрямку України. У зв'язку з цим у частині областей оголосили повітряну тривогу.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3220481.jpg?v=1796410291000&q=100",
-   "d": "2026-12-05T01:42:00+00:00",
    "c": [
     "holovne"
    ]
@@ -1295,21 +1310,6 @@
    "v": 1
   },
   {
-   "t": "Зеленський вручив командиру Запорізького військового госпіталю Олексію Осіпі орден Богдана Хмельницького III ступеня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1461486-zelenskij-vruciv-komandiru-zaporizkogo-vijskovogo-gospitalu-oleksiu-osipi-orden-bogdana-hmelnickogo-iii-stupena/",
-   "x": "Володимир Зеленський нагородив майора медичної служби, начальника Запорізького військового госпіталю Олексія Осіпу орденом Богдана Хмельницького III ступеня",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-04T21:24:18+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia",
-    "khmelnytskyi"
-   ]
-  },
-  {
    "t": "🤯ПРЯМО В ЦЕНТРІ МОСКВИ! Росіяни ПІДНЯЛИ БУНТ проти Європи. Прямі ПОГРОЗИ УДАРУ. ЩО ПОЧАЛОСЯ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=EBp0QQEZJcM",
@@ -1446,6 +1446,17 @@
    ],
    "r": [
     "ivanofrankivsk"
+   ]
+  },
+  {
+   "t": "Кушнер: «Працюємо, щоб вийти на багатосторонні переговори зі змістовною та чітко визначеною позицією»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1461488-kusner-pracuemo-sob-vijti-na-bagatostoronni-peregovori-zi-zmistovnou-ta-citko-viznacenou-pozicieu/",
+   "x": "Спецпосланець президента США Стів Віткофф і зять Дональда Трампа Джаред Кушнер провели щотижневу «стратегічну та координаційну зустріч» із представниками України, формату E5, НАТО та ЄС щодо миру в Україні",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-04T21:06:10+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2453,20 +2464,6 @@
    ]
   },
   {
-   "t": "На Сумщині масштабні знеструмлення через атаки РФ: що відомо",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1461474-na-sumsini-masstabni-znestrumlenna-cerez-ataki-rf-so-vidomo/",
-   "x": "На Сумщині масштабні знеструмлення через атаки РФ. Про це повідомили в обленерго. «Працюємо над відновленням розподілу електроенергії. Деталі не розголошуємо з безпекових міркувань",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-04T19:46:45+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
-   ]
-  },
-  {
    "t": "Графіки відключення світла застосують на Черкащині 5 грудня",
    "s": "Суспільне",
    "u": "https://suspilne.media/cherkasy/1461430-grafiki-vidklucenna-svitla-zastosuut-na-cerkasini-5-grudna/",
@@ -2704,6 +2701,21 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "Зеленський вручив командиру Запорізького військового госпіталю Олексію Осіпі орден Богдана Хмельницького III ступеня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1461486-zelenskij-vruciv-komandiru-zaporizkogo-vijskovogo-gospitalu-oleksiu-osipi-orden-bogdana-hmelnickogo-iii-stupena/",
+   "x": "Володимир Зеленський нагородив майора медичної служби, начальника Запорізького військового госпіталю Олексія Осіпу орденом Богдана Хмельницького III ступеня",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-04T19:24:18+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia",
+    "khmelnytskyi"
    ]
   },
   {
@@ -2962,17 +2974,6 @@
    ],
    "r": [
     "kharkiv"
-   ]
-  },
-  {
-   "t": "Кушнер: «Працюємо, щоб вийти на багатосторонні переговори зі змістовною та чітко визначеною позицією»",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1461488-kusner-pracuemo-sob-vijti-na-bagatostoronni-peregovori-zi-zmistovnou-ta-citko-viznacenou-pozicieu/",
-   "x": "Спецпосланець президента США Стів Віткофф і зять Дональда Трампа Джаред Кушнер провели щотижневу «стратегічну та координаційну зустріч» із представниками України, формату E5, НАТО та ЄС щодо миру в Україні",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-04T19:06:10+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -4259,6 +4260,20 @@
    "d": "2026-12-04T17:47:35+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "На Сумщині масштабні знеструмлення через атаки РФ: що відомо",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1461474-na-sumsini-masstabni-znestrumlenna-cerez-ataki-rf-so-vidomo/",
+   "x": "На Сумщині масштабні знеструмлення через атаки РФ. Про це повідомили в обленерго. «Працюємо над відновленням розподілу електроенергії. Деталі не розголошуємо з безпекових міркувань",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-04T17:46:45+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
    ]
   },
   {
@@ -14921,20 +14936,6 @@
    ],
    "r": [
     "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Німеччина готує амбітний план, як захистити допомогу Україні, але є перешкода",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/pomoshh-ukraine-so-storony-es-kak-germanija-planiruet-izmenit-pravila-finansirovanija_n3219969",
-   "x": "У межах переговорів про наступний бюджет ЄС Німеччина запропонувала план, який дозволить забезпечити допомогу Україні після 2027 року. Механізм допоможе залучати додаткові кошти для Києва навіть тоді, коли окремі країни…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3219946.jpg?v=1796372440000&q=100",
-   "d": "2026-12-04T08:49:00+00:00",
-   "c": [
-    "ekonomika"
-   ],
-   "r": [
-    "kyiv"
    ]
   }
  ]
