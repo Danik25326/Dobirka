@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:10:40+00:00",
+ "updated": "2026-12-05T15:20:44+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -158,6 +158,35 @@
  ],
  "top": [
   {
+   "t": "На Хмельниччині Ворог атакував енергетику: є знеструмлення",
+   "u": "https://epravda.com.ua/energetika/na-hmelnichchini-znestrumlenni-pislya-ataki-voroga-828388/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/3/971106/138a38f2f77efbfab4914aa682a0bf69.jpeg",
+   "n": 5,
+   "l": [
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/energetika/na-hmelnichchini-znestrumlenni-pislya-ataki-voroga-828388/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/05/8066185/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1247586.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/ataka-hmelnichchinu-5-grudnya-rosiyani-vluchili-budinok-ye-zagibla_n3220616"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/khmelnytskiy/1461551-vlucanna-u-zitlovij-budinok-na-hmelniccini-odna-ludina-zaginula-odna-travmuvalas/"
+    }
+   ],
+   "d": "2026-12-05T14:55:00+00:00"
+  },
+  {
    "t": "NBC News: Глава Пентагону затримує постачання Україні оплачених ракет до Patriot",
    "u": "https://www.pravda.com.ua/news/2026/12/05/8066214/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/4/971221/348853ec6d4ad21758a17860ab84dc38.jpeg",
@@ -270,6 +299,31 @@
    "d": "2026-12-05T14:17:00+00:00"
   },
   {
+   "t": "РФ атакувала об'єкти групи \"Нафтогаз\" у трьох областях України, деякі – повторно",
+   "u": "https://interfax.com.ua/news/general/1247686.html",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/11/immsl/keE4gsN9Ugcn.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1247686.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/ataka-obyekti-naftogazu-troh-oblastyah-yaki-naslidki_n3220701"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1461647-rosiani-atakuvali-obekti-naftogazu-u-troh-oblastah/"
+    },
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/biznes/rosiyani-atakuvali-ob-yekti-naftogazu-odrazu-v-troh-oblastyah-828385/"
+    }
+   ],
+   "d": "2026-12-05T13:03:37+00:00"
+  },
+  {
    "t": "Трамп заявив, що скоро зустрінеться з Кім Чен Ином",
    "u": "https://zn.ua/ukr/usa/tramp-zajaviv-shcho-skoro-zustrinetsja-z-kim-chen-inom.html",
    "i": "https://zn.ua/img/article/7081/81_main.webp",
@@ -293,31 +347,6 @@
     }
    ],
    "d": "2026-12-05T11:43:00+00:00"
-  },
-  {
-   "t": "Росіяни вдарили по будинку на Хмельниччині: загинула жінка",
-   "u": "https://www.pravda.com.ua/news/2026/12/05/8066185/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/3/971106/138a38f2f77efbfab4914aa682a0bf69.jpeg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/05/8066185/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1247586.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/ataka-hmelnichchinu-5-grudnya-rosiyani-vluchili-budinok-ye-zagibla_n3220616"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/khmelnytskiy/1461551-vlucanna-u-zitlovij-budinok-na-hmelniccini-odna-ludina-zaginula-odna-travmuvalas/"
-    }
-   ],
-   "d": "2026-12-05T10:51:00+00:00"
   },
   {
    "t": "Росія масовано атакувала Канів ракетами, рух греблею перекрито",
@@ -393,30 +422,134 @@
     }
    ],
    "d": "2026-12-04T21:51:00+00:00"
-  },
-  {
-   "t": "Росіяни атакували термінал \"Нової пошти\" в Чернігові",
-   "u": "https://www.pravda.com.ua/news/2026/12/05/8066206/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/6/971163/a6191ab3203820f2a69db1aee538d217.jpeg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/05/8066206/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/rosija-zavdala-udaru-po-terminalu-novoji-poshti-v-chernihovi-.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/chernihiv/1461655-vlucanna-v-obekt-logisticnoi-infrastrukturi-vijska-rf-atakuvali-cernigiv/"
-    }
-   ],
-   "d": "2026-12-05T13:46:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Інвестори втратили $35 млрд на біткоїні після його приходу на Волл-стріт — Bloomberg",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/finances/investori-vtratili-35-mlrd-na-bitkojini-pislja-joho-prikhodu-na-voll-strit-bloomberg.html",
+   "x": "Додаткові побоювання викликає потенційна загроза квантових комп’ютерів, хоча наразі ніхто не продемонстрував, що така технологія здатна зламати криптографічний захист біткоїна.",
+   "i": "https://zn.ua/img/article/7082/19_main.webp",
+   "d": "2026-12-05T15:20:06+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "«Не \"спалитися\" і вижити»: як військові провідники заводять групи у Купʼянськ та евакуюють поранених",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1456569-ne-spalitisa-i-viziti-ak-vijskovi-providniki-zavodat-grupi-u-kupansk-ta-evakuuut-poranenih/",
+   "x": "Як військові провідники заводять українських бійців у Купʼянськ, обирають безпечніші маршрути та виводять поранених — Суспільне Харків розповіли бійці 101 бригади «Ракета» й «Чешир»",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-05T15:19:16+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
+   "t": "На Черкащині синоптики попереджають про ожеледицю впродовж доби",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/cherkasy/1461645-na-cerkasini-sinoptiki-poperedzaut-pro-ozeledicu-vprodovz-dobi/",
+   "x": "На Черкащині впродовж доби 6 грудня синоптики попереджають про ожеледицю на дорогах. Погода відповідатиме першому рівню небезпечності",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-05T15:16:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Чернігівські прикордонники показали, як напередодні свята Миколая доправили армії РФ «подарунки»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernihiv/1461698-cernigivski-prikordonniki-pokazali-ak-naperedodni-svata-mikolaa-dopravili-armii-rf-podarunki/",
+   "x": "Бійці підрозділу «Химера» 105-го прикордонного загону імені князя Володимира Великого, що на Чернігівщині, доправили армії РФ «подарунки» напередодні Дня святого Миколая",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-05T15:15:14+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "chernihiv"
+   ]
+  },
+  {
+   "t": "У Латвії пропонують заборонити відправлення та отримання посилок з РФ та Білорусі",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/05/8066222/",
+   "d": "2026-12-05T15:15:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "«Якби не відійшла, то загинула б не тільки мама, але і я»: жителі Хмельниччини про наслідки обстрілу 5 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/khmelnytskiy/1461686-akbi-ne-vidijsla-to-zaginula-b-ne-tilki-mama-ale-i-a-ziteli-hmelniccini-pro-naslidki-obstrilu-5-grudna/",
+   "x": "Сьогодні, 5 грудня, у Хмельницькому районі у пошкодженому через російський обстріл двоповерховому житловому будинку ліквідовують наслідки. У ньому проживала жінка, яка загинула через атаку",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-05T15:14:56+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "khmelnytskyi"
+   ]
+  },
+  {
+   "t": "Ворог атакував об'єкт інфраструктури в Івано-Франківську, постраждала жінка",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1247712.html",
+   "x": "Ворог атакував у суботу Івано-Франківськ, уражено об'єкт інфраструктури, де виникла пожежа, постраждала жінка, повідомила голова ОДА Світлана Онищук.",
+   "d": "2026-12-05T15:12:42+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "ivanofrankivsk"
+   ]
+  },
+  {
+   "t": "На Запоріжжі росіяни скинули тритонну бомбу на колишню підземну школу: є загиблі",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/05/8066221/",
+   "x": "У Балабиному Запорізької області росіяни скинули тритонну бомбу ФАБ-3000 на колишню школу. Двоє людей загинули, ще один поранений, пошкоджено будинки.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/1/971226/2147313b33658500c4eebef89589650f.jpeg",
+   "d": "2026-12-05T15:12:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Шпажистка Анна Максименко вдруге в сезоні стала призеркою етапу Кубка світу",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1461682-spazistka-anna-maksimenko-vdruge-v-sezoni-stala-prizerkou-etapu-kubka-svitu/",
+   "x": "Анна Максименко: українська фехтувальниця, етап Кубка світу в Ташкенті, виступ українки, що відомо, як пройшли змагання для Максименко",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-05T15:10:42+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Унаслідок атаки РФ на Івано-Франківськ поранена жінка",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ivano-frankivsk/1461700-unaslidok-ataki-rf-na-ivano-frankivsk-poranena-zinka/",
+   "x": "Унаслідок атаки РФ по Франківську 5 грудня поранення отримала жінка. Її госпіталізували. Стан — середньої тяжкості. Також пошкоджений об'єкт інфраструктури. Наразі на місці працюють відповідні служби",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-05T15:10:23+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "ivanofrankivsk"
+   ]
+  },
   {
    "t": "У Харкові запалили вогні на головній ялинці міста у метро (фото)",
    "s": "Суспільне",
@@ -464,6 +597,20 @@
    ]
   },
   {
+   "t": "В Олександрівці на Кіровоградщині прикрасили «ялинку Перемоги»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kropyvnytskiy/1461644-v-oleksandrivci-na-kirovogradsini-vpate-prikrasili-alinku-peremogi/",
+   "x": "5 грудня в селищі Олександрівка Кропивницького району Кіровоградської області вп'яте прикрасили «ялинку Перемоги». Роблять це з 2022 року",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-05T15:03:38+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kirovohrad"
+   ]
+  },
+  {
    "t": "Від ініціативи до традиції: в Олександрівці на Кіровоградщині вп'яте прикрасили «ялинку Перемоги»",
    "s": "Суспільне",
    "u": "https://suspilne.media/kropyvnytskiy/1461644-vid-iniciativi-do-tradicii-v-oleksandrivci-na-kirovogradsini-vpate-prikrasili-alinku-peremogi/",
@@ -501,6 +648,18 @@
    "c": [
     "statti"
    ]
+  },
+  {
+   "t": "⚡ОДНА заява Трампа по Україні і ВСЕ ПЕРЕВЕРНУЛОСЬ! Почуйте, що ВИДАВ ПРИ ВСІХ. Ну і поворот!",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=FChgDs-9F00",
+   "x": "Під час виступу на Національному оборонному форумі імені Рональда Рейгана президент США Дональд Трамп згадав свою розмову з українською стороною щодо компенсації витрачених США коштів та угоди про рідкісноземельні…",
+   "i": "https://i3.ytimg.com/vi/FChgDs-9F00/hqdefault.jpg",
+   "d": "2026-12-05T15:00:26+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
   },
   {
    "t": "⚡Зеленського хочуть ЗАМІНИТИ БЕЗ ВИБОРІВ! 💥В РАДІ ВИБУХНЕ ПЕРЕВОРОТ. Залужний ОБІЙШОВ ПРЕЗИДЕНТА",
@@ -595,6 +754,19 @@
    "c": [
     "holovne",
     "viyna"
+   ],
+   "r": [
+    "khmelnytskyi"
+   ]
+  },
+  {
+   "t": "На Хмельниччині Ворог атакував енергетику: є знеструмлення",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/energetika/na-hmelnichchini-znestrumlenni-pislya-ataki-voroga-828388/",
+   "x": "Внаслідок чергової російської атаки на Хмельниччині пошкоджено енергетичне обладнання. Є знеструмлення споживачів електроенергії.",
+   "d": "2026-12-05T14:55:00+00:00",
+   "c": [
+    "ekonomika"
    ],
    "r": [
     "khmelnytskyi"
@@ -1045,6 +1217,16 @@
    ],
    "r": [
     "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Bitcoin впав нижче 42 тисяч доларів вперше з 2024 року",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/bitkoyn-vpav-do-naynizhchih-pokaznikiv-z-2024-roku-828387/",
+   "x": "Біткойн, найбільша у світі криптовалюта за ринковою вартістю, у суботу подешевшав приблизно на 13,8 % і коштував 41 399,77 доларів.",
+   "d": "2026-12-05T14:12:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -2052,6 +2234,16 @@
    ]
   },
   {
+   "t": "Exxon провела інспекцію ключового нафтового проєкту у Венесуелі",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/energetika/exxon-inspektuvali-velikiy-naftoviy-proyekt-u-venesueli-828386/",
+   "x": "Керівники компанії ExxonMobil цього тижня оглянули нафтовий проєкт у Венесуелі, в якому має частку Китайська національна нафтова корпорація, оскільки інтерес американського нафтового гіганта до великих родовищ важкої…",
+   "d": "2026-12-05T12:58:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Путін \"визначився\", де воюватиме з НАТО — The Moscow Times",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/WORLD/putin-viznachivsja-de-vojuvatime-z-nato-the-moscow-times.html",
@@ -2811,6 +3003,16 @@
    ]
   },
   {
+   "t": "Росіяни атакували об'єкти Нафтогазу одразу в трьох областях",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/rosiyani-atakuvali-ob-yekti-naftogazu-odrazu-v-troh-oblastyah-828385/",
+   "x": "Вночі та сьогодні вранці росія масовано атакувала об'єкти Групи Нафтогаз у трьох областях України.",
+   "d": "2026-12-05T11:45:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Трамп заявив, що скоро зустрінеться з Кім Чен Ином",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/usa/tramp-zajaviv-shcho-skoro-zustrinetsja-z-kim-chen-inom.html",
@@ -3368,6 +3570,15 @@
    "v": 1
   },
   {
+   "t": "Як обрати пожежну сигналізацію для підприємства",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/tehnologiji/yak-obrati-pozhezhnu-signalizaciyu-dlya-pidpriyemstva-828236/",
+   "d": "2026-12-05T11:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Прем'єр-ліга України: розклад і результати матчів 15-го туру",
    "s": "24 Канал",
    "u": "https://sportnews.24tv.ua/upl-chempionatu-ukrayini-futbolu-kalendar-matchiv-rezultati-15_n3219500",
@@ -3412,15 +3623,6 @@
    "d": "2026-12-05T11:00:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Як обрати пожежну сигналізацію для підприємства",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/tehnologiji/yak-obrati-pozhezhnu-signalizaciyu-dlya-pidpriyemstva-828236/",
-   "d": "2026-12-05T11:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -4460,8 +4662,8 @@
    "c": [
     "holovne",
     "vazhlyve",
-    "polityka",
-    "ekonomika"
+    "ekonomika",
+    "polityka"
    ]
   },
   {
@@ -5210,8 +5412,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/0/971063/d0aef9654fc77df5cc551b63cfa18b53.jpeg",
    "d": "2026-12-05T08:50:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -5565,8 +5767,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/8/971061/a8e56d85e447941cdb81d5feacdb8aa4.jpeg",
    "d": "2026-12-05T08:18:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -14974,208 +15176,6 @@
    ],
    "r": [
     "dnipro"
-   ]
-  },
-  {
-   "t": "Санок опинився на межі зникнення: польський клуб висунув ультиматум київському Соколу",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/ultimatum-dlya-hk-sokil-chogo-vimagaye-vid-nogo-polskiy-sanok_n3220293",
-   "x": "Польський хокейний клуб СТС-Санок опинився під загрозою припинення виступів у найвищому дивізіоні країни. Одна з причин – заборгованості з боку київського Сокола.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3220293.jpg?v=1796397098000&q=100",
-   "d": "2026-12-04T15:13:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Працювати доведеться довше: умови виходу на пенсію в 2027 році",
-   "s": "24 Канал",
-   "u": "https://financy.24tv.ua/pratsyuvati-dovedetsya-dovshe-umovi-vihodu-pensiyu-2027-rotsi_n3218305",
-   "x": "Вимоги до страхового стажу для виходу на пенсію зростають щороку. Вже з 2027 року отримати пенсію українцям стане ще складніше.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3218305.jpg?v=1796146785000&q=100",
-   "d": "2026-12-04T15:13:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Працювати доведеться довше: умови виходу на пенсію в 2027 році",
-   "s": "24 Канал",
-   "u": "https://financy.24tv.ua/ru/pridetsja-rabotat-dolshe-uslovija-vyhoda-na-pensiju-v-2027-godu_n3220330",
-   "x": "Вимоги до страхового стажу для виходу на пенсію зростають щороку. Вже з 2027 року отримати пенсію українцям стане ще складніше.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3218305.jpg?v=1796146785000&q=100",
-   "d": "2026-12-04T15:13:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Замість виду на Дніпро — фанера на вікнах: історія жительки Запоріжжя, чий дім пережив серію ударів КАБів",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1461218-zamist-vidu-na-dnipro-fanera-na-viknah-istoria-zitelki-zaporizza-cij-dim-pereziv-seriu-udariv-kabiv/",
-   "x": "Поблизу багатоповерхівки в Запоріжжі, де мешкає Софія Радомська, російські авіабомби влучали кілька разів: як родина пережила удари КАБів та чи планує повертатися додому",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-04T15:12:25+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro",
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Кличко передав бійцям 225 ОШП ще 1,5 тисячі дронів від громади Києва",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/klichko-peredav-225-oshp-shhe-15-tisyachi-droniv-vid-kiyeva_n3220287",
-   "x": "Мер Києва Віталій Кличко передав 225-му окремому штурмовому полку ЗСУ ще 1,5 тисячі дронів від столичної громади. Безпілотники різних типів військові отримають для роботи на найгарячіших напрямках фронту.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3220287.jpg?v=1796396500000&q=100",
-   "d": "2026-12-04T15:11:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Кличко передав бійцям 225 ОШП ще 1,5 тисячі дронів від громади Києва",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/klichko-peredal-225-oshp-eshhe-15-tysjachi-dronov-iz-kieva_n3220327",
-   "x": "Мер Києва Віталій Кличко передав 225-му окремому штурмовому полку ЗСУ ще 1,5 тисячі дронів від столичної громади. Безпілотники різних типів військові отримають для роботи на найгарячіших напрямках фронту.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3220287.jpg?v=1796396500000&q=100",
-   "d": "2026-12-04T15:11:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "У Дніпрі у матері та сина виявили рідкісне паразитарне захворювання — стронгілоїдоз: що це за хвороба та як вберегтися",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1461337-u-dnipri-u-materi-ta-sina-viavili-ridkisne-parazitarne-zahvoruvanna-strongiloidoz-so-ce-za-hvoroba-ta-ak-vberegtisa/",
-   "x": "До паразитологічної лабораторії мати із сином звернулися самостійно, без направлення від лікаря, виснажені тривалим нездужанням: скаржилися на загальну слабкість, біль у животі, розлади травлення",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-04T15:11:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
-   ]
-  },
-  {
-   "t": "В Украіні навчатимуть інженерів та пілотів дронів за допомогою технологічного спорту: на Форумі F-Drones розробили основні засади - ФТС",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/press-release/1246792.html",
-   "x": "В Україні навчатимуть молодь на інженерів та пілотів дронів за допомогою технологічного спорту.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/uadcf/8GH3IKodwLy_.jpg",
-   "d": "2026-12-04T15:08:29+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Окупанти у Словʼянську вдарили по авто комунальників, є загиблий та поранений — Лях",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1461380-okupanti-u-slovansku-vdarili-po-avto-komunalnikiv-e-zagiblij-ta-poranenij-lah/",
-   "x": "Російські окупанти вдарили дроном по автівці комунальників у Словʼянську. Загинув один чоловік, ще один дістав поранення. Про це повідомив очільник Словʼянської МВА Вадим Лях",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-04T15:07:59+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
-   ]
-  },
-  {
-   "t": "Литва дозволить їздити на окремих автомагістралях зі швидкістю 140 км/год",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/4/7251428/",
-   "x": "У Литві з 1 січня 2027 року на окремих ділянках автомагістралей дозволять підвищувати максимальну швидкість руху до 140 км/год за сприятливих дорожніх умов.",
-   "i": "https://img.eurointegration.com.ua/images/doc/f/3/f3a1b74----.jpg",
-   "d": "2026-12-04T15:07:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "\"Жах, морок і сором\": Гордона звинувачують через інтерв'ю Світоліної – блогер жорстко відповів",
-   "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/dmitro-gordon-ukrayinskiy-bloger-narvavsya-heyt-pislya-intervyu_n3220310",
-   "x": "Українську тенісистку Еліну Світоліну розкритикували після інтерв'ю Дмитру Гордону. На тлі скандалу блогер різко відреагував на хейт і у свій бік.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3220310.jpg?v=1796396429000&q=100",
-   "d": "2026-12-04T15:07:00+00:00",
-   "c": [
-    "holovne",
-    "sport"
-   ]
-  },
-  {
-   "t": "Адміністрація Трампа повідомила Конгрес щодо продажу Україні зброї більш як на $700 млн",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1247384.html",
-   "x": "Адміністрація президента США Дональда Трампа поінформувала Конгрес про намір здійснити продаж Україні озброєння на загальну суму понад $702,6 млн, до якого входить пакет для Повітряних сил та основне оборонне…",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2025/12/czrbe/Pp7rGGdH0yI4.jpg",
-   "d": "2026-12-04T15:06:30+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У Києві завершують встановлення новорічної ялинки: коли вона засяє і які особливості",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1461327-u-kievi-zaversuut-vstanovlenna-novoricnoi-alinki-koli-vona-zasae-i-aki-osoblivosti/",
-   "x": "На Софійській площі в Києві завершують встановлення головної новорічної ялинки. Відкриття заплановано на 6 грудня у День святого Миколая",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-04T15:06:05+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Росіяни дроном влучили у проїжджу частину в Кременчуці: є загиблі, серед травмованих – діти",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/04/8066092/",
-   "x": "Унаслідок удару дрона по Кременчуку загинула людина, 10 поранені, серед них четверо дітей. Пошкоджені будинки та автомобілі, працюють екстрені служби.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/3/970663/434d2df03ff74b642e4b6694172e6287.jpeg",
-   "d": "2026-12-04T15:06:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ],
-   "r": [
-    "poltava"
-   ]
-  },
-  {
-   "t": "Зарплати, житло та проїзд: скільки коштуватиме утримання Верховної Ради у 2027 році",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/ECONOMICS/zarplati-zhitlo-ta-projizd-skilki-koshtuvatime-utrimannja-verkhovnoji-radi-u-2027-rotsi.html",
-   "x": "Передбачено понад 200 тис грн на помічників одного депутата.",
-   "i": "https://zn.ua/img/article/7080/31_main.webp",
-   "d": "2026-12-04T15:06:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Загадуємо бажання у ніч на 2027 рік правильно: Вогняна Коза має вас почути",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/traditions24/yak-zagadati-bazhannya-noviy-rik-2027-rituali-dlya-vognyanoyi_n3220082",
-   "x": "У ніч на 2027 рік на перший план виходить стихія Вогню, яка підсилює сміливі наміри, але не любить розмитих формулювань. Розповідаємо, як правильно загадати бажання рівно о 00:00, щоб Вогняна Коза його почула й…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3220082.jpg?v=1796380757000&q=100",
-   "d": "2026-12-04T15:05:00+00:00",
-   "c": [
-    "holovne"
    ]
   }
  ]
