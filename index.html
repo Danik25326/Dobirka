@@ -122,6 +122,7 @@
 <!--/HOME-DATA-->
 <script src="channels.js"></script>
 <script src="analytics.js" defer></script>
+<script src="threats.js" defer></script>
 <script>
 const mk=(n,t,s,c,r,m)=>({t:"Приклад заголовка новини №"+n,s,u:"#",x:"Приклад короткого опису. Тут буде перше речення з RSS-стрічки джерела.",d:new Date(Date.now()-m*60000).toISOString(),c:[c],r:r?[r]:[]});
 const DEMO={updated:new Date().toISOString(),
@@ -139,7 +140,8 @@ function ago(iso){const m=Math.round((Date.now()-new Date(iso))/6e4);
   return new Date(iso).toLocaleDateString("uk-UA",{day:"numeric",month:"long"});}
 const hm=iso=>new Date(iso).toLocaleTimeString("uk-UA",{hour:"2-digit",minute:"2-digit"});
 const thumb=u=>u?`<div class="thumb"><img src="${esc(u)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>`:"";
-let W=null,RD=null,RDid="",myReg="",lastVisit=0,onlyNew=false,SAVED=[],CUR=[],MYR=null,MYRid="",AL=null,SV=null,TILES=null,myRegHidden=false;
+let W=null,RD=null,RDid="",myReg="",lastVisit=0,onlyNew=false,SAVED=[],CUR=[],MYR=null,MYRid="",AL=null,SV=null,TILES=null,myRegHidden=false,MAPD=null,MAPLD=false,MAPTRIED=false,alOpen=false,mapZoom="",THR_ON=false,THR_EV=[],THR_AT=0,THR_ERR=false;
+try{THR_ON=localStorage.getItem("dobirka_thr")==="1"}catch(_){}
 try{lastVisit=+localStorage.getItem("dobirka_last")||0;SAVED=JSON.parse(localStorage.getItem("dobirka_saved")||"[]");myRegHidden=localStorage.getItem("dobirka_myreg_hidden")==="1"}catch(_){}
 const WX=c=>c===0?["☀️","ясно"]:c<=2?["🌤️","мінлива хмарність"]:c===3?["☁️","хмарно"]:(c===45||c===48)?["🌫️","туман"]:(c>=51&&c<=57)?["🌦️","мряка"]:(c>=61&&c<=67)?["🌧️","дощ"]:(c>=71&&c<=77)?["🌨️","сніг"]:(c>=80&&c<=82)?["🌦️","злива"]:(c===85||c===86)?["🌨️","снігопад"]:c>=95?["⛈️","гроза"]:["🌡️",""];
 const nf=v=>Number(v).toLocaleString("uk-UA",{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -223,14 +225,55 @@ function renderRegPill(){
   const rn=(data.regions||[]).find(r=>r.id===reg);
   el.innerHTML=`<div class="regpill"><span>Показано новини: <b>${esc(rn?rn.name:"")}</b></span><button class="btn" type="button" data-regclear>✕ Усі новини України</button></div>`}
 function setHidden(v){myRegHidden=v;try{localStorage.setItem("dobirka_myreg_hidden",v?"1":"0")}catch(_){}renderMyReg()}
+function thrAvail(){return !!(window.THR&&window.THR_CFG&&window.THR_CFG.url)}
+function thrLoad(){
+  if(!thrAvail()||!THR_ON||!alOpen||!MAPD||document.hidden)return;
+  const u=THR_CFG.url+(THR_CFG.url.indexOf("?")<0?"?c=kpszsu":"&c=kpszsu");
+  fetch(u,{cache:"no-store"}).then(r=>r.json()).then(j=>{if(!j||!j.messages)throw 0;THR_EV=THR.parse(j.messages,MAPD);THR_AT=Date.now();THR_ERR=false;renderAlerts()}).catch(()=>{THR_ERR=true;renderAlerts()});
+}
+function thrCtl(){return thrAvail()?`<label class="thrbtn"><input type="checkbox" data-thr${THR_ON?" checked":""}> Рух цілей (орієнтовно)</label>`:""}
+function thrInfo(){
+  if(!thrAvail()||!THR_ON)return"";
+  const st=THR_AT?"Оновлено "+hm(new Date(THR_AT).toISOString())+(THR_ERR?" (останнє оновлення не вдалося)":""):THR_ERR?"Не вдалося отримати дані.":"Завантажую…";
+  return `<div class="thrinfo"><p class="hint">Орієнтовно, за текстовими повідомленнями Повітряних Сил про рух цілей за останні ${THR.WINDOW_MIN} хв. Це не радар і не реальний час: позиції й напрями наближені, можливі помилки та затримки. Не використовуйте для безпеки. ${st}</p>${THR.legend()}${THR.list(THR_EV)}</div>`;
+}
+function loadMap(){
+  if(MAPD||MAPTRIED)return;MAPTRIED=true;MAPLD=true;
+  fetch("data/map.json").then(r=>r.ok?r.json():null).then(j=>{MAPLD=false;if(j&&j.U){MAPD=j;MAPD._u=j.U.map(u=>u[2]).join("")}renderAlerts();thrLoad()}).catch(()=>{MAPLD=false;renderAlerts()});
+}
+function bigMap(){
+  if(!alOpen||!AL)return"";
+  if(MAPLD)return'<p class="hint">Завантажую карту…</p>';
+  if(!MAPD)return"";
+  const M=MAPD,m=AL.map||{o:[],r:[],u:[],x:[]},S=new Set(m.o),X=new Set(m.x),Ra=new Set(m.r),Ua=new Set(m.u),part=new Set(),amber=[];
+  M.U.forEach((u,j)=>{const o=M.R[u[0]].o;if(S.has(o))return;if(Ra.has(u[0])||Ua.has(j)){amber.push(u[2]);part.add(o)}});
+  const z=mapZoom&&M.O.find(o=>o.id===mapZoom),p=30;
+  const vb=z?[z.b[0]-p,z.b[1]-p,z.b[2]-z.b[0]+2*p,z.b[3]-z.b[1]+2*p]:[0,0,M.w,M.h],fs=Math.max(13,34*vb[2]/M.w);
+  const nm=Object.fromEntries((data.regions||[]).map(r=>[r.id,r.name])),nice=o=>(nm[o.id]||o.n).replace(/ обл\.$/,"").replace(/^м\. /,"");
+  const base=M.O.map(o=>{const st=S.has(o.id)?" on":(X.has(o.id)&&!part.has(o.id))?" hx":"";
+    const t=nice(o)+(S.has(o.id)?": тривога в області":(part.has(o.id)||X.has(o.id))?": тривога в окремих районах чи громадах":"");
+    return `<path class="mo${st}" data-zoom="${o.id}" d="${o.d}"><title>${esc(t)}</title></path>`}).join("");
+  const ol=M.O.map(o=>`<path class="${o.id===myReg?"mine":""}" d="${o.d}"/>`).join("");
+  const lab=M.O.filter(o=>o.c&&(z||o.b[2]-o.b[0]>110)).map(o=>`<text class="ml" x="${o.c[0]}" y="${o.c[1]}" style="font-size:${fs}px">${esc(nice(o))}</text>`).join("");
+  return `${thrCtl()}${z?'<button class="btn" type="button" data-zoomreset>⤢ Уся Україна</button>':'<p class="hint">Натисніть область, щоб наблизити.</p>'}<svg class="bmap" viewBox="${vb.join(" ")}" role="img" aria-label="Карта областей, районів і громад з активними тривогами"><defs><pattern id="hx" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="16" height="16" fill="#fdf1c9"/><line x1="0" y1="0" x2="0" y2="16" stroke="#F2B705" stroke-width="7"/></pattern></defs>${base}<path class="ua" d="${amber.join("")}"/><path class="ul" d="${M._u}"/>${THR_ON&&thrAvail()?THR.layer(THR_EV,vb[2]/M.w):""}<g class="ol">${ol}</g>${lab}</svg><div class="mlegend"><span><i class="lon"></i>тривога в області</span><span><i class="lam"></i>окремі райони чи громади</span><span><i class="lhx"></i>окремі райони (без точного контуру)</span><span><i class="loff"></i>активних тривог за даними джерела немає (дані можуть запізнюватися)</span></div>${thrInfo()}`;
+}
 function renderAlerts(){
   const el=$("alerts");
   if(!AL||!AL.updated||Date.now()-Date.parse(AL.updated)>30*6e4){el.innerHTML="";return}
   const regs=AL.regions||[],mine=regs.find(r=>r.id===myReg);
   const head=mine?`🔴 Тривога у вашій області (${esc(mine.name)})`:regs.length?`🔴 Активні тривоги: ${regs.length} ${pl(regs.length,["область","області","областей"])}`:"Активних тривог за даними джерела немає";
-  el.innerHTML=`<details class="alerts${regs.length?" on":""}"><summary>${head} <small>станом на ${hm(AL.updated)}</small></summary><div class="albody">${alertMap(regs)}${regs.length?`<div class="alist">${regs.map(r=>`<span class="alr${r.id===myReg?" mine":""}">${esc(r.name)}${r.whole?"":" <small>(окремі райони)</small>"}</span>`).join("")}</div>`:""}<p class="hint">Дані оновлюються із затримкою і не замінюють офіційних сповіщень. У разі небезпеки дійте за сигналом повітряної тривоги та вказівками влади. Джерело: <a href="https://alerts.in.ua/" target="_blank" rel="noopener noreferrer">alerts.in.ua</a>. <a href="https://map.ukrainealarm.com/" target="_blank" rel="noopener noreferrer">Офіційна мапа тривог →</a></p></div></details>`;
+  el.innerHTML=`<details class="alerts${regs.length?" on":""}"${alOpen?" open":""}><summary>${head} <small>станом на ${hm(AL.updated)}</small></summary><div class="albody">${bigMap()||alertMap(regs)}${regs.length?`<div class="alist">${regs.map(r=>`<span class="alr${r.id===myReg?" mine":""}">${esc(r.name)}${r.whole?"":" <small>(окремі райони)</small>"}</span>`).join("")}</div>`:""}<p class="hint">Дані оновлюються із затримкою і не замінюють офіційних сповіщень. У разі небезпеки дійте за сигналом повітряної тривоги та вказівками влади. Джерело: <a href="https://alerts.in.ua/" target="_blank" rel="noopener noreferrer">alerts.in.ua</a>. ${MAPD&&alOpen?esc(MAPD.src)+". ":""}<a href="https://map.ukrainealarm.com/" target="_blank" rel="noopener noreferrer">Офіційна мапа тривог →</a></p></div></details>`;
 }
 function loadAlerts(){fetch("data/alerts.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{AL=j;renderAlerts()}).catch(()=>{})}
+$("alerts").addEventListener("toggle",e=>{const t=e.target;if(t&&t.tagName==="DETAILS"&&t.open!==alOpen){alOpen=t.open;if(alOpen){loadMap();renderAlerts();thrLoad()}else renderAlerts()}},true);
+$("alerts").addEventListener("click",e=>{
+  const z=e.target.closest("[data-zoom]");if(z){mapZoom=mapZoom===z.dataset.zoom?"":z.dataset.zoom;renderAlerts();return}
+  if(e.target.closest("[data-zoomreset]")){mapZoom="";renderAlerts()}
+});
+$("alerts").addEventListener("change",e=>{
+  const t=e.target;if(t&&t.hasAttribute&&t.hasAttribute("data-thr")){THR_ON=t.checked;try{localStorage.setItem("dobirka_thr",THR_ON?"1":"0")}catch(_){}THR_AT=0;THR_ERR=false;renderAlerts();if(THR_ON)thrLoad()}
+});
+setInterval(thrLoad,45000);
 
 function renderTicker(){
   const now=Date.now(),el=$("ticker");

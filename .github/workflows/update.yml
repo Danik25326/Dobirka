@@ -21,6 +21,9 @@ jobs:
       - run: python scripts/fetch.py
       - run: python scripts/widgets.py
         continue-on-error: true
+      - name: Карта (кордони, раз на 45 днів)
+        continue-on-error: true
+        run: python scripts/build_map.py
       - name: Тривоги
         continue-on-error: true
         env:

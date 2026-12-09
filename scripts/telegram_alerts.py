@@ -46,6 +46,75 @@ def render_map(by_id, tiles, stamp):
     img.save(buf, "PNG", optimize=True)
     return buf.getvalue()
 
+def outer_rings(rings):
+    """Лишає зовнішні кільця (того ж знаку площі, що й найбільше); «дірки» пропускаємо."""
+    def a(r):
+        return sum(r[i][0] * r[(i + 1) % len(r)][1] - r[(i + 1) % len(r)][0] * r[i][1] for i in range(len(r)))
+    if not rings:
+        return []
+    sign = 1 if a(max(rings, key=lambda r: abs(a(r)))) > 0 else -1
+    return [r for r in rings if a(r) * sign > 0]
+
+def render_detailed(m, st, stamp):
+    """Детальна карта (області → райони → громади) з data/map.json; st — поле map з alerts.json."""
+    from PIL import Image, ImageDraw, ImageFont
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from maplib import parse_d
+    font = next((f for f in FONTS if Path(f).exists()), None)
+    if not font:
+        raise RuntimeError("немає шрифту з кирилицею")
+    MW, top, foot = 1000, 58, 64
+    s = MW / m["w"]
+    MH = int(m["h"] * s)
+    img = Image.new("RGB", (MW, MH + top + foot), (246, 248, 250))
+    d = ImageDraw.Draw(img)
+    pt = lambda p: (p[0] * s, p[1] * s + top)
+    whole, rs, us, xs = set(st.get("o", [])), set(st.get("r", [])), set(st.get("u", [])), set(st.get("x", []))
+    RED, AMB, HATCH, BASE = (198, 42, 37), (242, 183, 5), (253, 241, 201), (232, 236, 240)
+    amber_oblasts = set()
+    for j, u in enumerate(m["U"]):
+        ri = u[0]
+        if (j in us or ri in rs) and m["R"][ri]["o"] not in whole:
+            amber_oblasts.add(m["R"][ri]["o"])
+    for o in m["O"]:
+        col = RED if o["id"] in whole else HATCH if (o["id"] in xs and o["id"] not in amber_oblasts) else BASE
+        for ring in outer_rings(parse_d(o["d"])):
+            d.polygon([pt(p) for p in ring], fill=col)
+    for j, u in enumerate(m["U"]):
+        ri, dd = u[0], u[2]
+        if m["R"][ri]["o"] in whole:
+            continue
+        if j in us or ri in rs:
+            for ring in outer_rings(parse_d(dd)):
+                d.polygon([pt(p) for p in ring], fill=AMB)
+    for u in m["U"]:
+        for ring in outer_rings(parse_d(u[2])):
+            q = [pt(p) for p in ring]
+            d.line(q + [q[0]], fill=(196, 203, 211), width=1)
+    for o in m["O"]:
+        for ring in outer_rings(parse_d(o["d"])):
+            q = [pt(p) for p in ring]
+            d.line(q + [q[0]], fill=(70, 82, 96), width=2)
+    lab = ImageFont.truetype(font, 15)
+    for o in m["O"]:
+        if o.get("c") and o["b"][2] - o["b"][0] > 110:
+            txt = o["n"].replace(" обл.", "").replace("м. ", "")
+            w = d.textlength(txt, font=lab)
+            x, y = pt(o["c"])
+            for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+                d.text((x - w / 2 + dx, y - 8 + dy), txt, font=lab, fill=(246, 248, 250))
+            d.text((x - w / 2, y - 8), txt, font=lab, fill=(19, 32, 44))
+    d.text((16, 14), "Тривоги в Україні · станом на " + stamp, font=ImageFont.truetype(font, 28), fill=(19, 32, 44))
+    ly = MH + top + 12
+    for i, (col, text) in enumerate(((RED, "тривога в області"), (AMB, "окремі райони чи громади"), (HATCH, "окремі райони (без точного контуру)"))):
+        x0 = 16 + [0, 215, 470][i]
+        d.rectangle([x0, ly, x0 + 16, ly + 16], fill=col, outline=(70, 82, 96))
+        d.text((x0 + 24, ly), text, font=ImageFont.truetype(font, 14), fill=(70, 82, 96))
+    d.text((16, ly + 28), "Дані: alerts.in.ua · кордони: OCHA COD-AB · не замінює офіційних сповіщень", font=ImageFont.truetype(font, 14), fill=(110, 124, 138))
+    buf = io.BytesIO()
+    img.save(buf, "PNG", optimize=True)
+    return buf.getvalue()
+
 def api(method, data=None, body=None, headers=None):
     req = Request("https://api.telegram.org/bot%s/%s" % (TOKEN, method), data=body if body is not None else urlencode(data).encode(), headers=headers or {})
     with urlopen(req, timeout=30) as r:
@@ -111,10 +180,17 @@ def main():
     lines.append("<i>Дані оновлюються із затримкою до кількох хвилин і не замінюють офіційних сповіщень. Офіційна мапа: map.ukrainealarm.com</i>")
     text = "\n".join(lines)
     png = None
-    try:
-        png = render_map({i: {"whole": now[i] == "whole"} for i in now}, tiles, stamp)
-    except Exception as e:
-        print("Карту не побудовано (надсилаю лише текст):", e)
+    mpath = OUT / "data" / "map.json"
+    if mpath.exists() and al.get("map") is not None:
+        try:
+            png = render_detailed(json.loads(mpath.read_text("utf-8")), al["map"], stamp)
+        except Exception as e:
+            print("Детальну карту не побудовано, пробую схематичну:", e)
+    if png is None:
+        try:
+            png = render_map({i: {"whole": now[i] == "whole"} for i in now}, tiles, stamp)
+        except Exception as e:
+            print("Карту не побудовано (надсилаю лише текст):", e)
     if DRY:
         print("--- DRY RUN ---\n" + text)
         if png:

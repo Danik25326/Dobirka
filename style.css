@@ -186,3 +186,21 @@ details.alerts summary small{color:var(--muted);font-weight:400;margin-left:6px}
 .mlegend .lon{background:#C62A25;border-color:#8E1B17}.mlegend .lpart{background:#F4B6B2;border-color:#C62A25}.mlegend .loff{background:var(--bg)}
 .myreg.slim{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:8px 14px}
 .regpill{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin-bottom:14px;font-size:15px}
+
+/* ===== детальна карта тривог (області → райони → громади) ===== */
+.bmap{display:block;width:100%;height:auto;max-height:78vh;margin:6px auto 4px}
+.bmap .mo{fill:var(--bg);cursor:pointer}.bmap .mo.on{fill:#C62A25}.bmap .mo.hx{fill:url(#hx)}
+.bmap .ua{fill:#F2B705;pointer-events:none}
+.bmap .ul{fill:none;stroke:var(--ink);stroke-opacity:.22;stroke-width:.6px;vector-effect:non-scaling-stroke;pointer-events:none}
+.bmap .ol{fill:none;pointer-events:none}.bmap .ol path{fill:none;stroke:var(--ink);stroke-opacity:.6;stroke-width:1.2px;vector-effect:non-scaling-stroke}
+.bmap .ol path.mine{stroke-opacity:1;stroke-width:3px}
+.bmap .ml{font-family:Onest,system-ui,sans-serif;font-weight:700;text-anchor:middle;fill:var(--ink);paint-order:stroke;stroke:var(--surface);stroke-width:.2em;stroke-linejoin:round;pointer-events:none}
+.mlegend .lam{background:#F2B705;border-color:#B78D00}.mlegend .lhx{background:repeating-linear-gradient(45deg,#fdf1c9 0 3px,#F2B705 3px 6px);border-color:#B78D00}
+
+/* ===== рух цілей (орієнтовно) ===== */
+.thrbtn{display:inline-flex;gap:8px;align-items:center;margin:2px 0 8px;font-size:14px;cursor:pointer}
+.bmap .thr{pointer-events:none}.bmap .thr .tc{pointer-events:auto;stroke:#fff;stroke-width:1.5px;vector-effect:non-scaling-stroke}
+.bmap .thr .ta{stroke-width:2.6px;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.thl{list-style:none;padding:0;margin:8px 0}.thl li{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.thl i,.thrinfo .mlegend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:0}
+.thl time{color:var(--live);font-weight:700;margin-right:4px;font-variant-numeric:tabular-nums}
