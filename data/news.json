@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:30:59+00:00",
+ "updated": "2026-12-09T23:40:40+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -274,6 +274,31 @@
    "d": "2026-12-09T16:26:00+00:00"
   },
   {
+   "t": "Туран прокоментував розгромну перемогу над \"Слованом\" у Лізі чемпіонів",
+   "u": "https://zn.ua/ukr/SPORT/turan-prokomentuvav-rozhromnu-peremohu-nad-slovanom-u-lizi-chempioniv.html",
+   "i": "https://zn.ua/img/article/7092/83_main.webp",
+   "n": 4,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/SPORT/turan-prokomentuvav-rozhromnu-peremohu-nad-slovanom-u-lizi-chempioniv.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/sport/1463370-slovan-sahtar-onlajn-translacia-matcu-ligi-cempioniv-z-futbolu-2/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/09/8066986/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://sportnews.24tv.ua/slovan-shahtar-oglyad-matchu-ligi-chempioniv_n3223370"
+    }
+   ],
+   "d": "2026-12-09T23:39:46+00:00"
+  },
+  {
    "t": "У Дніпрі на парковці біля супермаркету стався вибух: є загиблий і поранені",
    "u": "https://zn.ua/ukr/UKRAINE/u-dnipri-na-parkovtsi-bilja-supermarketu-stavsja-vibukh-je-zahiblij-i-poraneni.html",
    "i": "https://zn.ua/img/article/7092/49_main.webp",
@@ -322,31 +347,6 @@
     }
    ],
    "d": "2026-12-09T19:52:00+00:00"
-  },
-  {
-   "t": "\"Шахтар\" впевнено розгромив словаків у Лізі чемпіонів",
-   "u": "https://zn.ua/ukr/SPORT/shakhtar-vpevneno-rozhromiv-slovakiv-u-lizi-chempioniv.html",
-   "i": "https://zn.ua/img/article/7092/41_main.webp",
-   "n": 4,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/SPORT/shakhtar-vpevneno-rozhromiv-slovakiv-u-lizi-chempioniv.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/sport/1463370-slovan-sahtar-onlajn-translacia-matcu-ligi-cempioniv-z-futbolu-2/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/09/8066986/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://sportnews.24tv.ua/slovan-shahtar-oglyad-matchu-ligi-chempioniv_n3223370"
-    }
-   ],
-   "d": "2026-12-09T19:45:00+00:00"
   },
   {
    "t": "Генштаб ЗСУ: воїни СБУ уразили дві нафтобази в Краснодарському краї РФ",
@@ -426,12 +426,47 @@
  ],
  "items": [
   {
+   "t": "Туран прокоментував розгромну перемогу над \"Слованом\" у Лізі чемпіонів",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/SPORT/turan-prokomentuvav-rozhromnu-peremohu-nad-slovanom-u-lizi-chempioniv.html",
+   "x": "Український клуб переміг найгіршу команду турніру.",
+   "i": "https://zn.ua/img/article/7092/83_main.webp",
+   "d": "2026-12-09T23:39:46+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Віткофф повідомив про переговори України, США та Європи щодо гарантій безпеки",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/POLITICS/vitkoff-povidomiv-pro-perehovori-ukrajini-ssha-ta-jevropi-shchodo-harantij-bezpeki.html",
+   "x": "Цього тижня військові в Брюсселі продовжать технічну підготовку до реалізації домовленостей.",
+   "i": "https://zn.ua/img/article/7092/81_main.webp",
+   "d": "2026-12-09T23:38:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Доступ до Starlink має бути повністю відновлено для захисту України – сенаторка США Шагін",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1249880.html",
+   "x": "Провідна демократка в Комітеті Сенату США з міжнародних відносин Джин Шагін закликала повністю відновити доступ України до супутникового зв'язку Starlink, коментуючи заяви Кремля про нібито підготовку штурму Запоріжжя.",
+   "d": "2026-12-09T23:31:06+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
    "t": "Атака на Чернігів: загинула дівчина, кількість постраждалих зросла до 33",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/UKRAINE/ataka-na-chernihiv-zahinula-divchina-kilkist-postrazhdalikh-zrosla-do-33.html",
    "x": "Окупанти атакували приватні будинки та дитячий садок.",
    "i": "https://zn.ua/img/article/7092/79_main.webp",
-   "d": "2026-12-09T23:30:38+00:00",
+   "d": "2026-12-09T23:30:00+00:00",
    "c": [
     "statti"
    ],
@@ -15040,40 +15075,6 @@
     "holovne",
     "vazhlyve"
    ]
-  },
-  {
-   "t": "Вночі на Україну летіла балістика та десятки \"Шахедів\": де досі небезпечно",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/ataka-dronov-9-dekabrja-gde-sejchas-naibolee-opasno-karta-trevog_n3222657",
-   "x": "Ворожа армія щодня й щоночі продовжує обстріли українських міст. Подекуди через загрозу російських дронів оголошено повітряну тривогу.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3222655.jpg?v=1796759869000&q=100",
-   "d": "2026-12-09T09:01:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "Путіну могли передати таємний ультиматум: Федоров про загадковий літак США та загрозу в Сарові",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/fedorov-o-tajnom-vizite-moskvu-pochemu-mog-potrebovat-tramp_n3222550",
-   "x": "Військовий експерт Юрій Федоров в ексклюзивному інтерв'ю 24 Каналу проаналізував загадковий приліт американського урядового літака до Москви та пояснив, яке послання могли передати Володимиру Путіну. Також він оцінив…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3222261.jpg?v=1796739499000&q=100",
-   "d": "2026-12-09T09:01:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "💥ТЕРМІНОВО! ✈️ НОВИЙ ЛІТАКОПАД у РФ! ПРОПАГАНДИСТИ СКИГЛЯТЬ. Ремонтувати борти вже нічим",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=2JwA4RlXG8Q",
-   "x": "Удар по нафтобазі \"Динська\" та майже половина ураженої нафтопереробки РФ, ймовірне ураження заводу імені Морозова під Санкт-Петербургом і \"літакопади\" російської авіації. Також у розмові - дискусія навколо підвищення…",
-   "i": "https://i3.ytimg.com/vi/2JwA4RlXG8Q/hqdefault.jpg",
-   "d": "2026-12-09T09:00:29+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
   }
  ]
 }
