@@ -7,10 +7,10 @@ window.THR = (function () {
   var WINDOW_MIN = 40, D = 55, L = 62;
   var SENS = /влучан|вибух|пролунав|лунає|лунають|уламк|поцілил|ураж|уразил|пошкодж|загинул|загиб|постражд|поранен|зруйнов|пожеж|прильот|ППО|збит|знищ|знешкодж|подавл|наслідк|атакув|станом на|зафіксован/i;
   var META = {
-    uav: { c: "#F28C28", n: "БпЛА" }, jet: { c: "#D9480F", n: "Реактивні БпЛА" }, rec: { c: "#6B7C8C", n: "Розвідувальні БпЛА" },
-    mis: { c: "#8E24AA", n: "Ракети" }, bal: { c: "#AD1457", n: "Балістика" }, kab: { c: "#5D4037", n: "КАБ" }
+    uav: { c: "#E8590C", n: "БпЛА (шахеди)", s: "БпЛА" }, jet: { c: "#C2255C", n: "Реактивні БпЛА", s: "Реакт. БпЛА" }, rec: { c: "#5C7080", n: "Розвідувальні БпЛА", s: "Розвід. БпЛА" },
+    mis: { c: "#7E3FBF", n: "Ракети", s: "Ракета" }, bal: { c: "#B3123F", n: "Балістика", s: "Балістика" }, kab: { c: "#7A4B2A", n: "КАБ", s: "КАБ" }
   };
-  var TYPES = [["kab", /КАБ|ФАБ|авіабомб|керован\S* авіаційн/i], ["bal", /балістич/i], ["mis", /ракет|крилат|швидкісн\S* ціл/i],
+  var TYPES = [["kab", /КАБ|ФАБ|авіабомб|керован\S* авіаційн/i], ["bal", /балістик|балістич/i], ["mis", /ракет|крилат|швидкісн\S* ціл/i],
     ["jet", /реактивн/i], ["rec", /розвідувальн/i], ["uav", /БпЛА|БПЛА|дрон|шахед|shahed|Герань|безпілотн/i]];
   var V = { N: [0, -1], S: [0, 1], E: [1, 0], W: [-1, 0], NE: [.707, -.707], NW: [-.707, -.707], SE: [.707, .707], SW: [-.707, .707] };
   var CYR = "А-ЯІЇЄҐа-яіїєґ";
@@ -127,23 +127,29 @@ window.THR = (function () {
     var srcPt = fromS[0] ? fromS[0].s.c : (fromO[0] && G.O[fromO[0].id] ? part(G, fromO[0].id) : null);
     var srcVec = !srcPt ? (fromDir ? V[fromDir] : (ru[0] ? V[ru[0].dir] : null)) : null;
     var near = nearS[0] ? nearS[0].s.c : (partObl ? part(G, partObl.id, partDir) : (inO[0] && !tgtObl ? part(G, inO[0].id) : null));
-    var targets = [];
-    toS.slice(0, 2).forEach(function (x) { targets.push(x.s.c); });
-    if (!targets.length && toO.length && G.O[toO[0].id]) targets.push(part(G, toO[0].id));
-    if (!targets.length && tgtObl) targets.push(part(G, tgtObl.id, side(tm[1])));
+    var targets = [], cap = function (w) { return w ? w.charAt(0).toUpperCase() + w.slice(1) : w; };
+    toS.slice(0, 2).forEach(function (x) { targets.push({ c: x.s.c, n: x.w }); });
+    if (!targets.length && toO.length && G.O[toO[0].id]) targets.push({ c: part(G, toO[0].id), n: cap(toO[0].w) });
+    if (!targets.length && tgtObl) targets.push({ c: part(G, tgtObl.id, side(tm[1])), n: tm[1].toLowerCase() + " " + tm[2] });
+    var nearName = nearS[0] ? nearS[0].w : (partObl && pm ? "на " + pm[1].toLowerCase() + " " + pm[2] : (inO[0] && !tgtObl ? cap(inO[0].w) : null));
+    var fromName = fromS[0] ? fromS[0].w : (fromO[0] ? cap(fromO[0].w) : null);
+    var cm = t.match(/(\d{1,3})\s*[xхХ×]?\s*(?:ударн\S*\s+|розвідувальн\S*\s+|реактивн\S*\s+)?(?:БпЛА|БПЛА|дрон|ракет|КАБ|ФАБ)/i), cnt = cm ? +cm[1] : 0;
     var evs = [];
-    function push(p, v, key) { evs.push({ type: ty, p: [Math.round(p[0]), Math.round(p[1])], v: v ? [v[0], v[1]] : null, key: key }); }
+    function push(p, v, key, T, name) {
+      evs.push({ type: ty, p: [Math.round(p[0]), Math.round(p[1])], v: v ? [v[0], v[1]] : null, key: key, tp: T ? [Math.round(T[0]), Math.round(T[1])] : null,
+        to: name || null, near: nearName, from: fromName, n: cnt > 1 ? cnt : 0 });
+    }
     if (targets.length) {
-      targets.forEach(function (T, i) {
-        var v = travel, p;
+      targets.forEach(function (TT) {
+        var T = TT.c, v = travel, p;
         if (near) { p = near; v = v || unit(near, T); }
         else if (srcPt) { p = [(srcPt[0] + T[0]) / 2, (srcPt[1] + T[1]) / 2]; v = v || unit(srcPt, T); }
         else if (srcVec) { v = v || neg(srcVec); p = [T[0] - v[0] * D, T[1] - v[1] * D]; }
         else { p = T; }
-        push(p, v, ty + "|" + Math.round(T[0] / 40) + "," + Math.round(T[1] / 40));
+        push(p, v, ty + "|" + Math.round(T[0] / 40) + "," + Math.round(T[1] / 40), T, TT.n);
       });
     } else if (near) {
-      var v2 = travel; push(near, v2, ty + "|" + Math.round(near[0] / 40) + "," + Math.round(near[1] / 40));
+      var v2 = travel; push(near, v2, ty + "|" + Math.round(near[0] / 40) + "," + Math.round(near[1] / 40), null, null);
     }
     return evs;
   }
@@ -167,24 +173,76 @@ window.THR = (function () {
     });
     return Object.keys(byKey).map(function (k) { return byKey[k]; }).sort(function (a, b) { return a.t - b.t; }).slice(-60);
   }
-  function layer(evs, k, now) {
-    var R = Math.max(5, 22 * k), n = now || Date.now();
-    return '<g class="thr">' + evs.map(function (e) {
-      var age = Math.max(0, (n - e.t) / 60000), op = Math.max(.35, 1 - age / WINDOW_MIN * .65).toFixed(2), c = META[e.type].c, g = "";
-      if (e.v) {
-        var x2 = e.p[0] + e.v[0] * L, y2 = e.p[1] + e.v[1] * L, px = -e.v[1], py = e.v[0], h = 11 * Math.max(.7, k);
-        g = '<line x1="' + e.p[0] + '" y1="' + e.p[1] + '" x2="' + x2.toFixed(0) + '" y2="' + y2.toFixed(0) + '" stroke="' + c + '" class="ta"/>' +
-          '<polygon fill="' + c + '" points="' + (x2 + e.v[0] * h).toFixed(0) + "," + (y2 + e.v[1] * h).toFixed(0) + " " + (x2 + px * h * .55).toFixed(0) + "," + (y2 + py * h * .55).toFixed(0) + " " + (x2 - px * h * .55).toFixed(0) + "," + (y2 - py * h * .55).toFixed(0) + '"/>';
+  /* ---- іконки (24×24, ніс угору; колір береться з currentColor) ---- */
+  var ICONS = {
+    uav: '<path d="M12 1.5 22.5 21.5 12 17.8 1.5 21.5Z"/><path d="M12 6v11.5" class="ic2"/>',
+    jet: '<path d="M12 1 14.6 8.5 22.5 16.6V19L14.6 16.8 14 21 16.8 22.6V23.7L12 22.8 7.2 23.7V22.6L10 21 9.4 16.8 1.5 19V16.6L9.4 8.5Z"/>',
+    rec: '<path d="M12 2.2 13 8 23 9.6V11.8L13 11.2 12.7 18.6 15.3 20.6V22.2L12 21.4 8.7 22.2V20.6L11.3 18.6 11 11.2 1 11.8V9.6L11 8Z"/>',
+    mis: '<path d="M12 .8C13.7 3 14.1 6 14.1 9V16L18.8 20V22.2L14.1 20.4 12.9 23.2H11.1L9.9 20.4 5.2 22.2V20L9.9 16V9C9.9 6 10.3 3 12 .8Z"/>',
+    bal: '<path d="M12 .6 14.3 5.8V16L17.4 20.6 14.3 19.6 12 23.4 9.7 19.6 6.6 20.6 9.7 16V5.8Z"/><path d="M9.7 8.5h4.6" class="ic2"/>',
+    kab: '<path d="M12 1.2C15.2 1.2 16.8 5 16.8 9.6 16.8 13 15.6 15.6 14.8 16.4H9.2C8.4 15.6 7.2 13 7.2 9.6 7.2 5 8.8 1.2 12 1.2ZM9.2 16.4 6.4 22.8 10 21 12 23.2 14 21 17.6 22.8 14.8 16.4Z"/>'
+  };
+  function symbols() {
+    return Object.keys(ICONS).map(function (k) { return '<symbol id="ti-' + k + '" viewBox="0 0 24 24">' + ICONS[k] + "</symbol>"; }).join("");
+  }
+  function icon(k) { return '<svg class="lic" viewBox="0 0 24 24" style="color:' + META[k].c + '" aria-hidden="true"><use href="#ti-' + k + '"/></svg>'; }
+  var SIDES = ["північ", "північний схід", "схід", "південний схід", "південь", "південний захід", "захід", "північний захід"];
+  function compass(v) { var a = (Math.atan2(v[0], -v[1]) * 180 / Math.PI + 360) % 360; return SIDES[Math.round(a / 45) % 8]; }
+  function dest(e) { return e.to ? (/^на\s/i.test(e.to) ? e.to : "на " + e.to) : (e.v ? "на " + compass(e.v) : ""); }
+  function labelOf(e) {   // повний підпис (підказка при наведенні)
+    var s = (e.n ? e.n + "× " : "") + META[e.type].s;
+    if (e.near) s += " · " + e.near;
+    var d = dest(e); return d ? s + " → " + d : s;
+  }
+  function shortLabel(e) {   // підпис на карті: лише «куди» (тип показує іконка)
+    var c = e.n ? e.n + "× " : "", d = dest(e);
+    return d ? c + d : c + (e.near || META[e.type].s);
+  }
+  function head(x, y, v, h, c) {
+    var px = -v[1], py = v[0];
+    return '<polygon fill="' + c + '" points="' + (x + v[0] * h).toFixed(1) + "," + (y + v[1] * h).toFixed(1) + " " + (x - v[0] * h * .4 + px * h * .6).toFixed(1) + "," + (y - v[1] * h * .4 + py * h * .6).toFixed(1) + " " + (x - v[0] * h * .4 - px * h * .6).toFixed(1) + "," + (y - v[1] * h * .4 - py * h * .6).toFixed(1) + '"/>';
+  }
+  /* u — одиниць карти в одному пікселі екрана; іконки й підписи мають сталий розмір на екрані за будь-якого масштабу.
+     Підпис ставимо в першому вільному з 4 місць (праворуч, ліворуч, знизу, зверху); якщо вільного немає — не малюємо
+     (при наближенні місця вистачить; текст усе одно є в підказці й у списку нижче). */
+  var SLOTS = [[15, 4, "start"], [-15, 4, "end"], [0, 27, "middle"], [0, -17, "middle"]];
+  function layer(evs, u, now, vb) {
+    var n = now || Date.now(), P = function (k) { return k * u; }, boxes = [], out = [];
+    var items = (evs || []).slice().sort(function (a, b) { return b.t - a.t; });
+    var ox = vb ? vb[0] : 0, oy = vb ? vb[1] : 0, pw = vb ? vb[2] / u : 1e9, ph = vb ? vb[3] / u : 1e9;
+    items.forEach(function (e) { e._r = [(e.p[0] - ox) / u, (e.p[1] - oy) / u]; boxes.push([e._r[0] - 12, e._r[1] - 12, e._r[0] + 12, e._r[1] + 12, e]); });
+    function hit(b, self) { return boxes.some(function (q) { return q[4] !== self && b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]; }); }
+    items.forEach(function (e) {
+      var age = Math.max(0, (n - e.t) / 60000), op = Math.max(.4, 1 - age / WINDOW_MIN * .6).toFixed(2), c = META[e.type].c, x = e.p[0], y = e.p[1], g = "";
+      var ang = e.v ? Math.round(Math.atan2(e.v[0], -e.v[1]) * 180 / Math.PI) : 0;
+      if (e.tp) {
+        var dx = e.tp[0] - x, dy = e.tp[1] - y, L = Math.hypot(dx, dy) || 1, v = [dx / L, dy / L];
+        if (L > P(20)) {
+          g += '<line x1="' + (x + v[0] * P(13)).toFixed(1) + '" y1="' + (y + v[1] * P(13)).toFixed(1) + '" x2="' + (e.tp[0] - v[0] * P(6)).toFixed(1) + '" y2="' + (e.tp[1] - v[1] * P(6)).toFixed(1) + '" stroke="' + c + '" class="tk"/>';
+        }
+        g += '<circle cx="' + e.tp[0] + '" cy="' + e.tp[1] + '" r="' + P(5).toFixed(1) + '" class="tg" stroke="' + c + '"/>' + head(e.tp[0] - v[0] * P(7), e.tp[1] - v[1] * P(7), v, P(7), c);
+      } else if (e.v) {
+        g += '<line x1="' + (x + e.v[0] * P(13)).toFixed(1) + '" y1="' + (y + e.v[1] * P(13)).toFixed(1) + '" x2="' + (x + e.v[0] * P(38)).toFixed(1) + '" y2="' + (y + e.v[1] * P(38)).toFixed(1) + '" stroke="' + c + '" class="tk s"/>' + head(x + e.v[0] * P(42), y + e.v[1] * P(42), e.v, P(7), c);
       }
-      return '<g opacity="' + op + '"><title>' + esc(META[e.type].n + ": " + e.text) + "</title>" + g + '<circle class="tc" cx="' + e.p[0] + '" cy="' + e.p[1] + '" r="' + R.toFixed(1) + '" fill="' + c + '"/></g>';
-    }).join("") + "</g>";
+      var txt = shortLabel(e), w = txt.length * 6.5 + 6, lab = "";
+      for (var i = 0; i < SLOTS.length; i++) {
+        var sl = SLOTS[i], bx = sl[2] === "start" ? e._r[0] + sl[0] : sl[2] === "end" ? e._r[0] + sl[0] - w : e._r[0] - w / 2, by = e._r[1] + sl[1] - 12, b = [bx, by, bx + w, by + 16, e];
+        if (b[0] < 0 || b[2] > pw || b[1] < 0 || b[3] > ph || hit(b, e)) continue;
+        boxes.push(b);
+        lab = '<text class="tl" x="' + (x + P(sl[0])).toFixed(1) + '" y="' + (y + P(sl[1])).toFixed(1) + '" text-anchor="' + sl[2] + '">' + esc(txt) + "</text>";
+        break;
+      }
+      out.push('<g opacity="' + op + '"><title>' + esc(labelOf(e) + " — " + e.text) + "</title>" + g +
+        '<use href="#ti-' + e.type + '" class="ti" style="color:' + c + '" x="-12" y="-12" width="24" height="24" transform="translate(' + x + " " + y + ") rotate(" + ang + ") scale(" + (u * .95).toFixed(4) + ')"/>' + lab + "</g>");
+    });
+    return out.join("");
   }
   function list(evs, now) {
-    var n = now || Date.now(), seen = {}, rows = evs.slice().reverse().filter(function (e) { if (seen[e.text]) return false; seen[e.text] = 1; return true; }).slice(0, 8);
+    var seen = {}, rows = evs.slice().reverse().filter(function (e) { if (seen[e.text]) return false; seen[e.text] = 1; return true; }).slice(0, 8);
     return rows.length ? '<ul class="thl">' + rows.map(function (e) {
-      return '<li><i style="background:' + META[e.type].c + '"></i><time>' + new Date(e.t).toLocaleTimeString("uk-UA", { hour: "2-digit", minute: "2-digit" }) + "</time> " + esc(e.text) + "</li>";
+      return "<li>" + icon(e.type) + '<time>' + new Date(e.t).toLocaleTimeString("uk-UA", { hour: "2-digit", minute: "2-digit" }) + "</time> " + esc(e.text) + "</li>";
     }).join("") + "</ul>" : '<p class="hint">За останні ' + WINDOW_MIN + " хв повідомлень про рух цілей із зазначенням місця немає.</p>";
   }
-  function legend() { return '<div class="mlegend">' + Object.keys(META).map(function (k) { return '<span><i style="background:' + META[k].c + '"></i>' + META[k].n + "</span>"; }).join("") + "</div>"; }
-  return { parse: parse, layer: layer, list: list, legend: legend, META: META, gazetteer: gazetteer, WINDOW_MIN: WINDOW_MIN };
+  function legend() { return '<div class="mlegend tleg">' + Object.keys(META).map(function (k) { return "<span>" + icon(k) + META[k].n + "</span>"; }).join("") + "<span>→ пунктир — куди рухається ціль</span></div>"; }
+  return { parse: parse, layer: layer, list: list, legend: legend, symbols: symbols, labelOf: labelOf, META: META, gazetteer: gazetteer, WINDOW_MIN: WINDOW_MIN };
 })();
