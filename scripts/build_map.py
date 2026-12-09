@@ -135,17 +135,52 @@ def load_hdx():
     print("Карта: HDX, zip-ресурси: %s" % ", ".join(r.get("name", "?") for r in res), flush=True)
     res.sort(key=lambda r: 0 if re.search(r"shp", (r.get("name", "") + r.get("url", "")), re.I) else 1)
 
+    def shp(z, hit):
+        base = hit[:-4]
+        part = lambda ext: io.BytesIO(z.read([n for n in z.namelist() if n.lower() == (base + ext).lower()][0]))
+        sf = shapefile.Reader(shp=part(".shp"), shx=part(".shx"), dbf=part(".dbf"), encoding="utf-8")
+        print("Карта: HDX, шар %s, поля: %s" % (hit, ", ".join(f[0] for f in sf.fields[1:])), flush=True)
+        return sf
+
     def read(z, lvl):
         pat = r"adm(in)?%d" % lvl
         hits = [n for n in z.namelist() if re.search(pat + r"[^/]*\.shp$", n, re.I)]
         if not hits:
             return None
-        base = hits[0][:-4]
-        part = lambda ext: io.BytesIO(z.read([n for n in z.namelist() if n.lower() == (base + ext).lower()][0]))
-        sf = shapefile.Reader(shp=part(".shp"), shx=part(".shx"), dbf=part(".dbf"), encoding="utf-8")
-        print("Карта: HDX, шар %s, поля: %s" % (hits[0], ", ".join(f[0] for f in sf.fields[1:])), flush=True)
+        sf = shp(z, hits[0])
         return [{"type": "Feature", "properties": ua_props({k.lower(): v for k, v in sr.record.as_dict().items()}),
                  "geometry": sr.shape.__geo_interface__} for sr in sf.shapeRecords()]
+
+    def read_caps(z):
+        """Адмінцентри (точки): назва кирилицею, координати, рівень (1 — центр області, 2 — району, 3 — громади)."""
+        hits = [n for n in z.namelist() if re.search(r"capitals?[^/]*\.shp$", n, re.I)]
+        out = []
+        if not hits:
+            return out
+        try:
+            for sr in shp(z, hits[0]).shapeRecords():
+                g = sr.shape.__geo_interface__
+                c = g.get("coordinates") if g else None
+                while c and isinstance(c[0], (list, tuple)):
+                    c = c[0]
+                pr = {k.lower(): v for k, v in sr.record.as_dict().items()}
+                name = None
+                for k, v in pr.items():
+                    if "name" in k and isinstance(v, str) and CYR.search(v):
+                        name = v.strip()
+                        if k.endswith("name1"):
+                            break
+                lvl = 3
+                for k in ("level", "adm_level", "admlevel", "admin_level"):
+                    if str(pr.get(k, "")).replace(".0", "").isdigit():
+                        lvl = int(float(pr[k]))
+                        break
+                if name and c and len(c) >= 2:
+                    out.append({"n": name, "lon": c[0], "lat": c[1], "l": lvl})
+            print("Карта: HDX, адмінцентрів з кириличною назвою: %d" % len(out), flush=True)
+        except Exception as e:
+            print("Карта: адмінцентри не прочитано (%s)" % e, flush=True)
+        return out
 
     for r in res:
         try:
@@ -155,11 +190,12 @@ def load_hdx():
             continue
         print("Карта: HDX, вміст %s: %s" % (r.get("name"), ", ".join(z.namelist()[:25])), flush=True)
         f3, f1 = read(z, 3), read(z, 1)
+        caps = read_caps(z)
         if not has_fields(f1, "adm1_ua"):
             f1 = None  # області візьмемо з UNDP
         if has_fields(f3, "adm3_ua", "admin3name_ua"):
             print("Карта: HDX, ресурс %s: громад %d" % (r.get("name"), len(f3)), flush=True)
-            return f3, f1
+            return f3, f1, caps
         print("Карта: у ресурсі %s немає потрібних шарів" % r.get("name"), flush=True)
     raise SourceError("HDX: не знайдено zip із кордонами громад")
 
@@ -277,12 +313,12 @@ def main():
         return
     keys = region_keys(F.REGIONS)
     rname = {rid: name for rid, name, _ in F.REGIONS}
-    f1 = None
+    f1, caps = None, []
     try:
         f3 = features_any(ADM3, ("admin3name_ua", "adm3_ua"), discover_adm3)
     except SourceError as e:
         print("Карта: основні джерела громад не відповіли, пробую HDX (%s)" % e, flush=True)
-        f3, f1 = load_hdx()
+        f3, f1, caps = load_hdx()
     if not f1:
         f1 = features_any(ADM1, ("adm1_ua", "admin1name_ua"))
 
@@ -316,7 +352,7 @@ def main():
         oi[rid] = len(O)
         O.append({"id": rid, "n": rname.get(rid, nm), "d": d, "b": bb, "c": centroid(bigring)})
     # громади
-    R, ri, U = [], {}, []
+    R, ri, U, UA_AREA = [], {}, [], []
     for f in f3:
         p = f.get("properties", {})
         ob = oblast_id(prop(p, "admin1name_ua", "adm1_ua"), keys)
@@ -334,19 +370,33 @@ def main():
             ri[key] = len(R)
             R.append({"o": ob, "n": rn})
         U.append([ri[key], hn, d, cen[0], cen[1]])
+        UA_AREA.append(abs(area(big)) if big else 0)
         if len(report["приклади_громад"]) < 6:
             report["приклади_громад"].append([rname.get(ob), rn, hn])
     report["областей_без_контуру"] = sorted(set(rname) - set(oi))
     if not O or not U:
         sys.exit("Карта: порожній результат (перевірте джерела), data/map.json не змінено")
-    m = {"v": 1, "w": W, "h": H, "O": O, "R": R, "U": U,
+    # населені пункти: [назва, x, y, рівень, «вага» — площа найближчої громади] — для підписів на карті при наближенні
+    P, seen = [], set()
+    if caps:
+        cx = [(u[3], u[4]) for u in U]
+        for c in sorted(caps, key=lambda c: c["l"]):
+            x, y = proj([(c["lon"], c["lat"])])[0]
+            key = (c["n"], round(x / 6), round(y / 6))
+            if key in seen or not (0 <= x <= W and 0 <= y <= H):
+                continue
+            seen.add(key)
+            j = min(range(len(cx)), key=lambda i: (cx[i][0] - x) ** 2 + (cx[i][1] - y) ** 2) if cx else 0
+            P.append([c["n"], round(x), round(y), c["l"], round(UA_AREA[j]) if UA_AREA else 0])
+    report["населених_пунктів"] = len(P)
+    m = {"v": 1, "w": W, "h": H, "O": O, "R": R, "U": U, "P": P,
          "src": "Кордони: OCHA COD-AB Ukraine (через WFP та UNDP)", "built": datetime.now(timezone.utc).strftime("%Y-%m-%d")}
     txt = json.dumps(m, ensure_ascii=False, separators=(",", ":"))
     report.update({"областей": len(O), "районів": len(R), "громад": len(U), "розмір_КБ": round(len(txt.encode()) / 1024)})
     (OUT / "data").mkdir(parents=True, exist_ok=True)
     path.write_text(txt, "utf-8")
     rep_path.write_text(json.dumps(report, ensure_ascii=False, indent=1), "utf-8")
-    print("Карта: областей %d, районів %d, громад %d, %d КБ" % (len(O), len(R), len(U), report["розмір_КБ"]))
+    print("Карта: областей %d, районів %d, громад %d, населених пунктів %d, %d КБ" % (len(O), len(R), len(U), len(P), report["розмір_КБ"]))
 
 if __name__ == "__main__":
     try:
