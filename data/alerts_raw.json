@@ -1,0 +1,1070 @@
+{
+ "alerts": [
+  {
+   "id": 8757,
+   "location_title": "Луганська область",
+   "location_type": "oblast",
+   "started_at": "2022-04-04T16:45:39.000Z",
+   "finished_at": null,
+   "updated_at": "2026-11-02T03:20:31.578Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Луганська область",
+   "location_uid": "16",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Luhansk Oblast",
+   "location_oblast_uid": 16
+  },
+  {
+   "id": 28288,
+   "location_title": "Автономна Республіка Крим",
+   "location_type": "oblast",
+   "started_at": "2022-12-10T22:22:00.000Z",
+   "finished_at": null,
+   "updated_at": "2023-10-29T16:56:12.340Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Автономна Республіка Крим",
+   "location_uid": "29",
+   "notes": "Згідно інформації з Офіційних карт тривог",
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Autonomous Republic of Crimea",
+   "location_oblast_uid": 29
+  },
+  {
+   "id": 76016,
+   "location_title": "Вовчанська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2024-05-20T09:31:37.000Z",
+   "finished_at": null,
+   "updated_at": "2024-05-20T09:31:39.351Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Харківська область",
+   "location_uid": "1313",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Vovchanska terytorialna hromada",
+   "location_raion": "Чугуївський район",
+   "location_oblast_uid": 1313
+  },
+  {
+   "id": 76017,
+   "location_title": "Вовчанська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2024-05-20T09:31:41.000Z",
+   "finished_at": null,
+   "updated_at": "2024-05-20T09:31:44.929Z",
+   "alert_type": "urban_fights",
+   "location_oblast": "Харківська область",
+   "location_uid": "1313",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Vovchanska terytorialna hromada",
+   "location_raion": "Чугуївський район",
+   "location_oblast_uid": 1313
+  },
+  {
+   "id": 185413,
+   "location_title": "Липецька територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-03-10T14:01:38.000Z",
+   "finished_at": null,
+   "updated_at": "2026-09-30T23:06:47.976Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Харківська область",
+   "location_uid": "1284",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Lypetska terytorialna hromada",
+   "location_raion": "Харківський район",
+   "location_oblast_uid": 1284
+  },
+  {
+   "id": 252904,
+   "location_title": "Покровська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-08-29T12:30:13.395Z",
+   "finished_at": null,
+   "updated_at": "2026-08-29T12:30:16.572Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "353",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Pokrovska terytorialna hromada",
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 353
+  },
+  {
+   "id": 257385,
+   "location_title": "Червоногригорівська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-09-07T07:26:02.439Z",
+   "finished_at": null,
+   "updated_at": "2026-09-07T07:26:08.649Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "356",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Chervonohryhorivska terytorialna hromada",
+   "threats": [
+    {
+     "id": 78,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-09-07T07:26:02.439Z"
+    }
+   ],
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 356
+  },
+  {
+   "id": 258032,
+   "location_title": "Липецька територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-09-08T07:11:48.117Z",
+   "finished_at": null,
+   "updated_at": "2026-09-08T07:11:49.701Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Харківська область",
+   "location_uid": "1284",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Lypetska terytorialna hromada",
+   "threats": [
+    {
+     "id": 859,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-09-08T07:11:48.117Z"
+    }
+   ],
+   "location_raion": "Харківський район",
+   "location_oblast_uid": 1284
+  },
+  {
+   "id": 262473,
+   "location_title": "Покровська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-09-17T10:06:09.000Z",
+   "finished_at": null,
+   "updated_at": "2026-09-30T20:37:33.660Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "353",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Pokrovska terytorialna hromada",
+   "threats": [
+    {
+     "id": 6005,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-09-17T10:06:09.751Z"
+    }
+   ],
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 353
+  },
+  {
+   "id": 262474,
+   "location_title": "Червоногригорівська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-09-17T10:06:55.000Z",
+   "finished_at": null,
+   "updated_at": "2026-09-30T20:37:36.325Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "356",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Chervonohryhorivska terytorialna hromada",
+   "threats": [
+    {
+     "id": 6006,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-09-17T10:06:55.083Z"
+    }
+   ],
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 356
+  },
+  {
+   "id": 317032,
+   "location_title": "м. Марганець",
+   "location_type": "city",
+   "started_at": "2026-11-03T06:38:45.581Z",
+   "finished_at": null,
+   "updated_at": "2026-11-03T06:38:49.040Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "5349",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Marhanets city",
+   "threats": [
+    {
+     "id": 41158,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-11-03T06:38:45.581Z"
+    }
+   ],
+   "location_oblast_uid": 349
+  },
+  {
+   "id": 317033,
+   "location_title": "Марганецька територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-11-03T06:38:45.581Z",
+   "finished_at": null,
+   "updated_at": "2026-11-03T06:38:49.049Z",
+   "alert_type": "artillery_shelling",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "349",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Marhanetska terytorialna hromada",
+   "threats": [
+    {
+     "id": 41159,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-11-03T06:38:45.581Z"
+    }
+   ],
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 349
+  },
+  {
+   "id": 342353,
+   "location_title": "Кальміуський район",
+   "location_type": "raion",
+   "started_at": "2026-12-08T23:31:03.928Z",
+   "finished_at": null,
+   "updated_at": "2026-12-08T23:31:07.052Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Донецька область",
+   "location_uid": "49",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Kalmius raion",
+   "threats": [
+    {
+     "id": 70780,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-08T23:31:03.928Z"
+    }
+   ],
+   "location_oblast_uid": 49
+  },
+  {
+   "id": 342355,
+   "location_title": "Бахмутський район",
+   "location_type": "raion",
+   "started_at": "2026-12-08T23:31:03.979Z",
+   "finished_at": null,
+   "updated_at": "2026-12-08T23:31:07.120Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Донецька область",
+   "location_uid": "54",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Bakhmut raion",
+   "threats": [
+    {
+     "id": 70782,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-08T23:31:03.979Z"
+    }
+   ],
+   "location_oblast_uid": 54
+  },
+  {
+   "id": 342354,
+   "location_title": "Волноваський район",
+   "location_type": "raion",
+   "started_at": "2026-12-08T23:31:03.982Z",
+   "finished_at": null,
+   "updated_at": "2026-12-08T23:31:07.077Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Донецька область",
+   "location_uid": "55",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Volnovakha raion",
+   "threats": [
+    {
+     "id": 70781,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-08T23:31:03.982Z"
+    }
+   ],
+   "location_oblast_uid": 55
+  },
+  {
+   "id": 342356,
+   "location_title": "Краматорський район",
+   "location_type": "raion",
+   "started_at": "2026-12-08T23:31:03.990Z",
+   "finished_at": null,
+   "updated_at": "2026-12-08T23:31:07.152Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Донецька область",
+   "location_uid": "50",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Kramatorsk raion",
+   "threats": [
+    {
+     "id": 70783,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-08T23:31:03.990Z"
+    }
+   ],
+   "location_oblast_uid": 50
+  },
+  {
+   "id": 342357,
+   "location_title": "Покровський район",
+   "location_type": "raion",
+   "started_at": "2026-12-08T23:31:04.034Z",
+   "finished_at": null,
+   "updated_at": "2026-12-08T23:31:07.188Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Донецька область",
+   "location_uid": "56",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Pokrovskii raion",
+   "threats": [
+    {
+     "id": 70784,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-08T23:31:04.034Z"
+    }
+   ],
+   "location_oblast_uid": 56
+  },
+  {
+   "id": 342359,
+   "location_title": "Донецький район",
+   "location_type": "raion",
+   "started_at": "2026-12-08T23:31:04.063Z",
+   "finished_at": null,
+   "updated_at": "2026-12-08T23:31:07.247Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Донецька область",
+   "location_uid": "53",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Donetsk raion",
+   "threats": [
+    {
+     "id": 70786,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-08T23:31:04.063Z"
+    }
+   ],
+   "location_oblast_uid": 53
+  },
+  {
+   "id": 342358,
+   "location_title": "Маріупольський район",
+   "location_type": "raion",
+   "started_at": "2026-12-08T23:31:04.087Z",
+   "finished_at": null,
+   "updated_at": "2026-12-08T23:31:07.226Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Донецька область",
+   "location_uid": "52",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Mariupol raion",
+   "threats": [
+    {
+     "id": 70785,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-08T23:31:04.087Z"
+    }
+   ],
+   "location_oblast_uid": 52
+  },
+  {
+   "id": 342360,
+   "location_title": "Горлівський район",
+   "location_type": "raion",
+   "started_at": "2026-12-08T23:31:04.118Z",
+   "finished_at": null,
+   "updated_at": "2026-12-08T23:31:07.271Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Донецька область",
+   "location_uid": "51",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Horlivka raion",
+   "threats": [
+    {
+     "id": 70787,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-08T23:31:04.118Z"
+    }
+   ],
+   "location_oblast_uid": 51
+  },
+  {
+   "id": 342390,
+   "location_title": "Синельниківський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T00:01:47.301Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T00:01:50.608Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "48",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Synelnykove raion",
+   "threats": [
+    {
+     "id": 70819,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T00:01:47.301Z"
+    }
+   ],
+   "location_oblast_uid": 48
+  },
+  {
+   "id": 342559,
+   "location_title": "Сумський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T05:28:24.965Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T06:28:22.983Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Сумська область",
+   "location_uid": "114",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Sumy raion",
+   "location_oblast_uid": 114
+  },
+  {
+   "id": 342560,
+   "location_title": "Шосткинський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T05:28:33.122Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T06:28:33.255Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Сумська область",
+   "location_uid": "115",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Shostka raion",
+   "location_oblast_uid": 115
+  },
+  {
+   "id": 342570,
+   "location_title": "Ізюмський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T05:40:07.811Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T05:40:16.898Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Харківська область",
+   "location_uid": "125",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Izium raion",
+   "threats": [
+    {
+     "id": 71022,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T05:40:07.811Z"
+    }
+   ],
+   "location_oblast_uid": 125
+  },
+  {
+   "id": 342593,
+   "location_title": "Куп'янський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T06:35:41.309Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T06:35:44.060Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Харківська область",
+   "location_uid": "123",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Kupiansk raion",
+   "threats": [
+    {
+     "id": 71049,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T06:35:41.309Z"
+    }
+   ],
+   "location_oblast_uid": 123
+  },
+  {
+   "id": 342614,
+   "location_title": "Чугуївський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T07:39:49.440Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T07:39:52.005Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Харківська область",
+   "location_uid": "122",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Chuhuiv raion",
+   "threats": [
+    {
+     "id": 71070,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T07:39:49.440Z"
+    }
+   ],
+   "location_oblast_uid": 122
+  },
+  {
+   "id": 342617,
+   "location_title": "м. Харків",
+   "location_type": "city",
+   "started_at": "2026-12-09T08:01:39.819Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T08:01:40.149Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Харківська область",
+   "location_uid": "6293",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Kharkiv city",
+   "threats": [
+    {
+     "id": 71073,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T08:01:39.819Z"
+    }
+   ],
+   "location_oblast_uid": 1293
+  },
+  {
+   "id": 342618,
+   "location_title": "Харківська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-12-09T08:01:39.819Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T08:01:40.162Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Харківська область",
+   "location_uid": "1293",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Kharkivska terytorialna hromada",
+   "threats": [
+    {
+     "id": 71074,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T08:01:39.819Z"
+    }
+   ],
+   "location_raion": "Харківський район",
+   "location_oblast_uid": 1293
+  },
+  {
+   "id": 342619,
+   "location_title": "Харківський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T08:01:51.808Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T08:01:52.545Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Харківська область",
+   "location_uid": "124",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Kharkiv raion",
+   "threats": [
+    {
+     "id": 71075,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T08:01:51.808Z"
+    }
+   ],
+   "location_oblast_uid": 124
+  },
+  {
+   "id": 342627,
+   "location_title": "Павлоградський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T08:51:20.628Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T08:51:24.194Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "45",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Pavlohrad raion",
+   "threats": [
+    {
+     "id": 71083,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T08:51:20.628Z"
+    }
+   ],
+   "location_oblast_uid": 45
+  },
+  {
+   "id": 342628,
+   "location_title": "Богодухівський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T08:53:10.424Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T08:53:13.052Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Харківська область",
+   "location_uid": "126",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Bohodukhiv raion",
+   "threats": [
+    {
+     "id": 71084,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T08:53:10.424Z"
+    }
+   ],
+   "location_oblast_uid": 126
+  },
+  {
+   "id": 342629,
+   "location_title": "Берестинський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T08:53:20.857Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T08:53:23.183Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Харківська область",
+   "location_uid": "127",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Berestynskyi raion",
+   "threats": [
+    {
+     "id": 71085,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T08:53:20.857Z"
+    }
+   ],
+   "location_oblast_uid": 127
+  },
+  {
+   "id": 342630,
+   "location_title": "Полтавський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T08:53:50.372Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T08:53:53.684Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Полтавська область",
+   "location_uid": "109",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Poltava raion",
+   "threats": [
+    {
+     "id": 71086,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T08:53:50.372Z"
+    }
+   ],
+   "location_oblast_uid": 109
+  },
+  {
+   "id": 342631,
+   "location_title": "Коростенський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T08:57:19.529Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T08:57:23.002Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Житомирська область",
+   "location_uid": "58",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Korosten raion",
+   "location_oblast_uid": 58
+  },
+  {
+   "id": 342632,
+   "location_title": "Дніпровський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T08:58:01.384Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T08:58:03.406Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "44",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Dnipro raion",
+   "threats": [
+    {
+     "id": 71088,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T08:58:01.384Z"
+    }
+   ],
+   "location_oblast_uid": 44
+  },
+  {
+   "id": 342633,
+   "location_title": "Самарівський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T08:58:06.680Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T08:58:14.582Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "43",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Samarivskyi raion",
+   "threats": [
+    {
+     "id": 71089,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T08:58:06.680Z"
+    }
+   ],
+   "location_oblast_uid": 43
+  },
+  {
+   "id": 342634,
+   "location_title": "м. Дніпро",
+   "location_type": "city",
+   "started_at": "2026-12-09T09:00:03.000Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:00:05.920Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "5332",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Dnipro city",
+   "location_oblast_uid": 332
+  },
+  {
+   "id": 342635,
+   "location_title": "Дніпровська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-12-09T09:00:03.000Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:00:05.930Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "332",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Dniprovska terytorialna hromada",
+   "location_raion": "Дніпровський район",
+   "location_oblast_uid": 332
+  },
+  {
+   "id": 342636,
+   "location_title": "Кам'янський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T09:01:58.074Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:02:00.878Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "42",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Kamianka raion",
+   "threats": [
+    {
+     "id": 71092,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T09:01:58.074Z"
+    }
+   ],
+   "location_oblast_uid": 42
+  },
+  {
+   "id": 342637,
+   "location_title": "Лозівський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T09:02:25.250Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:02:28.362Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Харківська область",
+   "location_uid": "128",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Lozova raion",
+   "threats": [
+    {
+     "id": 71093,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T09:02:25.250Z"
+    }
+   ],
+   "location_oblast_uid": 128
+  },
+  {
+   "id": 342638,
+   "location_title": "м. Нікополь",
+   "location_type": "city",
+   "started_at": "2026-12-09T09:07:04.284Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:07:06.378Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "5351",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Nikopol city",
+   "threats": [
+    {
+     "id": 71094,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T09:07:04.284Z"
+    }
+   ],
+   "location_oblast_uid": 351
+  },
+  {
+   "id": 342639,
+   "location_title": "Нікопольська територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-12-09T09:07:04.284Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:07:06.389Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "351",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Nikopolska terytorialna hromada",
+   "threats": [
+    {
+     "id": 71095,
+     "threat_type": "unspecified_missiles",
+     "level": "red",
+     "started_at": "2026-12-09T09:07:04.284Z"
+    }
+   ],
+   "location_raion": "Нікопольський район",
+   "location_oblast_uid": 351
+  },
+  {
+   "id": 342642,
+   "location_title": "Звягельський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T09:08:59.247Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:09:02.861Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Житомирська область",
+   "location_uid": "60",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Zviahel raion",
+   "location_oblast_uid": 60
+  },
+  {
+   "id": 342643,
+   "location_title": "м. Кривий Ріг",
+   "location_type": "city",
+   "started_at": "2026-12-09T09:10:31.000Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:10:32.280Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "5279",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Kryvyi Rih city",
+   "location_oblast_uid": 279
+  },
+  {
+   "id": 342644,
+   "location_title": "Криворізька територіальна громада",
+   "location_type": "hromada",
+   "started_at": "2026-12-09T09:10:31.000Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:10:32.291Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Дніпропетровська область",
+   "location_uid": "279",
+   "notes": null,
+   "country": null,
+   "alert_level": "red",
+   "location_title_en": "Kryvorizka terytorialna hromada",
+   "location_raion": "Криворізький район",
+   "location_oblast_uid": 279
+  },
+  {
+   "id": 342645,
+   "location_title": "Рівненський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T09:11:29.473Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:11:32.751Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Рівненська область",
+   "location_uid": "112",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Rivne raion",
+   "location_oblast_uid": 112
+  },
+  {
+   "id": 342646,
+   "location_title": "Сарненський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T09:11:36.807Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:11:42.921Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Рівненська область",
+   "location_uid": "113",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Sarny raion",
+   "location_oblast_uid": 113
+  },
+  {
+   "id": 342649,
+   "location_title": "Дубенський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T09:25:52.212Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:25:52.666Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Рівненська область",
+   "location_uid": "111",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Dubno raion",
+   "location_oblast_uid": 111
+  },
+  {
+   "id": 342650,
+   "location_title": "Чернігівський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T09:30:01.227Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:30:05.019Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Чернігівська область",
+   "location_uid": "140",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Chernihiv raion",
+   "location_oblast_uid": 140
+  },
+  {
+   "id": 342651,
+   "location_title": "Корюківський район",
+   "location_type": "raion",
+   "started_at": "2026-12-09T09:30:08.684Z",
+   "finished_at": null,
+   "updated_at": "2026-12-09T09:30:15.177Z",
+   "alert_type": "air_raid",
+   "location_oblast": "Чернігівська область",
+   "location_uid": "144",
+   "notes": null,
+   "country": null,
+   "alert_level": "yellow",
+   "location_title_en": "Koriukivka raion",
+   "location_oblast_uid": 144
+  }
+ ],
+ "meta": {
+  "last_updated_at": "2026/12/09 09:33:58 +0000",
+  "type": "full"
+ },
+ "disclaimer": "If you use python try our official alerts_in_ua PiP package."
+}
