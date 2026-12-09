@@ -202,38 +202,61 @@ window.THR = (function () {
     var px = -v[1], py = v[0];
     return '<polygon fill="' + c + '" points="' + (x + v[0] * h).toFixed(1) + "," + (y + v[1] * h).toFixed(1) + " " + (x - v[0] * h * .4 + px * h * .6).toFixed(1) + "," + (y - v[1] * h * .4 + py * h * .6).toFixed(1) + " " + (x - v[0] * h * .4 - px * h * .6).toFixed(1) + "," + (y - v[1] * h * .4 - py * h * .6).toFixed(1) + '"/>';
   }
+  /* Орієнтовний рух між оновленнями: від позиції в повідомленні до цілі зі швидкістю типу цілі (км/год).
+     Це оцінка, а не радар: після досягнення цілі значок гасне і зникає за 90 с. */
+  var SPD = { uav: 160, jet: 550, rec: 130, mis: 800, bal: 2500, kab: 600 };
+  function where(e, n, kmu) {
+    var x = e.p[0], y = e.p[1];
+    if (!kmu) return { x: x, y: y, v: e.v, arr: -1, rem: 0 };
+    var sp = SPD[e.type] * kmu / 3600, tr = Math.max(0, (n - e.t) / 1000) * sp;
+    if (e.tp) {
+      var dx = e.tp[0] - x, dy = e.tp[1] - y, L = Math.hypot(dx, dy);
+      if (L < 1) return { x: e.tp[0], y: e.tp[1], v: e.v, arr: -1, rem: 0 };
+      var v = [dx / L, dy / L];
+      if (tr >= L) return { x: e.tp[0], y: e.tp[1], v: v, arr: (tr - L) / sp, rem: 0 };
+      return { x: x + v[0] * tr, y: y + v[1] * tr, v: v, arr: -1, rem: (L - tr) / sp };
+    }
+    if (e.v) return { x: x + e.v[0] * tr, y: y + e.v[1] * tr, v: e.v, arr: -1, rem: 0 };
+    return { x: x, y: y, v: null, arr: -1, rem: 0 };
+  }
   /* u — одиниць карти в одному пікселі екрана; іконки й підписи мають сталий розмір на екрані за будь-якого масштабу.
      Підпис ставимо в першому вільному з 4 місць (праворуч, ліворуч, знизу, зверху); якщо вільного немає — не малюємо
      (при наближенні місця вистачить; текст усе одно є в підказці й у списку нижче). */
   var SLOTS = [[15, 4, "start"], [-15, 4, "end"], [0, 27, "middle"], [0, -17, "middle"]];
-  function layer(evs, u, now, vb) {
-    var n = now || Date.now(), P = function (k) { return k * u; }, boxes = [], out = [];
-    var items = (evs || []).slice().sort(function (a, b) { return b.t - a.t; });
+  function layer(evs, u, now, vb, kmu) {
+    var n = now || Date.now(), P = function (k) { return k * u; }, boxes = [], out = [], items = [];
+    (evs || []).forEach(function (e) { var w = where(e, n, kmu); if (w.arr <= 90) items.push({ e: e, w: w }); });
+    items.sort(function (a, b) { return b.e.t - a.e.t; });
     var ox = vb ? vb[0] : 0, oy = vb ? vb[1] : 0, pw = vb ? vb[2] / u : 1e9, ph = vb ? vb[3] / u : 1e9;
-    items.forEach(function (e) { e._r = [(e.p[0] - ox) / u, (e.p[1] - oy) / u]; boxes.push([e._r[0] - 12, e._r[1] - 12, e._r[0] + 12, e._r[1] + 12, e]); });
+    var dl1 = (-((n % 1000) / 1000)).toFixed(2), dl2 = (-((n % 2000) / 1000)).toFixed(2);   // фаза анімацій від годинника: не «стрибає» при перемальовуванні
+    items.forEach(function (it) { it.r = [(it.w.x - ox) / u, (it.w.y - oy) / u]; boxes.push([it.r[0] - 12, it.r[1] - 12, it.r[0] + 12, it.r[1] + 12, it]); });
     function hit(b, self) { return boxes.some(function (q) { return q[4] !== self && b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]; }); }
-    items.forEach(function (e) {
-      var age = Math.max(0, (n - e.t) / 60000), op = Math.max(.4, 1 - age / WINDOW_MIN * .6).toFixed(2), c = META[e.type].c, x = e.p[0], y = e.p[1], g = "";
-      var ang = e.v ? Math.round(Math.atan2(e.v[0], -e.v[1]) * 180 / Math.PI) : 0;
+    items.forEach(function (it) {
+      var e = it.e, w = it.w, age = Math.max(0, (n - e.t) / 60000), c = META[e.type].c, x = w.x, y = w.y, g = "", fly = w.arr < 0;
+      var op = Math.max(.4, 1 - age / WINDOW_MIN * .6) * (fly ? 1 : Math.max(.2, 1 - w.arr / 90)), v = w.v;
+      var ang = v ? Math.round(Math.atan2(v[0], -v[1]) * 180 / Math.PI) : 0;
       if (e.tp) {
-        var dx = e.tp[0] - x, dy = e.tp[1] - y, L = Math.hypot(dx, dy) || 1, v = [dx / L, dy / L];
-        if (L > P(20)) {
-          g += '<line x1="' + (x + v[0] * P(13)).toFixed(1) + '" y1="' + (y + v[1] * P(13)).toFixed(1) + '" x2="' + (e.tp[0] - v[0] * P(6)).toFixed(1) + '" y2="' + (e.tp[1] - v[1] * P(6)).toFixed(1) + '" stroke="' + c + '" class="tk"/>';
-        }
-        g += '<circle cx="' + e.tp[0] + '" cy="' + e.tp[1] + '" r="' + P(5).toFixed(1) + '" class="tg" stroke="' + c + '"/>' + head(e.tp[0] - v[0] * P(7), e.tp[1] - v[1] * P(7), v, P(7), c);
-      } else if (e.v) {
-        g += '<line x1="' + (x + e.v[0] * P(13)).toFixed(1) + '" y1="' + (y + e.v[1] * P(13)).toFixed(1) + '" x2="' + (x + e.v[0] * P(38)).toFixed(1) + '" y2="' + (y + e.v[1] * P(38)).toFixed(1) + '" stroke="' + c + '" class="tk s"/>' + head(x + e.v[0] * P(42), y + e.v[1] * P(42), e.v, P(7), c);
+        var dx = e.tp[0] - x, dy = e.tp[1] - y, L = Math.hypot(dx, dy) || 1, d = [dx / L, dy / L];
+        if (fly && kmu && Math.hypot(x - e.p[0], y - e.p[1]) > P(8))   // пройдений шлях — тонкий «хвіст»
+          g += '<line x1="' + e.p[0] + '" y1="' + e.p[1] + '" x2="' + (x - d[0] * P(10)).toFixed(1) + '" y2="' + (y - d[1] * P(10)).toFixed(1) + '" stroke="' + c + '" class="tt"/>';
+        if (fly && L > P(20))
+          g += '<line x1="' + (x + d[0] * P(13)).toFixed(1) + '" y1="' + (y + d[1] * P(13)).toFixed(1) + '" x2="' + (e.tp[0] - d[0] * P(6)).toFixed(1) + '" y2="' + (e.tp[1] - d[1] * P(6)).toFixed(1) + '" stroke="' + c + '" class="tk" style="animation-delay:' + dl1 + 's"/>';
+        g += '<circle cx="' + e.tp[0] + '" cy="' + e.tp[1] + '" r="' + P(5).toFixed(1) + '" class="tg" stroke="' + c + '"/>' + (fly ? head(e.tp[0] - d[0] * P(7), e.tp[1] - d[1] * P(7), d, P(7), c) : "");
+      } else if (v) {
+        g += '<line x1="' + (x + v[0] * P(13)).toFixed(1) + '" y1="' + (y + v[1] * P(13)).toFixed(1) + '" x2="' + (x + v[0] * P(38)).toFixed(1) + '" y2="' + (y + v[1] * P(38)).toFixed(1) + '" stroke="' + c + '" class="tk s"/>' + head(x + v[0] * P(42), y + v[1] * P(42), v, P(7), c);
       }
-      var txt = shortLabel(e), w = txt.length * 6.5 + 6, lab = "";
+      if (fly) g += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + P(11).toFixed(1) + '" class="tp" stroke="' + c + '" style="animation-delay:' + dl2 + 's"/>';
+      var txt = shortLabel(e), tw = txt.length * 6.5 + 6, lab = "";
       for (var i = 0; i < SLOTS.length; i++) {
-        var sl = SLOTS[i], bx = sl[2] === "start" ? e._r[0] + sl[0] : sl[2] === "end" ? e._r[0] + sl[0] - w : e._r[0] - w / 2, by = e._r[1] + sl[1] - 12, b = [bx, by, bx + w, by + 16, e];
-        if (b[0] < 0 || b[2] > pw || b[1] < 0 || b[3] > ph || hit(b, e)) continue;
+        var sl = SLOTS[i], bx = sl[2] === "start" ? it.r[0] + sl[0] : sl[2] === "end" ? it.r[0] + sl[0] - tw : it.r[0] - tw / 2, by = it.r[1] + sl[1] - 12, b = [bx, by, bx + tw, by + 16, it];
+        if (b[0] < 0 || b[2] > pw || b[1] < 0 || b[3] > ph || hit(b, it)) continue;
         boxes.push(b);
         lab = '<text class="tl" x="' + (x + P(sl[0])).toFixed(1) + '" y="' + (y + P(sl[1])).toFixed(1) + '" text-anchor="' + sl[2] + '">' + esc(txt) + "</text>";
         break;
       }
-      out.push('<g opacity="' + op + '"><title>' + esc(labelOf(e) + " — " + e.text) + "</title>" + g +
-        '<use href="#ti-' + e.type + '" class="ti" style="color:' + c + '" x="-12" y="-12" width="24" height="24" transform="translate(' + x + " " + y + ") rotate(" + ang + ") scale(" + (u * .95).toFixed(4) + ')"/>' + lab + "</g>");
+      var eta = w.rem > 0 ? " · орієнтовно ≈" + Math.max(1, Math.round(w.rem / 60)) + " хв до цілі" : (w.arr >= 0 ? " · ймовірно вже досягла цілі" : "");
+      out.push('<g opacity="' + op.toFixed(2) + '"><title>' + esc(labelOf(e) + eta + " — " + e.text) + "</title>" + g +
+        '<use href="#ti-' + e.type + '" class="ti" style="color:' + c + '" x="-12" y="-12" width="24" height="24" transform="translate(' + x.toFixed(1) + " " + y.toFixed(1) + ") rotate(" + ang + ") scale(" + (u * .95).toFixed(4) + ')"/>' + lab + "</g>");
     });
     return out.join("");
   }

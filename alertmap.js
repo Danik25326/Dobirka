@@ -25,6 +25,16 @@ window.ALMAP = (function () {
     return On;
   }
 
+  /* населені пункти (M.P — [назва, x, y, рівень, вага]); якщо їх немає — назви громад. Порядок = пріоритет показу */
+  function places(M) {
+    if (M._pl) return M._pl;
+    var a = M.P && M.P.length ? M.P.slice() : M.U.filter(function (u) { return u[3] != null && u[1]; }).map(function (u) { return [u[1], u[3], u[4], 3, (u[2] || "").length]; });
+    a.sort(function (p, q) { return p[3] - q[3] || q[4] - p[4]; });
+    return (M._pl = a);
+  }
+  /* одиниць карти на 1 км (ширина України ≈ 1330 км) — для оцінки руху цілей */
+  function kmuOf(M) { var lo = 1e9, hi = -1e9; M.O.forEach(function (o) { lo = Math.min(lo, o.b[0]); hi = Math.max(hi, o.b[2]); }); return (hi - lo) / 1330; }
+
   /* ---------- розмітка ---------- */
   function html(M, AL, o) {
     o = o || {};
@@ -36,6 +46,7 @@ window.ALMAP = (function () {
     var nm = o.nm || {}, nice = function (ob) { return (nm[ob.id] || ob.n).replace(/ обл\.$/, "").replace(/^м\. /, ""); };
     var ar = Math.min(M.w / M.h, (window.innerWidth || 1000) < 600 ? 1.15 : 9);
     if (S.M !== M || S.ar !== ar) { S.M = M; S.ar = ar; S.view = full(); }
+    S.places = places(M); S.kmu = kmuOf(M);
     S.nice = nice; S.thr = !!o.thr; S.lib = o.thr ? o.thr.lib : null; S.evs = o.thr ? o.thr.evs : [];
     var base = M.O.map(function (ob) {
       var st = On.has(ob.id) ? " on" : (X.has(ob.id) && !part.has(ob.id)) ? " hx" : (part.has(ob.id) ? " pt" : "");
@@ -53,7 +64,7 @@ window.ALMAP = (function () {
       '<defs><pattern id="hx" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="16" height="16" class="hxa"/><line x1="0" y1="0" x2="0" y2="16" class="hxb"/></pattern>' + syms + "</defs>" +
       '<rect class="sea" x="-4000" y="-4000" width="12000" height="12000"/>' +
       '<g class="lands">' + base + '</g><path class="ua" d="' + amber.join("") + '"/><path class="ul" d="' + M._u + '"/><g class="ol">' + ol + "</g>" +
-      '<g class="labs">' + lab + '</g><g class="thr"></g></svg>' +
+      '<g class="labs">' + lab + '</g><g class="pl"></g><g class="thr"></g></svg>' +
       '<div class="mapctl"><button type="button" data-mz="in" aria-label="Наблизити">+</button><button type="button" data-mz="out" aria-label="Віддалити">−</button><button type="button" data-mz="all" aria-label="Уся Україна">⤢</button></div>' +
       '<div class="maphint" aria-hidden="true">Перетягуйте й масштабуйте карту · тап по області — наблизити</div></div>' +
       '<div class="mlegend"><span><i class="lon"></i>тривога в області</span><span><i class="lam"></i>окремі райони чи громади</span><span><i class="lhx"></i>окремі райони (без точного контуру)</span><span><i class="loff"></i>тривог за даними джерела немає (дані можуть запізнюватися)</span></div>' +
@@ -82,13 +93,39 @@ window.ALMAP = (function () {
     S.root.classList.toggle("zoomed", z > 1.04);
     var texts = svg.querySelectorAll("text.ml");
     for (var i = 0; i < texts.length; i++) texts[i].style.display = (+texts[i].getAttribute("data-bw")) / v[2] * pw >= MIN_PX ? "" : "none";
-    drawThr();
+    refresh();
+  }
+  function refresh() { drawThr(); drawPlaces(); }
+  function drawPlaces() {
+    var svg = S.svg, g = svg && svg.querySelector("g.pl"); if (!g) return;
+    var rect = svg.getBoundingClientRect(), pw = rect.width || 600, ph = rect.height || 400, v = S.view, u = v[2] / pw, z = S.M.w / v[2];
+    if (z < 1.6 || !S.places.length) { g.innerHTML = ""; return; }
+    var maxN = z < 2.4 ? 32 : z < 4 ? 70 : 140, obs = [], boxes = [], out = [], P = S.places, i, k;
+    var oe = svg.querySelectorAll("text.ml, g.thr text.tl, g.thr use.ti");   // що вже зайнято: підписи областей, цілі
+    for (i = 0; i < oe.length; i++) {
+      if (oe[i].style.display === "none" || oe[i].style.visibility === "hidden") continue;
+      var r0 = oe[i].getBoundingClientRect(); obs.push([r0.left - rect.left - 3, r0.top - rect.top - 2, r0.right - rect.left + 3, r0.bottom - rect.top + 2]);
+    }
+    function free(b) {
+      for (var j = 0; j < obs.length; j++) { var q = obs[j]; if (b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]) return false; }
+      for (j = 0; j < boxes.length; j++) { q = boxes[j]; if (b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]) return false; }
+      return true;
+    }
+    for (i = 0; i < P.length && boxes.length < maxN; i++) {
+      var p = P[i], sx = (p[1] - v[0]) / u, sy = (p[2] - v[1]) / u;
+      if (sx < 4 || sy < 8 || sx > pw - 20 || sy > ph - 6) continue;
+      var w = p[0].length * 6.1 + 12, b = [sx - 3, sy - 9, sx + w, sy + 7];
+      if (b[2] > pw || !free(b)) continue;
+      boxes.push(b);
+      out.push('<circle class="pd" cx="' + p[1] + '" cy="' + p[2] + '" r="' + (u * (p[3] === 1 ? 2.6 : 1.9)).toFixed(2) + '"/><text class="pn r' + p[3] + '" x="' + (p[1] + u * 5.5).toFixed(1) + '" y="' + (p[2] + u * 3.6).toFixed(1) + '">' + esc(p[0]) + "</text>");
+    }
+    g.innerHTML = out.join("");
   }
   function drawThr() {
     var g = S.svg && S.svg.querySelector("g.thr"); if (!g) return;
     if (!S.thr || !S.lib || !S.lib.layer) { g.innerHTML = ""; declutter(); return; }
     var rect = S.svg.getBoundingClientRect(), u = S.view[2] / (rect.width || 600);
-    g.innerHTML = S.lib.layer(S.evs, u, Date.now(), S.view);
+    g.innerHTML = S.lib.layer(S.evs, u, Date.now(), S.view, S.kmu);
     declutter();
   }
   /* підписи областей, на які накладаються іконки чи підписи цілей, ховаємо — цілі важливіші */
@@ -184,11 +221,16 @@ window.ALMAP = (function () {
       });
     });
     apply();
+    clearInterval(S.timer);
+    S.timer = setInterval(function () {   // «літання»: перераховуємо положення цілей двічі на секунду
+      if (!S.svg || !S.svg.isConnected) { clearInterval(S.timer); return; }
+      if (!document.hidden && S.thr && S.evs.length) refresh();
+    }, 500);
   }
 
   /* оновлення лише шару цілей без перемальовування всієї карти */
   function live(root) { return !!(root && S.M && root.querySelector("svg.bmap") && S.svg && root.contains(S.svg)); }
-  function setThreats(evs, on) { S.evs = evs || []; S.thr = !!on; drawThr(); }
+  function setThreats(evs, on) { S.evs = evs || []; S.thr = !!on; refresh(); }
 
   return { html: html, upgraded: upgraded, bind: bind, live: live, setThreats: setThreats, _state: S };
 })();
