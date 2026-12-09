@@ -1,0 +1,50 @@
+name: Карта вручну
+# Запускається кнопкою Run workflow (Actions → «Карта вручну»). Перевіряє мережу до джерел кордонів,
+# будує data/map.json і зберігає його в репозиторії. Корисно, коли в основному оновленні крок «Карта» червоний.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Діагностика мережі
+        continue-on-error: true
+        run: |
+          for h in gis.wfp.org geosmarthosting.undp.org; do
+            echo "== $h"
+            getent hosts "$h" || echo "DNS: ім'я не розпізнається"
+            curl -sS -m 25 -o /dev/null -w "HTTP %{http_code}\n" "https://$h/arcgis/rest/services?f=json" || true
+          done
+      - name: Каталог UNDP (які шари кордонів є)
+        continue-on-error: true
+        run: |
+          curl -sS -m 60 "https://geosmarthosting.undp.org/arcgis/rest/services/Hosted?f=json" \
+            | python3 -c "import sys,json,re; [print(x['name']) for x in json.load(sys.stdin).get('services',[]) if re.search(r'ukr', x['name'], re.I)]" || true
+      - name: Залежності
+        run: pip install -q pyshp
+      - name: Збудувати карту
+        env:
+          FORCE_MAP: "1"
+        run: python scripts/build_map.py
+      - name: Зберегти map.json
+        run: |
+          git config user.name "dobirka-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A data/map.json data/map_report.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Карта: оновлено кордони"
+          if git pull --rebase -q && git push -q; then exit 0; fi
+          # хтось змінив гілку, поки ми працювали, і файли конфліктують: свій коміт відкидаємо,
+          # наступний запуск (за 10 хв) оновить дані з актуальної гілки. Нічиї правки не перезаписуються.
+          git rebase --abort 2>/dev/null || true
+          git fetch -q origin main && git reset -q --hard origin/main
+          echo "Конфлікт із новішими змінами в гілці: цикл пропущено, спробуйте ще раз" && exit 0
