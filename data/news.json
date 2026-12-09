@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:40:40+00:00",
+ "updated": "2026-12-09T23:50:39+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -284,19 +284,19 @@
      "u": "https://zn.ua/ukr/SPORT/turan-prokomentuvav-rozhromnu-peremohu-nad-slovanom-u-lizi-chempioniv.html"
     },
     {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/sport/1463370-slovan-sahtar-onlajn-translacia-matcu-ligi-cempioniv-z-futbolu-2/"
-    },
-    {
      "s": "Українська правда",
      "u": "https://www.pravda.com.ua/news/2026/12/09/8066986/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/sport/1463474-sahtar-obigrav-slovan-u-gri-ligi-cempioniv-ta-perervav-6-matcevu-seriu-bez-peremog/"
     },
     {
      "s": "24 Канал",
      "u": "https://sportnews.24tv.ua/slovan-shahtar-oglyad-matchu-ligi-chempioniv_n3223370"
     }
    ],
-   "d": "2026-12-09T23:39:46+00:00"
+   "d": "2026-12-09T23:39:00+00:00"
   },
   {
    "t": "У Дніпрі на парковці біля супермаркету стався вибух: є загиблий і поранені",
@@ -426,12 +426,40 @@
  ],
  "items": [
   {
+   "t": "У Тернополі було чутно роботу ППО",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ternopil/1241998-u-ternopoli-bulo-cutno-robotu-ppo/",
+   "x": "У Тернополі в четвер, 10 грудня, близько 1:40 було чути роботу ППО і вибух. Про це повідомляють кореспонденти Суспільного. Повітряна тривога в районі почалася о 1:28",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-09T23:50:17+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "ternopil"
+   ]
+  },
+  {
+   "t": "На Донеччині в зоні активних бойових дій залишаються понад 40 тисяч цивільних – ОВА",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/10/8067003/",
+   "x": "У зоні активних бойових дій на Донеччині залишаються близько 40 500 цивільних, серед них 553 дитини.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/b/974695/7b599b9436510245881a449e4fc44b8e.jpeg",
+   "d": "2026-12-09T23:46:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
+   ]
+  },
+  {
    "t": "Туран прокоментував розгромну перемогу над \"Слованом\" у Лізі чемпіонів",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/SPORT/turan-prokomentuvav-rozhromnu-peremohu-nad-slovanom-u-lizi-chempioniv.html",
    "x": "Український клуб переміг найгіршу команду турніру.",
    "i": "https://zn.ua/img/article/7092/83_main.webp",
-   "d": "2026-12-09T23:39:46+00:00",
+   "d": "2026-12-09T23:39:00+00:00",
    "c": [
     "statti"
    ]
@@ -738,6 +766,17 @@
    ]
   },
   {
+   "t": "«Боруссія» Дортмунд вирвала вольову перемогу в «Інтера» у Лізі чемпіонів із рятівним голом на 90+5-й хвилині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1463503-borussia-dortmund-virvala-volovu-peremogu-v-intera-u-lizi-cempioniv-iz-rativnim-golom-na-905-j-hvilini/",
+   "x": "«Боруссія» Дортмунд здобула перемогу над «Інтером» з рахунком 2:1 у матчі шостого туру Ліги чемпіонів сезону 2026/27: як пройшов матч, результат",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-09T22:05:01+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Турнірна таблиця Ліги чемпіонів після 6 туру",
    "s": "24 Канал",
    "u": "https://sportnews.24tv.ua/liga-chempioniv-20262027-turnirna-tablitsya-rozklad-usih-matchiv_n3172167",
@@ -778,7 +817,7 @@
    ]
   },
   {
-   "t": "Корупції не було: ексголова МСЕК з Житомира прокоментувала свій вирок у справі про недостовірне декларування",
+   "t": "Корупції не було: ексголова МСЕК з Житомира свій вирок у справі про недостовірне декларування",
    "s": "Суспільне",
    "u": "https://suspilne.media/zhytomyr/1463500-korupcii-ne-bulo-eksgolova-msek-z-zitomira-prokomentuvala-svij-virok-u-spravi-pro-nedostovirne-deklaruvanna/",
    "x": "Ексголова МСЕК з Житомира Наталія Кушнір прокоментувала оприлюднену НАЗК інформацію щодо вироку, винесеного їй у справі про недостовірне декларування доходів та майна її чоловіка",
@@ -1645,17 +1684,6 @@
    "v": 1
   },
   {
-   "t": "«Боруссія» Дортмунд вирвала вольову перемогу в «Інтера» у Лізі чемпіонів із рятівним голом на 90+5-й хвилині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1463503-borussia-dortmund-virvala-volovu-peremogu-v-intera-u-lizi-cempioniv-iz-rativnim-golom-na-905-j-hvilini/",
-   "x": "«Боруссія» Дортмунд здобула перемогу над «Інтером» з рахунком 2:1 у матчі шостого туру Ліги чемпіонів сезону 2026/27: як пройшов матч, результат",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T20:05:01+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "63-тя ОМБр зірвала спробу росіян прорватись на Лиманському напрямку",
    "s": "24 Канал",
    "u": "https://24tv.ua/63-tya-ombr-vidbila-dva-shturmi-rosiyan-limanskomu-napryamku_n3223385",
@@ -1980,17 +2008,6 @@
    ],
    "r": [
     "chernihiv"
-   ]
-  },
-  {
-   "t": "«Шахтар» переміг «Слован» у Лізі чемпіонів: як це було",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1463370-slovan-sahtar-onlajn-translacia-matcu-ligi-cempioniv-z-futbolu-2/",
-   "x": "«Слован» – «Шахтар» (9 грудня 2026): онлайн матчу, онлайн трансляція «Слован» – «Шахтар», текстовий онлайн «Слован» – «Шахтар» у Лізі чемпіонів, футбол «Слован» – «Шахтар» онлайн трансляція Суспільне Спорт",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T19:42:20+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -4394,6 +4411,17 @@
    ]
   },
   {
+   "t": "«Шахтар» переміг «Слован» у Лізі чемпіонів: як це було",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1463370-slovan-sahtar-onlajn-translacia-matcu-ligi-cempioniv-z-futbolu-2/",
+   "x": "«Слован» – «Шахтар» (9 грудня 2026): онлайн матчу, онлайн трансляція «Слован» – «Шахтар», текстовий онлайн «Слован» – «Шахтар» у Лізі чемпіонів, футбол «Слован» – «Шахтар» онлайн трансляція Суспільне Спорт",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-09T17:42:20+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Справа «Мідас»: САП просить повернути Галущенка до СІЗО",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/anticorruption/sprava-midas-sap-prosit-povernuti-halushchenka-do-sizo.html",
@@ -4779,8 +4807,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/8/974471/98e34eada0bccf6c7f30683edbfde645.jpeg",
    "d": "2026-12-09T17:24:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -8977,20 +9005,20 @@
    "v": 1
   },
   {
-   "t": "Картина над диваном: про художницю Ксенію Білик",
+   "t": "\"Мама впорається сама\"? Чому закон не дає військовим бути поруч із дітьми, які мають інвалідність",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/hto-taka-kseniya-bilik-i-chomu-jiji-mistectvo-rezonuye-sogodni-319644/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/c/8/152610/c8ba63595c451c42f4dc7f3c8e048cab.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/columns/batkam-ditey-z-invalidnistyu-potribne-pravo-na-zvilnennya-z-armiji-319642/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/a/e/152574/ae7436c197bc454144e35e2bee962b9f.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-09T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "\"Мама впорається сама\"? Чому закон не дає військовим бути поруч із дітьми, які мають інвалідність",
+   "t": "Картина над диваном: про художницю Ксенію Білик",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/columns/batkam-ditey-z-invalidnistyu-potribne-pravo-na-zvilnennya-z-armiji-319642/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/a/e/152574/ae7436c197bc454144e35e2bee962b9f.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/hto-taka-kseniya-bilik-i-chomu-jiji-mistectvo-rezonuye-sogodni-319644/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/c/8/152610/c8ba63595c451c42f4dc7f3c8e048cab.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-09T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15049,31 +15077,6 @@
    ],
    "r": [
     "chernihiv"
-   ]
-  },
-  {
-   "t": "Росія тихо купує в Китаї глибоководних роботів, які можна використати для війни",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/tech/rosiya-kupuye-kitayu-glibokovodnih-robotiv-yaki-mozhut-mati-viyskove_n3222788",
-   "x": "Росія вже шість років закуповує з Китаю складних глибоководних роботів. Як повідомляють журналісти, їх можна використати як у наукових, так і у військових цілях.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3222788.jpg?v=1796804287000&q=100",
-   "d": "2026-12-09T09:01:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Путіну могли передати таємний ультиматум: Федоров про загадковий літак США та загрозу в Сарові",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/fedorov-pro-tayemniy-vizit-do-moskvi-chogo-mig-vimagati-tramp_n3222261",
-   "x": "Військовий експерт Юрій Федоров в ексклюзивному інтерв'ю 24 Каналу проаналізував загадковий приліт американського урядового літака до Москви та пояснив, яке послання могли передати Володимиру Путіну. Також він оцінив…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3222261.jpg?v=1796739499000&q=100",
-   "d": "2026-12-09T09:01:00+00:00",
-   "c": [
-    "viyna",
-    "holovne",
-    "vazhlyve"
    ]
   }
  ]
