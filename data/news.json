@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:50:43+00:00",
+ "updated": "2026-12-10T22:01:15+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -253,6 +253,31 @@
    "d": "2026-12-10T20:05:00+00:00"
   },
   {
+   "t": "Росія випустила 16 балістичних ракет менш ніж за годину: під ударами Київ та Дніпро",
+   "u": "https://zn.ua/ukr/war/rosija-vipustila-16-balistichnikh-raket-mensh-nizh-za-hodinu-pid-udarami-kijiv-ta-dnipro.html",
+   "i": "https://zn.ua/img/article/7095/55_main.webp",
+   "n": 4,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/rosija-vipustila-16-balistichnikh-raket-mensh-nizh-za-hodinu-pid-udarami-kijiv-ta-dnipro.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/10/8067196/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1250570.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/16-balistichnih-raket-za-godinu-zelenskiy-rozpoviv-pro-zhorstoku_n3224205"
+    }
+   ],
+   "d": "2026-12-10T21:59:50+00:00"
+  },
+  {
    "t": "Росія планує створити в Калінінградському регіоні армію чисельністю понад 40 тис. військових – Зеленський",
    "u": "https://interfax.com.ua/news/general/1250359.html",
    "i": "https://media.interfax.com.ua/media/thumbs/images/2026/08/lbdhh/OWrETvpEj43s.jpg",
@@ -353,27 +378,6 @@
    "d": "2026-12-10T13:10:00+00:00"
   },
   {
-   "t": "Зеленський: Росіяни завдали удару по Києву та Дніпру 16 балістичними ракетами",
-   "u": "https://www.pravda.com.ua/news/2026/12/10/8067196/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/2/975284/5268aa95cf1675fdb86806824fa973e3.jpeg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/10/8067196/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1250570.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/16-balistichnih-raket-za-godinu-zelenskiy-rozpoviv-pro-zhorstoku_n3224205"
-    }
-   ],
-   "d": "2026-12-10T21:12:00+00:00"
-  },
-  {
    "t": "Новим премʼєром Ізраїлю став Гаді Айзенкот",
    "u": "https://www.pravda.com.ua/news/2026/12/10/8067195/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/b/975283/5b6e41b6918af49c7e2e1324aaa62acf.jpeg",
@@ -418,6 +422,41 @@
  ],
  "items": [
   {
+   "t": "Росія випустила 16 балістичних ракет менш ніж за годину: під ударами Київ та Дніпро",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/rosija-vipustila-16-balistichnikh-raket-mensh-nizh-za-hodinu-pid-udarami-kijiv-ta-dnipro.html",
+   "x": "У повітря піднімалися борти Ту-22м3.",
+   "i": "https://zn.ua/img/article/7095/55_main.webp",
+   "d": "2026-12-10T21:59:50+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv",
+    "dnipro"
+   ]
+  },
+  {
+   "t": "80 мільйонів євро на житло для ВПО: скільки родин отримають ваучери",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/realestate24/zhitlovi-vaucheri-dlya-vpo-2026-rotsi-skilki-rodin-otrimayut_n3224214",
+   "x": "Україна залучила 80 мільйонів євро від Банку розвитку Ради Європи на житлові ваучери для переселенців. Завдяки цим коштам понад 2 тисячі родин з тимчасово окупованих територій зможуть придбати власне житло.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3224214.jpg?v=1796939291000&w=1200&h=675&fit=cover",
+   "d": "2026-12-10T21:57:59+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Фон дер Ляєн не планує втретє очолювати Європейську комісію",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/10/8067200/",
+   "d": "2026-12-10T21:53:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Від 7 доларів в кишені до будівельної імперії в Канаді: ким насправді був легендарний Петро Яцик",
    "s": "24 Канал",
    "u": "https://24tv.ua/interesting24/hto-takiy-petro-yatsik-biografiya-milyonera-metsenata-ukrayini_n3224210",
@@ -437,6 +476,20 @@
    "d": "2026-12-10T21:43:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Захисні споруди для енергетичних об’єктів Києва: частину робіт відкладуть до весни",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/energetics/zakhisni-sporudi-dlja-enerhetichnikh-objektiv-kijeva-chastinu-robit-vidkladut-do-vesni.html",
+   "x": "Перші п’ять-шість об’єктів планують передати підрядникам наступного тижня.",
+   "i": "https://zn.ua/img/article/7095/53_main.webp",
+   "d": "2026-12-10T21:38:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
    ]
   },
   {
@@ -581,7 +634,7 @@
    ]
   },
   {
-   "t": "З аеродрому \"Оленья\" злетіли борти Ту-22: Росія запустила ракети",
+   "t": "З аеродрому \"Оленья\" злетіли борти Ту-22: є загроза пусків ракет",
    "s": "24 Канал",
    "u": "https://24tv.ua/rosiya-pidnyala-nebo-grupu-tu-22-ye-zagroza-zapusku-raket-h-22_n3224206",
    "x": "Російські бомбардувальники Ту-22 піднялися з аеродрому \"Оленья\". Росія запустила ракети X– 22 по території України.",
@@ -811,7 +864,7 @@
    "u": "https://zn.ua/ukr/WORLD/izrajil-minjaje-premjera-kneset-visloviv-doviru-urjadu-ajzenkota.html",
    "x": "Колишній начальник Генштабу обіцяє комісію щодо 7 жовтня, якій Нетаньягу опирався три роки.",
    "i": "https://zn.ua/img/article/7095/43_main.webp",
-   "d": "2026-12-10T20:38:16+00:00",
+   "d": "2026-12-10T20:38:00+00:00",
    "c": [
     "statti"
    ]
@@ -14903,57 +14956,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "«Бабусю викинуло вибуховою хвилею»: у Чернігові внаслідок атаки РФ згорів будинок родини нацгвардійця",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1463572-babusu-vikinulo-z-budinku-vibuhovou-hvileu-u-cernigovi-vnaslidok-ataki-rf-zgoriv-budinok-rodini-nacgvardijca/",
-   "x": "У Чернігові внаслідок російської атаки ввечері 9 грудня згоріла частина приватного будинку, де проживала родина військовослужбовця Національної гвардії України Богдана Захарченка.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-10T09:00:05+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
-   ]
-  },
-  {
-   "t": "‼️ЗРАДНИКИ В ПАНІЦІ!🎯Їхні списки ВЖЕ В МЕРЕЖІ⚖️Вирок НЕМИНУЧИЙ",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=V-k3egaQ-Tk",
-   "x": "Хто насправді стоїть за репресіями, незаконними затриманнями та впровадженням російської колоніальної політики на тимчасово окупованих територіях України? В ефірі поговорили з автором і керівником проєкту «Лакузе…",
-   "i": "https://i3.ytimg.com/vi/V-k3egaQ-Tk/hqdefault.jpg",
-   "d": "2026-12-10T09:00:02+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "\"Шахтар\" пропустив найменше голів серед усіх команд сезону Ліги чемпіонів",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/SPORT/shakhtar-propustiv-najmenshe-holiv-sered-usikh-komand-tsoho-sezonu-lihi-chempioniv.html",
-   "x": "Попереду ще два матчі основного етапу.",
-   "i": "https://zn.ua/img/article/7093/59_main.webp",
-   "d": "2026-12-10T09:00:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Людина травмувалась внаслідок ДТП у Хмельницькому",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/khmelnytskiy/1463613-ludina-travmuvalas-vnaslidok-dtp-u-hmelnickomu-3/",
-   "x": "Вчора, 9 грудня, по вулиці Шевченка у Хмельницькому сталась дорожньо-транспортна пригода. Внаслідок аварії травмувався 59-річний пішохід",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-10T09:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "khmelnytskyi"
-   ]
   }
  ]
 }
