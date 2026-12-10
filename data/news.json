@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:50:39+00:00",
+ "updated": "2026-12-10T00:01:15+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -284,12 +284,12 @@
      "u": "https://zn.ua/ukr/SPORT/turan-prokomentuvav-rozhromnu-peremohu-nad-slovanom-u-lizi-chempioniv.html"
     },
     {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/09/8066986/"
+     "s": "Суспільне",
+     "u": "https://suspilne.media/sport/1463370-slovan-sahtar-onlajn-translacia-matcu-ligi-cempioniv-z-futbolu-2/"
     },
     {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/sport/1463474-sahtar-obigrav-slovan-u-gri-ligi-cempioniv-ta-perervav-6-matcevu-seriu-bez-peremog/"
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/09/8066986/"
     },
     {
      "s": "24 Канал",
@@ -425,6 +425,21 @@
   }
  ],
  "items": [
+  {
+   "t": "У Тернополі пролунали вибухи під час атаки реактивних БпЛА",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/vibuhi-ternopoli-10-grudnya-misto-atakuvali-reaktivni-bpla-novini_n3223440",
+   "x": "Уночі 10 грудня серія вибухів під час повітряної тривоги прогриміла у Тернополі. Російські військові спрямували на місто ударні реактивні безпілотники.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3223440.jpg?v=1796860135000&q=100",
+   "d": "2026-12-09T23:59:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ],
+   "r": [
+    "ternopil"
+   ]
+  },
   {
    "t": "У Тернополі було чутно роботу ППО",
    "s": "Суспільне",
@@ -2011,6 +2026,17 @@
    ]
   },
   {
+   "t": "«Шахтар» переміг «Слован» у Лізі чемпіонів: як це було",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1463370-slovan-sahtar-onlajn-translacia-matcu-ligi-cempioniv-z-futbolu-2/",
+   "x": "«Слован» – «Шахтар» (9 грудня 2026): онлайн матчу, онлайн трансляція «Слован» – «Шахтар», текстовий онлайн «Слован» – «Шахтар» у Лізі чемпіонів, футбол «Слован» – «Шахтар» онлайн трансляція Суспільне Спорт",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-09T19:42:20+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "На Львівщині 10 грудня діятимуть графіки погодинного вимкнення світла",
    "s": "Суспільне",
    "u": "https://suspilne.media/lviv/1463473-na-lvivsini-10-grudna-diatimut-grafiki-pogodinnogo-vimknenna-svitla/",
@@ -3098,7 +3124,6 @@
    "t": "Прем’єр Гренландії хоче розмістити місію НАТО на острові",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/09/8066979/",
-   "i": "https://img.eurointegration.com.ua/images/doc/e/c/ecaa529-230634-1-large.jpg",
    "d": "2026-12-09T18:42:00+00:00",
    "c": [
     "holovne",
@@ -4408,17 +4433,6 @@
    "c": [
     "holovne",
     "viyna"
-   ]
-  },
-  {
-   "t": "«Шахтар» переміг «Слован» у Лізі чемпіонів: як це було",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1463370-slovan-sahtar-onlajn-translacia-matcu-ligi-cempioniv-z-futbolu-2/",
-   "x": "«Слован» – «Шахтар» (9 грудня 2026): онлайн матчу, онлайн трансляція «Слован» – «Шахтар», текстовий онлайн «Слован» – «Шахтар» у Лізі чемпіонів, футбол «Слован» – «Шахтар» онлайн трансляція Суспільне Спорт",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T17:42:20+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -15063,20 +15077,6 @@
    "d": "2026-12-09T09:01:15+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "На Чернігівщині горів вантажний автомобіль: водій з опіками в лікарні",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1463132-na-cernigivsini-goriv-vantaznij-avtomobil-vodij-z-opikami-v-likarni/",
-   "x": "8 грудня в селі Нова Басань Ніжинського району біля будинку №66 загорівся вантажний автомобіль «ТАТА 613». Внаслідок пожежі травмувався водій автомобіля, 1976 року народження.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T09:01:10+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
    ]
   }
  ]
