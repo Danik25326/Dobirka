@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:40:41+00:00",
+ "updated": "2026-12-10T04:50:40+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -284,12 +284,12 @@
      "u": "https://zn.ua/ukr/SPORT/turan-prokomentuvav-rozhromnu-peremohu-nad-slovanom-u-lizi-chempioniv.html"
     },
     {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/sport/1463370-slovan-sahtar-onlajn-translacia-matcu-ligi-cempioniv-z-futbolu-2/"
-    },
-    {
      "s": "Українська правда",
      "u": "https://www.pravda.com.ua/news/2026/12/09/8066986/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/sport/1463474-sahtar-obigrav-slovan-u-gri-ligi-cempioniv-ta-perervav-6-matcevu-seriu-bez-peremog/"
     },
     {
      "s": "24 Канал",
@@ -426,6 +426,17 @@
  ],
  "items": [
   {
+   "t": "Біатлон: розклад і результати третього етапу Кубка світу в Ансі",
+   "s": "24 Канал",
+   "u": "https://sportnews.24tv.ua/biatlon-rozklad-rezultati-tretogo-etapu-kubka-svitu-ansi_n3222429",
+   "x": "З 10 до 13 грудня у французькому Ансі відбудеться третій етап Кубка світу з біатлону, який стане останнім у календарному 2026 році.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3222429.jpg?v=1796741458000&q=100",
+   "d": "2026-12-10T04:46:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "ЗСУ знешкодили ще понад 2 тисячі окупантів та купу техніки: які втрати Росії на 10 грудня",
    "s": "24 Канал",
    "u": "https://24tv.ua/vtrati-rosiyi-10-grudnya-2026-skilki-okupantiv-tehniki-znishheno_n3223456",
@@ -459,6 +470,20 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Як харківські коци стали кінськими попонами та хто насправді жив на вулиці Коцарській у XIX столітті",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1454136-ak-harkivski-koci-stali-kinskimi-poponami-ta-hto-naspravdi-ziv-na-vulici-kocarskij-u-xix-stolitti/",
+   "x": "Дослідник історії Андрій Парамонов розповів Суспільне Харків, як харківські коци використовували у побуті й полках, чому ремесло зникло та чому коцарі не жили Коцарській вулиці у Харкові",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-10T04:30:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
   },
   {
    "t": "Її жарти розлетілися мережею: як Даша Кубік стала однією з найвідоміших українських блогерок",
@@ -541,6 +566,32 @@
    "c": [
     "holovne",
     "sport"
+   ]
+  },
+  {
+   "t": "Демократи в Сенаті США заблокували розгляд республіканського пакета фінансування уряду",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1463517-demokrati-v-senati-ssa-zablokuvali-rozglad-respublikanskogo-paketa-finansuvanna-uradu/",
+   "x": "Голосування в американському Сенаті стосувалося не законопроєкту Палати представників, а власного пакета. Його підтримали 45 сенаторів, тоді як потрібно було 60",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-10T04:12:41+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Головні новини Донецької та Луганської областей 10 грудня 2026 року",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1463428-golovni-novini-doneckoi-ta-luganskoi-oblastej-10-grudna-2026-roku/",
+   "x": "Новини Донбасу: події в Донецькій області 10 грудня 2026 року, ситуація в Луганській області. Обстріли, загиблі, інформація з окупації. Краматорськ, Слов'янськ, Костянтинівка, Дружківка, Добропілля 10.12.2026 — відео…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-10T04:08:20+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "luhansk"
    ]
   },
   {
@@ -1086,17 +1137,6 @@
    ]
   },
   {
-   "t": "«Шахтар» повернувся в зону плейоф Ліги чемпіонів після останніх матчів 2026 року: результати і таблиця",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1463507-sahtar-povernuvsa-v-zonu-plejof-ligi-cempioniv-pisla-ostannih-matciv-2026-roku-rezultati-i-tablica/",
-   "x": "Футбол: «Шахтар» повернувся в зону плейоф Ліги чемпіонів після останніх матчів 2026 року: усі результати 6-го туру ЛЧ, турнірна таблиця Ліги чемпіонів наприкінці 2026",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T22:33:16+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Палата представників США проголосувала за фінансування уряду до березня, щоб запобігти шатдауну",
    "s": "Суспільне",
    "u": "https://suspilne.media/1463508-palata-predstavnikiv-ssa-progolosuvala-za-finansuvanna-uradu-do-berezna-sob-zapobigti-satdaunu/",
@@ -1198,20 +1238,6 @@
    "d": "2026-12-09T22:11:00+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "РФ чотири рази вдарила по Чернігову, Україна отримала Mirage. 1751 день війни",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1463492-rf-cotiri-razi-vdarila-po-cernigovu-ukraina-otrimala-mirage-1751-den-vijni/",
-   "x": "Російські військові атакували Чернігів, влучили в торгівельний центр та дитячий садок, є постраждалі. Франція передала Україні винищувачі Mirage",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T22:07:51+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
    ]
   },
   {
@@ -1552,6 +1578,20 @@
    ]
   },
   {
+   "t": "У Харкові 10 грудня обмежать рух транспорту на проспекті Любові Малої: як курсуватимуть тролейбуси",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1463501-u-harkovi-10-grudna-obmezat-ruh-transportu-na-prospekti-lubovi-maloi-ak-kursuvatimut-trolejbusi/",
+   "x": "У Харкові 10 грудня обмежать рух транспорту на проспекті Любові Малої через обрізку дерев, повідомили в міськраді. Як курсуватимуть тролейбуси №11 та №27",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-09T21:05:25+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
    "t": "⚡Не повірите, ЩО СТАЛОСЯ під час АТАКИ по Росії! АВІАЕКСПЕРТ все ПОЯСНИВ. \"НЕПТУНИ\" розривають РФ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=KNwCIVX9LQk",
@@ -1611,17 +1651,6 @@
    "v": 1
   },
   {
-   "t": "Україна U20 поступилася Угорщині перед півфіналом юніорського чемпіонату світу з хокею",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1463495-ukraina-u20-postupilasa-ugorsini-pered-pivfinalom-uniorskogo-cempionatu-svitu-z-hokeu/",
-   "x": "Збірна України U20 з хокею програла Угорщині у заключному матчі групового етапу чемпіонаті світу в дивізіоні IА (3:4), перед цим «синьо-жовті» достроково пройшли у півфінал",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T21:00:18+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Шкільні дискотеки, перші поцілунки й касети: 5 фільмів, які повернуть у підліткові роки",
    "s": "24 Канал",
    "u": "https://kino.24tv.ua/filmi-pro-pidlitkove-kohannya-5-strichok-dlya-nostalgiyi-za-yunistyu_n3222443",
@@ -1655,6 +1684,17 @@
    "c": [
     "holovne",
     "vazhlyve"
+   ]
+  },
+  {
+   "t": "Україна поразкою від віцечемпіонки Олімпіади Франції завершила виступи на жіночому Євро-2026 з гандболу",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1463499-zinoca-zbirna-ukraini-antirekordnou-porazkou-zaversila-vistupi-na-evro-2026-z-gandbolu/",
+   "x": "Гандбол: жіноча збірна України з гандболу зіграла заключний матч на чемпіонаті Європи-2026, результат Україна - Франція, турнірна таблиця",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-09T20:56:09+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1887,6 +1927,17 @@
    ]
   },
   {
+   "t": "«Шахтар» повернувся в зону плейоф Ліги чемпіонів після останніх матчів 2026 року: результати і таблиця",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1463507-sahtar-povernuvsa-v-zonu-plejof-ligi-cempioniv-pisla-ostannih-matciv-2026-roku-rezultati-i-tablica/",
+   "x": "Футбол: «Шахтар» повернувся в зону плейоф Ліги чемпіонів після останніх матчів 2026 року: усі результати 6-го туру ЛЧ, турнірна таблиця Ліги чемпіонів наприкінці 2026",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-09T20:33:16+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Рубіо закликав союзників готуватися до затяжної війни Росії проти України",
    "s": "Суспільне",
    "u": "https://suspilne.media/1463490-rubio-zaklikav-souznikiv-gotuvatisa-do-zataznoi-vijni-rosii-proti-ukraini/",
@@ -1939,17 +1990,6 @@
    ]
   },
   {
-   "t": "Пікассо залицявся до жінок за допомогою черешень: як художник підкорив серце своєї музи",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/pablo-pikasso-chereshni-yak-hudozhnik-poznayomivsya-zi-svoyeyu_n3219342",
-   "x": "Відомий художник Пабло Пікассо мав доволі незвичний спосіб знайомитися з жінками. Він міг підійти до незнайомки з мискою стиглих черешень і таким жестом привернути її увагу. Саме так почалася одна з найвідоміших історій…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3219342.jpg?v=1796293803000&q=100",
-   "d": "2026-12-09T20:26:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "«Україна має повне право захищатися»: Стубб про удари по суднах РФ на Балтиці",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/POLITICS/ukrajina-maje-povne-pravo-zakhishchatisja-stubb-pro-udari-po-sudnakh-rf-na-baltitsi.html",
@@ -1961,6 +2001,17 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "Пікассо залицявся до жінок за допомогою черешень: як художник підкорив серце своєї музи",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/trends24/pablo-pikasso-chereshni-yak-hudozhnik-poznayomivsya-zi-svoyeyu_n3219342",
+   "x": "Відомий художник Пабло Пікассо мав доволі незвичний спосіб знайомитися з жінками. Він міг підійти до незнайомки з мискою стиглих черешень і таким жестом привернути її увагу. Саме так почалася одна з найвідоміших історій…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3219342.jpg?v=1796293803000&q=100",
+   "d": "2026-12-09T20:26:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2107,6 +2158,20 @@
    "d": "2026-12-09T20:09:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "РФ чотири рази вдарила по Чернігову, Україна отримала Mirage. 1751 день війни",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1463492-rf-cotiri-razi-vdarila-po-cernigovu-ukraina-otrimala-mirage-1751-den-vijni/",
+   "x": "Російські військові атакували Чернігів, влучили в торгівельний центр та дитячий садок, є постраждалі. Франція передала Україні винищувачі Mirage",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-09T20:07:51+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "chernihiv"
    ]
   },
   {
@@ -2446,17 +2511,6 @@
    ],
    "r": [
     "chernihiv"
-   ]
-  },
-  {
-   "t": "«Шахтар» переміг «Слован» у Лізі чемпіонів: як це було",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1463370-slovan-sahtar-onlajn-translacia-matcu-ligi-cempioniv-z-futbolu-2/",
-   "x": "«Слован» – «Шахтар» (9 грудня 2026): онлайн матчу, онлайн трансляція «Слован» – «Шахтар», текстовий онлайн «Слован» – «Шахтар» у Лізі чемпіонів, футбол «Слован» – «Шахтар» онлайн трансляція Суспільне Спорт",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T19:42:20+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -3181,20 +3235,6 @@
    ]
   },
   {
-   "t": "У Харкові 10 грудня обмежать рух транспорту на проспекті Любові Малої: як курсуватимуть тролейбуси",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1463501-u-harkovi-10-grudna-obmezat-ruh-transportu-na-prospekti-lubovi-maloi-ak-kursuvatimut-trolejbusi/",
-   "x": "У Харкові 10 грудня обмежать рух транспорту на проспекті Любові Малої через обрізку дерев, повідомили в міськраді. Як курсуватимуть тролейбуси №11 та №27",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T19:05:25+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
    "t": "Словаччина розбила Естонію в матчі суперників України у відборі на ЧС-2028 з футзалу",
    "s": "Суспільне",
    "u": "https://suspilne.media/sport/1463465-slovaccina-rozgromila-estoniu-v-matci-supernikiv-grupi-ukraini-u-vidbori-na-cs-2028-z-futzalu/",
@@ -3245,6 +3285,17 @@
    ],
    "r": [
     "dnipro"
+   ]
+  },
+  {
+   "t": "Україна U20 поступилася Угорщині перед півфіналом юніорського чемпіонату світу з хокею",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1463495-ukraina-u20-postupilasa-ugorsini-pered-pivfinalom-uniorskogo-cempionatu-svitu-z-hokeu/",
+   "x": "Збірна України U20 з хокею програла Угорщині у заключному матчі групового етапу чемпіонаті світу в дивізіоні IА (3:4), перед цим «синьо-жовті» достроково пройшли у півфінал",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-09T19:00:18+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -3393,17 +3444,6 @@
    ],
    "r": [
     "lviv"
-   ]
-  },
-  {
-   "t": "Україна поразкою від віцечемпіонки Олімпіади Франції завершила виступи на жіночому Євро-2026 з гандболу",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1463499-zinoca-zbirna-ukraini-antirekordnou-porazkou-zaversila-vistupi-na-evro-2026-z-gandbolu/",
-   "x": "Гандбол: жіноча збірна України з гандболу зіграла заключний матч на чемпіонаті Європи-2026, результат Україна - Франція, турнірна таблиця",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T18:56:09+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -4904,6 +4944,17 @@
    "c": [
     "holovne",
     "viyna"
+   ]
+  },
+  {
+   "t": "«Шахтар» переміг «Слован» у Лізі чемпіонів: як це було",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1463370-slovan-sahtar-onlajn-translacia-matcu-ligi-cempioniv-z-futbolu-2/",
+   "x": "«Слован» – «Шахтар» (9 грудня 2026): онлайн матчу, онлайн трансляція «Слован» – «Шахтар», текстовий онлайн «Слован» – «Шахтар» у Лізі чемпіонів, футбол «Слован» – «Шахтар» онлайн трансляція Суспільне Спорт",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-09T17:42:20+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -15027,56 +15078,6 @@
    ],
    "r": [
     "chernivtsi"
-   ]
-  },
-  {
-   "t": "Висота снігу збільшуватиметься: на Черкащині за ніч випало до 7 сантиметрів",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/cherkasy/1463104-visota-snigu-zbilsuvatimetsa-na-cerkasini-za-nic-vipalo-do-7-santimetriv/",
-   "x": "У Черкаській області синоптики прогнозують сніжну та морозну погоду. Наразі по області висота снігового покриву становить чотири-сім сантиметри",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T09:28:22+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "cherkasy"
-   ]
-  },
-  {
-   "t": "На ремонт пошкодженої російською атакою лікарні у Вінниці виділили 5 млн грн",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/vinnytsia/1463153-na-remont-poskodzenoi-rosijskou-atakou-likarni-u-vinnici-vidilili-5-mln-grn/",
-   "x": "У Вінниці відновлюють лікарню, пошкоджену російською атакою 29 листопада. На роботи виділили 5 млн грн. Встановили понад 50 вікон, відновили опалення. Пошкоджено 1,5 тисячі квадратних метрів даху, ремонтують два корпуси",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T09:27:56+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "vinnytsia"
-   ]
-  },
-  {
-   "t": "В Раді не вистачило голосів для виклику президентки КАІ Семенової",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1249421.html",
-   "x": "У Верховній Раді не вистачило голосів для виклику на засідання парламенту президентки Національного університету \"Київський авіаційний інститут\" (КАІ) Ксенії Семенової для доповіді.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/08/dalfn/GdW_0OzY76NI.jpg",
-   "d": "2026-12-09T09:26:17+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Музичний відеосервіс Vevo припиняє роботу після 17 років існування",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1463120-muzicnij-videoservis-vevo-pripinae-robotu-pisla-17-rokiv-isnuvanna/",
-   "x": "Відеосервіс Vevo закриється в першому кварталі 2027 року після 17 років роботи. Лейбли Universal Music і Sony Music забирають дистрибуцію під власне управління, а кліпи залишаться на YouTube-каналах артистів.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T09:25:24+00:00",
-   "c": [
-    "holovne"
    ]
   }
  ]
