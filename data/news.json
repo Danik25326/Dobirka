@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:20:40+00:00",
+ "updated": "2026-12-10T02:30:59+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -168,12 +168,12 @@
      "u": "https://www.pravda.com.ua/news/2026/12/10/8067004/"
     },
     {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1463508-palata-predstavnikiv-ssa-progolosuvala-za-finansuvanna-uradu-do-berezna-sob-zapobigti-satdaunu/"
-    },
-    {
      "s": "Інтерфакс-Україна",
      "u": "https://interfax.com.ua/news/general/1249867.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1463508-palata-predstavnikiv-ssa-progolosuvala-za-finansuvanna-uradu-do-berezna-sob-zapobigti-satdaunu/"
     },
     {
      "s": "24 Канал",
@@ -425,6 +425,19 @@
   }
  ],
  "items": [
+  {
+   "t": "У Дарницькому районі Києва внаслідок падіння уламків пошкоджено приватні будинки та авто – КМВА",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1249884.html",
+   "x": "У Дарницькому районі Києва внаслідок падіння уламків пошкоджено приватні житлові будинки та автомобілі, повідомила Київська міська військова адміністрація у телеграм-каналі в ніч проти четверга.",
+   "d": "2026-12-10T02:21:25+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
   {
    "t": "Угорський OTP Bank хоче регулярно повертати з Росії близько чверті прибутку підрозділу — Bloomberg",
    "s": "ZN.UA",
@@ -805,17 +818,6 @@
    "x": "Футбол: «Шахтар» повернувся в зону плейоф Ліги чемпіонів після останніх матчів 2026 року: усі результати 6-го туру ЛЧ, турнірна таблиця Ліги чемпіонів наприкінці 2026",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2026-12-09T22:33:16+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Палата представників США проголосувала за фінансування уряду до березня, щоб запобігти шатдауну",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1463508-palata-predstavnikiv-ssa-progolosuvala-za-finansuvanna-uradu-do-berezna-sob-zapobigti-satdaunu/",
-   "x": "Трамп заявляв, що в разі шатдауну США будуть змушені зупинити допомогу Україні. Строк фінансування уряду спливає 11 грудня, законопроєкт ще має ухвалити Сенат",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T22:32:36+00:00",
    "c": [
     "holovne"
    ]
@@ -1625,6 +1627,17 @@
    ]
   },
   {
+   "t": "Палата представників США проголосувала за фінансування уряду до березня, щоб запобігти шатдауну",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1463508-palata-predstavnikiv-ssa-progolosuvala-za-finansuvanna-uradu-do-berezna-sob-zapobigti-satdaunu/",
+   "x": "Трамп заявляв, що в разі шатдауну США будуть змушені зупинити допомогу Україні. Строк фінансування уряду спливає 11 грудня, законопроєкт ще має ухвалити Сенат",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-09T20:32:36+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Рубіо закликав союзників готуватися до затяжної війни Росії проти України",
    "s": "Суспільне",
    "u": "https://suspilne.media/1463490-rubio-zaklikav-souznikiv-gotuvatisa-do-zataznoi-vijni-rosii-proti-ukraini/",
@@ -1783,20 +1796,6 @@
    "d": "2026-12-09T20:17:00+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "Генштаб РФ планує перевірку російських підрозділів та реальної ситуації на Запорізькому напрямку — АТЕШ",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1463479-genstab-rf-planue-perevirku-rosijskih-pidrozdiliv-ta-realnoi-situacii-na-zaporizkomu-napramku-ates/",
-   "x": "Комісія Генерального штабу ЗС РФ має прибути до російських підрозділів на Запорізькому напрямку для перевірки реальної лінії фронту у порівнянні зі зведенням військового керівництва",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-09T20:16:45+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
    ]
   },
   {
@@ -3786,6 +3785,20 @@
    "d": "2026-12-09T18:17:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Генштаб РФ планує перевірку російських підрозділів та реальної ситуації на Запорізькому напрямку — АТЕШ",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1463479-genstab-rf-planue-perevirku-rosijskih-pidrozdiliv-ta-realnoi-situacii-na-zaporizkomu-napramku-ates/",
+   "x": "Комісія Генерального штабу ЗС РФ має прибути до російських підрозділів на Запорізькому напрямку для перевірки реальної лінії фронту у порівнянні зі зведенням військового керівництва",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-09T18:16:45+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
    ]
   },
   {
@@ -15065,18 +15078,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "РФ випустила три балістичні ракети по Запоріжсталі",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/rf-atakuvala-zaporizhstal-troma-balistichnimi-raketami-828498/",
-   "d": "2026-12-09T09:10:00+00:00",
-   "c": [
-    "ekonomika"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
   }
  ]
 }
