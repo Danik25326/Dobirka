@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:01:11+00:00",
+ "updated": "2026-12-11T12:10:38+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -365,6 +365,31 @@
    "d": "2026-12-10T20:05:00+00:00"
   },
   {
+   "t": "Росіяни атакували маршрутку в Запоріжжі: п'ятеро людей загинули, семеро — поранені",
+   "u": "https://suspilne.media/zaporizhzhia/1464224-rosiani-atakuvali-marsrutku-v-zaporizzi-patero-ludej-zaginuli-semero-poraneni/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/zaporizhzhia/1464224-rosiani-atakuvali-marsrutku-v-zaporizzi-patero-ludej-zaginuli-semero-poraneni/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/rosiya-vdarila-po-gromadskomu-transportu-zaporizhzhi-ye-zagibli_n3224525"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/11/8067283/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1250888.html"
+    }
+   ],
+   "d": "2026-12-11T12:09:03+00:00"
+  },
+  {
    "t": "Ukraine Facility: в ЄС схвалили виділення Україні близько 3 млрд євро",
    "u": "https://www.pravda.com.ua/news/2026/12/11/8067289/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/e/975674/2e630bbb8815bcee7dee4891b8bb6583.jpeg",
@@ -413,34 +438,97 @@
     }
    ],
    "d": "2026-12-11T10:12:48+00:00"
-  },
-  {
-   "t": "Канада вперше в історії країни таємно створила мережу зовнішньої розвідки",
-   "u": "https://24tv.ua/geopolitics/kanada-stvorila-pershu-merezhu-zovnishnoyi-rozvidki_n3224320",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224320.jpg?v=1796975837000&w=1200&h=675&fit=cover",
-   "n": 4,
-   "l": [
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/geopolitics/kanada-stvorila-pershu-merezhu-zovnishnoyi-rozvidki_n3224320"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/11/8067243/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/11/7251897/"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1464015-kanada-stvorila-zovnisnu-rozviduvalnu-merezu/"
-    }
-   ],
-   "d": "2026-12-11T08:13:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Росіяни атакували маршрутку в Запоріжжі: п'ятеро людей загинули, семеро — поранені",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1464224-rosiani-atakuvali-marsrutku-v-zaporizzi-patero-ludej-zaginuli-semero-poraneni/",
+   "x": "11 грудня армія РФ атакувала безпілотником маршрутне таксі в Олександрівському районі Запоріжжя: п'ятеро людей загинули, ще семеро — дістали поранень",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-11T12:09:03+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Андрій Шевченко назвав українця, який кращий за Ямаля та Голанда",
+   "s": "24 Канал",
+   "u": "https://sportnews.24tv.ua/andriy-shevchenko-nazvav-ukrayintsya-yakiy-krashhiy-za-yamalya_n3224544",
+   "x": "Президент УАФ Андрій Шевченко взяв участь у цікавому опитуванні. Він назвав сучасних зірок у футболі, яких міг би перевершити.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3224544.jpg?v=1796990702000&w=1200&h=675&fit=cover",
+   "d": "2026-12-11T12:08:39+00:00",
+   "c": [
+    "holovne",
+    "sport"
+   ]
+  },
+  {
+   "t": "ЦВК визнала Крістіну Калину обраною нардепкою за списком \"Слуги народу\" замість Людмили Марченко",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/11/8067299/",
+   "x": "Крістіна Калина з \"Слуги народу\" визнана депутаткою Верховної Ради після вироку суду щодо Людмили Марченко.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/1/975687/b102e08062d0fbf01ac5d48c7b77f65b.jpeg",
+   "d": "2026-12-11T12:06:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Відкриття кластерів для України можуть відкласти до січня: в ЄС назвали причину",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/11/8067301/",
+   "x": "Відкриття переговорних кластерів 4 і 5 для України та Молдови може відкластися до січня 2027 року, якщо Євросоюз не зможе домовитися про них окремо від переговорів про довгостроковий бюджет ЄС і фінансову підтримку…",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/b/975685/fba12cad601485333c9ec4cd2458f232.jpeg",
+   "d": "2026-12-11T12:05:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "\"Ситуація стабільна\": поки Путін хвалиться, дефіцит бюджету сягнув 2% ВВП",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/economy/defitsit-byudzhetu-rosiyi-yak-zrostaye-dira-rosiyskomu-byudzheti_n3224542",
+   "x": "Фінансова система Росії стикається із дедалі більшим навантаженням через витрати на війну. Поки кремлівська верхівка намагається запевнити населення і світ в економічній стабільності країни, реальні цифри демонструють…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3224542.jpg?v=1796988875000&w=1200&h=675&fit=cover",
+   "d": "2026-12-11T12:05:00+00:00",
+   "c": [
+    "holovne",
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Внаслідок вибуху авто в Києві міг загинути бригадний генерал Сергій Сірченко — hromadske",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/vnaslidok-vibukhu-avto-v-kijevi-mih-zahinuti-brihadnij-heneral-serhij-sirchenko-hromadske.html",
+   "x": "Однак, за даними наших джерел, однозначно стверджувати про загибель генерала Сірченка поки зарано.",
+   "i": "https://zn.ua/img/article/7096/87_main.webp",
+   "d": "2026-12-11T12:05:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "У Сумах зимові канікули мають розпочатися 26 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1464178-u-sumah-zimovi-kanikuli-maut-rozpocatisa-26-grudna/",
+   "x": "Управління освіти Сумської міської ради рекомендувало почати канікули у громаді з 26 грудня. Тривати вони мають до 10 січня, повідомили Суспільному в міськраді. Дати та тривалість у школах Сумщини можуть відрізнятися",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-11T12:02:38+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
+   ]
+  },
   {
    "t": "Вночі невеликий сніг та місцями ожеледиця на дорогах: якою буде погода у Чернівцях та області 12 грудня",
    "s": "Суспільне",
@@ -456,6 +544,19 @@
    ]
   },
   {
+   "t": "Росія наближається до критичної межі: коли війна може обернутися кризою для Кремля",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/rozpad-rosiyi-21-respublika-koli-kreml-mozhe-vtratiti-kontrol_n3224564",
+   "x": "Росія роками зосереджує основні військові ресурси на війні проти України, однак навіть значне угруповання не забезпечує Кремлю швидкого просування. Водночас виснаження армії, економічні проблеми та суперечності навколо…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3224564.jpg?v=1796990560000&w=1200&h=675&fit=cover",
+   "d": "2026-12-11T12:00:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ]
+  },
+  {
    "t": "Хто зіграв у серіалі \"Страшна сила\": повний список акторів нової української драми",
    "s": "24 Канал",
    "u": "https://kino.24tv.ua/strashna-sila-serial-hto-zigrav-strichtsi-aktori-pro-shho-syuzhet_n3224413",
@@ -465,17 +566,6 @@
    "c": [
     "holovne",
     "kino"
-   ]
-  },
-  {
-   "t": "Новий уряд Ізраїлю може підтримати передання Україні «Пращі Давида» — експерт",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/war/novij-urjad-izrajilju-mozhe-pidtrimati-peredannja-ukrajini-prashchi-davida-ekspert.html",
-   "x": "Засновник стратегічної практики Line of State вважає, що наступний уряд Ізраїлю підтримає передання Україні системи протиповітряної оборони.",
-   "i": "https://zn.ua/img/article/7096/83_main.webp",
-   "d": "2026-12-11T11:59:41+00:00",
-   "c": [
-    "statti"
    ]
   },
   {
@@ -515,6 +605,17 @@
    ],
    "r": [
     "chernihiv"
+   ]
+  },
+  {
+   "t": "Новий уряд Ізраїлю може підтримати передання Україні «Пращі Давида» — експерт",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/novij-urjad-izrajilju-mozhe-pidtrimati-peredannja-ukrajini-prashchi-davida-ekspert.html",
+   "x": "Засновник стратегічної практики Line of State вважає, що наступний уряд Ізраїлю підтримає передання Україні системи протиповітряної оборони.",
+   "i": "https://zn.ua/img/article/7096/83_main.webp",
+   "d": "2026-12-11T11:59:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -622,19 +723,6 @@
     "video"
    ],
    "v": 1,
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Внаслідок вибуху авто в Києві міг загинути бригадний генерал Сергій Сірченко — hromadske",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/UKRAINE/vnaslidok-vibukhu-avto-v-kijevi-mih-zahinuti-brihadnij-heneral-serhij-sirchenko-hromadske.html",
-   "i": "https://zn.ua/img/article/7096/87_main.webp",
-   "d": "2026-12-11T11:49:41+00:00",
-   "c": [
-    "statti"
-   ],
    "r": [
     "kyiv"
    ]
@@ -963,6 +1051,20 @@
    "d": "2026-12-11T11:35:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "Втрати Харківщини у грудні 2026 року: згадуємо загиблих захисників поіменно",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1460823-vtrati-harkivsini-u-grudni-2026-roku-zgaduemo-zagiblih-zahisnikiv-poimenno/",
+   "x": "Про полеглих захисників з Харківщини у грудні 2026 року стало відомо офіційно від громад чи університетів. Список не є вичерпним, згадуємо загиблих воїнів поіменно",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-11T11:34:21+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
    ]
   },
   {
@@ -1405,6 +1507,20 @@
    "d": "2026-12-11T11:12:00+00:00",
    "c": [
     "polityka"
+   ]
+  },
+  {
+   "t": "Погодився підпалити авто за 40 тисяч гривень: у Харкові судили військового",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1464174-pogodivsa-pidpaliti-avto-za-40-tisac-griven-u-harkovi-sudili-vijskovogo/",
+   "x": "У Харкові винесли вирок військовому, який у 2024 році підпалив авто у Харкові за 40 000 гривень. Тоді жителю Ударного було 19 років. Яке покарання призначив суд, читайте",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-11T11:11:33+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
    ]
   },
   {
@@ -2761,6 +2877,17 @@
    ]
   },
   {
+   "t": "Доступне житло для українців: уряд хоче залучити більше грошей міжнародних партнерів",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/ECONOMICS/dostupne-zhitlo-dlja-ukrajintsiv-urjad-khoche-zaluchiti-bilshe-hroshej-mizhnarodnikh-partneriv.html",
+   "x": "У Мінекономіки розповіли про плани уряду.",
+   "i": "https://zn.ua/img/article/7096/33_main.webp",
+   "d": "2026-12-11T10:05:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Відомий український агрохолдинг \"переїжджає\" до ЄС: що відомо",
    "s": "24 Канал",
    "u": "https://24tv.ua/business/ksg-agro-planuye-perenesti-osnovnu-chastinu-biznesu-do-yes-shho_n3224443",
@@ -2780,17 +2907,6 @@
    "d": "2026-12-11T10:05:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Доступне житло для українців: уряд хоче залучити більше грошей міжнародних партнерів",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/ECONOMICS/dostupne-zhitlo-dlja-ukrajintsiv-urjad-khoche-zaluchiti-bilshe-hroshej-mizhnarodnikh-partneriv.html",
-   "x": "У Мінекономіки розповіли про плани уряду.",
-   "i": "https://zn.ua/img/article/7096/33_main.webp",
-   "d": "2026-12-11T10:05:00+00:00",
-   "c": [
-    "statti"
    ]
   },
   {
@@ -2826,8 +2942,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3224421.jpg?v=1796981662000&w=1200&h=675&fit=cover",
    "d": "2026-12-11T10:04:00+00:00",
    "c": [
-    "holovne",
-    "ekonomika"
+    "ekonomika",
+    "holovne"
    ]
   },
   {
@@ -3409,20 +3525,6 @@
    ]
   },
   {
-   "t": "Втрати Харківщини у грудні 2026 року: згадуємо загиблих захисників поіменно",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1460823-vtrati-harkivsini-u-grudni-2026-roku-zgaduemo-zagiblih-zahisnikiv-poimenno/",
-   "x": "Про полеглих захисників з Харківщини у грудні 2026 року стало відомо офіційно від громад чи університетів. Список не є вичерпним, згадуємо загиблих воїнів поіменно",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T09:34:21+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
    "t": "Весь цей час ми неправильно носили прикраси з зимовим одягом: стилістка дала поради",
    "s": "24 Канал",
    "u": "https://24tv.ua/lady24/yak-nositi-prikrasi-vzimku-shapkoyu-sharfom-svetrami-zoloti-pravila_n3224354",
@@ -3952,20 +4054,6 @@
    ]
   },
   {
-   "t": "Погодився підпалити авто за 40 тисяч гривень: у Харкові судили військового",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1464174-pogodivsa-pidpaliti-avto-za-40-tisac-griven-u-harkovi-sudili-vijskovogo/",
-   "x": "У Харкові винесли вирок військовому, який у 2024 році підпалив авто у Харкові за 40 000 гривень. Тоді жителю Ударного було 19 років. Яке покарання призначив суд, читайте",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T09:11:33+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
    "t": "Молода полонина і французька порода овець у Карпатах: як у громаді на Буковині шукають спосіб заробляти на вівчарстві",
    "s": "Суспільне",
    "u": "https://suspilne.media/chernivtsi/1451971-moloda-polonina-i-francuzka-poroda-ovec-u-karpatah-ak-u-gromadi-na-bukovini-sukaut-sposib-zaroblati-na-vivcarstvi/",
@@ -4204,7 +4292,7 @@
    ]
   },
   {
-   "t": "🚀\"Їх Б’ЮТЬ навіть макаки!\"🔥Тимочко про ПРОВАЛ РФ. ХІМЗАВОД У НОВГОРОДІ ПАЛАЄ. ППО критично виснажена",
+   "t": "😳ПУТІН ПОПЛИВ НАЖИВО🚨Забув слова гімну Росії. У студії запанував ЖАХ. Іспанський СОРОМ диктатора",
    "s": "5 канал · відео",
    "u": "https://www.youtube.com/watch?v=Gbr9WY3BmI8",
    "x": "Голова Ради резервістів Сухопутних військ ЗСУ Іван Тимочко в розмові з Сергієм Барбу пояснює, чому Росія змінює час ракетних атак і б’є по містах удень, аналізує ситуацію на фронті станом на 11 грудня та розбирає свіжий…",
@@ -15115,87 +15203,6 @@
     "vazhlyve",
     "viyna",
     "holovne"
-   ]
-  },
-  {
-   "t": "Росія планує створити в Калінінградській області нову армію у понад 40 тисяч військових",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/bolee-40-tysjach-chelovek-zelenskij-raskryl-plany-rossii-po-sozdaniju_n3223996",
-   "x": "Росія планує створити в Калінінградській області нову армію на понад 40 тисяч осіб для дестабілізації Європи. Ворогові знадобиться масштабний набір людей, адже наразі в регіоні базуються лише близько 3 тисяч військових.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3223994.jpg?v=1796914509000&w=1200&h=675&fit=cover",
-   "d": "2026-12-10T14:59:00+00:00",
-   "c": [
-    "vazhlyve",
-    "viyna"
-   ]
-  },
-  {
-   "t": "Росія планує створити армію з понад 40 тисяч військових у Калінінградській області — Зеленський",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1463872-rosia-planue-stvoriti-armiu-z-ponad-40-tisac-vijskovih-u-kaliningradskij-oblasti-zelenskij/",
-   "x": "Українська розвідка отримала документи РФ щодо нарощування військової присутності в Калінінградській області. Росія планує сформувати там армію з понад 40 тисяч військових",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-10T14:58:13+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Без Усика: Джошуа назвав п'ятьох найкращих спортсменів усіх часів",
-   "s": "24 Канал",
-   "u": "https://fight.24tv.ua/dzhoshua-viznachiv-pyatirku-nayvidatnishih-sportsmeniv-usih-chasiv_n3223676",
-   "x": "Британський боксер Ентоні Джошуа, який двічі поступився Олександру Усику, представив власний топ-5 видатних спортсменів. До списку увійшли троє боксерів і двоє футболістів, однак українцю місця в ньому не знайшлося.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3223676.jpg?v=1796896817000&w=1200&h=675&fit=cover",
-   "d": "2026-12-10T14:58:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Освітній омбудсмен: НМТ з математики не перешкоджає доступу до вищої освіти",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1250352.html",
-   "x": "Освітній омбудсмен Надія Лещик вважає, що виключення математики з переліку обов’язкових предметів національного мультипредметного тесту (НМТ) не підвищить якість вищої освіти, але може призвести до деградації…",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2025/12/rkdwo/UJEIHQC57xjz.jpg",
-   "d": "2026-12-10T14:56:20+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Бензин із вмістом спирту до 20%: експерт попередив водіїв про небезпеку на АЗС",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/ECONOMICS/benzin-iz-vmistom-spirtu-do-20-ekspert-poperediv-vodijiv-pro-nebezpeku-na-azs.html",
-   "x": "На українських АЗС знову продають фальсифікований бензин.",
-   "i": "https://zn.ua/img/article/7094/65_main.webp",
-   "d": "2026-12-10T14:56:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "До 12 тисяч за ялицю з Данії. Які ціни на новорічні дерева у Дніпрі та чи легально їх продають",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1463828-do-12-tisa-za-alicu-z-danii-aki-cini-na-novoricni-dereva-u-dnipri-ta-ci-legalno-ih-prodaut/",
-   "x": "У Дніпрі 1 грудня стартував продаж новорічних дерев. Ціни у різних точках становлять від 50 гривень за соснову гілку до 12 тисяч за ялицю з Данії. У порівнянні з минулою зимою вартість, за словами продавців, зросла на…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-10T14:55:12+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
-   ]
-  },
-  {
-   "t": "Цаплієнко звернув увагу на маніпуляції російських перекладачів під час пресконференції Путіна",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/war/tsaplijenko-zvernuv-uvahu-na-manipuljatsiji-rosijskikh-perekladachiv-pid-chas-preskonferentsiji-putina.html",
-   "x": "Журналістка Sky News запитала очільника Кремля про війну проти України.",
-   "i": "https://zn.ua/img/article/7094/73_main.webp",
-   "d": "2026-12-10T14:55:00+00:00",
-   "c": [
-    "statti"
    ]
   }
  ]
