@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:10:39+00:00",
+ "updated": "2026-12-11T22:20:38+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -411,28 +411,39 @@
    "d": "2026-12-11T11:25:00+00:00"
   },
   {
-   "t": "Найбільший за всю війну: Віткофф розповів, коли відбудеться обмін полоненими",
-   "u": "https://24tv.ua/geopolitics/obmin-polonenimi-grudni-2026-stane-naybilshim-za-viynu-detali_n3224931",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224931.jpg?v=1797021217000&w=1200&h=675&fit=cover",
+   "t": "СБУ встановила ймовірного організатора теракту в Києві — що про нього відомо",
+   "u": "https://zn.ua/ukr/war/sbu-vstanovila-jmovirnoho-orhanizatora-teraktu-v-kijevi-shcho-pro-noho-vidomo.html",
+   "i": "https://zn.ua/img/article/7098/21_main.webp",
    "n": 3,
    "l": [
     {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/sbu-vstanovila-jmovirnoho-orhanizatora-teraktu-v-kijevi-shcho-pro-noho-vidomo.html"
+    },
+    {
      "s": "24 Канал",
-     "u": "https://24tv.ua/geopolitics/obmin-polonenimi-grudni-2026-stane-naybilshim-za-viynu-detali_n3224931"
+     "u": "https://24tv.ua/viyihav-cherez-bilorus-zelenskiy-rozkriv-detali-pro-organizatora_n3224945"
     },
     {
      "s": "Суспільне",
-     "u": "https://suspilne.media/1464478-vitkoff-zaaviv-so-obmin-polonenimi-miz-ukrainou-ta-rf-vidbudetsa-nastupnogo-tizna/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1251250.html"
+     "u": "https://suspilne.media/1464486-sbu-vstanovila-jmovirnogo-organizatora-teraktu-v-kievi/"
     }
    ],
-   "d": "2026-12-11T20:56:56+00:00"
+   "d": "2026-12-11T21:35:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "США звільнили журналіста російського «Першого каналу»: Путін назвав це жестом доброї волі",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/usa/ssha-zvilnili-zhurnalista-rosijskoho-pershoho-kanalu-putin-nazvav-tse-zhestom-dobroji-voli.html",
+   "x": "Путін побачив у звільненні російського журналіста сигнал від Трампа.",
+   "i": "https://zn.ua/img/article/7098/25_main.webp",
+   "d": "2026-12-11T22:13:32+00:00",
+   "c": [
+    "statti"
+   ]
+  },
   {
    "t": "Чи можна безкоштовно подивитися бій Ф'юрі – Джошуа",
    "s": "24 Канал",
@@ -667,7 +678,7 @@
    ]
   },
   {
-   "t": "Виїхав з України через Білорусь: встановлено особу організатора теракту в України",
+   "t": "Виїхав з України через Білорусь: встановлено організатора теракту в Києві",
    "s": "24 Канал",
    "u": "https://24tv.ua/viyihav-cherez-bilorus-zelenskiy-rozkriv-detali-pro-organizatora_n3224945",
    "x": "Президент України Володимир Зеленський розповів про доповідь керівника СБУ Олександра Поклада щодо перших результатів розслідування обставин теракту в Києві. Той відбувся вранці 11 грудня.",
@@ -15268,20 +15279,6 @@
    "d": "2026-12-11T07:32:59+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Чому під час тривоги виникають проблеми з оплатою проїзду банківською картою у хмельницьких тролейбусах",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/khmelnytskiy/1458327-comu-pid-cas-trivogi-vinikaut-problemi-z-oplatou-proizdu-bankivskou-kartou-u-hmelnickih-trolejbusah/",
-   "x": "Під час повітряних тривог у електротранспорті Хмельницького обмежується можливість розплатитися за проїзд банківськими картами. Це повʼязано із тим, що в тролейбусах зникає зʼєднання з інтернет мережею",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T07:30:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "khmelnytskyi"
    ]
   }
  ]
