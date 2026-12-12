@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:10:38+00:00",
+ "updated": "2026-12-12T12:20:43+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -220,35 +220,6 @@
    "d": "2026-12-12T08:07:00+00:00"
   },
   {
-   "t": "Шестеро людей загинули та 17 поранені внаслідок ворожої атаки на маршрутний транспорт у Запоріжжі – ОВА",
-   "u": "https://interfax.com.ua/news/general/1251269.html",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 5,
-   "l": [
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1251269.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/zaporizhzhia/1464048-rosijski-obstrili-zaporizza-ta-oblasti-11-grudna-so-vidomo/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/UKRAINE/absoljutno-bozhevilnij-zvirskij-rosijskij-udar-u-zaporizhzhi-vnaslidok-ataki-rf-po-avtobusu-zahinulo-20-ljudej.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/11/8067319/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/ru/rossija-nanesla-udar-po-obshhestvennomu-transportu-v-zaporozhe-est-pogibshie-i-ranenye_n3224527"
-    }
-   ],
-   "d": "2026-12-11T22:44:04+00:00"
-  },
-  {
    "t": "Україна підтримує пропозицію Трампа про припинення вогню, обговорюються дати 24-26 грудня, з 31 грудня по 2 січня і 6-8 січня – Зеленський",
    "u": "https://interfax.com.ua/news/general/1251258.html",
    "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
@@ -278,6 +249,35 @@
    "d": "2026-12-11T20:59:19+00:00"
   },
   {
+   "t": "Російські обстріли Запоріжжя та області 11 грудня: 26 людей загинули, щонайменше 39 поранені",
+   "u": "https://suspilne.media/zaporizhzhia/1464048-rosijski-obstrili-zaporizza-ta-oblasti-11-grudna-so-vidomo/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 5,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/zaporizhzhia/1464048-rosijski-obstrili-zaporizza-ta-oblasti-11-grudna-so-vidomo/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1251090.html"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/UKRAINE/absoljutno-bozhevilnij-zvirskij-rosijskij-udar-u-zaporizhzhi-vnaslidok-ataki-rf-po-avtobusu-zahinulo-20-ljudej.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/11/8067319/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/ru/rossija-nanesla-udar-po-obshhestvennomu-transportu-v-zaporozhe-est-pogibshie-i-ranenye_n3224527"
+    }
+   ],
+   "d": "2026-12-11T17:50:41+00:00"
+  },
+  {
    "t": "Посли ЄС узгодили 22-й пакет санкцій проти РФ – ЗМІ",
    "u": "https://interfax.com.ua/news/general/1251144.html",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/2/975775/923d9f89048848ae071d7bf7a5177b2a.jpeg",
@@ -305,6 +305,31 @@
     }
    ],
    "d": "2026-12-11T16:16:30+00:00"
+  },
+  {
+   "t": "Вибухи на заводі у Сербії за звуком нагадували бомбардування НАТО 30 років тому — мер румунської комуни",
+   "u": "https://zn.ua/ukr/WORLD/vibukh-na-zavodi-serbiji-nahaduvav-bombarduvannja-bombarduvannja-nato-30-rokiv-tomu-mer-rumunskoji-komuni.html",
+   "i": "https://zn.ua/img/article/7098/83_main.webp",
+   "n": 4,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/WORLD/vibukh-na-zavodi-serbiji-nahaduvav-bombarduvannja-bombarduvannja-nato-30-rokiv-tomu-mer-rumunskoji-komuni.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/12/8067439/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/vibuhi-oboronnomu-zavodi-serbiyi-pochuli-rumuniyi-detali-nadzvichaynoyi_n3225089"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/12/7251994/"
+    }
+   ],
+   "d": "2026-12-12T12:18:56+00:00"
   },
   {
    "t": "Вибух на заводі: У Сербії не виключають диверсію, ЄС пропонує допомогу",
@@ -382,27 +407,6 @@
    "d": "2026-12-12T06:51:00+00:00"
   },
   {
-   "t": "Звуки вибуху від заводу у Сербії чули в Румунії",
-   "u": "https://www.pravda.com.ua/news/2026/12/12/8067439/",
-   "i": "https://24tv.ua/resources/photos/news/202612/3225089.jpg?v=1797073594000&w=1200&h=675&fit=cover",
-   "n": 3,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/12/8067439/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/vibuhi-oboronnomu-zavodi-serbiyi-pochuli-rumuniyi-detali-nadzvichaynoyi_n3225089"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/12/7251994/"
-    }
-   ],
-   "d": "2026-12-12T11:22:00+00:00"
-  },
-  {
    "t": "\"Все в центрі зруйновано\": у Сербії розповіли про наслідки вибуху на заводі \"Прва Іскра\"",
    "u": "https://24tv.ua/vse-tsentri-zruynovano-mer-obrenovatsa-rozpoviv-pro-naslidki_n3225060",
    "i": "https://24tv.ua/resources/photos/news/202612/3225060.jpg?v=1797070495000&w=1200&h=675&fit=cover",
@@ -425,6 +429,133 @@
   }
  ],
  "items": [
+  {
+   "t": "Вибухи на заводі у Сербії за звуком нагадували бомбардування НАТО 30 років тому — мер румунської комуни",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/WORLD/vibukh-na-zavodi-serbiji-nahaduvav-bombarduvannja-bombarduvannja-nato-30-rokiv-tomu-mer-rumunskoji-komuni.html",
+   "x": "Сейсмологи навіть зафіксували землетрус магнітудою 2,5.",
+   "i": "https://zn.ua/img/article/7098/83_main.webp",
+   "d": "2026-12-12T12:18:56+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Поранені через удар по Дніпру. Головні новини Дніпропетровщини 12 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1464520-golovni-novini-dnipra-ta-oblasti-12-grudna-2/",
+   "x": "Оперативні новини Дніпра та Дніпропетровської області за 12 грудня 2026 року читайте в хроніці подій від редакції Суспільне Дніпро",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T12:18:20+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
+   "t": "Держава повинна платити вам щомісяця: які є види грошової допомоги в Україні",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/economy/derzhavni-viplati-ukrayini-hto-maye-pravo-finansovu-dopomogu_n3223430",
+   "x": "Українці часто втрачають можливість отримати додаткові гроші через незнання своїх прав. Проте навіть після попередньої відмови ситуацію можна змінити на свою користь.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3223430.jpg?v=1796851269000&w=1200&h=675&fit=cover",
+   "d": "2026-12-12T12:17:00+00:00",
+   "c": [
+    "holovne",
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "\"Жінка в хіджабі – значить без прав\": муфтій розвіяв основні стереотипи щодо мусульманів",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/stereotipi-pro-musulman-yaki-dosi-ye-ukrayini-chomu-tse-mif_n3222199",
+   "x": "З часом стереотипів про мусульман в Україні, на щастя, меншає. Однак деякі глибоко вкорінились в свідомостях людей, зокрема через сплановані провокації з боку Росії.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3222199.jpg?v=1796728405000&w=1200&h=675&fit=cover",
+   "d": "2026-12-12T12:17:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "У кримського політв'язня Еміра-Усеїна Куку погіршується здоров'я: він тричі за три місяці побував у ШІЗО",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/crimea/1464626-u-krimskogo-politvazna-emira-useina-kuku-pogirsuetsa-zdorova-vin-trici-za-tri-misaci-pobuvav-u-sizo/",
+   "x": "У кримського політв'язня Еміра-Усеїна Куку погіршується стан здоров'я. Він має серйозні проблеми із зором, серцем, нирками та суглобами. Через сильний біль чоловік не може спати",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T12:15:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "crimea"
+   ]
+  },
+  {
+   "t": "Світові лідери вже думають про наступника Трампа: чого очікувати від саміту G20 — The Guardian",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/POLITICS/svitovi-lideri-vzhe-dumajut-pro-nastupnika-trampa-choho-ochikuvati-vid-samitu-g20-the-guardian.html",
+   "x": "Протягом останніх років перебування Трампа на посаді очікується переорієнтація політики щодо США.",
+   "i": "https://zn.ua/img/article/7098/85_main.webp",
+   "d": "2026-12-12T12:13:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Жіноча збірна України не буде представлена у першому масстарті сезону Кубка світу з біатлону",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1463852-zinoca-zbirna-ukraini-ne-bude-predstavlena-u-persomu-masstarti-sezonu-kubka-svitu-z-biatlonu/",
+   "x": "Збірна України не матиме представниць у жіночому масстарті на третьому етапі Кубка світу з біатлону в Ансі: жодна з українок не входить до топ-20 загального заліку та не набрала очок у спринті",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T12:12:03+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Росіяни взяли оперативну паузу на Харківському напрямку: що відбувається біля Куп'янська та Козачої Лопані",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1464606-rosiani-vzali-operativnu-pauzu-na-harkivskomu-napramku-so-vidbuvaetsa-bila-kupanska-ta-kozacoi-lopani/",
+   "x": "Речник Угруповання об'єднаних сил Віктор Трегубов пояснив, чому російські війська взяли оперативну паузу на Харківському напрямку, де зберігається активність та яка ситуація біля Куп'янська",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T12:07:47+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
+   "t": "Підтримка міст-побратимів: до Житомира привезли допомогу із Плоцька і Дортмунда",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zhytomyr/1464270-pidtrimka-mist-pobratimiv-do-zitomira-privezli-dopomogu-iz-plocka-i-dortmunda/",
+   "x": "Впродовж тижня Житомир отримав гуманітарну допомогу від міст-побратимів: польського Плоцька і німецького Дортмунда — медичні матеріали, генератори та подарунки для дітей",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T12:06:37+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zhytomyr"
+   ]
+  },
+  {
+   "t": "До 6° морозу, сніг та ожеледиця: синоптики дали прогноз погоди 13 грудня на Хмельниччині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/khmelnytskiy/1463995-do-6-morozu-snig-ta-ozeledica-sinoptiki-dali-prognoz-pogodi-13-grudna-na-hmelniccini/",
+   "x": "За прогнозами синоптиків, у Хмельницькій області завтра, 13 грудня, буде хмарно з проясненням, сніг. На дорогах ожеледиця. Температура повітря в регіоні коливатиметься від 6° морозу до 2° тепла",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T12:05:54+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "khmelnytskyi"
+   ]
+  },
   {
    "t": "За 700 кілометрів від кордону: Сили оборони уразили завод електроніки для \"Іскандерів\"",
    "s": "24 Канал",
@@ -460,6 +591,30 @@
     "vazhlyve",
     "viyna"
    ]
+  },
+  {
+   "t": "⚡Як дивитися 24 Канал БЕЗКОШТОВНО? Три прості способи #shorts",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/shorts/SKs_DYP1yig",
+   "x": "24 Канал запускає подкасти! Шукайте нас на різних, зручних для вас платформах: https://linktr.ee/podcast24tv.ua",
+   "i": "https://i4.ytimg.com/vi/SKs_DYP1yig/hqdefault.jpg",
+   "d": "2026-12-12T12:00:26+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
+   "t": "⚡️ОГРИЗКО: Путін ВИБУХНУВ від ДЗВІНКА ТРАМПА! РИДАВ у слухавку. Зеленський ВИКЛИКАВ лідера США",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=nfIiIl8bWSQ",
+   "x": "Ведуча 24 Каналу Ірина Узлова @UzlovaTalks разом із дипломатом і колишнім міністром закордонних справ України Володимиром Огризком @ВолодимирОгризко1 обговорили останні гарячі новини. Зокрема, Дональд Трамп і Володимир…",
+   "i": "https://i3.ytimg.com/vi/nfIiIl8bWSQ/hqdefault.jpg",
+   "d": "2026-12-12T12:00:25+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
   },
   {
    "t": "Мешканцям Косівщини радять обмежити перебування на вулиці через забруднення повітря після аварії",
@@ -511,6 +666,18 @@
    "c": [
     "zhyttia"
    ]
+  },
+  {
+   "t": "«Ми уже адаптовані до ударів РФ» І ВЛАДЛЕН МАРАЄВ",
+   "s": "Суспільне Новини · відео",
+   "u": "https://www.youtube.com/shorts/bV9Gggdkjcs",
+   "x": "Історик та автор youtube-каналу «Історія без міфів» Владлен Мараєв про спроможності Росії атакувати Україну та як на систематичні атаки реагує українське суспільство за час війни. Підписуйтесь на наш канал та тисніть…",
+   "i": "https://i3.ytimg.com/vi/bV9Gggdkjcs/hqdefault.jpg",
+   "d": "2026-12-12T11:57:05+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
   },
   {
    "t": "\"Ти що, свічку тримав?\": знаєте звідки взявся відомий вислів і що він означає",
@@ -585,6 +752,17 @@
    ]
   },
   {
+   "t": "Українка Тарасюк пробігла дебютний персьют на Кубку світу з біатлону: результат гонки",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1464623-ukrainka-tarasuk-probigla-debutnij-persut-na-kubku-svitu-z-biatlonu-rezultat-gonki/",
+   "x": "Українська біатлоністка Тетяна Тарасюк провела дебютну гонку переслідування на етапі Кубка світу в Ансі: з трьома промахами на чотирьох рубежах вона посіла підсумкове 55-те місце",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T11:47:51+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Вибух на заводі: У Сербії не виключають диверсію, ЄС пропонує допомогу",
    "s": "Суспільне",
    "u": "https://suspilne.media/1464622-vibuh-na-zavodi-u-serbii-ne-viklucaut-diversiu-es-proponue-dopomogu/",
@@ -623,6 +801,34 @@
    ]
   },
   {
+   "t": "РФ влаштувала «престур» до окупованого Маріуполя для лояльних до Кремля іноземних журналістів та блогерів — ЦПД",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1464619-rf-vlastuvala-prestur-do-okupovanogo-mariupola-dla-loalnih-do-kremla-inozemnih-zurnalistiv-ta-blogeriv-cpd/",
+   "x": "Центр протидії дезінформації РНБО повідомив, що російська влада провела в окупованому Маріуполі тур для медійників із США, ЄС, Південної Америки, Африки та Азії. Вони є лояльними до Кремля",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T11:42:18+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
+   ]
+  },
+  {
+   "t": "На Тернопільщині 13 грудня прогнозують сніг та ожеледицю",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ternopil/1464147-na-ternopilsini-13-grudna-prognozuut-snig-ta-ozeledicu/",
+   "x": "На Тернопільщині 13 грудня буде хмарно з проясненням. Синоптики прогнозують невеликий сніг. На дорогах збережеться ожеледиця. Вітер буде західний, 7 – 12 м/с",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T11:42:10+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "ternopil"
+   ]
+  },
+  {
    "t": "⚡️СВІТАН: Путін в ТРАУРІ! ВЛУПИЛИ там, де Кремль НЕ ЧЕКАВ. Вибухи по ВСІЙ РОСІЇ: ось, ЩО ТАМ ЗАРАЗ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=hh3nyCkh1lg",
@@ -657,18 +863,6 @@
    ]
   },
   {
-   "t": "Вибухи на заводі в Сербії: близько 1000 постраждалих, влада проводить евакуацію",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/vibuhi-oboronnomu-zavodi-prva-iskra-serbiyi-skilki-lyudey-postrazhdalo_n3225005",
-   "x": "У сербському містечку Барич поблизу Белграда 12 грудня пролунала серія потужних вибухів на оборонному заводі Prva Iskra. Лікарі вже прийняли близько 1000 поранених, а влада оголосила термінову евакуацію жителів.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3225005.jpg?v=1797060367000&w=1200&h=675&fit=cover",
-   "d": "2026-12-12T11:39:00+00:00",
-   "c": [
-    "holovne",
-    "vazhlyve"
-   ]
-  },
-  {
    "t": "Зібрав сто тисяч гривень: 18-річний черкасець створив симуляцію міста, в якому живуть ШІ-персонажі",
    "s": "Суспільне",
    "u": "https://suspilne.media/cherkasy/1460696-zibrav-sto-tisac-griven-18-ricnij-cerkasec-stvoriv-simulaciu-mista-v-akomu-zivut-si-personazi/",
@@ -680,6 +874,18 @@
    ],
    "r": [
     "cherkasy"
+   ]
+  },
+  {
+   "t": "Вибухи на заводі в Сербії: близько 1000 постраждалих, влада проводить евакуацію",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/vibuhi-oboronnomu-zavodi-prva-iskra-serbiyi-skilki-lyudey-postrazhdalo_n3225005",
+   "x": "У сербському містечку Барич поблизу Белграда 12 грудня пролунала серія потужних вибухів на оборонному заводі Prva Iskra. Лікарі вже прийняли близько 1000 поранених, а влада оголосила термінову евакуацію жителів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3225005.jpg?v=1797060367000&w=1200&h=675&fit=cover",
+   "d": "2026-12-12T11:39:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
    ]
   },
   {
@@ -1007,6 +1213,17 @@
    ],
    "r": [
     "mykolaiv"
+   ]
+  },
+  {
+   "t": "Гібридні загрози та негода: прем'єр Британії закликав країну серйозніше готуватися до надзвичайних ситуацій",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1464592-gibridni-zagrozi-ta-negoda-premer-britanii-zaklikav-krainu-serjoznise-gotuvatisa-do-nadzvicajnih-situacij/",
+   "x": "Премʼєр Британії Бернем заявив, що країна має бути готовою до гібридних і кібератак, а також природних катастроф. Зокрема, він розповів, що вже зробив удома запаси води та корму для собаки",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T11:06:07+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1437,6 +1654,20 @@
    ]
   },
   {
+   "t": "Через атаку російського безпілотника поранений 46-річний житель Херсона",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1464557-cerez-ataku-rosijskogo-bezpilotnika-poranenij-46-ricnij-zitel-hersona/",
+   "x": "До лікарні звернувся 46-річний житель Херсона, який потрапив під удар російського безпілотника у Дніпровському районі. Який стан пораненого",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T10:21:57+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
    "t": "Повідомили підозру водію мікроавтобуса, який є учасником ДТП, внаслідок якої травмувалось двоє людей на Рівненщині",
    "s": "Суспільне",
    "u": "https://suspilne.media/rivne/1464591-povidomili-pidozru-vodiu-mikroavtobusa-akij-e-ucasnikom-dtp-vnaslidok-akoi-travmuvalos-dvoe-ludej-na-rivnensini/",
@@ -1860,17 +2091,6 @@
    "v": 1
   },
   {
-   "t": "Українка Тарасюк пробігла дебютний персьют на Кубку світу з біатлону: результат гонки",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1464623-ukrainka-tarasuk-probigla-debutnij-persut-na-kubku-svitu-z-biatlonu-rezultat-gonki/",
-   "x": "Українська біатлоністка Тетяна Тарасюк провела дебютну гонку переслідування на етапі Кубка світу в Ансі: з трьома промахами на чотирьох рубежах вона посіла підсумкове 55-те місце",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T09:47:51+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "З власними ковзанами — безкоштовно. У Львові на льодовій арені «Гаківка» стартують катання для мешканців",
    "s": "Суспільне",
    "u": "https://suspilne.media/lviv/1463876-z-vlasnimi-kovzanami-bezkostovno-u-lvovi-na-lodovij-areni-gakivka-startuut-katanna-dla-meskanciv/",
@@ -1942,34 +2162,6 @@
    ],
    "r": [
     "rivne"
-   ]
-  },
-  {
-   "t": "РФ влаштувала «престур» до окупованого Маріуполя для лояльних до Кремля іноземних журналістів та блогерів — ЦПД",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1464619-rf-vlastuvala-prestur-do-okupovanogo-mariupola-dla-loalnih-do-kremla-inozemnih-zurnalistiv-ta-blogeriv-cpd/",
-   "x": "Центр протидії дезінформації РНБО повідомив, що російська влада провела в окупованому Маріуполі тур для медійників із США, ЄС, Південної Америки, Африки та Азії. Вони є лояльними до Кремля",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T09:42:18+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
-   ]
-  },
-  {
-   "t": "На Тернопільщині 13 грудня прогнозують сніг та ожеледицю",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1464147-na-ternopilsini-13-grudna-prognozuut-snig-ta-ozeledicu/",
-   "x": "На Тернопільщині 13 грудня буде хмарно з проясненням. Синоптики прогнозують невеликий сніг. На дорогах збережеться ожеледиця. Вітер буде західний, 7 – 12 м/с",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T09:42:10+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
    ]
   },
   {
@@ -2354,17 +2546,6 @@
    ],
    "r": [
     "kyivska"
-   ]
-  },
-  {
-   "t": "Гібридні загрози та негода: прем'єр Британії закликав країну серйозніше готуватися до надзвичайних ситуацій",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1464592-gibridni-zagrozi-ta-negoda-premer-britanii-zaklikav-krainu-serjoznise-gotuvatisa-do-nadzvicajnih-situacij/",
-   "x": "Премʼєр Британії Бернем заявив, що країна має бути готовою до гібридних і кібератак, а також природних катастроф. Зокрема, він розповів, що вже зробив удома запаси води та корму для собаки",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T09:06:07+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -2802,20 +2983,6 @@
    ],
    "r": [
     "kyivska"
-   ]
-  },
-  {
-   "t": "Через атаку російського безпілотника поранений 46-річний житель Херсона",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1464557-cerez-ataku-rosijskogo-bezpilotnika-poranenij-46-ricnij-zitel-hersona/",
-   "x": "До лікарні звернувся 46-річний житель Херсона, який потрапив під удар російського безпілотника у Дніпровському районі. Який стан пораненого",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T08:21:57+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kherson"
    ]
   },
   {
@@ -4079,20 +4246,6 @@
     "vazhlyve",
     "viyna",
     "holovne"
-   ]
-  },
-  {
-   "t": "Головні новини Дніпра та області 12 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1464520-golovni-novini-dnipra-ta-oblasti-12-grudna-2/",
-   "x": "Оперативні новини Дніпра та Дніпропетровської області за 12 грудня 2026 року читайте в хроніці подій від редакції Суспільне Дніпро",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T06:45:04+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
    ]
   },
   {
@@ -15097,158 +15250,6 @@
    "d": "2026-12-11T12:15:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Ворог тероризує Україну: куди летять російські цілі",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ataka-shahedami-11-grudnya-de-lunayut-vibuhi-yaki-naslidki_n3224168",
-   "x": "У ніч проти 11 грудня Росія продовжує терор України ударними дронами. У кількох областях оголосили повітряну тривогу. На ранок загроза зберігається.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224168.jpg?v=1796930945000&w=1200&h=675&fit=cover",
-   "d": "2026-12-11T12:15:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Вибух авто в центрі Києва міг забрати життя Героя України Сірченка – джерела",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1250957.html",
-   "x": "Бригадний генерал Збройних сил України, Герой України Сергій Сірченко може бути серед загиблих внаслідок вибуху автомобіля на вулиці Великій Житомирській у Шевченківському районі столиці в п'ятницю, повідомляє Hromadske…",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/dqshp/V_JswlwyLMgR.jpg",
-   "d": "2026-12-11T12:14:23+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "В Італії планують ухвалити суперечливий закон про легалізацію нерухомості напередодні виборів",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/11/7251933/",
-   "x": "Італія планує ухвалити масштабну будівельну амністію, яка може легалізувати велику кількість об’єктів нерухомості, зведених або реконструйованих з порушенням законодавства, – це політично чутливе питання, яке посилює…",
-   "i": "https://img.eurointegration.com.ua/images/doc/e/4/e4dc0bb-meloni-resize.png",
-   "d": "2026-12-11T12:13:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "У Харкові на міських клумбах залишили зимувати близько 5 тисяч кущів хризантем: чи не померзнуть квіти",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1464216-u-harkovi-na-miskih-klumbah-zalisili-zimuvati-blizko-5-tisac-kusiv-hrizantem-ci-ne-pomerznut-kviti/",
-   "x": "До п'яти тисяч кущів хризантем залишили зимувати на міських клумбах Харкова — працівники «Харківзеленбуду» таким чином хочуть перевірити, чи зможуть рослини пережити зиму та знову зацвісти восени",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T12:12:59+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
-   "t": "Каруна Буакамсрі з Таїланду стала адвокаційною менторкою Асана Ахтемова",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/crimea/1464236-karuna-buakamsri-z-tailandu-stala-advokacijnou-mentorkou-asana-ahtemova/",
-   "x": "Тайська журналістка Каруна Буакамсрі стала адвокаційною менторкою кримськотатарського журналіста Асана Ахтемова, якого Росія засудила до 15 років ув'язнення",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T12:12:51+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "crimea"
-   ]
-  },
-  {
-   "t": "Дублювання бюрократичної роботи: уряд проаналізує діяльність понад 150 адміністрацій",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/power/diagnostika-funkciy-154-administraciy-analiz-procesiv-i-optimizaciya-828616/",
-   "x": "Кабінет міністрів ухвалив рішення про проведення функціональної діагностики 154 обласних, районних, а також районних державних адміністрацій у Києві.",
-   "d": "2026-12-11T12:12:00+00:00",
-   "c": [
-    "ekonomika"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Росіяни атакували маршрутку в Запоріжжі: п'ятеро людей загинули, семеро — поранені",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1464224-rosiani-atakuvali-marsrutku-v-zaporizzi-patero-ludej-zaginuli-semero-poraneni/",
-   "x": "11 грудня армія РФ атакувала безпілотником маршрутне таксі в Олександрівському районі Запоріжжя: п'ятеро людей загинули, ще семеро — дістали поранень",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T12:09:03+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Андрій Шевченко назвав українця, який кращий за Ямаля та Голанда",
-   "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/andriy-shevchenko-nazvav-ukrayintsya-yakiy-krashhiy-za-yamalya_n3224544",
-   "x": "Президент УАФ Андрій Шевченко взяв участь у цікавому опитуванні. Він назвав сучасних зірок у футболі, яких міг би перевершити.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224544.jpg?v=1796990702000&w=1200&h=675&fit=cover",
-   "d": "2026-12-11T12:08:00+00:00",
-   "c": [
-    "sport",
-    "holovne"
-   ]
-  },
-  {
-   "t": "ЦВК визнала обраною нову депутатку від \"Слуги народу\" замість засудженої Марченко",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/11/8067299/",
-   "x": "Крістіна Калина з \"Слуги народу\" визнана депутаткою Верховної Ради після вироку суду щодо Людмили Марченко.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/1/975687/b102e08062d0fbf01ac5d48c7b77f65b.jpeg",
-   "d": "2026-12-11T12:06:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "\"Ситуація стабільна\": поки Путін хвалиться, дефіцит бюджету різко зріс",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/defitsit-byudzhetu-rosiyi-yak-zrostaye-dira-rosiyskomu-byudzheti_n3224542",
-   "x": "Фінансова система Росії стикається із дедалі більшим навантаженням через витрати на війну. Поки кремлівська верхівка намагається запевнити населення і світ в економічній стабільності країни, реальні цифри демонструють…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224542.jpg?v=1796988875000&w=1200&h=675&fit=cover",
-   "d": "2026-12-11T12:05:00+00:00",
-   "c": [
-    "ekonomika",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Відкриття кластерів для України можуть відкласти до січня: в ЄС назвали причину",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/11/8067301/",
-   "x": "Обговорення кластерів 4 і 5 для України та Молдови в ЄС можуть перенести до січня 2027 року через суперечності щодо бюджету і фіндопомоги Україні.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/b/975685/fba12cad601485333c9ec4cd2458f232.jpeg",
-   "d": "2026-12-11T12:05:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ]
-  },
-  {
-   "t": "У Сумах зимові канікули мають розпочатися 26 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1464178-u-sumah-zimovi-kanikuli-maut-rozpocatisa-26-grudna/",
-   "x": "Управління освіти Сумської міської ради рекомендувало почати канікули у громаді з 26 грудня. Тривати вони мають до 10 січня, повідомили Суспільному в міськраді. Дати та тривалість у школах Сумщини можуть відрізнятися",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T12:02:38+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
    ]
   }
  ]
