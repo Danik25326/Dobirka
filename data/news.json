@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:50:42+00:00",
+ "updated": "2026-12-12T14:01:08+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -191,6 +191,35 @@
    "d": "2026-12-11T20:49:00+00:00"
   },
   {
+   "t": "Вибухи на оборонному заводі в Сербії: десяток жертв, понад 1600 постраждали",
+   "u": "https://24tv.ua/vibuhi-oboronnomu-zavodi-serbiyi-11-grudnya-yaki-naslidki-skilki_n3225144",
+   "i": "https://24tv.ua/resources/photos/news/202612/3225144.jpg?v=1797082870000&w=1200&h=675&fit=cover",
+   "n": 5,
+   "l": [
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/vibuhi-oboronnomu-zavodi-serbiyi-11-grudnya-yaki-naslidki-skilki_n3225144"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1251358.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/12/8067444/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1464533-u-serbii-na-oboronnomu-zavodi-prva-iskra-stavsa-vibuh-e-postrazdali-castinu-meskanciv-evakuuut/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/WORLD/na-serbskomu-oboronnomu-zavodi-prva-iskra-stalasja-serija-potuzhnikh-vibukhiv-je-bahato-postrazhdalikh.html"
+    }
+   ],
+   "d": "2026-12-12T13:52:00+00:00"
+  },
+  {
    "t": "Сили оборони уразили виробництво компонентів ракет у Великому Новгороді – Генштаб",
    "u": "https://interfax.com.ua/news/general/1251359.html",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -218,35 +247,6 @@
     }
    ],
    "d": "2026-12-12T13:37:37+00:00"
-  },
-  {
-   "t": "Вибухи на оборонному заводі в Сербії: загинуло щонайменше 7 людей, постраждалих – понад 1,3 тис., влада не виключає диверсію",
-   "u": "https://interfax.com.ua/news/general/1251358.html",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/c/976167/fc52a57ce1f5a4259c1d690037109352.jpeg",
-   "n": 5,
-   "l": [
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1251358.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/12/8067444/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/vibuhi-oboronnomu-zavodi-prva-iskra-serbiyi-skilki-lyudey-postrazhdalo_n3225005"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1464533-u-serbii-na-oboronnomu-zavodi-prva-iskra-stavsa-vibuh-e-postrazdali-castinu-meskanciv-evakuuut/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/WORLD/na-serbskomu-oboronnomu-zavodi-prva-iskra-stalasja-serija-potuzhnikh-vibukhiv-je-bahato-postrazhdalikh.html"
-    }
-   ],
-   "d": "2026-12-12T13:37:16+00:00"
   },
   {
    "t": "Кількість загиблих унаслідок ударів РФ по громадському транспорту в Запоріжжі зросла до 27 людей, серед них — дитина",
@@ -442,6 +442,164 @@
  ],
  "items": [
   {
+   "t": "WBO санкціонувала бій Ломаченка проти непереможеного Суареса за тимчасовий титул чемпіона світу",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1464649-wbo-sankcionuvala-bij-lomacenka-proti-neperemozenogo-suaresa-za-timcasovij-titul-cempiona-svitu/",
+   "x": "WBO санкціонувала поєдинок за титул тимчасового чемпіона світу у другій напівлегкій вазі між українцем Василем Ломаченком та непереможеним філіппінцем Чарлі Суаресом",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T14:00:18+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У Херсоні рятувальники розгорнули пункти допомоги для людей, які залишились без опалення через атаки РФ",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1464670-u-hersoni-ratuvalniki-rozgornuli-punkti-dopomogi-dla-ludej-aki-zalisilis-bez-opalenna-cerez-ataki-rf/",
+   "x": "У Херсоні рятувальники розгорнули два пункти допомоги для жителів багатоповерхівок, які перебувають без теплопостачання через російські атаки. Що відомо",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T13:59:37+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
+   "t": "\"Динамо\" призначило поляка Кендзьорека повноправним головним тренером команди",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/SPORT/dinamo-priznachilo-poljaka-kendzereka-povnopravnim-holovnim-trenerom-komandi.html",
+   "x": "Керівництво киян продемонструвало довіру до тренерського штабу.",
+   "i": "https://zn.ua/img/article/7099/7_main.webp",
+   "d": "2026-12-12T13:58:36+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Від вибуху на заводі в Сербії загинули 11 осіб, 1 642 потребували медичної допомоги",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/12/8067452/",
+   "x": "Голова Сектора з надзвичайних ситуацій Сербії Лука Чаушич заявив на засіданні парламентського комітету, що внаслідок вибуху на заводі \"Прва іскра\" в Баричі загинули 11 осіб.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/d/976198/8dd4cd897a131858f03ba2fc2e527c14.jpeg",
+   "d": "2026-12-12T13:57:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ]
+  },
+  {
+   "t": "Витримав морози до −9 °C та затяжні дощі: як на Одещині вирощують український бавовник",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/odesa/1462880-vitrimav-morozi-do-9-c-ta-zatazni-dosi-ak-na-odesini-virosuut-ukrainskij-bavovnik/",
+   "x": "На Одещині зібрали понад три тонни бавовнику українського сорту «Незламний» з неповного гектара. Культура витримала дощі та морози. У 2027 році господарство планує засіяти до 100 гектарів",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T13:56:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "odesa"
+   ]
+  },
+  {
+   "t": "«Внаслідок удару РФ пошкоджений один з найбільших футбольних стадіонів України — \"Дніпро-Арена\"» — міністр Бідний",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1464668-vnaslidok-udaru-rf-poskodzenij-odin-z-najbilsih-futbolnih-stadioniv-ukraini-dnipro-arena-ministr-bidnij/",
+   "x": "Від удару безпілотником пошкоджено дах та конструкції стадіону. Пожежу на площі 30 кв. м рятувальники оперативно ліквідували. Поранених немає",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T13:55:57+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
+   "t": "Нові групи БпЛА летять одразу на декілька регіонів: де є загроза",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/karta-trivog-ukrayini-12-grudnya-2026-de-zaraz-vibuhi-shho-vidomo_n3224915",
+   "x": "Армія країни-терористки продовжує безперервний терор безпілотниками. Повітряні сили попереджають про небезпеку низку регіонів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3224915.jpg?v=1797017222000&w=1200&h=675&fit=cover",
+   "d": "2026-12-12T13:55:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "«FPV-дрони висять над населеними пунктами, там вони полюють на все»: про безпекову ситуацію у Великобурлуцькій громаді",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1464658-fpv-droni-visat-nad-naselenimi-punktami-tam-voni-poluut-na-vse-pro-bezpekovu-situaciu-u-velikoburluckij-gromadi/",
+   "x": "У Великобурлуцькій громаді залишилося трохи більше ніж 700 жителів. За два місяці евакуювали близько тисячі людей. Віктор Терещенко розповів про обстріли, евакуацію, відсутність світла, води та газу",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T13:52:48+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Вибухи на оборонному заводі в Сербії: десяток жертв, понад 1600 постраждали",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/vibuhi-oboronnomu-zavodi-serbiyi-11-grudnya-yaki-naslidki-skilki_n3225144",
+   "x": "У сербському селищі Барич унаслідок серії вибухів на заводі боєприпасів Prva Iskra загинули щонайменше 11 людей. Кількість постраждалих перевищила 1600 осіб, влада не виключає диверсію.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3225144.jpg?v=1797082870000&w=1200&h=675&fit=cover",
+   "d": "2026-12-12T13:52:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У Білій Церкві помер військовослужбовець Анатолій Миронов з Франківщини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ivano-frankivsk/1464656-u-bilij-cerkvi-pomer-vijskovosluzbovec-anatolij-mironov-z-frankivsini/",
+   "x": "10 грудня 2026 року у Білій Церкві помер військовослужбовець Анатолій Миронов з міста Городенка, що на Франківщині. Бійцю було 42 роки",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T13:51:37+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyivska"
+   ]
+  },
+  {
+   "t": "«Б’ємо по \"Іскандерах\" ще до того, як їх зберуть»: у Генштабі підтвердили ураження заводу у Великому Новгороді",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/bjemo-po-iskanderakh-shche-do-toho-jak-jikh-zberut-u-henshtabi-pidtverdili-urazhennja-zavodu-u-velikomu-novhorodi.html",
+   "x": "Завод «ОКБ-Планета» розташований за 700 кілометрів від кордону.",
+   "i": "https://zn.ua/img/article/7099/3_main.webp",
+   "d": "2026-12-12T13:51:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Дім зруйнував російський безпілотник: сім'я енергетика з Рівненщини потребує допомоги",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/rivne/1464629-dim-zrujnuvav-rosijskij-bezpilotnik-sima-energetika-z-rivnensini-potrebue-dopomogi/",
+   "x": "Унаслідок удару російського безпілотника родина Івана Лясковця з Рівненщини залишилася без будинку. Уночі чоловік рятував трьох дітей із палаючої оселі: старші хлопці вистрибували з вікна другого поверху",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T13:50:08+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "rivne"
+   ]
+  },
+  {
+   "t": "Греція продовжує місію Patriot у Саудівській Аравії ще на три місяці",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/12/8067455/",
+   "d": "2026-12-12T13:50:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Україна виборола дві медалі в естафетах у заключний день першого етапу Кубка світу з парабіатлону: усі нагороди",
    "s": "Суспільне",
    "u": "https://suspilne.media/sport/1464616-ukraina-viborola-dvi-medali-v-estafetah-u-zaklucnij-den-persogo-etapu-kubka-svitu-z-parabiatlonu-usi-nagorodi/",
@@ -491,6 +649,18 @@
     "poltava",
     "lviv"
    ]
+  },
+  {
+   "t": "⚡️Эта РЕАКЦИЯ Путина ОШАРАШИЛА ВСЕХ! Вы НЕ ПОВЕРИТЕ, что выдал ПРЯМО ОБ \"СВО\". В России сущий АД",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=dHbGPjvxd40",
+   "x": "На \"прямой линии\" у российского диктатора Владимира Путина прямо спросили, когда закончится \"СВО\", но вместо реального ответа он снова выдал старые сказки и ультиматумы. На этом фоне в самой России и на оккупированных…",
+   "i": "https://i1.ytimg.com/vi/dHbGPjvxd40/hqdefault.jpg",
+   "d": "2026-12-12T13:45:31+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
   },
   {
    "t": "На Черкащині чоловік опинився у лікарні після зустрічі із працівниками ТЦК — Лубінець",
@@ -588,6 +758,18 @@
    "c": [
     "statti"
    ]
+  },
+  {
+   "t": "⚡️ФЕЙГИН: ТАЙНА СДЕЛКИ Путина и Трампа #shorts",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/shorts/RrGbU8aVE5U",
+   "x": "24 Канал запускає подкасти! Шукайте нас на різних, зручних для вас платформах: https://linktr.ee/podcast24tv.ua",
+   "i": "https://i3.ytimg.com/vi/RrGbU8aVE5U/hqdefault.jpg",
+   "d": "2026-12-12T13:40:28+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
   },
   {
    "t": "«Упала підвісна стеля». У Маяках на Донеччині згорів храм Святогірської лаври через удар російського дрона",
@@ -966,6 +1148,17 @@
    "v": 1,
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "Сили оборони уразили у Великому Новгороді завод, залучений до виробництва «Іскандерів» і «Кинджалів»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1464640-sili-oboroni-urazili-u-velikomu-novgorodi-zavod-zalucenij-do-virobnictva-iskanderiv-i-kindzaliv/",
+   "x": "Сили оборони уразили підприємство «ОКБ-Планета» у Великому Новгороді РФ, яке виготовляє електронні компоненти для ракет «Іскандер» і «Кинджал». Після атаки на заводі спалахнула пожежа",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T13:00:25+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2274,17 +2467,6 @@
    "v": 1
   },
   {
-   "t": "Сили оборони уразили у Великому Новгороді завод, залучений до виробництва «Іскандерів» і «Кинджалів»",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1464640-sili-oboroni-urazili-u-velikomu-novgorodi-zavod-zalucenij-do-virobnictva-iskanderiv-i-kindzaliv/",
-   "x": "Сили оборони уразили підприємство «ОКБ-Планета» у Великому Новгороді РФ, яке виготовляє електронні компоненти для ракет «Іскандер» і «Кинджал». Після атаки на заводі спалахнула пожежа",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T11:00:25+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Били по автобусах і добивали дронами рятувальників: кореспондент про терор у Запоріжжі",
    "s": "24 Канал",
    "u": "https://24tv.ua/pro-obstrili-avtobusiv-ataki-dronami-ryatuvalnikiv-rozpoviv-korespondent_n3225082",
@@ -2526,8 +2708,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3225071.jpg?v=1797071616000&w=1200&h=675&fit=cover",
    "d": "2026-12-12T10:34:05+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "zaporizhzhia"
@@ -2544,17 +2726,6 @@
    ]
   },
   {
-   "t": "Оптимальний час для висадки: яку розсаду підготувати для січня",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/shho-posiyati-rozsadu-sichni-spisok-ovochiv-zeleni_n3224304",
-   "x": "Починати висадку рослин можна ще до настання весни. Деякі овочеві та квіткові культури потребують раннього посіву, оскільки мають тривалий період розвитку. Тому за наявності додаткового освітлення розсаду можна готувати…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224304.jpg?v=1796974429000&w=1200&h=675&fit=cover",
-   "d": "2026-12-12T10:33:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "В Одесі іноземця затримали за підозрою в убивстві собаки: тварину знайшли знеголовленою",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/v-odesi-inozemcya-vzyali-pid-vartu-za-vbivstvo-sobaki-319714/",
@@ -2565,6 +2736,17 @@
    ],
    "r": [
     "odesa"
+   ]
+  },
+  {
+   "t": "Оптимальний час для висадки: яку розсаду підготувати для січня",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/lifehacks24/shho-posiyati-rozsadu-sichni-spisok-ovochiv-zeleni_n3224304",
+   "x": "Починати висадку рослин можна ще до настання весни. Деякі овочеві та квіткові культури потребують раннього посіву, оскільки мають тривалий період розвитку. Тому за наявності додаткового освітлення розсаду можна готувати…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3224304.jpg?v=1796974429000&w=1200&h=675&fit=cover",
+   "d": "2026-12-12T10:33:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -4422,18 +4604,6 @@
    ]
   },
   {
-   "t": "Повітряні сили дали відбій по ракетах, але на Україну досі летять дрони: де загроза",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/karta-trivog-ukrayini-12-grudnya-2026-de-zaraz-vibuhi-shho-vidomo_n3224915",
-   "x": "Армія країни-терористки продовжує безперервний терор безпілотниками. Повітряні сили попереджають про небезпеку низку регіонів.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224915.jpg?v=1797017222000&w=1200&h=675&fit=cover",
-   "d": "2026-12-12T07:54:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ]
-  },
-  {
    "t": "Вибух на збройовому заводі у Сербії повністю зруйнував центр поселення",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/12/7251987/",
@@ -4884,8 +5054,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/b/976016/3bd6f4871a52b9cfc7ec439b9c4c5546.jpeg",
    "d": "2026-12-12T07:09:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ],
    "r": [
     "zaporizhzhia"
@@ -5199,8 +5369,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/f/976012/6f1a39ff726d84884630c076f40c8120.jpeg",
    "d": "2026-12-12T06:51:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -15062,187 +15232,6 @@
    ],
    "r": [
     "rivne"
-   ]
-  },
-  {
-   "t": "На Київщині російський обстріл убив подружжя освітян – їхній син у реанімації",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/na-kijivshchini-cherez-ataku-rf-zaginulo-podruzhzhya-osvityan-319698/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/9/f/152818/9faecbfd6d79d5f8d965364c14e20ecc.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-11T13:14:00+00:00",
-   "c": [
-    "zhyttia"
-   ],
-   "r": [
-    "kyivska"
-   ]
-  },
-  {
-   "t": "У ЄС накладуть штраф на Угорщину через завеликий дефіцит у її бюджеті",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/11/7251938/",
-   "x": "Рада ЄС 11 грудня ухвалила рішення, адресовані Угорщині та Болгарії, в рамках процедури надмірного дефіциту, адже країни не вжили ефективних заходів у сфері державних видатків.",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/1/3197878-hungary-resize.png",
-   "d": "2026-12-11T13:14:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "В Ужгороді родинам 11 загиблих захисників передали державні нагороди та відзнаки",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/uzhhorod/1464365-v-uzgorodi-rodinam-11-zagiblih-zahisnikiv-peredali-derzavni-nagorodi-ta-vidznaki/",
-   "x": "Родинам 11 загиблих захисників передали державні нагороди та військові відзнаки в Ужгороді. Вручення приурочили до Дня Сухопутних військ України, який відзначають 12 грудня",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T13:13:58+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zakarpattia"
-   ]
-  },
-  {
-   "t": "В Одеському районі автівка в'їхала в дерево: травмувалися люди",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1464258-v-odeskomu-rajoni-avtivka-vihala-v-derevo-travmuvalisa-ludi/",
-   "x": "В Одеському районі вранці 10 грудня 2026 року автівка з'їхала в кювет і зіткнулася з деревом. Зазнали травм водій і пасажир. Обох потерпілих госпіталізували.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T13:13:01+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "odesa"
-   ]
-  },
-  {
-   "t": "Чотири пам’ятки Тернопільщини отримали міжнародний захист ЮНЕСКО",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1464277-cotiri-pamatki-ternopilsini-otrimali-miznarodnij-zahist-unesko/",
-   "x": "Чотири пам'ятки Тернопільщини отримали захист ЮНЕСКО. Їх внесли до Міжнародного списку культурних цінностей, що перебувають під посиленим захистом",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T13:12:38+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
-   ]
-  },
-  {
-   "t": "Поліг у Курській області РФ. Підтвердили загибель військового з Франківщини Петра Герика",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ivano-frankivsk/1464266-polig-u-kurskij-oblasti-rf-pidtverdili-zagibel-vijskovogo-z-frankivsini-petra-gerika/",
-   "x": "6 січня 2025 року під час бойового завдання у Курській області РФ поліг військовослужбовець з Івано-Франківщини Петро Герик. У грудні 2026 року підтвердилася його загибель",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T13:12:36+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ivanofrankivsk"
-   ]
-  },
-  {
-   "t": "Росія завдала комбінованого удару балістикою, ракетами та БпЛА: усе про наслідки",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/udar-po-ukrayini-balistikoyu-raketami-bpla-11-grudnya-2026-de_n3224426",
-   "x": "Росія завдала масованого комбінованого удару ракетами та дронами по кількох регіонах України. Вранці 11 грудня серія вибухів пролунала у Києві, Кривому Розі, Черкасах і Каневі.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224426.jpg?v=1796983675000&w=1200&h=675&fit=cover",
-   "d": "2026-12-11T13:12:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ],
-   "r": [
-    "kyiv",
-    "cherkasy"
-   ]
-  },
-  {
-   "t": "NAVI перемогла FUT на PGL Major Singapore і вийшла до півфіналу",
-   "s": "24 Канал",
-   "u": "https://games.24tv.ua/navi-obigrala-fut-pgl-major-singapore-viyshla-pivfinal-proti_n3224516",
-   "x": "Natus Vincere вийшла в півфінал PGL Major Singapore. У плей-оф команда обіграла FUT з рахунком 2:0, хоча на обох картах розгубила великі переваги.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224516.jpg?v=1796986624000&w=1200&h=675&fit=cover",
-   "d": "2026-12-11T13:12:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Ще 59 вінничан отримають матеріальну допомогу за пошкоджене внаслідок російських атак житло",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/vinnytsia/1464246-se-59-vinnican-otrimaut-materialnu-dopomogu-za-poskodzene-vnaslidok-rosijskih-atak-zitlo/",
-   "x": "У Вінниці погодили виплати ще 59 жителям громади, чиї оселі пошкодили російські обстріли. Від початку року матеріальну допомогу з міського бюджету надали 448 власникам пошкодженого житла",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T13:11:55+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "vinnytsia"
-   ]
-  },
-  {
-   "t": "Енергетика України: Нідерланди виділили грошовий транш на відновлення",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/dopomoga-vid-niderlandiv-yaku-pidtrimku-otrimala-ukrayina_n3224609",
-   "x": "Нідерланди спрямували додаткові 69 мільйонів євро до Фонду підтримки енергетики України. Завдяки цьому новий внесок збільшив загальний обсяг фінансової підтримки від цієї країни до 169 мільйонів євро.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224609.jpg?v=1796993411000&w=1200&h=675&fit=cover",
-   "d": "2026-12-11T13:11:00+00:00",
-   "c": [
-    "ekonomika",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Український Disneyland: власники Буковелю анонсували масштабний проєкт",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/ECONOMICS/ukrajinskij-disneyland-vlasniki-bukovelju-anonsuvali-masshtabnij-projekt.html",
-   "x": "Родина Палиць планує розширити Буковель.",
-   "i": "https://zn.ua/img/article/7097/7_main.webp",
-   "d": "2026-12-11T13:11:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Бізнес затягує паски: у Росії масово скасовують 13-ту зарплату",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/business/13-zarplata-2026-skasovuyetsya-66-vidsotkiv-kompaniy-vidmovilisya_n3224587",
-   "x": "Російські працівники ризикують залишитися без традиційного новорічного бонусу: бізнес дедалі частіше відмовляється від додаткових виплат через фінансові проблеми. У 2026 році 66% компаній не планують платити…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224587.jpg?v=1796992035000&w=1200&h=675&fit=cover",
-   "d": "2026-12-11T13:11:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Нідерланди надали 69 мільйонів євро у Фонд підтримки енергетики України",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1464268-niderlandi-napravili-69-mln-evro-do-fondu-pidtrimki-energetiki-ukraini/",
-   "x": "Отримані кошти спрямують на ремонт і відновлення пошкодженої енергетичної інфраструктури, зокрема на закупівлю енергетичного обладнання, запчастин, матеріалів, пального та необхідних послуг",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T13:10:32+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "\"Знов пішла шизофренія\": у ЗСУ відреагували на заяву Росії про просування на Харківщині",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/situatsiya-fronti-zsu-sprostuvali-brehnyu-rosiyi-pro-prosuvannya_n3224620",
-   "x": "Російські загарбники цинічно заявляють про нібито просування на Харківщині в окремих районах. Ворог вигадує успіхи біля Куп'янська та Вовчанська.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224620.jpg?v=1796994542000&w=1200&h=675&fit=cover",
-   "d": "2026-12-11T13:10:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
    ]
   }
  ]
