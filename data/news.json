@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:30:55+00:00",
+ "updated": "2026-12-12T20:40:36+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -191,6 +191,35 @@
    "d": "2026-12-12T18:12:30+00:00"
   },
   {
+   "t": "Трамп відповів, чи приїде в Україну на запрошення Зеленського",
+   "u": "https://suspilne.media/1464753-tramp-vidpoviv-ci-priide-v-ukrainu-na-zaprosenna-zelenskogo/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 5,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1464753-tramp-vidpoviv-ci-priide-v-ukrainu-na-zaprosenna-zelenskogo/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/usa/tramp-vidpoviv-na-zaproshennja-zelenskoho-vidvidati-ukrajinu-i-nazvav-umovu.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/geopolitics/vin-maye-uklasti-mir-tramp-vidreaguvav-zaproshennya-zelenskogo_n3225269"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/12/7251986/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/11/8067392/"
+    }
+   ],
+   "d": "2026-12-12T20:35:09+00:00"
+  },
+  {
    "t": "Прем'єр Бельгії вдруге подав у відставку: цього разу король її прийняв",
    "u": "https://zn.ua/ukr/europe/premjer-belhiji-vdruhe-podav-u-vidstavku-tsoho-razu-korol-jiji-prijnjav.html",
    "i": "https://zn.ua/img/article/7099/47_main.webp",
@@ -276,35 +305,6 @@
     }
    ],
    "d": "2026-12-12T13:52:00+00:00"
-  },
-  {
-   "t": "Україна підтримує пропозицію Трампа про припинення вогню, обговорюються дати 24-26 грудня, з 31 грудня по 2 січня і 6-8 січня – Зеленський",
-   "u": "https://interfax.com.ua/news/general/1251258.html",
-   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
-   "n": 5,
-   "l": [
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1251258.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1464479-ukraina-pidtrimue-propoziciu-trampa-sodo-pripinenna-vognu-na-svata-zelenskij/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/11/8067385/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/ru/peremirie-ukraine-novyj-god-rozhdestvo-2026-2027-chto-govorjat_n3224919"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/11/7251968/"
-    }
-   ],
-   "d": "2026-12-11T20:59:19+00:00"
   },
   {
    "t": "Сили оборони уразили виробництво компонентів ракет у Великому Новгороді – Генштаб",
@@ -434,6 +434,96 @@
  ],
  "items": [
   {
+   "t": "Як на Черкащині 13 грудня вимикатимуть електроенергію: графіки",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/cherkasy/1464578-ak-na-cerkasini-13-grudna-vimikatimut-elektroenergiu-grafiki/",
+   "x": "У Черкасах та Черкаській області для населення упродовж доби 13 грудня діятимуть графіки відключення світла. Їхнє застосування пов'язане із дефіцитом електрики",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T20:39:34+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "cherkasy"
+   ]
+  },
+  {
+   "t": "Трамп відповів, чи приїде в Україну на запрошення Зеленського",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1464753-tramp-vidpoviv-ci-priide-v-ukrainu-na-zaprosenna-zelenskogo/",
+   "x": "Президент США Дональд Трамп заявив, що приїде на запрошення українського президента Володимира Зеленського в Україну «колись» після завершення війни",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T20:35:09+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Втрати Волині: загинули Даніїл Павельчук, Андрій Мороз та Андрій Корх",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1464661-vtrati-volini-zaginuli-daniil-pavelcuk-andrij-moroz-ta-andrij-korh/",
+   "x": "12 грудня у Луцькій громаді повідомили про загибель захисника Дініїла Павельчука, який з 2025 року вважався зниклим безвісти, а в Голобській громаді сповістили про загибель Андрія Корха, у Городищенській про втрату…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T20:35:07+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
+   ]
+  },
+  {
+   "t": "У Римі пройшов протест проти зростання вартості життя, збільшення військових витрат і соціальної політики уряду",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1464740-u-rimi-projsov-protest-proti-zrostanna-vartosti-zitta-zbilsenna-vijskovih-vitrat-i-socialnoi-politiki-uradu/",
+   "x": "Поблизу вокзалу Терміні, на вулиці Віа Гаета група протестувальників відокремилася від основної колони й почала кидати різні предмети та димові шашки в поліцейських",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T20:34:07+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Графіки погодинних вимкнень світла на Дніпропетровщині 13 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1464755-grafiki-pogodinnih-vimknen-svitla-na-dnipropetrovsini-13-grudna/",
+   "x": "На Дніпропетровщині та у частині регіонів України 13 грудня діють обмеження споживання електроенергії. Графіки для всіх категорій споживачів застосовують протягом доби. Ситуація може змінюватися",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T20:32:36+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
+   "t": "На Львівщині 13 грудня діятимуть графіки погодинного вимкнення світла",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lviv/1464683-na-lvivsini-13-grudna-diatimut-grafiki-pogodinnogo-vimknenna-svitla/",
+   "x": "У неділю, 13 грудня, на Львівщині будуть діяти графіки погодинного відключення електроенергії. Як вимикатимуть світло? Графіки від Львівобленерго.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T20:30:39+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "lviv"
+   ]
+  },
+  {
+   "t": "🤯МЕДВЕДЄВ видав черговий ТРЕШ! Виклав відео із Зеленським та Макроном. СКАНДАЛЬНІ кадри вже В МЕРЕЖІ",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=WQ1iRYpHdnk",
+   "x": "Заступник голови Ради безпеки РФ Дмитро Медведєв знову привернув до себе увагу, опублікувавши провокативне відео в соціальних мережах. Цього разу він вирішив скористатися штучним інтелектом, аби продемонструвати своє…",
+   "i": "https://i4.ytimg.com/vi/WQ1iRYpHdnk/hqdefault.jpg",
+   "d": "2026-12-12T20:30:07+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
    "t": "На Франківщині через негоду ускладнилася ситуація на автошляхах — дорожники працюють у посиленому режимі",
    "s": "Суспільне",
    "u": "https://suspilne.media/ivano-frankivsk/1464748-na-frankivsini-cerez-negodu-uskladnilasa-situacia-na-avtoslahah-dorozniki-pracuut-u-posilenomu-rezimi/",
@@ -473,9 +563,9 @@
    "t": "Хвиля кібератак у Великій Британії: ядерне агентство частково призупинило роботу",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/WORLD/khvilja-kiberatak-u-velikij-britaniji-jaderne-ahentstvo-chastkovo-prizupinilo-robotu.html",
-   "x": "Управління з атомної енергії Великої Британії підтвердило інцидент у п'ятницю, однак поки не розкрило його причини та не повідомило про можливих винуватців.",
+   "x": "Управління з атомної енергії Великої Британії підтвердило інцидент, однак поки не розкрило його причини та не повідомило про можливих винуватців.",
    "i": "https://zn.ua/img/article/7099/63_main.webp",
-   "d": "2026-12-12T20:27:13+00:00",
+   "d": "2026-12-12T20:27:00+00:00",
    "c": [
     "statti"
    ]
@@ -526,6 +616,20 @@
    ]
   },
   {
+   "t": "На Закарпатті 13 грудня застосують графіки погодинних відключень електроенергії",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1464669-na-zakarpatti-13-grudna-zastosuut-grafiki-pogodinnih-vidklucen-elektroenergii/",
+   "x": "На Закарпатті 13 грудня діятимуть графіки погодинних відключень електроенергії. Про це інформують на сторінці Закарпаттяобленерго.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T20:17:41+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zakarpattia"
+   ]
+  },
+  {
    "t": "Чому качки можуть годинами стояти на льоду й не відморозити лапи: який секрет цих птахів",
    "s": "24 Канал",
    "u": "https://24tv.ua/interesting24/chomu-kachok-ne-merznut-lapi-vzimku-yak-vodoplavni-ptahi-zberigayut_n3225283",
@@ -559,6 +663,20 @@
    "d": "2026-12-12T20:14:24+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Погодинні вимкнення світла в Запорізькій області: графік на 13 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1464742-pogodinni-vimknenna-svitla-v-zaporizkij-oblasti-grafik-na-13-grudna/",
+   "x": "13 грудня, в Запоріжжі та області діятимуть графіки погодинних вимкнень світла. Обмеження триватимуть цілодобово для усіх 12 підчерг",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T20:11:35+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
    ]
   },
   {
@@ -741,6 +859,20 @@
    "c": [
     "holovne",
     "viyna"
+   ]
+  },
+  {
+   "t": "Як вимикатимуть світло на Волині 13 грудня: енергетики оприлюднили графік",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1464750-ak-vimikatimut-svitlo-na-volini-13-grudna-energetiki-opriludnili-grafik/",
+   "x": "У неділю, 13 грудня, у Волинській області діятимуть графіки погодинного відключення електроенергії для населення. Упродовж доби можливі зміни",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T19:57:09+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
    ]
   },
   {
@@ -1308,6 +1440,17 @@
    "v": 1
   },
   {
+   "t": "У Фінляндії розповіли, як планують укріплювати східний кордон від потенційної загрози з боку РФ",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1464707-u-finlandii-rozpovili-ak-planuut-ukripluvati-shidnij-kordon-vid-potencijnoi-zagrozi-z-boku-rf/",
+   "x": "Фінський командувач наголосив, що відповідні рішення ґрунтуються на тому, щоб події, які сталися в українській Бучі навесні 2022 року, не повторилися у Фінляндії",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T18:38:44+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Через мокрий сніг та падіння дерев у трьох районах Закарпаття зафіксували знеструмлення",
    "s": "Суспільне",
    "u": "https://suspilne.media/uzhhorod/1464733-cerez-mokrij-snig-ta-padinna-derev-u-troh-rajonah-zakarpatta-zafiksuvali-znestrumlenna/",
@@ -1364,6 +1507,17 @@
    "x": "Британський боксер Ентоні Джошуа присвятив перемогу над Тайсоном Ф'юрі своїй новонародженій доньці, а також пам'яті загиблих друзів і тренерів. Після історичного тріумфу спортсмен ледь стримував сльози, згадуючи…",
    "i": "https://24tv.ua/resources/photos/news/202612/3225073.jpg?v=1797071989000&w=1200&h=675&fit=cover",
    "d": "2026-12-12T18:36:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Україна U20 програла Угорщині у матчі за третє місце чемпіонату світу з хокею в дивізіоні IA",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1464713-ukraina-u20-prograla-ugorsini-u-matci-za-trete-misce-cempionatu-svitu-z-hokeu-v-divizioni-ia/",
+   "x": "Збірна України U20 з хокею: матч за третє місце чемпіонату світу в дивізіоні IA, як пройшла гра, результат поєдинку, підсумок турніру",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T18:35:00+00:00",
    "c": [
     "holovne"
    ]
@@ -1469,20 +1623,6 @@
    ]
   },
   {
-   "t": "На Закарпатті 13 грудня застосують графіки погодинних відключень електроенергії",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/uzhhorod/1464669-na-zakarpatti-13-grudna-zastosuut-grafiki-pogodinnih-vidklucen-elektroenergii/",
-   "x": "На Закарпатті 13 грудня діятимуть графіки погодинних відключень електроенергії. Про це інформують на сторінці Закарпаттяобленерго.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T18:17:41+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zakarpattia"
-   ]
-  },
-  {
    "t": "У Недригайлові провели акцію на підтримку зниклих безвісти та військовополонених «Я чекаю»",
    "s": "Суспільне",
    "u": "https://suspilne.media/sumy/1464719-u-nedrigajlovi-proveli-akciu-na-pidtrimku-zniklih-bezvisti-ta-vijskovopolonenih-a-cekau/",
@@ -1552,20 +1692,6 @@
    "d": "2026-12-12T18:12:00+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "Погодинні вимкнення світла в Запорізькій області: графік на 13 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1464742-pogodinni-vimknenna-svitla-v-zaporizkij-oblasti-grafik-na-13-grudna/",
-   "x": "13 грудня, в Запоріжжі та області діятимуть графіки погодинних вимкнень світла. Обмеження триватимуть цілодобово для усіх 12 підчерг",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T18:11:35+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
    ]
   },
   {
@@ -1802,20 +1928,6 @@
    ],
    "r": [
     "kherson"
-   ]
-  },
-  {
-   "t": "Як вимикатимуть світло на Волині 13 грудня: енергетики оприлюднили графік",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1464750-ak-vimikatimut-svitlo-na-volini-13-grudna-energetiki-opriludnili-grafik/",
-   "x": "У неділю, 13 грудня, у Волинській області діятимуть графіки погодинного відключення електроенергії для населення. Упродовж доби можливі зміни",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T17:57:09+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
    ]
   },
   {
@@ -2724,17 +2836,6 @@
    ]
   },
   {
-   "t": "У Фінляндії розповіли, як планують укріплювати східний кордон від потенційної загрози з боку РФ",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1464707-u-finlandii-rozpovili-ak-planuut-ukripluvati-shidnij-kordon-vid-potencijnoi-zagrozi-z-boku-rf/",
-   "x": "Фінський командувач наголосив, що відповідні рішення ґрунтуються на тому, щоб події, які сталися в українській Бучі навесні 2022 року, не повторилися у Фінляндії",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T16:38:44+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "ЗМІ: Трамп влаштує вечерю для Сі на завершення саміту G20",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/12/8067473/",
@@ -2756,17 +2857,6 @@
    ],
    "r": [
     "ivanofrankivsk"
-   ]
-  },
-  {
-   "t": "Україна U20 програла Угорщині у матчі за третє місце чемпіонату світу з хокею в дивізіоні IA",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1464713-ukraina-u20-prograla-ugorsini-u-matci-za-trete-misce-cempionatu-svitu-z-hokeu-v-divizioni-ia/",
-   "x": "Збірна України U20 з хокею: матч за третє місце чемпіонату світу в дивізіоні IA, як пройшла гра, результат поєдинку, підсумок турніру",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T16:35:00+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -15104,96 +15194,6 @@
    "v": 1,
    "r": [
     "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Не повернувся з госпіталю та чотири місяці був удома: на Буковині військового засудили за СЗЧ",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernivtsi/1464289-ne-povernuvsa-z-gospitalu-ta-cotiri-misaci-buv-udoma-na-bukovini-vijskovogo-zasudili-za-szc/",
-   "x": "На Буковині військового засудили до п'яти років ув'язнення за СЗЧ. Після консультації у військовому госпіталі він поїхав додому та понад чотири місяці не повертався на службу",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T17:20:17+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernivtsi"
-   ]
-  },
-  {
-   "t": "«Штани, куртка — все було в крові»: історія пораненої під час атаки РФ на торговельний центр у Чернігові",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1464354-stani-kurtka-vse-bulo-v-krovi-istoria-poranenoi-pid-cas-ataki-rf-na-torgovelnij-centr-u-cernigovi/",
-   "x": "68-річна Надія Зубрицька — одна з поранених ввечері 9 грудня, коли росіяни атакували торговельний центр у Чернігові. В момент атаки вона стояла на зупинці громадського транспорту, через дорогу від місця влучання",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T17:19:32+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
-   ]
-  },
-  {
-   "t": "Фейкова перевірка стажу: ПФУ попередив українців про шахраїв",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/strahoviy-stazh-yak-vidrizniti-feykoviy-list-vid-pensiynogo-fondu_n3224837",
-   "x": "Деяким пенсіонерам почали надходити електронні листи із темою \"Перевірте актуальність відомостей про страховий стаж\". У фальшивих повідомленнях адресатам пропонують уточнити дані, перейшовши за вказаним посиланням",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224837.jpg?v=1797009517000&w=1200&h=675&fit=cover",
-   "d": "2026-12-11T17:19:00+00:00",
-   "c": [
-    "ekonomika",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Трамп заявив про домовленість із Путіним щодо \"святкового припинення вогню\"",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/11/7251968/",
-   "x": "Президент США Дональд Трамп заявив, що провів \"дуже плідну розмову\" з очільником Кремля Владіміром Путіним.",
-   "i": "https://img.eurointegration.com.ua/images/doc/b/7/b7a7d95---------------.jpg",
-   "d": "2026-12-11T17:19:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "Невеликий сніг і ожеледиця: погода на Тернопільщині 12 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1464406-nevelikij-snig-i-ozeledica-pogoda-na-ternopilsini-12-grudna/",
-   "x": "12 грудня на території Тернопільської області синоптики прогнозують хмарну погоду з проясненнями. Також невеликий мокрий сніг, на дорогах ожеледицю",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T17:19:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
-   ]
-  },
-  {
-   "t": "Кличко відзвітував про наслідки атаки та підготовку Києва до зими",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/local-government/klichko-vidzvituvav-pro-naslidki-ataki-ta-pidhotovku-kijeva-do-zimi.html",
-   "x": "Тиск води на лівому березі досі знижений, міст працює в один бік, а на суботу синоптики обіцяють ожеледицю.",
-   "i": "https://zn.ua/img/article/7097/81_main.webp",
-   "d": "2026-12-11T17:18:28+00:00",
-   "c": [
-    "statti"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Трамп після розмови із Путіним повідомив про домовленість святкового перемир'я з 31 грудня по 2 січня та з 6 по 8 січня",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1251184.html",
-   "x": "Президент США Дональд Трамп повідомив, що за результатами розмови з Володмиром Путіним вдалося досягнути домовленості про святкове перемир'я.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2025/07/gzrkc/sjcH1HTrJZGY.jpg",
-   "d": "2026-12-11T17:18:21+00:00",
-   "c": [
-    "holovne"
    ]
   }
  ]
