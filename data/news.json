@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:31:04+00:00",
+ "updated": "2026-12-12T09:40:36+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -336,6 +336,31 @@
    "d": "2026-12-11T13:36:00+00:00"
   },
   {
+   "t": "Трамп декілька разів підвищував голос у розмові з Зеленським – ЗМІ",
+   "u": "https://www.pravda.com.ua/news/2026/12/12/8067425/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/8/976054/b8fcfabbe5f734457bf2fc4be5ca4a70.jpeg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/12/8067425/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/12/7251990/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/POLITICS/rozmova-mizh-trampom-i-zelenskim-bula-neprostoju-prezident-ssha-pidvishchuvav-holos-axios.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/geopolitics/pidvishhuvav-golos-dorikav-axios-diznalisya-detali-rozmovi-trampa_n3224970"
+    }
+   ],
+   "d": "2026-12-12T09:29:00+00:00"
+  },
+  {
    "t": "Сенат США ухвалив законопроєкт, щоб запобігти зупинці роботи уряду",
    "u": "https://www.eurointegration.com.ua/news/2026/12/12/7251983/",
    "i": "https://img.eurointegration.com.ua/images/doc/5/8/586823a-187494-1-large.jpg",
@@ -386,15 +411,11 @@
    "d": "2026-12-11T18:03:00+00:00"
   },
   {
-   "t": "СБУ пов'язує теракт у центрі Києва з політикою РФ зі дестабілізації України",
-   "u": "https://interfax.com.ua/news/general/1250991.html",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/gliza/W2_gEKtj7naM.jpg",
+   "t": "СБУ пов'язала з росіянами вибух авто в центрі Києва",
+   "u": "https://zn.ua/ukr/UKRAINE/sbu-povjazala-z-rosijanami-vibukh-avto-v-tsentri-kijeva.html",
+   "i": "https://zn.ua/img/article/7097/9_main.webp",
    "n": 4,
    "l": [
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1250991.html"
-    },
     {
      "s": "ZN.UA",
      "u": "https://zn.ua/ukr/UKRAINE/sbu-povjazala-z-rosijanami-vibukh-avto-v-tsentri-kijeva.html"
@@ -404,39 +425,33 @@
      "u": "https://24tv.ua/vibuh-avto-tsentri-kiyeva-ye-zagibliy-velikiy-zhitomirskiy_n3224433"
     },
     {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1250957.html"
+    },
+    {
      "s": "Українська правда",
      "u": "https://www.pravda.com.ua/news/2026/12/11/8067284/"
     }
    ],
-   "d": "2026-12-11T13:15:01+00:00"
-  },
-  {
-   "t": "Ukraine Facility: в ЄС схвалили виділення Україні близько 3 млрд євро",
-   "u": "https://www.pravda.com.ua/news/2026/12/11/8067289/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/e/975674/2e630bbb8815bcee7dee4891b8bb6583.jpeg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/11/8067289/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/11/7251924/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/economic/1250898.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1464198-rada-es-pogodila-vidilenna-ukraini-majze-3-mlrd-evro-za-programou-ukraine-facility/"
-    }
-   ],
-   "d": "2026-12-11T11:25:00+00:00"
+   "d": "2026-12-11T13:08:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "🚨ТРАГІЧНА звістка сколихнула ВСЮ КРАЇНУ. Страшні НАСЛІДКИ ПІДРИВУ АВТОБУСУ: нові ПОДРОБИЦІ",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=TeJumvWi5S4",
+   "x": "Кількість загиблих у Запоріжжі внаслідок російських ударів по маршрутці та муніципальному автобусу 11 грудня зросла до 27 людей (серед них дитина), ще 50 осіб дістали поранення. Кореспондент із Запоріжжя в ефірі 24…",
+   "i": "https://i1.ytimg.com/vi/TeJumvWi5S4/hqdefault.jpg",
+   "d": "2026-12-12T09:30:33+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1,
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
   {
    "t": "⚡БЮДЖЕТНИЙ СКАНДАЛ!💰Банкова МАХЛЮЄ з головним кошторисом країни!? 😲 Ось де зарплати військових",
    "s": "5 канал · відео",
@@ -461,6 +476,18 @@
    ],
    "r": [
     "ternopil"
+   ]
+  },
+  {
+   "t": "Трамп декілька разів підвищував голос у розмові з Зеленським – ЗМІ",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/12/8067425/",
+   "x": "Під час телефонної розмови Зеленський і Трамп обговорили святкове перемирʼя й різні позиції щодо війни. Доля ініціативи лишається невизначеною.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/8/976054/b8fcfabbe5f734457bf2fc4be5ca4a70.jpeg",
+   "d": "2026-12-12T09:29:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
    ]
   },
   {
@@ -646,7 +673,6 @@
    "t": "Вибух на збройовому заводі у Сербії повністю зруйнував центр поселення",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/12/8067424/",
-   "i": "https://img.eurointegration.com.ua/images/doc/0/2/0273d2b-screenshot-2026-12-12-095140.png",
    "d": "2026-12-12T09:06:00+00:00",
    "c": [
     "holovne",
@@ -781,18 +807,6 @@
    ],
    "r": [
     "kharkiv"
-   ]
-  },
-  {
-   "t": "Росія підняла в небо борти Ту-22: перші ракети вже в повітряному просторі України",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/karta-trivog-ukrayini-12-grudnya-2026-de-zaraz-vibuhi-shho-vidomo_n3224915",
-   "x": "Армія країни-терористки продовжує безперервний терор безпілотниками. Повітряні сили попереджають про небезпеку низку регіонів.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224915.jpg?v=1797017222000&w=1200&h=675&fit=cover",
-   "d": "2026-12-12T08:58:00+00:00",
-   "c": [
-    "holovne",
-    "viyna"
    ]
   },
   {
@@ -1163,7 +1177,6 @@
    "t": "МОЗ Сербії: Після вибухів на заводі медичну допомогу надали вже понад 600 постраждалим",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/12/8067420/",
-   "i": "https://img.eurointegration.com.ua/images/doc/0/2/0282c0b-screenshot-2026-12-12-101236.png",
    "d": "2026-12-12T08:11:00+00:00",
    "c": [
     "holovne",
@@ -1449,6 +1462,18 @@
    ]
   },
   {
+   "t": "Повітряні сили дали відбій по ракетах, але на Україну досі летять дрони: де загроза",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/karta-trivog-ukrayini-12-grudnya-2026-de-zaraz-vibuhi-shho-vidomo_n3224915",
+   "x": "Армія країни-терористки продовжує безперервний терор безпілотниками. Повітряні сили попереджають про небезпеку низку регіонів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3224915.jpg?v=1797017222000&w=1200&h=675&fit=cover",
+   "d": "2026-12-12T07:54:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
    "t": "Вибух на збройовому заводі у Сербії повністю зруйнував центр поселення",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/12/7251987/",
@@ -1550,17 +1575,6 @@
    ]
   },
   {
-   "t": "Фіт Dorofeeva і Dantes, Шугар та Kugatessa у музичних новинках тижня від «Artилерії»",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1464166-fit-dorofeeva-i-dantes-sugar-ta-kugatessa-u-muzicnih-novinkah-tizna-vid-artilerii/",
-   "x": "У новій добірці — колаборація Dorofeeva та Dantes після розлучення, мініальбом Kugatessa, бешкетний синтипоп від Nira Nira Tao, нуарний дарж-джаз від Low Desire Society, Шугар зі стаканом матчі та багато іншого.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T07:45:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Скільки доларів можна купити за раз: які ліміти діють в Україні",
    "s": "24 Канал",
    "u": "https://financy.24tv.ua/skilki-dolariv-mozhna-kupiti-odni-ruki-limiti-pravila-obminu_n3224478",
@@ -1577,6 +1591,17 @@
    "u": "https://24tv.ua/business/mozhna-buti-fop-naymanim-pratsivnikom-odnochasno-shho-kazhe-zakon_n3224215",
    "x": "Офіційне працевлаштування не заважає українцям розвивати власну справу та отримувати додатковий дохід. Закон дозволяє одночасно працювати за трудовим договором і бути ФОП. Однак для окремих категорій працівників діють…",
    "i": "https://24tv.ua/resources/photos/news/202612/3224215.jpg?v=1796939379000&w=1200&h=675&fit=cover",
+   "d": "2026-12-12T07:45:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Фіт Dorofeeva і Dantes, Шугар та Kugatessa у музичних новинках тижня від «Artилерії»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/culture/1464166-fit-dorofeeva-i-dantes-sugar-ta-kugatessa-u-muzicnih-novinkah-tizna-vid-artilerii/",
+   "x": "У новій добірці — колаборація Dorofeeva та Dantes після розлучення, мініальбом Kugatessa, бешкетний синтипоп від Nira Nira Tao, нуарний дарж-джаз від Low Desire Society, Шугар зі стаканом матчі та багато іншого.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2026-12-12T07:45:00+00:00",
    "c": [
     "holovne"
@@ -15201,32 +15226,6 @@
    "d": "2026-12-11T10:46:32+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Посол ЄС прокоментувала повідомлення про тиск на \"Українську правду\"",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/11/8067276/",
-   "x": "Катаріна Матернова наголосила на важливості незалежних медіа для демократії й підтримці з боку ЄС. Деталі позиції – у матеріалі.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/9/975643/192dddd1176c0e307825ac50bf02039c.jpeg",
-   "d": "2026-12-11T10:46:00+00:00",
-   "c": [
-    "holovne",
-    "polityka"
-   ]
-  },
-  {
-   "t": "Вибух у центрі Києва кваліфіковано як теракт: поліція веде розслідування",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/vibuh-tsentri-kiyeva-kvalifikovano-yak-terakt-politsiya-vede_n3224491",
-   "x": "У столиці 11 грудня вибухнуло авто. Унаслідок інциденту загинули 4 людини. Правоохоронні органи кваліфікували випадок як теракт.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224491.jpg?v=1796986179000&w=1200&h=675&fit=cover",
-   "d": "2026-12-11T10:46:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
    ]
   }
  ]
