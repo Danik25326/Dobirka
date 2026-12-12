@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:20:35+00:00",
+ "updated": "2026-12-12T22:31:00+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -158,11 +158,15 @@
  ],
  "top": [
   {
-   "t": "Трамп пропонував Зеленському поїхати до Москви для переговорів з Путіним",
-   "u": "https://interfax.com.ua/news/general/1251389.html",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2025/09/fasyt/m7a7Gvflmz9J.jpg",
+   "t": "Під час переговорів із Зеленським Трамп підвищував голос та вимагав від президента «поїхати на розмову до Москви» — FT",
+   "u": "https://suspilne.media/1464762-pid-cas-peregovoriv-iz-zelenskim-tramp-pidvisuvav-golos-ta-vimagav-vid-prezidenta-poihati-na-rozmovu-do-moskvi-ft/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
    "n": 6,
    "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1464762-pid-cas-peregovoriv-iz-zelenskim-tramp-pidvisuvav-golos-ta-vimagav-vid-prezidenta-poihati-na-rozmovu-do-moskvi-ft/"
+    },
     {
      "s": "Інтерфакс-Україна",
      "u": "https://interfax.com.ua/news/general/1251389.html"
@@ -181,14 +185,10 @@
     },
     {
      "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/zelenskij-pohovoriv-iz-trampom-shcho-vidomo-pro-peremirja-na-rizdvo-ta-novij-rik.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1464461-zelenskij-i-tramp-provodat-telefonnu-rozmovu/"
+     "u": "https://zn.ua/ukr/POLITICS/rozmova-mizh-trampom-i-zelenskim-bula-neprostoju-prezident-ssha-pidvishchuvav-holos-axios.html"
     }
    ],
-   "d": "2026-12-12T18:12:30+00:00"
+   "d": "2026-12-12T22:13:34+00:00"
   },
   {
    "t": "Трамп відповів, чи приїде в Україну на запрошення Зеленського",
@@ -407,29 +407,29 @@
    "d": "2026-12-12T11:21:00+00:00"
   },
   {
-   "t": "Трамп декілька разів підвищував голос у розмові з Зеленським – ЗМІ",
-   "u": "https://www.pravda.com.ua/news/2026/12/12/8067425/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/8/976054/b8fcfabbe5f734457bf2fc4be5ca4a70.jpeg",
+   "t": "Кількість загиблих унаслідок ударів РФ по громадському транспорту в Запоріжжі зросла до 27 людей, серед них — дитина",
+   "u": "https://zn.ua/ukr/war/kilkist-zahiblikh-unaslidok-udariv-rf-po-hromadskomu-transportu-v-zaporizhzhi-zrosla-do-27-ljudej-sered-nikh-ditina.html",
+   "i": "https://zn.ua/img/article/7098/69_main.webp",
    "n": 4,
    "l": [
     {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/12/8067425/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/12/7251990/"
-    },
-    {
      "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/POLITICS/rozmova-mizh-trampom-i-zelenskim-bula-neprostoju-prezident-ssha-pidvishchuvav-holos-axios.html"
+     "u": "https://zn.ua/ukr/war/kilkist-zahiblikh-unaslidok-udariv-rf-po-hromadskomu-transportu-v-zaporizhzhi-zrosla-do-27-ljudej-sered-nikh-ditina.html"
     },
     {
      "s": "24 Канал",
-     "u": "https://24tv.ua/geopolitics/pidvishhuvav-golos-dorikav-axios-diznalisya-detali-rozmovi-trampa_n3224970"
+     "u": "https://24tv.ua/rosiya-vdarila-po-gromadskomu-transportu-zaporizhzhi-ye-zagibli_n3224525"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/12/8067417/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1251287.html"
     }
    ],
-   "d": "2026-12-12T09:29:00+00:00"
+   "d": "2026-12-12T08:07:00+00:00"
   }
  ],
  "items": [
@@ -449,6 +449,28 @@
    ]
   },
   {
+   "t": "Зеленського запросили в Брюссель, українська компанія в Німеччині зазнала кібератаки. 1754 день війни",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1464749-zelenskogo-zaprosili-v-brussel-ukrainska-kompania-v-nimeccini-zaznala-kiberataki-1754-den-vijni/",
+   "x": "Трамп прокоментував запрошення Зеленського відвідати Україну — заявив, що приїде після завершення війни. Зленського запросили до Брюсселя 17 грудня",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T22:14:38+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Під час переговорів із Зеленським Трамп підвищував голос та вимагав від президента «поїхати на розмову до Москви» — FT",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1464762-pid-cas-peregovoriv-iz-zelenskim-tramp-pidvisuvav-golos-ta-vimagav-vid-prezidenta-poihati-na-rozmovu-do-moskvi-ft/",
+   "x": "Президент США Дональд Трамп під час телефонної розмови з Володимиром Зеленським підвищував голос, а також звинуватив українського президента в перешкоджанні припиненню війни",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T22:13:34+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Понад половина німців прогнозує перемогу ультраправої АдН на наступних виборах до Бундестагу — опитування",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/europe/ponad-polovina-nimtsiv-prohnozuje-peremohu-ultrapravoji-adn-na-nastupnikh-viborakh-do-bundestahu-opituvannja.html",
@@ -456,6 +478,21 @@
    "d": "2026-12-12T22:12:12+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Наступ та звільнення біля Великої Новосілки, зачистка Добропілля. Фронт на Донеччині та Луганщині 13 грудня 2026 року",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1459605-nastup-ta-zvilnenna-bila-velikoi-novosilki-zacistka-dobropilla-front-na-doneccini-ta-lugansini-13-grudna-2026-roku/",
+   "x": "Хроніка боїв на фронті в Донецькій та Луганській областях, дані Генштабу у грудні 2026, мапа і ситуація на фронті, чи захопили Костянтинівку, що на Покровському напрямку, звільнення біля Лимана — фото, відео, коментарі…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T22:07:16+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "luhansk"
    ]
   },
   {
@@ -550,17 +587,6 @@
    ]
   },
   {
-   "t": "«Був би набагато кращим». Ентоні Джошуа та Тайсон Ф'юрі можуть провести реванш: що відомо",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1464756-buv-bi-nabagato-krasim-entoni-dzosua-ta-tajson-furi-mozut-provesti-revans-so-vidomo/",
-   "x": "Ентоні Джошуа: поєдинок з британським боксером Тайсоном Ф'юрі, перемога рішенням суддів, можливий реванш між боксерами, що відомо про бій",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T21:35:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Відключення торкнуться усіх черг: які графіки діятимуть на Івано-Франківщині 13 грудня",
    "s": "24 Канал",
    "u": "https://24tv.ua/grafiki-vidklyuchennya-svitla-ivano-frankivsk-grupi-adresi-de-i-koli-ne-bude-svitla_n2955512",
@@ -650,17 +676,6 @@
    "v": 1
   },
   {
-   "t": "ATP затвердила реформу парного розряду на 2028 рік: що зміниться",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1464653-atp-zatverdila-reformu-parnogo-rozradu-na-2028-rik-so-zminitsa/",
-   "x": "Парний розряд ATP: реформа проведення турнірів у парному розряді серед чоловіків, перерозподіл коштів, що означає оновлена реформа",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T21:02:54+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Открыл Ваньке правду, и тот сразу слился | Чат рулетка",
    "s": "5 канал · відео",
    "u": "https://www.youtube.com/watch?v=ikkBPj1Zeuo",
@@ -732,6 +747,7 @@
    "t": "Глава МЗС Німеччини пояснив відсутність Путіна на G20 браком у того волі до перемовин",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/12/8067489/",
+   "i": "https://img.eurointegration.com.ua/images/doc/a/3/a34aaf1-1ce529ce-8da4-42ca-a8e2-fba1a8f0870c-w976-r1.500133654103181-fpx29.99-fpy44.99.png",
    "d": "2026-12-12T20:44:00+00:00",
    "c": [
     "holovne",
@@ -1356,17 +1372,6 @@
    ]
   },
   {
-   "t": "«Довгострокова перспектива». Чому Перро відмовився подавати протест на рішення журі щодо позбавлення подіуму у персьюті",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1464726-dovgostrokova-perspektiva-comu-perro-vidmovivsa-podavati-protest-na-risenna-zuri-sodo-pozbavlenna-podiumu-u-persuti/",
-   "x": "Кубок світу з біатлону: гонка переслідування на етапі у французькому Ансі, як пройшли змагання, історія з протестами за третє місце",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T19:39:29+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Безкоштовна комуналка взимку: які пенсіонери можуть оформити повну компенсацію",
    "s": "24 Канал",
    "u": "https://24tv.ua/economy/pilgi-komunalku-pensioneram-hto-maye-pravo-bezkoshtovnu-komunalku_n3224074",
@@ -1376,6 +1381,17 @@
    "c": [
     "holovne",
     "ekonomika"
+   ]
+  },
+  {
+   "t": "«Був би набагато кращим». Ентоні Джошуа та Тайсон Ф'юрі можуть провести реванш: що відомо",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1464756-buv-bi-nabagato-krasim-entoni-dzosua-ta-tajson-furi-mozut-provesti-revans-so-vidomo/",
+   "x": "Ентоні Джошуа: поєдинок з британським боксером Тайсоном Ф'юрі, перемога рішенням суддів, можливий реванш між боксерами, що відомо про бій",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T19:35:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1590,6 +1606,17 @@
    ]
   },
   {
+   "t": "ATP затвердила реформу парного розряду на 2028 рік: що зміниться",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1464653-atp-zatverdila-reformu-parnogo-rozradu-na-2028-rik-so-zminitsa/",
+   "x": "Парний розряд ATP: реформа проведення турнірів у парному розряді серед чоловіків, перерозподіл коштів, що означає оновлена реформа",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T19:02:54+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "⚡ЕКСТРЕНА ЗАЯВА Зеленського про ВСТУП України до ЄС! #shorts",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/shorts/I4LPtrrD8Us",
@@ -1766,17 +1793,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "У Фінляндії розповіли, як планують укріплювати східний кордон від потенційної загрози з боку РФ",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1464707-u-finlandii-rozpovili-ak-planuut-ukripluvati-shidnij-kordon-vid-potencijnoi-zagrozi-z-boku-rf/",
-   "x": "Фінський командувач наголосив, що відповідні рішення ґрунтуються на тому, щоб події, які сталися в українській Бучі навесні 2022 року, не повторилися у Фінляндії",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T18:38:44+00:00",
-   "c": [
-    "holovne"
-   ]
   },
   {
    "t": "Через мокрий сніг та падіння дерев у трьох районах Закарпаття зафіксували знеструмлення",
@@ -2186,6 +2202,7 @@
    "t": "56% німців очікують, що \"АдН\" переможе на наступних федеральних виборах",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/12/8067481/",
+   "i": "https://img.eurointegration.com.ua/images/doc/b/3/b3a267d-w-57754035.original.jpg",
    "d": "2026-12-12T18:00:00+00:00",
    "c": [
     "holovne",
@@ -2412,6 +2429,17 @@
    "c": [
     "holovne",
     "vazhlyve"
+   ]
+  },
+  {
+   "t": "«Довгострокова перспектива». Чому Перро відмовився подавати протест на рішення журі щодо позбавлення подіуму у персьюті",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1464726-dovgostrokova-perspektiva-comu-perro-vidmovivsa-podavati-protest-na-risenna-zuri-sodo-pozbavlenna-podiumu-u-persuti/",
+   "x": "Кубок світу з біатлону: гонка переслідування на етапі у французькому Ансі, як пройшли змагання, історія з протестами за третє місце",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T17:39:29+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -3175,9 +3203,21 @@
    ]
   },
   {
+   "t": "У Фінляндії розповіли, як планують укріплювати східний кордон від потенційної загрози з боку РФ",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1464707-u-finlandii-rozpovili-ak-planuut-ukripluvati-shidnij-kordon-vid-potencijnoi-zagrozi-z-boku-rf/",
+   "x": "Фінський командувач наголосив, що відповідні рішення ґрунтуються на тому, щоб події, які сталися в українській Бучі навесні 2022 року, не повторилися у Фінляндії",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T16:38:44+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "ЗМІ: Трамп влаштує вечерю для Сі на завершення саміту G20",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/12/8067473/",
+   "i": "https://img.eurointegration.com.ua/images/doc/2/4/246c2d5-244334-1-large.jpg",
    "d": "2026-12-12T16:37:00+00:00",
    "c": [
     "holovne",
@@ -3905,17 +3945,6 @@
    ]
   },
   {
-   "t": "Україна очікує відкриття останніх переговорних кластерів із ЄС до кінця року — Зеленський",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/POLITICS/ukrajina-ochikuje-vidkrittja-ostannikh-perehovornikh-klasteriv-iz-jes-do-kintsja-roku-zelenskij.html",
-   "x": "Зеленський і Кошта обговорили американську пропозицію про припинення вогню на різдвяні та новорічні свята, скоординували позиції перед самітом G20 і домовилися про пріоритети європейського порядку денного.",
-   "i": "https://zn.ua/img/article/7099/25_main.webp",
-   "d": "2026-12-12T15:32:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
    "t": "ЗМІ: відкриття аграрного кластера для України блокують Польща і Угорщина, застереження у 4 країн",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/12/7252009/",
@@ -3924,6 +3953,17 @@
    "d": "2026-12-12T15:32:00+00:00",
    "c": [
     "polityka"
+   ]
+  },
+  {
+   "t": "Україна очікує відкриття останніх переговорних кластерів із ЄС до кінця року — Зеленський",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/POLITICS/ukrajina-ochikuje-vidkrittja-ostannikh-perehovornikh-klasteriv-iz-jes-do-kintsja-roku-zelenskij.html",
+   "x": "Зеленський і Кошта обговорили американську пропозицію про припинення вогню на різдвяні та новорічні свята, скоординували позиції перед самітом G20 і домовилися про пріоритети європейського порядку денного.",
+   "i": "https://zn.ua/img/article/7099/25_main.webp",
+   "d": "2026-12-12T15:32:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -4293,6 +4333,15 @@
    "v": 1
   },
   {
+   "t": "Рішення про ще 45 мільярдів євро для України очікують уже наступного року",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/finansuvannya-ukrajini-dodatkoviy-kredit-yes-45-mlrd-yevro-u-2027-roci-828638/",
+   "d": "2026-12-12T15:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "«Нас цього не вчили»: чому українським медикам потрібна комунікація, а не лише діагностика",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/HEALTH/nas-tsoho-ne-vchili-chomu-ukrajinskim-medikam-potribna-komunikatsija-a-ne-lishe-diahnostika.html",
@@ -4300,15 +4349,6 @@
    "d": "2026-12-12T15:00:00+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "Рішення про ще 45 мільярдів євро для України очікують уже наступного року",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/finansuvannya-ukrajini-dodatkoviy-kredit-yes-45-mlrd-yevro-u-2027-roci-828638/",
-   "d": "2026-12-12T15:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -5245,6 +5285,15 @@
    "v": 1
   },
   {
+   "t": "Зброярам хочуть дати рік на валютні розрахунки замість пів року",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/oborona/valyutni-rozrahunki-kabmin-proponuye-zbilshiti-strok-dlya-opk-do-365-dniv-828639/",
+   "d": "2026-12-12T14:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "На полі фейсбучних баталій: 6 книжок, які допоможуть пережити сезон культурних сварок",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/6-knizhok-dlya-superechok-u-socmerezhah-ta-kulturi-319704/",
@@ -5252,15 +5301,6 @@
    "d": "2026-12-12T14:00:00+00:00",
    "c": [
     "zhyttia"
-   ]
-  },
-  {
-   "t": "Зброярам хочуть дати рік на валютні розрахунки замість пів року",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/oborona/valyutni-rozrahunki-kabmin-proponuye-zbilshiti-strok-dlya-opk-do-365-dniv-828639/",
-   "d": "2026-12-12T14:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -6834,6 +6874,16 @@
    "v": 1
   },
   {
+   "t": "США посилюють контроль над квантовими технологіями через загрозу шифруванню",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/tehnologiji/ssha-zaprovadzhuyut-licenziji-na-eksport-kvantovih-tehnologiy-828636/",
+   "x": "США запроваджують глобальну вимогу отримувати ліцензії на експорт окремих квантових і напівпровідникових технологій через ризики для безпеки поширених систем шифрування.",
+   "d": "2026-12-12T11:40:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Календар матчів УПЛ сезону 2026/2027",
    "s": "24 Канал",
    "u": "https://sportnews.24tv.ua/kalendar-vsih-matchiv-upl-2026-2027-data-vse-shho-vidomo_n3113841",
@@ -6843,16 +6893,6 @@
    "c": [
     "sport",
     "holovne"
-   ]
-  },
-  {
-   "t": "США посилюють контроль над квантовими технологіями через загрозу шифруванню",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/tehnologiji/ssha-zaprovadzhuyut-licenziji-na-eksport-kvantovih-tehnologiy-828636/",
-   "x": "США запроваджують глобальну вимогу отримувати ліцензії на експорт окремих квантових і напівпровідникових технологій через ризики для безпеки поширених систем шифрування.",
-   "d": "2026-12-12T11:40:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -15122,47 +15162,6 @@
    "c": [
     "holovne"
    ]
-  },
-  {
-   "t": "У двох селах на Волині встановили камери контролю швидкості: скільки це коштувало",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1464344-u-dvoh-selah-na-volini-vstanovili-kameri-kontrolu-svidkosti-skilki-ce-kostuvalo/",
-   "x": "Дві камери контролю швидкості встановили у Затурцівській громаді. До кінця наступного тижня камери планують підключити до системи контролю",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-11T17:41:13+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
-   ]
-  },
-  {
-   "t": "💥НОВІ ДЕТАЛІ ТЕР🤬КТУ у Києві. ❗СБУ ЗАЯВИЛА ПРО СЛІД РФ. ⚡ЗАЛУЖНИЙ ПІДТВЕРДИВ ЗАГИБЕЛЬ ГЕНЕРАЛА",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=OHfST3l_pSc",
-   "x": "Вибух у центрі Києва - в повітря злетіли дві автівки на вулиці Великій Житомирській у Шевченківському районі. СБУ вважає це частиною системної політики рф, яка спрямована на розхитування суспільно-політичної ситуації в…",
-   "i": "https://i4.ytimg.com/vi/OHfST3l_pSc/hqdefault.jpg",
-   "d": "2026-12-11T17:40:11+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1,
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "🚨ЧТО НАЧАЛОСЬ в Москве! Путин ПРОСИТ ПРОЩЕНИЯ у россиян (ВИДЕО). ПРИЗНАНИЕ о ЗДОРОВЬЕ подняло Кремль",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=7bBtrzLDsKE",
-   "x": "Подписывайтесь на канал Алексея Душки: ‪https://www.youtube.com/@UCw0JSZke_3f9Z0fOseHDqLA Смотрите предыдущий выпуск: https://youtu.be/isnv25-3o-g Журналист Алексей Душка ‪ @МирВранья проанализировал последние новости…",
-   "i": "https://i4.ytimg.com/vi/7bBtrzLDsKE/hqdefault.jpg",
-   "d": "2026-12-11T17:40:11+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
   }
  ]
 }
