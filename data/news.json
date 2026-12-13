@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:40:37+00:00",
+ "updated": "2026-12-13T21:50:36+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -249,35 +249,6 @@
    "d": "2026-12-13T17:22:00+00:00"
   },
   {
-   "t": "Польща разом з іншими країнами блокує відкриття аграрного кластера переговорів про вступ України до ЄС",
-   "u": "https://interfax.com.ua/news/political/1251433.html",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2025/05/kevgz/bP0DZZNjorfr.jpg",
-   "n": 5,
-   "l": [
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/political/1251433.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/vstup-ukrayini-do-yes-pid-zagrozoyu-6-krayin-vislovili-zasterezhennya_n3225282"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/europe/polshcha-visunula-dodatkovi-vimohi-dlja-vidkrittja-ahrarnoho-klastera-na-perehovorakh-pro-vstup-ukrajini-v-jes-rmf-fm.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/12/8067474/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/12/7252009/"
-    }
-   ],
-   "d": "2026-12-13T09:02:45+00:00"
-  },
-  {
    "t": "Politico: Трамп підписав тимчасовий бюджет, щоб уникнути шатдауну на свята",
    "u": "https://epravda.com.ua/svit/politico-tramp-pidpisav-timchasoviy-byudzhet-shchob-uniknuti-shatdaunu-na-svyata-828641/",
    "i": "https://img.eurointegration.com.ua/images/doc/1/8/18706d2-d41586-025-00197-x-50489244.jpg",
@@ -434,9 +405,67 @@
     }
    ],
    "d": "2026-12-13T13:36:59+00:00"
+  },
+  {
+   "t": "Польща разом з іншими країнами блокує відкриття аграрного кластера переговорів про вступ України до ЄС",
+   "u": "https://interfax.com.ua/news/political/1251433.html",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2025/05/kevgz/bP0DZZNjorfr.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/political/1251433.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/vstup-ukrayini-do-yes-pid-zagrozoyu-6-krayin-vislovili-zasterezhennya_n3225282"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/europe/polshcha-visunula-dodatkovi-vimohi-dlja-vidkrittja-ahrarnoho-klastera-na-perehovorakh-pro-vstup-ukrajini-v-jes-rmf-fm.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/12/8067474/"
+    }
+   ],
+   "d": "2026-12-13T09:02:45+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Манікюр, який збиратиме компліменти на свята: 6 найкрасивіших трендів цієї зими",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/lady24/manikyur-zimovi-svyata-6-idey-shho-zaraz-trendi-foto_n3225550",
+   "x": "Зимові свята – чудовий привід оновити манікюр і додати образу святкового настрою.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3225550.jpg?v=1797197889000&w=1200&h=675&fit=cover",
+   "d": "2026-12-13T21:48:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Боєць Третього корпусу керував НРК з Лондона під час українських змагань з технологічного спорту",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/military/poraneniy-boyets-zsu-keruvav-nrk-iz-londona-peremig-zmagannyah_n3225631",
+   "x": "Боєць і ветеран Третього армійського корпусу Руслан Книш на псевдо \"Плємяш\" дистанційно керував наземним роботизованим комплексом (НРК) з Лондона під час всеукраїнських змагань з технологічного спорту. Його команда…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3225631.jpg?v=1797197045000&w=1200&h=675&fit=cover",
+   "d": "2026-12-13T21:41:14+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Третій удар з вересня: у Воронежі знову атакували завод синтетичного каучуку",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/tretij-udar-z-veresnja-u-voronezhi-znovu-atakuvali-zavod-sintetichnoho-kauchuku.html",
+   "x": "OSINT-аналітики вважають цей наліт найвдалішим, проте офіційного підтвердження від Генштабу ЗСУ поки немає.",
+   "i": "https://zn.ua/img/article/7101/41_main.webp",
+   "d": "2026-12-13T21:41:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
   {
    "t": "Подарували квартиру з боргами: чи доведеться платити новому власнику",
    "s": "24 Канал",
@@ -480,6 +509,20 @@
    "d": "2026-12-13T21:29:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Воює на САУ «Богдана» та тримає оборону на Донеччині: історія начальника штабу 55-ї артбригади «Агата» (Відео)",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1464188-voue-na-sau-bogdana-ta-trimae-oboronu-na-doneccini-istoria-nacalnika-stabu-55-i-artbrigadi-agata-video/",
+   "x": "Начальник штабу дивізіону 55-ї артбригади Микола «Агат» розповів про оборону Донеччини, роботу на САУ «Богдана» та зміни через ударні БпЛА.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-13T21:28:22+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
    ]
   },
   {
@@ -794,7 +837,7 @@
    ]
   },
   {
-   "t": "Італія U17 вперше в історії стала чемпіоном світу з футболу",
+   "t": "Збірна Італії вперше в історії виграла чемпіонат світу U17 з футболу",
    "s": "Суспільне",
    "u": "https://suspilne.media/sport/1464998-italia-u17-vperse-v-istorii-stala-cempionom-svitu-z-futbolu/",
    "x": "Чемпіонат світу з футболу-2026 серед юнаків до 17 років: фінальний матч між збірними Італії та Іспанії, хто став чемпіоном світу-2026",
@@ -1295,20 +1338,6 @@
    ]
   },
   {
-   "t": "У Кам'янському на Дніпропетровщині внаслідок стрілянини загинув чоловік",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1251492.html",
-   "x": "У Кам'янському в неділю внаслідок стрілянини загинув 54-річний чоловік, повідомляє поліція Дніпропетровської області.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2021/03/HUU05rBUzWgU.jpg",
-   "d": "2026-12-13T19:03:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
-   ]
-  },
-  {
    "t": "На Кіровоградщині 14 грудня електрику відключатимуть погодинно: графік",
    "s": "Суспільне",
    "u": "https://suspilne.media/kropyvnytskiy/1464926-na-kirovogradsini-14-grudna-elektriku-vidklucatimut-pogodinno-grafik/",
@@ -1320,6 +1349,20 @@
    ],
    "r": [
     "kirovohrad"
+   ]
+  },
+  {
+   "t": "У Кам'янському на Дніпропетровщині внаслідок стрілянини загинув чоловік",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1251492.html",
+   "x": "У Кам'янському в неділю внаслідок стрілянини загинув 54-річний чоловік, повідомляє поліція Дніпропетровської області.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2021/03/HUU05rBUzWgU.jpg",
+   "d": "2026-12-13T19:03:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
    ]
   },
   {
@@ -1481,18 +1524,6 @@
    ]
   },
   {
-   "t": "У Франції партія \"Зелених\" підтримала на виборах ультралівого Меланшона",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/13/8067583/",
-   "i": "https://img.eurointegration.com.ua/images/doc/c/3/c395786-melenchon-resize.png",
-   "d": "2026-12-13T18:50:00+00:00",
-   "c": [
-    "holovne",
-    "vazhlyve",
-    "polityka"
-   ]
-  },
-  {
    "t": "На Львівщині 14 грудня діятимуть графіки погодинного вимкнення світла",
    "s": "Суспільне",
    "u": "https://suspilne.media/lviv/1464983-na-lvivsini-14-grudna-diatimut-grafiki-pogodinnogo-vimknenna-svitla/",
@@ -1504,6 +1535,18 @@
    ],
    "r": [
     "lviv"
+   ]
+  },
+  {
+   "t": "У Франції партія \"Зелених\" підтримала на виборах ультралівого Меланшона",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/13/8067583/",
+   "i": "https://img.eurointegration.com.ua/images/doc/c/3/c395786-melenchon-resize.png",
+   "d": "2026-12-13T18:50:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "polityka"
    ]
   },
   {
@@ -1766,17 +1809,6 @@
    ]
   },
   {
-   "t": "Будинок у горах за 12 тисяч доларів: яке житло купила американка в Японії",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/realestate24/amerikanka-kupila-pokinutiy-budinok-yaponiyi-za-12-tisyach-dolariv_n3225598",
-   "x": "25-річна американка придбала двоповерховий будинок у горах Японії лише за 12 тисяч доларів. Хоча в ньому близько 15 років ніхто не жив, стан житла дозволяв заселитися одразу.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3225598.jpg?v=1797185763000&w=1200&h=675&fit=cover",
-   "d": "2026-12-13T18:20:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "На Пантеоні Героїв у Тернополі запалили Вифлеємський вогонь миру",
    "s": "Суспільне",
    "u": "https://suspilne.media/ternopil/1464977-na-panteoni-geroiv-u-ternopoli-zapalili-vifleemskij-vogon-miru/",
@@ -1788,6 +1820,17 @@
    ],
    "r": [
     "ternopil"
+   ]
+  },
+  {
+   "t": "Будинок у горах за 12 тисяч доларів: яке житло купила американка в Японії",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/realestate24/amerikanka-kupila-pokinutiy-budinok-yaponiyi-za-12-tisyach-dolariv_n3225598",
+   "x": "25-річна американка придбала двоповерховий будинок у горах Японії лише за 12 тисяч доларів. Хоча в ньому близько 15 років ніхто не жив, стан житла дозволяв заселитися одразу.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3225598.jpg?v=1797185763000&w=1200&h=675&fit=cover",
+   "d": "2026-12-13T18:20:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -15256,56 +15299,6 @@
    ],
    "r": [
     "vinnytsia"
-   ]
-  },
-  {
-   "t": "Безоплатний проїзд у Дніпрі: в ОВА повідомили, що не мають інформації про держфінансування",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1464679-bezoplatnij-proizd-u-dnipri-v-ova-povidomili-so-ne-maut-informacii-pro-derzfinansuvanna/",
-   "x": "Дніпропетровська обласна військова адміністрація не має інформації про механізм запровадження та фінансування програми «Державні маршрути підтримки», яка має передбачати безкоштовний проїзд у громадському транспорті з…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T15:35:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
-   ]
-  },
-  {
-   "t": "Понад 150 українських брендів і 35 майстер-класів: в Одесі проходить зимовий фестиваль «Гешефт»",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1464692-ponad-150-ukrainskih-brendiv-i-35-majster-klasiv-v-odesi-prohodit-zimovij-festival-geseft/",
-   "x": "В Одесі проходить зимовий фестиваль «Гешефт», який відзначає 15-річчя. Понад 150 українських брендів, 35 майстер-класів, концерти та розваги для дітей.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T15:34:53+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "odesa"
-   ]
-  },
-  {
-   "t": "ЗМІ: відкриття аграрного кластера для України блокують Польща і Угорщина, застереження у 4 країн",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/12/7252009/",
-   "x": "Польща разом із групою кількох країн блокує початок переговорів щодо вступу України до ЄС у сфері сільського господарства.",
-   "i": "https://img.eurointegration.com.ua/images/doc/2/a/2a17c71-zdjecie-ilustracyjne-966x643-181c3f59.jpg",
-   "d": "2026-12-12T15:32:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "Україна очікує відкриття останніх переговорних кластерів із ЄС до кінця року — Зеленський",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/POLITICS/ukrajina-ochikuje-vidkrittja-ostannikh-perehovornikh-klasteriv-iz-jes-do-kintsja-roku-zelenskij.html",
-   "x": "Зеленський і Кошта обговорили американську пропозицію про припинення вогню на різдвяні та новорічні свята, скоординували позиції перед самітом G20 і домовилися про пріоритети європейського порядку денного.",
-   "i": "https://zn.ua/img/article/7099/25_main.webp",
-   "d": "2026-12-12T15:32:00+00:00",
-   "c": [
-    "statti"
    ]
   }
  ]
