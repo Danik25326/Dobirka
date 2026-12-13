@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:40:34+00:00",
+ "updated": "2026-12-13T00:50:35+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -188,7 +188,7 @@
      "u": "https://zn.ua/ukr/POLITICS/rozmova-mizh-trampom-i-zelenskim-bula-neprostoju-prezident-ssha-pidvishchuvav-holos-axios.html"
     }
    ],
-   "d": "2026-12-12T22:13:34+00:00"
+   "d": "2026-12-12T20:13:34+00:00"
   },
   {
    "t": "ЄС підтримав ініціативу святкового перемир’я: Зеленського запросили на зустріч у Брюсселі",
@@ -220,18 +220,18 @@
    "d": "2026-12-12T22:43:00+00:00"
   },
   {
-   "t": "Трамп відповів на запрошення Зеленського відвідати Україну і назвав умову",
-   "u": "https://zn.ua/ukr/usa/tramp-vidpoviv-na-zaproshennja-zelenskoho-vidvidati-ukrajinu-i-nazvav-umovu.html",
-   "i": "https://zn.ua/img/article/7099/53_main.webp",
+   "t": "Трамп відповів, чи приїде в Україну на запрошення Зеленського",
+   "u": "https://suspilne.media/1464753-tramp-vidpoviv-ci-priide-v-ukrainu-na-zaprosenna-zelenskogo/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
    "n": 5,
    "l": [
     {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/usa/tramp-vidpoviv-na-zaproshennja-zelenskoho-vidvidati-ukrajinu-i-nazvav-umovu.html"
-    },
-    {
      "s": "Суспільне",
      "u": "https://suspilne.media/1464753-tramp-vidpoviv-ci-priide-v-ukrainu-na-zaprosenna-zelenskogo/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/usa/tramp-vidpoviv-na-zaproshennja-zelenskoho-vidvidati-ukrajinu-i-nazvav-umovu.html"
     },
     {
      "s": "24 Канал",
@@ -246,7 +246,7 @@
      "u": "https://www.pravda.com.ua/news/2026/12/11/8067392/"
     }
    ],
-   "d": "2026-12-12T19:00:00+00:00"
+   "d": "2026-12-12T20:35:09+00:00"
   },
   {
    "t": "Прем'єр Бельгії вдруге подав у відставку: цього разу король її прийняв",
@@ -437,6 +437,20 @@
   }
  ],
  "items": [
+  {
+   "t": "Понад 30 тисяч людей виїхали з прифронтової Дніпропетровщини за рік: як проходить евакуація",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/evakuatsiya-dnipropetrovshhini-yak-ponad-30-tisyach-lyudey-viyihali_n3225200",
+   "x": "Протягом 2026 року прифронтові населені пункти Дніпропетровщини залишили понад 30,4 тисячі людей, серед них – майже 9 тисяч дітей. Найбільше евакуйованих виїжджають із громад Синельниківського та Нікопольського районів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3225200.jpg?v=1797088898000&w=1200&h=675&fit=cover",
+   "d": "2026-12-13T00:41:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
   {
    "t": "Від початку доби на фронті відбулося 116 бойових зіткнень, РФ застосувала 3590 дронів-камікадзе – Генштаб",
    "s": "Інтерфакс-Україна",
@@ -688,17 +702,6 @@
    ]
   },
   {
-   "t": "Під час переговорів із Зеленським Трамп підвищував голос та вимагав від президента «поїхати на розмову до Москви» — FT",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1464762-pid-cas-peregovoriv-iz-zelenskim-tramp-pidvisuvav-golos-ta-vimagav-vid-prezidenta-poihati-na-rozmovu-do-moskvi-ft/",
-   "x": "Президент США Дональд Трамп під час телефонної розмови з Володимиром Зеленським підвищував голос, а також звинуватив українського президента в перешкоджанні припиненню війни",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T22:13:34+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Понад половина німців прогнозує перемогу ультраправої АдН на наступних виборах до Бундестагу — опитування",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/europe/ponad-polovina-nimtsiv-prohnozuje-peremohu-ultrapravoji-adn-na-nastupnikh-viborakh-do-bundestahu-opituvannja.html",
@@ -815,17 +818,6 @@
    ]
   },
   {
-   "t": "«Був би набагато кращим». Ентоні Джошуа та Тайсон Ф'юрі можуть провести реванш: що відомо",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1464756-buv-bi-nabagato-krasim-entoni-dzosua-ta-tajson-furi-mozut-provesti-revans-so-vidomo/",
-   "x": "Ентоні Джошуа: поєдинок з британським боксером Тайсоном Ф'юрі, перемога рішенням суддів, можливий реванш між боксерами, що відомо про бій",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T21:35:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Відключення торкнуться усіх черг: які графіки діятимуть на Івано-Франківщині 13 грудня",
    "s": "24 Канал",
    "u": "https://24tv.ua/grafiki-vidklyuchennya-svitla-ivano-frankivsk-grupi-adresi-de-i-koli-ne-bude-svitla_n2955512",
@@ -915,17 +907,6 @@
    "v": 1
   },
   {
-   "t": "ATP затвердила реформу парного розряду на 2028 рік: що зміниться",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1464653-atp-zatverdila-reformu-parnogo-rozradu-na-2028-rik-so-zminitsa/",
-   "x": "Парний розряд ATP: реформа проведення турнірів у парному розряді серед чоловіків, перерозподіл коштів, що означає оновлена реформа",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T21:02:54+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Открыл Ваньке правду, и тот сразу слился | Чат рулетка",
    "s": "5 канал · відео",
    "u": "https://www.youtube.com/watch?v=ikkBPj1Zeuo",
@@ -997,7 +978,6 @@
    "t": "Глава МЗС Німеччини пояснив відсутність Путіна на G20 браком у того волі до перемовин",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/12/8067489/",
-   "i": "https://img.eurointegration.com.ua/images/doc/a/3/a34aaf1-1ce529ce-8da4-42ca-a8e2-fba1a8f0870c-w976-r1.500133654103181-fpx29.99-fpy44.99.png",
    "d": "2026-12-12T20:44:00+00:00",
    "c": [
     "holovne",
@@ -1039,6 +1019,17 @@
    ],
    "r": [
     "cherkasy"
+   ]
+  },
+  {
+   "t": "Трамп відповів, чи приїде в Україну на запрошення Зеленського",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1464753-tramp-vidpoviv-ci-priide-v-ukrainu-na-zaprosenna-zelenskogo/",
+   "x": "Президент США Дональд Трамп заявив, що приїде на запрошення українського президента Володимира Зеленського в Україну «колись» після завершення війни",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T20:35:09+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1129,17 +1120,6 @@
    "d": "2026-12-12T20:29:00+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "Україна в овертаймі програла Угорщині в матчі Європейського кубка націй",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1464738-ukraina-v-overtajmi-prograla-ugorsini-v-matci-evropejskogo-kubka-nacij/",
-   "x": "Європейський кубок націй з хокею: матч між збірними України та Угорщини, як пройшла гра, результат поєдинку, наступний матч збірної України",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T20:28:06+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -1238,28 +1218,14 @@
    ]
   },
   {
-   "t": "«Провів з травмою три раунди». Джошуа госпіталізували після бою з Ф'юрі: у чому причина",
+   "t": "Під час переговорів із Зеленським Трамп підвищував голос та вимагав від президента «поїхати на розмову до Москви» — FT",
    "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1464714-proviv-z-travmou-tri-raundi-dzosua-gospitalizuvali-pisla-bou-z-furi-u-comu-pricina/",
-   "x": "Ентоні Джошуа звернувся до лікарні після перемоги над Тайсоном Ф'юрі у 12-раундовому поєдинку за пояс WBA Super: промоутер Едді Хірн повідомив про підозру на перелом щелепи у боксера",
+   "u": "https://suspilne.media/1464762-pid-cas-peregovoriv-iz-zelenskim-tramp-pidvisuvav-golos-ta-vimagav-vid-prezidenta-poihati-na-rozmovu-do-moskvi-ft/",
+   "x": "Президент США Дональд Трамп під час телефонної розмови з Володимиром Зеленським підвищував голос, а також звинуватив українського президента в перешкоджанні припиненню війни",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T20:14:24+00:00",
+   "d": "2026-12-12T20:13:34+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Погодинні вимкнення світла в Запорізькій області: графік на 13 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1464742-pogodinni-vimknenna-svitla-v-zaporizkij-oblasti-grafik-na-13-grudna/",
-   "x": "13 грудня, в Запоріжжі та області діятимуть графіки погодинних вимкнень світла. Обмеження триватимуть цілодобово для усіх 12 підчерг",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T20:11:35+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
    ]
   },
   {
@@ -1634,6 +1600,17 @@
    ]
   },
   {
+   "t": "«Був би набагато кращим». Ентоні Джошуа та Тайсон Ф'юрі можуть провести реванш: що відомо",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1464756-buv-bi-nabagato-krasim-entoni-dzosua-ta-tajson-furi-mozut-provesti-revans-so-vidomo/",
+   "x": "Ентоні Джошуа: поєдинок з британським боксером Тайсоном Ф'юрі, перемога рішенням суддів, можливий реванш між боксерами, що відомо про бій",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T19:35:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "⚡рОСІЯН ВИБИЛU з позицій ❗ОПЕРАЦІЯ «КИТ» ЗЛАМАЛА ФРОНТ рф 💥НАЖИВО ЗУХВАЛІ деталі",
    "s": "5 канал · відео",
    "u": "https://www.youtube.com/watch?v=gXf4BeJJM98",
@@ -1830,6 +1807,17 @@
    ],
    "r": [
     "ternopil"
+   ]
+  },
+  {
+   "t": "ATP затвердила реформу парного розряду на 2028 рік: що зміниться",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1464653-atp-zatverdila-reformu-parnogo-rozradu-na-2028-rik-so-zminitsa/",
+   "x": "Парний розряд ATP: реформа проведення турнірів у парному розряді серед чоловіків, перерозподіл коштів, що означає оновлена реформа",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T19:02:54+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2083,17 +2071,6 @@
    ]
   },
   {
-   "t": "Трамп відповів, чи приїде в Україну на запрошення Зеленського",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1464753-tramp-vidpoviv-ci-priide-v-ukrainu-na-zaprosenna-zelenskogo/",
-   "x": "Президент США Дональд Трамп заявив, що приїде на запрошення українського президента Володимира Зеленського в Україну «колись» після завершення війни",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T18:35:09+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Україна U20 програла Угорщині у матчі за третє місце чемпіонату світу з хокею в дивізіоні IA",
    "s": "Суспільне",
    "u": "https://suspilne.media/sport/1464713-ukraina-u20-prograla-ugorsini-u-matci-za-trete-misce-cempionatu-svitu-z-hokeu-v-divizioni-ia/",
@@ -2149,6 +2126,17 @@
    "x": "Українець купив стару занедбану хату, у якій спочатку планував лише переклеїти шпалери та помити вікна. Однак замість косметичного ремонту чоловік витратив пів року на демонтаж і майже повністю розібрав будинок.",
    "i": "https://24tv.ua/resources/photos/news/202612/3225262.jpg?v=1797099763000&w=1200&h=675&fit=cover",
    "d": "2026-12-12T18:30:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Україна в овертаймі програла Угорщині в матчі Європейського кубка націй",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1464738-ukraina-v-overtajmi-prograla-ugorsini-v-matci-evropejskogo-kubka-nacij/",
+   "x": "Європейський кубок націй з хокею: матч між збірними України та Угорщини, як пройшла гра, результат поєдинку, наступний матч збірної України",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T18:28:06+00:00",
    "c": [
     "holovne"
    ]
@@ -2255,6 +2243,17 @@
    ]
   },
   {
+   "t": "«Провів з травмою три раунди». Джошуа госпіталізували після бою з Ф'юрі: у чому причина",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1464714-proviv-z-travmou-tri-raundi-dzosua-gospitalizuvali-pisla-bou-z-furi-u-comu-pricina/",
+   "x": "Ентоні Джошуа звернувся до лікарні після перемоги над Тайсоном Ф'юрі у 12-раундовому поєдинку за пояс WBA Super: промоутер Едді Хірн повідомив про підозру на перелом щелепи у боксера",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T18:14:24+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Трамп пропонував Зеленському поїхати до Москви для переговорів з Путіним",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1251389.html",
@@ -2274,6 +2273,20 @@
    "d": "2026-12-12T18:12:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Погодинні вимкнення світла в Запорізькій області: графік на 13 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1464742-pogodinni-vimknenna-svitla-v-zaporizkij-oblasti-grafik-na-13-grudna/",
+   "x": "13 грудня, в Запоріжжі та області діятимуть графіки погодинних вимкнень світла. Обмеження триватимуть цілодобово для усіх 12 підчерг",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-12T18:11:35+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
    ]
   },
   {
@@ -2440,7 +2453,6 @@
    "t": "56% німців очікують, що \"АдН\" переможе на наступних федеральних виборах",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/12/8067481/",
-   "i": "https://img.eurointegration.com.ua/images/doc/b/3/b3a267d-w-57754035.original.jpg",
    "d": "2026-12-12T18:00:00+00:00",
    "c": [
     "holovne",
@@ -3433,7 +3445,6 @@
    "t": "ЗМІ: Трамп влаштує вечерю для Сі на завершення саміту G20",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/12/8067473/",
-   "i": "https://img.eurointegration.com.ua/images/doc/2/4/246c2d5-244334-1-large.jpg",
    "d": "2026-12-12T16:37:00+00:00",
    "c": [
     "holovne",
@@ -4161,17 +4172,6 @@
    ]
   },
   {
-   "t": "ЗМІ: відкриття аграрного кластера для України блокують Польща і Угорщина, застереження у 4 країн",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/12/7252009/",
-   "x": "Польща разом із групою кількох країн блокує початок переговорів щодо вступу України до ЄС у сфері сільського господарства.",
-   "i": "https://img.eurointegration.com.ua/images/doc/2/a/2a17c71-zdjecie-ilustracyjne-966x643-181c3f59.jpg",
-   "d": "2026-12-12T15:32:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
    "t": "Україна очікує відкриття останніх переговорних кластерів із ЄС до кінця року — Зеленський",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/POLITICS/ukrajina-ochikuje-vidkrittja-ostannikh-perehovornikh-klasteriv-iz-jes-do-kintsja-roku-zelenskij.html",
@@ -4180,6 +4180,17 @@
    "d": "2026-12-12T15:32:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "ЗМІ: відкриття аграрного кластера для України блокують Польща і Угорщина, застереження у 4 країн",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/12/7252009/",
+   "x": "Польща разом із групою кількох країн блокує початок переговорів щодо вступу України до ЄС у сфері сільського господарства.",
+   "i": "https://img.eurointegration.com.ua/images/doc/2/a/2a17c71-zdjecie-ilustracyjne-966x643-181c3f59.jpg",
+   "d": "2026-12-12T15:32:00+00:00",
+   "c": [
+    "polityka"
    ]
   },
   {
@@ -15159,17 +15170,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Ставки підуть униз, а реальний прибуток зросте: чого чекати від депозитів у 2027 році",
-   "s": "24 Канал",
-   "u": "https://financy.24tv.ua/depoziti-2027-rotsi-chomu-realna-dohidnist-vkladiv-mozhe-zrosti_n3224629",
-   "x": "У 2027 році зниження відсоткових ставок за гривневими депозитами може збігтися зі збільшенням реальної дохідності заощаджень за умови сприятливої економічної ситуації. З огляду на ймовірне пом'якшення монетарної…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224629.jpg?v=1796993904000&w=1200&h=675&fit=cover",
-   "d": "2026-12-11T18:00:00+00:00",
-   "c": [
-    "holovne"
    ]
   }
  ]
