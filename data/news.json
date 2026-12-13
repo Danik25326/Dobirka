@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:30:55+00:00",
+ "updated": "2026-12-13T08:40:44+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -407,32 +407,84 @@
    "d": "2026-12-13T06:29:00+00:00"
   },
   {
-   "t": "Сили оборони уразили виробництво компонентів ракет у Великому Новгороді – Генштаб",
-   "u": "https://interfax.com.ua/news/general/1251359.html",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "t": "Вибухи на заводі у Сербії за звуком нагадували бомбардування НАТО 30 років тому — мер румунської комуни",
+   "u": "https://zn.ua/ukr/WORLD/vibukh-na-zavodi-serbiji-nahaduvav-bombarduvannja-bombarduvannja-nato-30-rokiv-tomu-mer-rumunskoji-komuni.html",
+   "i": "https://zn.ua/img/article/7098/83_main.webp",
    "n": 4,
    "l": [
     {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1251359.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1464640-sili-oboroni-urazili-u-velikomu-novgorodi-zavod-zalucenij-do-virobnictva-iskanderiv-i-kindzaliv/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/velikiy-novgorod-droni-atakuvali-zavod-planet-yakiy-viroblyaye_n3224988"
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/WORLD/vibukh-na-zavodi-serbiji-nahaduvav-bombarduvannja-bombarduvannja-nato-30-rokiv-tomu-mer-rumunskoji-komuni.html"
     },
     {
      "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/12/8067396/"
+     "u": "https://www.pravda.com.ua/news/2026/12/12/8067439/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/vibuhi-oboronnomu-zavodi-serbiyi-pochuli-rumuniyi-detali-nadzvichaynoyi_n3225089"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/12/7251994/"
     }
    ],
-   "d": "2026-12-12T13:37:37+00:00"
+   "d": "2026-12-12T12:18:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "У Києві дороги від снігу та ожеледиці очищають 125 одиниць техніки",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1251430.html",
+   "x": "У столиці триває протиожеледна обробка та розчищення доріг і тротуарів від снігу, задіяно 125 одиниць спецтехніки \"Київавтодору\", повідомляє КМДА.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2021/12/kMAnX7JKcB73.jpg",
+   "d": "2026-12-13T08:35:52+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Житомир повністю знеструмлений",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/13/8067527/",
+   "x": "У Житомирі 13 грудня через проведення аварійно-відновлювальних робіт тимчасово відсутнє електропостачання в усьому місті.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/5/976469/4503d4b9df7eba3aa6337315cc1691f5.jpeg",
+   "d": "2026-12-13T08:32:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ],
+   "r": [
+    "zhytomyr"
+   ]
+  },
+  {
+   "t": "Гроші приносять мішками: Росія створила багатомільярдну мережу обходу санкцій через криптовалюту — FT",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/WORLD/hroshi-prinosjat-mishkami-rosija-stvorila-bahatomiljardnu-merezhu-obkhodu-sanktsij-cherez-kriptovaljutu-ft.html",
+   "x": "Як свідчить витік внутрішніх документів компанії А7, лише за пів року через криптогаманці Tether пройшли понад $10 млрд.",
+   "i": "https://zn.ua/img/article/7100/23_main.webp",
+   "d": "2026-12-13T08:32:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "⚡ФЕЛЬШТИНСКИЙ: Трамп и Путин уже ЗАПУСТИЛИ НЕЧТО! Вот и причина секретного ВИЗИТА главы ФБР в Москву",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=lBJBFr9GKyU",
+   "x": "Американский историк российского происхождения, критик путинского режима, доктор истории и философии Юрий Фельштинский вместе с ведущей 24 Канала Софией Трощук обсудили последние события. В частности, директор ФБР Кэш…",
+   "i": "https://i1.ytimg.com/vi/lBJBFr9GKyU/hqdefault.jpg",
+   "d": "2026-12-13T08:30:05+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
   {
    "t": "Росія завдала ударів по Рівненській області: є поранена",
    "s": "ZN.UA",
@@ -3266,7 +3318,8 @@
    "d": "2026-12-13T01:23:00+00:00",
    "c": [
     "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "ekonomika"
    ]
   },
   {
@@ -8634,6 +8687,15 @@
    "v": 1
   },
   {
+   "t": "Зброярам хочуть дати рік на валютні розрахунки замість пів року",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/oborona/valyutni-rozrahunki-kabmin-proponuye-zbilshiti-strok-dlya-opk-do-365-dniv-828639/",
+   "d": "2026-12-12T14:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "На полі фейсбучних баталій: 6 книжок, які допоможуть пережити сезон культурних сварок",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/6-knizhok-dlya-superechok-u-socmerezhah-ta-kulturi-319704/",
@@ -8641,15 +8703,6 @@
    "d": "2026-12-12T14:00:00+00:00",
    "c": [
     "zhyttia"
-   ]
-  },
-  {
-   "t": "Зброярам хочуть дати рік на валютні розрахунки замість пів року",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/oborona/valyutni-rozrahunki-kabmin-proponuye-zbilshiti-strok-dlya-opk-do-365-dniv-828639/",
-   "d": "2026-12-12T14:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -10268,6 +10321,16 @@
    "v": 1
   },
   {
+   "t": "США посилюють контроль над квантовими технологіями через загрозу шифруванню",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/tehnologiji/ssha-zaprovadzhuyut-licenziji-na-eksport-kvantovih-tehnologiy-828636/",
+   "x": "США запроваджують глобальну вимогу отримувати ліцензії на експорт окремих квантових і напівпровідникових технологій через ризики для безпеки поширених систем шифрування.",
+   "d": "2026-12-12T11:40:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Календар матчів УПЛ сезону 2026/2027",
    "s": "24 Канал",
    "u": "https://sportnews.24tv.ua/kalendar-vsih-matchiv-upl-2026-2027-data-vse-shho-vidomo_n3113841",
@@ -10277,16 +10340,6 @@
    "c": [
     "sport",
     "holovne"
-   ]
-  },
-  {
-   "t": "США посилюють контроль над квантовими технологіями через загрозу шифруванню",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/tehnologiji/ssha-zaprovadzhuyut-licenziji-na-eksport-kvantovih-tehnologiy-828636/",
-   "x": "США запроваджують глобальну вимогу отримувати ліцензії на експорт окремих квантових і напівпровідникових технологій через ризики для безпеки поширених систем шифрування.",
-   "d": "2026-12-12T11:40:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -15113,51 +15166,6 @@
    "d": "2026-12-12T00:33:00+00:00",
    "c": [
     "viyna",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Французьку журналістку звинуватили у тому, що вона вигадала поїздку до КНДР, аби написати книгу",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1464496-francuzku-zurnalistku-zvinuvatili-u-tomu-so-vona-vigadala-poizdku-do-kndr-abi-napisati-knigu/",
-   "x": "Французьку журналістку Анн-Ізабель Толле звинуватили у тому, що вона вигадала розповідь про участь у Пхеньянському марафоні, аби написати книгу. Експерти сумніваються, що вона взагалі відвідувала Північну Корею",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-12T00:21:57+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Є два сценарії: Усик назвав пріоритетного суперника для бою в наступному році",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/SPORT/je-dva-stsenariji-usik-nazvav-prioritetnoho-supernika-dlja-pojedinku-nastupnoho-roku.html",
-   "x": "Український боксер поки що точно не знає, як складеться ситуація.",
-   "i": "https://zn.ua/img/article/7098/41_main.webp",
-   "d": "2026-12-12T00:05:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Ожеледиця та сніг: синоптик розповів про погоду у вихідні",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/UKRAINE/ozheleditsja-ta-snih-sinoptik-rozpoviv-pro-pohodu-u-vikhidni-.html",
-   "x": "Очікується мінлива погода.",
-   "i": "https://zn.ua/img/article/7098/27_main.webp",
-   "d": "2026-12-12T00:00:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "У Великому Новгороді атакували підприємство \"Планета\", яке виробляє компоненти для російських ракет",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/12/8067396/",
-   "x": "У Росії під атаку потрапило підприємство \"ОКБ-Планета\", пов'язане з виробництвом електроніки для ракетних комплексів.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/5/975958/25990fd18ea85dfbd82e660369f68797.jpeg",
-   "d": "2026-12-11T23:48:00+00:00",
-   "c": [
-    "vazhlyve",
     "holovne"
    ]
   }
