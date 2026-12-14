@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:30:56+00:00",
+ "updated": "2026-12-14T22:40:37+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -422,12 +422,23 @@
  ],
  "items": [
   {
+   "t": "Гутерреш залишить посаду 31 грудня: що буде з ООН, якщо наступника не оберуть",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/WORLD/huterresh-zalishit-posadu-31-hrudnja-shcho-bude-z-oon-jakshcho-nastupnika-ne-oberut.html",
+   "x": "Статут ООН не передбачає чіткого механізму дій на випадок завершення повноважень генсека без обрання наступника.",
+   "i": "https://zn.ua/img/article/7103/63_main.webp",
+   "d": "2026-12-14T22:33:57+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Свобода діяти самостійно: американський словник обрав слово 2026 року",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/WORLD/svoboda-dijati-samostijno-amerikanskij-slovnik-obrav-slovo-2026-roku.html",
    "x": "Merriam-Webster назвав ним agency, бо цьогоріч здатність діяти самостійно отримали не лише люди, а й ШІ-агенти.",
    "i": "https://zn.ua/img/article/7103/69_main.webp",
-   "d": "2026-12-14T22:29:25+00:00",
+   "d": "2026-12-14T22:29:00+00:00",
    "c": [
     "statti"
    ]
@@ -449,7 +460,7 @@
    "u": "https://zn.ua/ukr/UKRAINE/ukrajina-ta-ssha-uzhodili-parametri-povnoho-pripinennja-vohnju-na-svjata-zelenskij.html",
    "x": "Україна готова забезпечити повне припинення вогню.",
    "i": "https://zn.ua/img/article/7103/65_main.webp",
-   "d": "2026-12-14T22:21:06+00:00",
+   "d": "2026-12-14T22:21:00+00:00",
    "c": [
     "statti"
    ]
@@ -464,6 +475,21 @@
    "c": [
     "holovne",
     "viyna"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Росіяни вдарили КАБами по Запоріжжю: 7 постраждалих, серед них дитина",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/15/8067774/",
+   "x": "У результаті атаки керованими авіабомбами по Запоріжжю 14 грудня постраждали сім людей, серед них 13-річна дівчинка. Пошкоджені житлові та нежитлові будівлі.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/8/977608/988367af6cdc45261fa555f41c22ca4c.jpeg",
+   "d": "2026-12-14T22:18:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
    ],
    "r": [
     "zaporizhzhia"
@@ -4287,8 +4313,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/1/977469/41bcbafca2585c6f8639052797c7e2f8.jpeg",
    "d": "2026-12-14T16:37:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ],
    "r": [
     "kyiv"
@@ -15003,31 +15029,6 @@
    ],
    "r": [
     "ternopil"
-   ]
-  },
-  {
-   "t": "Землетрус у Китаї забрав життя понад 60 людей",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1465036-zemletrus-u-kitai-zabrav-zitta-ponad-60-ludej/",
-   "x": "Згідно з повідомленнями місцевої влади, у провінції Ганьсу внаслідок землетрусу загинуло щонайменше 59 людей, а ще 116 — зазнали поранень. У Нінся-Хуейському автономному районі загинуло двоє людей, п'ятеро травмовані",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-14T06:59:39+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Як минула доба на Харківщині: три пожежі через обстріли, пошкоджені будинки та медзаклад, бої на двох напрямках",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1465044-kharkivshchyna-doba-14-hrudnia-pozhezhi-obstrily-boi/",
-   "x": "За добу на Харківщині сталися три пожежі через обстріли в Ізюмському районі, пошкоджені будинки й медзаклад, тривали бої. Зведення станом на 14 грудня",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-14T06:59:06+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
    ]
   }
  ]
