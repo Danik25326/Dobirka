@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:10:39+00:00",
+ "updated": "2026-12-15T12:20:39+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -183,6 +183,31 @@
    "d": "2026-12-15T11:25:26+00:00"
   },
   {
+   "t": "ВАКС виправдав ексдиректора департаменту безпеки «Укренерго» у справі про закупівлю бронежилетів",
+   "u": "https://suspilne.media/1465670-vaks-vipravdav-eksdirektora-departamentu-bezpeki-ukrenergo-u-spravi-pro-zakupivlu-broneziteliv/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1465670-vaks-vipravdav-eksdirektora-departamentu-bezpeki-ukrenergo-u-spravi-pro-zakupivlu-broneziteliv/"
+    },
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/energetika/vaks-vipravdav-eksdirektora-departamentu-bezpeki-ukrenergo-u-spravi-pro-bronezhileti-828708/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/15/8067830/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1252320.html"
+    }
+   ],
+   "d": "2026-12-15T10:56:34+00:00"
+  },
+  {
    "t": "Норвегія виділить майже $20 млн на безпеку українських АЕС",
    "u": "https://www.pravda.com.ua/news/2026/12/15/8067839/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/e/977919/7e40ec6294fdfbd2d2564cdd6c76f7e2.jpeg",
@@ -206,31 +231,6 @@
     }
    ],
    "d": "2026-12-15T10:31:00+00:00"
-  },
-  {
-   "t": "Суд виправдав експосадовця Укренерго у справі на 10 мільйонів",
-   "u": "https://epravda.com.ua/energetika/vaks-vipravdav-eksdirektora-departamentu-bezpeki-ukrenergo-u-spravi-pro-bronezhileti-828708/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/b/977881/6bacacb372b0f1e7213b123ecbd4c18f.jpeg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Економічна правда",
-     "u": "https://epravda.com.ua/energetika/vaks-vipravdav-eksdirektora-departamentu-bezpeki-ukrenergo-u-spravi-pro-bronezhileti-828708/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/15/8067830/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1252320.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1465670-vaks-vipravdav-eksdirektora-departamentu-bezpeki-ukrenergo-u-spravi-pro-zakupivlu-broneziteliv/"
-    }
-   ],
-   "d": "2026-12-15T09:40:00+00:00"
   },
   {
    "t": "Навроцький закликав G20 не лише зберегти, а й посилити санкції проти РФ",
@@ -390,6 +390,120 @@
  ],
  "items": [
   {
+   "t": "Заступник керівника податкової Донеччини затриманий за підозрою в передачі РФ даних про українські підприємства ВПК",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1252467.html",
+   "x": "Працівники Державного бюро розслідувань за сприяння Служби безпеки України затримали заступника начальника Головного управління Державної податкової служби в Донецькій області, який передавав російській Федеральній…",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2021/02/IEuWPRY2zLYx.jpg",
+   "d": "2026-12-15T12:19:35+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
+   ]
+  },
+  {
+   "t": "Росія знищує товари, а бізнес має платити податки: які прогалини є в законодавстві",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/ECONOMICS/rosija-znishchuje-tovari-a-biznes-maje-platiti-podatki-jaki-prohalini-je-v-zakonodavstvi.html",
+   "x": "Імпортери опинилися у гірших умовах, ніж виробники.",
+   "i": "https://zn.ua/img/article/7104/89_main.webp",
+   "d": "2026-12-15T12:17:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Опозиційні політсили Італії, які хочуть перемогти Мелоні на виборах, не змогли узгодити спільну позицію щодо України",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1465698-opozicijni-politsili-italii-aki-hocut-peremogti-meloni-na-viborah-ne-zmogli-uzgoditi-spilnu-poziciu-sodo-ukraini/",
+   "x": "Еллі Шляйн, лідерка лівоцентристської Демократичної партії, та Джузеппе Конте, очільник «Руху 5 зірок», заявили, що обговорення триватимуть, але не повідомили про досягнення жодного прогресу в питанні позиції щодо…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-15T12:16:49+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У Мукачеві затвердили бюджет громади на 2027 рік: куди спрямують гроші",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1465705-u-mukacevi-zatverdili-budzet-gromadi-na-2027-rik-kudi-spramuut-grosi/",
+   "x": "У Мукачеві затвердили бюджет громади на 2027 рік. Доходи запланували на рівні 2,3 млрд грн, видатки — 2,39 млрд грн. Найбільше коштів спрямують на освіту — понад 1,34 млрд грн. Ще 313,8 млн грн передбачили на ЖКГ",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-15T12:16:41+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zakarpattia"
+   ]
+  },
+  {
+   "t": "Житель Куп'янщини загинув через удар БпЛА",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1465726-zitel-kupansini-zaginuv-cerez-udar-bpla/",
+   "x": "63-річний житель Старовірівки загинув через влучання російського безпілотника вранці 14 грудня, повідомив керівник Куп'янської РВА Андрій Канашевич",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-15T12:16:27+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
+   "t": "\"Сідали в таксі та їхали\": в уряді розповіли, скільки спортсменів втекли з України",
+   "s": "24 Канал",
+   "u": "https://sportnews.24tv.ua/sidali-taksi-yihali-uryadi-rozpovili-skilki-sportsmeniv-utekli_n3226717",
+   "x": "Міністр молоді та спорту України Матвій Бідний розповів про те, як спортсмени їздять з України на міжнародні змагання. А також назвав число тих атлетів, які втекли та не повернулись.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3226717.jpg?v=1797335721000&w=1200&h=675&fit=cover",
+   "d": "2026-12-15T12:15:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "РФ атакувала п'ять енергооб'єктів та ремонтний автомобіль \"ДТЕК\" на Дніпропетровщині",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1252460.html",
+   "x": "Ворог атакував дронами та ракетою п'ять енергооб'єктів \"ДТЕК Дніпровські електромережі\", в результаті чого пошкоджено обладнання та транспорт і виникли пожежі, повідомила група \"ДТЕК\" у вівторок.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/01/holmm/KuIkC3ZVssOy.jpg",
+   "d": "2026-12-15T12:12:07+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
+   "t": "Ольга Харлан не стримала сліз під час святкування пів року донечки: зворушливе відео",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/show24/olga-harlan-zvorushila-video-pershogo-pivrichchya-donki-arianni_n3226738",
+   "x": "Українська фехтувальниця Ольга Харлан разом із коханим, італійським спортсменом Луїджі Самеле, відсвяткувала особливу сімейну дату – їхній донечці Аріанні виповнилося шість місяців.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3226738.jpg?v=1797336331000&w=1200&h=675&fit=cover",
+   "d": "2026-12-15T12:10:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
+   ]
+  },
+  {
+   "t": "Президент Фінляндії заявляє про можливу катастрофу через ШІ: коли вона може статися",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/tech/prezident-finlyandiyi-poperediv-pro-katastrofu-cherez-shtuchniy_n3226729",
+   "x": "Лідери країн G20 на саміті у Флориді заговорили про небезпеку штучного інтелекту. Президент Фінляндії Александер Стубб прогнозує катастрофу, пов'язану з ШІ в тій чи іншій формі, протягом найближчих шести місяців.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3226729.jpg?v=1797336439000&w=1200&h=675&fit=cover",
+   "d": "2026-12-15T12:10:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Пєсков назвав «очікуваною» критику європейських лідерів на адресу РФ на саміті G20",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/WORLD/pjeskov-pro-kritiku-lideriv-jevropi-cherez-pozitsiju-putina-shchodo-ukrajini-na-g20-vona-ochikuvana.html",
@@ -423,20 +537,6 @@
    ]
   },
   {
-   "t": "Завдяки фотопасткам, лісова охорона на Чернігівщині викрила чотирьох чоловіків, які незаконно вполювали дикого кабана",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1465706-zavdaki-fotopastkam-lisova-ohorona-na-cernigivsini-vikrila-cotiroh-colovikiv-aki-nezakonno-vpoluvali-dikogo-kabana/",
-   "x": "На Ніжинщині Чернігівської області лісова охорона викрила чотирьох чоловіків, які незаконно вполювали дикого кабана. Більше про цю історію читайте далі",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-15T12:08:37+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
-   ]
-  },
-  {
    "t": "У Краматорську парамедики поліції пішки доправили до лікарні жінку з пораненням грудної клітки",
    "s": "Суспільне",
    "u": "https://suspilne.media/donbas/1465685-u-kramatorsku-paramediki-policii-piski-dopravili-do-likarni-zinku-z-poranennam-grudnoi-klitki/",
@@ -462,6 +562,17 @@
    ],
    "r": [
     "kharkiv"
+   ]
+  },
+  {
+   "t": "Гетманцев обвинуватив кілька великих ФПГ в ухиленні від оподаткування та закликав запровадити реєстр олігархів",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/economic/1252446.html",
+   "x": "Декілька великих фінансово-промислових груп (ФПГ) протягом великої війни вивели з країни десятки мільярдів гривень, одночасно ухилившись від їх оподаткування з необґрунтованим використанням зниженої ставки податку на…",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2025/07/tpzpe/CrNQRaRDIWPj.jpg",
+   "d": "2026-12-15T12:03:54+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -755,7 +866,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/e/977952/7e7df412f9e5ec3eeea5c27b4c94075f.jpeg",
    "d": "2026-12-15T11:49:00+00:00",
    "c": [
-    "holovne"
+    "holovne",
+    "vazhlyve"
    ],
    "r": [
     "zaporizhzhia"
@@ -1310,6 +1422,20 @@
    ]
   },
   {
+   "t": "Росіяни знову обстріляли лікарню в Білозерці на Херсонщині: попри пошкодження заклад продовжує працювати",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1465556-rosiani-znovu-obstrilali-likarnu-v-bilozerci-na-hersonsini-popri-poskodzenna-zaklad-prodovzue-pracuvati/",
+   "x": "Російська армія знову обстріляла лікарню в Білозерці. Пошкоджені два корпуси. Від початку повномасштабної війни медзаклад атакували понад 50 разів",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-15T11:16:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
    "t": "ТРИВОЖНА ЗВІСТКА від СТЕРНЕНКА! Українців обурили рішенням. Послухайте, що сталось",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=tYAgKfmN238",
@@ -1691,6 +1817,17 @@
    ],
    "r": [
     "ivanofrankivsk"
+   ]
+  },
+  {
+   "t": "ВАКС виправдав ексдиректора департаменту безпеки «Укренерго» у справі про закупівлю бронежилетів",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1465670-vaks-vipravdav-eksdirektora-departamentu-bezpeki-ukrenergo-u-spravi-pro-zakupivlu-broneziteliv/",
+   "x": "ВАКС визнав невинуватим ексдиректора департаменту безпеки «Укренерго» у вчиненні зловживання службовим становищем, вчиненого за попередньою змовою групою осіб",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-15T10:56:34+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2401,8 +2538,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3226630.jpg?v=1797329530000&w=1200&h=675&fit=cover",
    "d": "2026-12-15T10:15:53+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -2490,8 +2627,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3226606.jpg?v=1797328538000&w=1200&h=675&fit=cover",
    "d": "2026-12-15T10:11:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -2523,6 +2660,20 @@
    "x": "Приблизно 23 мільйони гривень на місяць обходитиметься виконання урядової програми у Чернігові, яка стартувала 15 грудня 2026 року. Про це у коментарі Суспільному повідомив начальник управління транспорту.",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2026-12-15T10:09:09+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "chernihiv"
+   ]
+  },
+  {
+   "t": "Завдяки фотопасткам лісова охорона на Чернігівщині викрила чотирьох чоловіків, які незаконно вполювали дикого кабана",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernihiv/1465706-zavdaki-fotopastkam-lisova-ohorona-na-cernigivsini-vikrila-cotiroh-colovikiv-aki-nezakonno-vpoluvali-dikogo-kabana/",
+   "x": "На Ніжинщині Чернігівської області лісова охорона викрила чотирьох чоловіків, які незаконно вполювали дикого кабана. Більше про цю історію читайте далі",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-15T10:08:37+00:00",
    "c": [
     "holovne"
    ],
@@ -2918,7 +3069,7 @@
    ]
   },
   {
-   "t": "Сили оборони України уразили підприємство у Тамбовській області Росії",
+   "t": "Сили оборони України уразили підприємство в Тамбовській області Росії",
    "s": "Суспільне",
    "u": "https://suspilne.media/1465714-sili-oboroni-ukraini-urazili-pidpriemstvo-u-tambovskij-oblasti-rosii/",
    "x": "14 грудня Сили оборони України уразили лінійну виробничо-диспетчерську станцію «Никольское» в районі Новонікольського Тамбовської області Росії",
@@ -3773,20 +3924,6 @@
    ]
   },
   {
-   "t": "Росіяни знову обстріляли лікарню в Білозерці на Херсонщині: попри пошкодження заклад продовжує працювати",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1465556-rosiani-znovu-obstrilali-likarnu-v-bilozerci-na-hersonsini-popri-poskodzenna-zaklad-prodovzue-pracuvati/",
-   "x": "Російська армія знову обстріляла лікарню в Білозерці. Пошкоджені два корпуси. Від початку повномасштабної війни медзаклад атакували понад 50 разів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-15T09:16:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kherson"
-   ]
-  },
-  {
    "t": "В Ізюмі запрацював безплатний проїзд: програму поширили на всю громаду за межі 20-кілометрової зони",
    "s": "Суспільне",
    "u": "https://suspilne.media/kharkiv/1465595-v-izumi-zapracuvav-bezplatnij-proizd-programu-posirili-na-vsu-gromadu-za-mezi-20-kilometrovoi-zoni/",
@@ -4401,17 +4538,6 @@
    "d": "2026-12-15T08:57:00+00:00",
    "c": [
     "zhyttia"
-   ]
-  },
-  {
-   "t": "ВАКС виправдав ексдиректора департаменту безпеки «Укренерго» у справі про закупівлю бронежилетів",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1465670-vaks-vipravdav-eksdirektora-departamentu-bezpeki-ukrenergo-u-spravi-pro-zakupivlu-broneziteliv/",
-   "x": "ВАКС визнав невинуватим ексдиректора департаменту безпеки «Укренерго» у вчиненні зловживання службовим становищем, вчиненого за попередньою змовою групою осіб",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-15T08:56:34+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -14810,126 +14936,6 @@
    "d": "2026-12-14T14:50:00+00:00",
    "c": [
     "ekonomika"
-   ]
-  },
-  {
-   "t": "З початку повномасштабного вторгнення у Харкові були пошкоджені понад 11 тис. будинків: скільки вдалося відновити",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1465353-z-pocatku-povnomasstabnogo-vtorgnenna-u-harkovi-buli-poskodzeni-ponad-11-tis-budinkiv-skilki-vdalosa-vidnoviti/",
-   "x": "Понад 4 тисячі будинків, які були пошкоджені внаслідок російських ударів, відремонтували у Харкові з початку повномасштабного вторгнення, повідомив міський голова Ігор Терехов",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-14T14:50:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
-   "t": "У справі щодо підпалу центрів комплектування змінився прокурор",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1465357-u-spravi-sodo-pidpalu-centriv-komplektuvanna-zminivsa-prokuror/",
-   "x": "У Зарічному районному суді Сум продовжили розгляд справи щодо підпалу центрів комплектування та автівок військових. скоєні у листопаді 2024 року. У справі змінився прокурор через переведення попереднього в інший регіон",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-14T14:49:30+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У Львові 14-річному хлопцю із саркомою Юїнга видалили пухлину та зберегли ногу",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lviv/1465312-u-lvovi-14-ricnomu-hlopcu-iz-sarkomou-uinga-vidalili-puhlinu-ta-zberegli-nogu/",
-   "x": "У Центрі дитячої медицини у Львові 14-річному Владиславу із Тернополя видалили злоякісну пухлину великогомілкової кістки та провели органозберігаючу операцію, щоб уникнути ампутації.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-14T14:49:18+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "lviv"
-   ]
-  },
-  {
-   "t": "Уряд запустить цифровий облік працевлаштування іноземців через систему \"Обрій\" та \"Дію\"",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/telecom/1251996.html",
-   "x": "Кабінет Міністрів вдосконалить електронну взаємодію між держорганами та цифровізацію моніторингу працевлаштування іноземців та осіб без громадянства, йдеться на сайті Міністерства економіки та довкілля в понеділок.",
-   "d": "2026-12-14T14:48:14+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "В Ірландії наголосили, що важливо відкрити останні кластери для України і Молдови цього тижня",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/14/7252113/",
-   "x": "В Ірландії нагадали про важливість відкриття останніх двох кластерів для України та Молдови – там сподіваються, що це вийде зробити вже цього тижня.",
-   "i": "https://img.eurointegration.com.ua/images/doc/2/7/2720ac7-ireland-resize.png",
-   "d": "2026-12-14T14:48:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "Кіт покусав чотирьох дітей і жінку: на Сумщині зафіксували 27-й випадок сказу",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1465355-kit-pokusav-cotiroh-ditej-i-zinku-na-sumsini-zafiksuvali-27-j-vipadok-skazu/",
-   "x": "У селі Пустовійтівка Роменської громади підтвердили сказ у домашнього кота. Тварина подряпала та покусала п'ятьох місцевих жителів, серед яких четверо дітей і доросла жінка. Усім постраждалим призначили курс…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-14T14:47:33+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
-   ]
-  },
-  {
-   "t": "Українці підтримали петицію про присвоєння звання Героя України військовій Лані \"Саті\" Чорногорській",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/lani-chornogorskiy-iz-zaporizhzhya-prosyat-dati-zvannya-geroya-ukrajini-319751/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/1/9/153073/19ef5b9eb908238b46f5105070411ff5.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-14T14:47:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
-   "t": "В Одесі судитимуть підприємця за викрадення електроенергії та легалізацію понад мільйона гривень",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1465342-v-odesi-suditimut-pidpriemca-za-vikradenna-elektroenergii-ta-legalizaciu-ponad-miljona-griven/",
-   "x": "В Одесі судитимуть підприємця за викрадення електроенергії та легалізацію понад мільйона гривень від роботи зарядних станцій. Збитки ТЕЦ перевищили 513 тисяч гривень. Йому загрожує до шести років ув'язнення",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-14T14:46:37+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "odesa"
-   ]
-  },
-  {
-   "t": "Віз ікру і консерви: на «Ягодині» у водія автобуса вилучили продуктів на майже 2 мільйони гривень",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1465230-viz-ikru-i-konservi-na-agodini-u-vodia-avtobusa-vilucili-produktiv-na-majze-2-miljoni-griven/",
-   "x": "На Ягодині викрили водія рейсового автобуса, який віз в Україну приховані товари — червону ікру, консерви з морепродуків загальною вартість майже 2 мільйони гривень",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-14T14:46:23+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "ISU відбиратиме у країн право проводити змагання у разі недопуску «нейтральних» спортсменів",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1465346-isu-moze-pozbavlati-kraini-prava-na-provedenna-zmagan-cerez-nedopusk-nejtralnih-sportsmeniv/",
-   "x": "Міжнародний союз ковзанярів: заява щодо можливої втрати місць проведення турнірів через недопуск росіян, що відомо про рішення, що воно означає",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-14T14:45:13+00:00",
-   "c": [
-    "holovne"
    ]
   }
  ]
