@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:01:12+00:00",
+ "updated": "2026-12-15T00:10:40+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -224,35 +224,6 @@
    "d": "2026-12-14T20:26:00+00:00"
   },
   {
-   "t": "Трамп, Путін і решта лідерів виступили на саміті G20: що вони заявили про Україну та війну",
-   "u": "https://24tv.ua/promova-trampa-samiti-g20-14122026-golovni-zayavi-shho-skazav_n3226237",
-   "i": "https://24tv.ua/resources/photos/news/202612/3226237.jpg?v=1797267162000&w=1200&h=675&fit=cover",
-   "n": 5,
-   "l": [
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/promova-trampa-samiti-g20-14122026-golovni-zayavi-shho-skazav_n3226237"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1465431-putin-vistupiv-na-samiti-g20-u-maami-pro-so-govoriv/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/14/8067731/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/14/7252127/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/usa/tramp-khoche-shanoblivoho-stavlennja-do-putina-pid-chas-joho-vistupu-na-samiti-g20.html"
-    }
-   ],
-   "d": "2026-12-14T19:40:00+00:00"
-  },
-  {
    "t": "Зеленський заявив про затримки з ракетами для Patriot і NASAMS та поставив під сумнів пояснення США",
    "u": "https://www.pravda.com.ua/news/2026/12/14/8067678/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/d/977182/5d6514f7f7e070eb43fbb04b44af3b68.jpeg",
@@ -280,6 +251,31 @@
     }
    ],
    "d": "2026-12-14T12:17:00+00:00"
+  },
+  {
+   "t": "Трамп, Путін і решта лідерів виступили на саміті G20: що вони заявили про Україну та війну",
+   "u": "https://24tv.ua/promova-trampa-samiti-g20-14122026-golovni-zayavi-shho-skazav_n3226237",
+   "i": "https://24tv.ua/resources/photos/news/202612/3226237.jpg?v=1797267162000&w=1200&h=675&fit=cover",
+   "n": 4,
+   "l": [
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/promova-trampa-samiti-g20-14122026-golovni-zayavi-shho-skazav_n3226237"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1465431-putin-vistupiv-na-samiti-g20-u-maami-pro-so-govoriv/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/14/8067731/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/14/7252127/"
+    }
+   ],
+   "d": "2026-12-14T19:40:00+00:00"
   },
   {
    "t": "Росіяни атакували транспортну інфраструктуру в Дніпрі, наслідки уточнюються",
@@ -448,6 +444,15 @@
    ]
   },
   {
+   "t": "У МЗС Росії викликали посолку ЄС через плани використання російських активів для України",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/15/8067778/",
+   "d": "2026-12-14T23:27:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Бернем про кібератаку РФ: Британія рішуче захищатиме свої інтереси, але ескалації не прагне",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/15/8067777/",
@@ -544,7 +549,6 @@
    "t": "Бернем заявив, що ніколи не погодиться приєднати Британію до єврозони",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/15/8067775/",
-   "i": "https://img.eurointegration.com.ua/images/doc/5/9/59589a6--------resize.png",
    "d": "2026-12-14T22:35:00+00:00",
    "c": [
     "holovne",
@@ -611,7 +615,7 @@
    ]
   },
   {
-   "t": "Росіяни вдарили КАБами по Запоріжжю: 7 постраждалих, серед них дитина",
+   "t": "Росіяни вдарили КАБами по Запоріжжю: 9 постраждалих, серед них дитина",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/15/8067774/",
    "x": "У результаті атаки керованими авіабомбами по Запоріжжю 14 грудня постраждали сім людей, серед них 13-річна дівчинка. Пошкоджені житлові та нежитлові будівлі.",
@@ -968,7 +972,6 @@
    "t": "Мерц – Лаврову: Ви не боретесь з нацистами в Україні, війна має припинитися на початку 2027",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/14/8067767/",
-   "i": "https://img.eurointegration.com.ua/images/doc/9/d/9d15465-merz.png",
    "d": "2026-12-14T21:01:00+00:00",
    "c": [
     "holovne",
@@ -2265,7 +2268,6 @@
    "t": "Глава ЄК – Путіну: Ви можете покласти край війні у будь-який день, чому б не сьогодні?",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/14/8067758/",
-   "i": "https://img.eurointegration.com.ua/images/doc/e/8/e8c3b1a-hzhtik1xwaalzs9.jpg",
    "d": "2026-12-14T19:05:00+00:00",
    "c": [
     "holovne",
@@ -2433,17 +2435,6 @@
    ]
   },
   {
-   "t": "До ВР подали альтернативну версію антикорупційної стратегії, від якої залежать кошти від ЄС",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/14/7252139/",
-   "x": "Народний депутат Ярослав Железняк заявив, що зареєстрував альтернативний законопроєкт антиурядової стратегії, як альтернативу версії від Кабміну.",
-   "i": "https://img.eurointegration.com.ua/images/doc/f/9/f94a8bf-eu-ukraine-resize.png",
-   "d": "2026-12-14T18:59:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
    "t": "Уряд виплачуватиме аграріям до 4,7 тис. грн за гектар землі з фортифікаційними спорудами",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/ECONOMICS/urjad-viplachuvatime-ahrarijam-do-4-7-tis-hrn-za-hektar-zemli-z-fortifikatsijnimi-sporudami.html",
@@ -2452,6 +2443,17 @@
    "d": "2026-12-14T18:59:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "До ВР подали альтернативну версію антикорупційної стратегії, від якої залежать кошти від ЄС",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/14/7252139/",
+   "x": "Народний депутат Ярослав Железняк заявив, що зареєстрував альтернативний законопроєкт антиурядової стратегії, як альтернативу версії від Кабміну.",
+   "i": "https://img.eurointegration.com.ua/images/doc/f/9/f94a8bf-eu-ukraine-resize.png",
+   "d": "2026-12-14T18:59:00+00:00",
+   "c": [
+    "polityka"
    ]
   },
   {
@@ -2884,7 +2886,6 @@
    "t": "Сербія визнала вибух на оборонному заводі екологічною катастрофою",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/14/8067749/",
-   "i": "https://img.eurointegration.com.ua/images/doc/b/0/b0212f2-nnjyi0kk.jpg",
    "d": "2026-12-14T18:19:00+00:00",
    "c": [
     "holovne",
@@ -3271,6 +3272,16 @@
    ]
   },
   {
+   "t": "«Радіо Свобода»: нові санкції ЄС торкнуться ексканцлера Німеччини Герхарда Шредера",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/europe/radio-svoboda-novi-sanktsiji-jes-torknutsja-ekskantslera-nimechchini-herkharda-shredera.html",
+   "i": "https://zn.ua/img/article/7103/13_main.webp",
+   "d": "2026-12-14T17:47:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "У МЗС Росії викликали посолку ЄС через плани використання російських активів для України",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/14/7252133/",
@@ -3279,16 +3290,6 @@
    "d": "2026-12-14T17:47:00+00:00",
    "c": [
     "polityka"
-   ]
-  },
-  {
-   "t": "«Радіо Свобода»: нові санкції ЄС торкнуться ексканцлера Німеччини Герхарда Шредера",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/europe/radio-svoboda-novi-sanktsiji-jes-torknutsja-ekskantslera-nimechchini-herkharda-shredera.html",
-   "i": "https://zn.ua/img/article/7103/13_main.webp",
-   "d": "2026-12-14T17:47:00+00:00",
-   "c": [
-    "statti"
    ]
   },
   {
@@ -3689,8 +3690,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/8/977499/b823ba19380678d4718be9406bda7576.jpeg",
    "d": "2026-12-14T17:22:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -15029,17 +15030,6 @@
    ],
    "r": [
     "kherson"
-   ]
-  },
-  {
-   "t": "Трамп хоче «шанобливого» ставлення до Путіна під час його виступу на саміті G20",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/usa/tramp-khoche-shanoblivoho-stavlennja-do-putina-pid-chas-joho-vistupu-na-samiti-g20.html",
-   "x": "Прем'єр Британії вже заявив, що не бойкотуватиме виступ російського диктатора, аби протистояти йому.",
-   "i": "https://zn.ua/img/article/7101/77_main.webp",
-   "d": "2026-12-14T07:04:00+00:00",
-   "c": [
-    "statti"
    ]
   }
  ]
