@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:40:38+00:00",
+ "updated": "2026-12-15T21:50:37+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -187,6 +187,31 @@
    "d": "2026-12-15T13:44:00+00:00"
   },
   {
+   "t": "Росіяни атакували Київ балістикою: 7 людей загинули і 12 постраждали",
+   "u": "https://www.pravda.com.ua/news/2026/12/15/8067939/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/9/978386/a95e65837bfe133163dce14670f1c44b.jpeg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/15/8067939/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/kyiv/1465948-rosia-atakuvala-kiiv-balistikou-poskodzena-kriticna-infrastruktura-e-postrazdali/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/rosijani-obstriljali-tri-rajoni-zaporizhzhja-chetvero-poranenikh-.html"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1252651.html"
+    }
+   ],
+   "d": "2026-12-15T20:46:00+00:00"
+  },
+  {
    "t": "Королева Швеції закликала підтримати Україну: за пів години зібрали близько $2 млн",
    "u": "https://zn.ua/ukr/europe/koroleva-shvetsiji-zaklikala-pidtrimati-ukrajinu-za-piv-hodini-zibrali-blizko-2-mln.html",
    "i": "https://zn.ua/img/article/7105/57_main.webp",
@@ -262,6 +287,48 @@
    "d": "2026-12-15T16:10:56+00:00"
   },
   {
+   "t": "Зеленський готовий залишити посаду та більше не балотуватися, якщо Росія припинить війну",
+   "u": "https://zn.ua/ukr/POLITICS/zelenskij-hotovij-zalishiti-posadu-ta-bilshe-ne-balotuvatisja-jakshcho-rosija-pripinit-vijnu.html",
+   "i": "https://zn.ua/img/article/7105/77_main.webp",
+   "n": 3,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/POLITICS/zelenskij-hotovij-zalishiti-posadu-ta-bilshe-ne-balotuvatisja-jakshcho-rosija-pripinit-vijnu.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1465983-zelenskij-gotovij-ne-balotuvatisa-na-majbutnih-viborah-akso-rosia-pogoditsa-pripiniti-vijnu/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1252786.html"
+    }
+   ],
+   "d": "2026-12-15T21:47:41+00:00"
+  },
+  {
+   "t": "У Дніпрі внаслідок російського ракетного удару загинула жінка",
+   "u": "https://www.pravda.com.ua/news/2026/12/15/8067949/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/f/978404/ef56e06080d4f372ace718dda18d0335.jpeg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/15/8067949/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/dnipro/1465976-cerez-raketnu-ataku-po-dnipru-zaginuli-37-ricna-zinka/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1252773.html"
+    }
+   ],
+   "d": "2026-12-15T21:45:00+00:00"
+  },
+  {
    "t": "Готуйтеся до знеструмлень: графіки відключень світла на Львівщині на 16 грудня",
    "u": "https://24tv.ua/grafik-vidklyuchennya-svitla-lviv-grupa-de-yakoyi-godini-ne-bude_n2579848",
    "i": "https://24tv.ua/resources/photos/news/202406/2579848.jpg?v=1792221771000&w=1200&h=675&fit=cover",
@@ -281,27 +348,6 @@
     }
    ],
    "d": "2026-12-15T21:35:00+00:00"
-  },
-  {
-   "t": "Зеленський готовий не балотуватися на майбутніх виборах, якщо Росія погодиться припинити війну",
-   "u": "https://suspilne.media/1465983-zelenskij-gotovij-ne-balotuvatisa-na-majbutnih-viborah-akso-rosia-pogoditsa-pripiniti-vijnu/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1465983-zelenskij-gotovij-ne-balotuvatisa-na-majbutnih-viborah-akso-rosia-pogoditsa-pripiniti-vijnu/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/POLITICS/zelenskij-hotovij-zalishiti-posadu-ta-bilshe-ne-balotuvatisja-jakshcho-rosija-pripinit-vijnu.html"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1252786.html"
-    }
-   ],
-   "d": "2026-12-15T21:30:14+00:00"
   },
   {
    "t": "Мерц назвав виступ Путіна на саміті G20 \"повним провалом\"",
@@ -344,51 +390,84 @@
     }
    ],
    "d": "2026-12-15T19:20:00+00:00"
-  },
-  {
-   "t": "У Сеймі Латвії відклали до січня розгляд заборони транзиту зерна з РФ та Білорусі",
-   "u": "https://www.pravda.com.ua/news/2026/12/15/8067913/",
-   "i": "https://img.eurointegration.com.ua/images/doc/2/9/29673d0-a6b86f9d-0901-4f70-b562-5bf979aa3f46.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/15/8067913/"
-    },
-    {
-     "s": "Економічна правда",
-     "u": "https://epravda.com.ua/svit/v-seymi-latviji-vidklali-rozglyad-zaboroni-tranzitu-zerna-z-rf-ta-bilorusi-do-sichnya-828742/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/15/7252213/"
-    }
-   ],
-   "d": "2026-12-15T17:33:00+00:00"
-  },
-  {
-   "t": "Україна звернеться до США через затримку з ракетами до NASAMS – Сибіга",
-   "u": "https://www.pravda.com.ua/news/2026/12/15/8067907/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/7/978160/17ebcc6537d54881549f1b1a2a6be1c8.jpeg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/15/8067907/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/15/7252211/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1252565.html"
-    }
-   ],
-   "d": "2026-12-15T17:08:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Росія не мала успішних наступальних операцій на українському фронті у 2026, – Зеленський",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/situatsiya-fronti-zelenskiy-rozkriv-realni-vtrati-rosiyi-za-rik_n3227073",
+   "x": "Росія протягом року не змогла провести жодної успішної наступальної операції на українському фронті. Президент Володимир Зеленський наголосив, що втрати ворога за останні місяці лише стрімко зростають.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3227073.jpg?v=1797371079000&w=1200&h=675&fit=cover",
+   "d": "2026-12-15T21:48:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Зеленський готовий залишити посаду та більше не балотуватися, якщо Росія припинить війну",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/POLITICS/zelenskij-hotovij-zalishiti-posadu-ta-bilshe-ne-balotuvatisja-jakshcho-rosija-pripinit-vijnu.html",
+   "x": "Президент зробив заяву щодо свого політичного майбутнього.",
+   "i": "https://zn.ua/img/article/7105/77_main.webp",
+   "d": "2026-12-15T21:47:41+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Жодної згадки про війну в Україні: саміт G20 у Маямі завершився ухваленням декларації",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/geopolitics/samit-g20-mayami-zavershivsya-bez-zhodnoyi-zgadki-pro-viynu-rosiyi_n3227075",
+   "x": "У вівторок, 15 грудня, країни Великої двадцятки ухвалили спільну декларацію за підсумками саміту в Маямі. У фінальному тексті повністю оминули тему війни Росії проти України.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3227075.jpg?v=1797371193000&w=1200&h=675&fit=cover",
+   "d": "2026-12-15T21:47:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Вперше в історії: Мессі втретє поспіль визнали найкращим футболістом сезону в США",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/SPORT/vpershe-v-istoriji-messi-vtretje-pospil-viznali-najkrashchim-hravtsem-sezonu-u-ssha.html",
+   "x": "Аргентинець продовжує забивати багато голів за океаном.",
+   "i": "https://zn.ua/img/article/7105/75_main.webp",
+   "d": "2026-12-15T21:46:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "У Дніпрі внаслідок російського ракетного удару загинула жінка",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/15/8067949/",
+   "x": "Російська армія увечері 15 грудня атакувала балістикою Дніпро, загинула жінка, є пошкодження.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/f/978404/ef56e06080d4f372ace718dda18d0335.jpeg",
+   "d": "2026-12-15T21:45:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
+   "t": "Відключення торкнуться усіх черг: які графіки діятимуть на Івано-Франківщині 16 грудня",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/grafiki-vidklyuchennya-svitla-ivano-frankivsk-grupi-adresi-de-i-koli-ne-bude-svitla_n2955512",
+   "x": "16 грудня на Прикарпатті обмежать споживання електроенергії. Відомий графік, за яким можуть вимикати світло.",
+   "i": "https://24tv.ua/resources/photos/news/202511/2955512.jpg?v=1763544055000&w=1200&h=675&fit=cover",
+   "d": "2026-12-15T21:45:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "ivanofrankivsk"
+   ]
+  },
   {
    "t": "Готуйтеся до знеструмлень: графіки відключень світла на Львівщині на 16 грудня",
    "s": "24 Канал",
@@ -417,24 +496,10 @@
    ]
   },
   {
-   "t": "Київський район Харкова під атакою дронів та авіабомб: які наслідки російських влучань ввечері 15 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1465984-kiivskij-rajon-harkova-pid-atakou-droniv-ta-aviabomb-aki-naslidki-rosijskih-vlucan-vveceri-15-grudna/",
-   "x": "Ввечері Росія завдала кількох ударів по Київському району Харкова. Є попередня інформація про поранених. Удари завдавалися дронами та керованими авіабомбами, повідомив міський голова Ігор Терехов. Новина доповнюється…",
-   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
-   "d": "2026-12-15T21:30:19+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
    "t": "Зеленський готовий не балотуватися на майбутніх виборах, якщо Росія погодиться припинити війну",
    "s": "Суспільне",
    "u": "https://suspilne.media/1465983-zelenskij-gotovij-ne-balotuvatisa-na-majbutnih-viborah-akso-rosia-pogoditsa-pripiniti-vijnu/",
-   "x": "Зеленський розповів, що відмовився їхати на переговори з Путіним до Москви, про що його просив Трамп, проте відкритий до них на нейтральному майданчику",
+   "x": "Зеленський розповів, що відмовився їхати до Москви на переговори з Путіним, про що його просив Трамп, проте відкритий до них на нейтральному майданчику",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2026-12-15T21:30:14+00:00",
    "c": [
@@ -499,17 +564,6 @@
    "c": [
     "holovne",
     "vazhlyve"
-   ]
-  },
-  {
-   "t": "Зеленський готовий залишити посаду та більше не балотуватися, якщо Росія припинить війну",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/POLITICS/zelenskij-hotovij-zalishiti-posadu-ta-bilshe-ne-balotuvatisja-jakshcho-rosija-pripinit-vijnu.html",
-   "x": "Президент зробив заяву щодо свого політичного майбутнього.",
-   "i": "https://zn.ua/img/article/7105/77_main.webp",
-   "d": "2026-12-15T21:22:00+00:00",
-   "c": [
-    "statti"
    ]
   },
   {
@@ -901,7 +955,7 @@
    ]
   },
   {
-   "t": "Росіяни атакували Київ балістикою: є загиблі та постраждалі",
+   "t": "Росіяни атакували Київ балістикою: 7 людей загинули і 12 постраждали",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/15/8067939/",
    "x": "15 грудня Київ зазнав балістичної ракетної атаки РФ – у столиці пролунала серія вибухів. Інформацію підтвердив мер Віталій Кличко.",
@@ -2171,6 +2225,20 @@
    "v": 1
   },
   {
+   "t": "Київський район Харкова під атакою дронів та авіабомб: які наслідки російських влучань ввечері 15 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1465984-kiivskij-rajon-harkova-pid-atakou-droniv-ta-aviabomb-aki-naslidki-rosijskih-vlucan-vveceri-15-grudna/",
+   "x": "Ввечері Росія завдала кількох ударів по Київському району Харкова. Є попередня інформація про поранених. Удари завдавалися дронами та керованими авіабомбами, повідомив міський голова Ігор Терехов. Новина доповнюється…",
+   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
+   "d": "2026-12-15T19:30:19+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
    "t": "Кушнер та Віткофф не відповіли, чи вважають вторгнення Росії в Україну незаконним",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/15/8067940/",
@@ -2370,8 +2438,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3227026.jpg?v=1797364550000&w=1200&h=675&fit=cover",
    "d": "2026-12-15T19:20:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -4668,8 +4736,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/7/978160/17ebcc6537d54881549f1b1a2a6be1c8.jpeg",
    "d": "2026-12-15T17:08:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -14909,63 +14977,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Британія розробила два військові плани на випадок нападу Росії та допомоги НАТО",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/britaniya-rozrobila-dva-plani-vipadok-viyni-rosiyeyu_n3226517",
-   "x": "Велика Британія розробила два нові військові плани на випадок російської агресії. Один із них передбачає захист британської території, а інший – допомогу союзникам по НАТО в разі нападу.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3226517.jpg?v=1797324382000&w=1200&h=675&fit=cover",
-   "d": "2026-12-15T09:00:06+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Британія розробила два військові плани на випадок нападу Росії та допомоги НАТО",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/velikobritanija-razrabotala-dva-plana-na-sluchaj-vojny-s-rossiej_n3226538",
-   "x": "Велика Британія розробила два нові військові плани на випадок російської агресії. Один із них передбачає захист британської території, а інший – допомогу союзникам по НАТО в разі нападу.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3226517.jpg?v=1797324382000&w=1200&h=675&fit=cover",
-   "d": "2026-12-15T09:00:06+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Нові мита і закупівлі на 500 мільярдів: США та Індія узгодили торгівельну угоду",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/torgivelna-ugoda-ssha-indiyi-pro-shho-domovilisya-tramp-modi_n3226496",
-   "x": "Після багатьох місяців суперечок навколо тарифів США та Індія зрештою узгодили торговельну угоду. Країни поставили за мету до 2030 року подвоїти щорічний товарообіг між ними.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3226496.jpg?v=1797323653000&w=1200&h=675&fit=cover",
-   "d": "2026-12-15T09:00:00+00:00",
-   "c": [
-    "ekonomika",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Нові мита і закупівлі на 500 мільярдів: США та Індія узгодили торгівельну угоду",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/torgovoe-soglashenie-mezhdu-ssha-i-indiej-chto-dogovorilis-tramp-i-modi_n3226539",
-   "x": "Після багатьох місяців суперечок навколо тарифів США та Індія зрештою узгодили торговельну угоду. Країни поставили за мету до 2030 року подвоїти щорічний товарообіг між ними.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3226496.jpg?v=1797323653000&w=1200&h=675&fit=cover",
-   "d": "2026-12-15T09:00:00+00:00",
-   "c": [
-    "ekonomika",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Лавров на вечері в Мар-а-Лаго спілкувався з Рубіо, Венсом і Віткоффом",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/15/7252163/",
-   "x": "Міністр закордонних справ Росії Сергєй Лавров був серед гостей на вечері президента США Дональда Трампа у Мар-а-Лаго, що пройшла на полях саміту G20, і провів там розмови з топпосадовцями американської адміністрації.",
-   "i": "https://img.eurointegration.com.ua/images/doc/c/e/ce0afc4---.jpg",
-   "d": "2026-12-15T09:00:00+00:00",
-   "c": [
-    "polityka"
-   ]
   }
  ]
 }
