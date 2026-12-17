@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:31:20+00:00",
+ "updated": "2026-12-17T22:40:37+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -353,6 +353,27 @@
    "d": "2026-12-17T10:45:00+00:00"
   },
   {
+   "t": "У Росії зірвали виробництво ракет «Іскандер» і «Ярс» — Генштаб",
+   "u": "https://zn.ua/ukr/war/u-rosiji-zirvali-virobnitstvo-raket-iskander-i-jars-henshtab.html",
+   "i": "https://zn.ua/img/article/7112/29_main.webp",
+   "n": 3,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/u-rosiji-zirvali-virobnitstvo-raket-iskander-i-jars-henshtab.html"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1254160.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/17/8068235/"
+    }
+   ],
+   "d": "2026-12-17T22:39:00+00:00"
+  },
+  {
    "t": "Росіяни вдарили по Дніпру: є постраждалий, пошкоджено храм",
    "u": "https://zn.ua/ukr/war/rosijani-vdarili-po-dnipru-je-postrazhdalij-poshkodzheno-khram.html",
    "i": "https://zn.ua/img/article/7111/85_main.webp",
@@ -393,30 +414,56 @@
     }
    ],
    "d": "2026-12-17T20:10:14+00:00"
-  },
-  {
-   "t": "Президент запросив в Україну нового прем'єра Ізраїлю Гаді Айзенкота",
-   "u": "https://suspilne.media/1466959-prezident-zaprosiv-v-ukrainu-novogo-premera-izraila-gadi-ajzenkota/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1466959-prezident-zaprosiv-v-ukrainu-novogo-premera-izraila-gadi-ajzenkota/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/17/8068273/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1254273.html"
-    }
-   ],
-   "d": "2026-12-17T19:34:49+00:00"
   }
  ],
  "items": [
+  {
+   "t": "У Росії зірвали виробництво ракет «Іскандер» і «Ярс» — Генштаб",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/u-rosiji-zirvali-virobnitstvo-raket-iskander-i-jars-henshtab.html",
+   "x": "Через пошкодження виробничих потужностей Росія планує перенести обладнання на інший майданчик.",
+   "i": "https://zn.ua/img/article/7112/29_main.webp",
+   "d": "2026-12-17T22:39:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Підсумкова турнірна таблиця Ліги конференцій з футболу 2026/27: хто пройшов у плейоф",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1466978-pidsumkova-turnirna-tablica-ligi-konferencij-z-futbolu-202627-hto-projsov-u-plejof/",
+   "x": "Футбол: підсумкова турнірна таблиця Ліги конференцій з футболу 2026/27, хто пройшов у плейоф Ліги конференцій, усі результати шостого туру ЛК",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-17T22:36:40+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Син мера Херсона просить владу повернути батька з полону під час обмінів",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/sin-mera-khersona-prosit-vladu-povernuti-batka-z-polonu-pid-chas-obminiv.html",
+   "x": "Звільнені з полону розповідають, що мера утримують у Пермському краї Росії, він ледве пересувається й має відкриті рани.",
+   "i": "https://zn.ua/img/article/7112/27_main.webp",
+   "d": "2026-12-17T22:35:38+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
+   "t": "День військової контррозвідки СБУ: історія",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/710127-den-vijskovoji-kontrrozvidki-sbu-istorija.html",
+   "x": "Зараз це свято набуло особливого значення.",
+   "i": "https://zn.ua/img/article/7101/27_main.webp",
+   "d": "2026-12-17T22:30:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
   {
    "t": "Війська РФ вдруге за день вдарили по рятувальниках у Запоріжжі, пошкоджено пожежний автомобіль – ДСНС",
    "s": "Інтерфакс-Україна",
@@ -434,7 +481,7 @@
    "t": "ПСЖ українською мовою привітав Забарного з завоюванням чергового трофея за клуб",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/SPORT/pszh-ukrajinskoju-movoju-privitav-zabarnoho-z-zavojuvannjam-cherhovoho-trofeja-za-klub.html",
-   "x": "Клуб опублікував допис на честь захисника.",
+   "x": "Французи опублікували допис на честь захисника.",
    "i": "https://zn.ua/img/article/7112/25_main.webp",
    "d": "2026-12-17T22:24:00+00:00",
    "c": [
@@ -458,7 +505,7 @@
   {
    "t": "Нові групи БпЛА атакують українські міста, є загроза балістики: де зараз небезпечно",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/ataka-shahedami-17-dekabrja-gde-slyshny-vzryvy-kakovy-posledstvija_n3227764",
+   "u": "https://24tv.ua/ataka-shahedami-17-grudnya-de-lunayut-vibuhi-yaki-naslidki_n3227760",
    "x": "Росія продовжує атакувати Україну ударними дронами 18 грудня. У кількох областях оголосили повітряну тривогу.",
    "i": "https://24tv.ua/resources/photos/news/202612/3227760.jpg?v=1797449776000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T22:19:00+00:00",
@@ -469,7 +516,7 @@
   {
    "t": "Нові групи БпЛА атакують українські міста, є загроза балістики: де зараз небезпечно",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ataka-shahedami-17-grudnya-de-lunayut-vibuhi-yaki-naslidki_n3227760",
+   "u": "https://24tv.ua/ru/ataka-shahedami-17-dekabrja-gde-slyshny-vzryvy-kakovy-posledstvija_n3227764",
    "x": "Росія продовжує атакувати Україну ударними дронами 18 грудня. У кількох областях оголосили повітряну тривогу.",
    "i": "https://24tv.ua/resources/photos/news/202612/3227760.jpg?v=1797449776000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T22:19:00+00:00",
@@ -480,7 +527,7 @@
   {
    "t": "СБУ повідомила про підозру ще трьом російським командирам за удар по Умані",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/udar-po-mnogojetazhnomu-domu-v-umani-sbu-soobshhila-o-predjavlenii-podozrenija-eshhe-trem-rossijskim-komandiram_n3227977",
+   "u": "https://24tv.ua/udar-po-bagatopoverhivtsi-umani-sbu-povidomila-pro-pidozru-shhe_n3227967",
    "x": "Служба безпеки України та прокуратура заочно повідомили про підозру ще трьом російським військовим, які брали участь у підготовці та здійсненні ракетного удару по багатоповерхівці в Умані 28 квітня 2023 року. Тоді…",
    "i": "https://24tv.ua/resources/photos/news/202612/3227967.jpg?v=1797500004000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T22:18:00+00:00",
@@ -494,7 +541,7 @@
   {
    "t": "СБУ повідомила про підозру ще трьом російським командирам за удар по Умані",
    "s": "24 Канал",
-   "u": "https://24tv.ua/udar-po-bagatopoverhivtsi-umani-sbu-povidomila-pro-pidozru-shhe_n3227967",
+   "u": "https://24tv.ua/ru/udar-po-mnogojetazhnomu-domu-v-umani-sbu-soobshhila-o-predjavlenii-podozrenija-eshhe-trem-rossijskim-komandiram_n3227977",
    "x": "Служба безпеки України та прокуратура заочно повідомили про підозру ще трьом російським військовим, які брали участь у підготовці та здійсненні ракетного удару по багатоповерхівці в Умані 28 квітня 2023 року. Тоді…",
    "i": "https://24tv.ua/resources/photos/news/202612/3227967.jpg?v=1797500004000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T22:18:00+00:00",
@@ -559,7 +606,7 @@
   {
    "t": "\"У них тремтять коліна\": Трамп різко відреагував на провал свого вето щодо файлів Епштейна",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/tramp-otreagiroval-na-otmenu-veto-v-otnoshenii-del-jepshtejna-chto-skazal-prezident-ssha_n3228514",
+   "u": "https://24tv.ua/geopolitics/tramp-vidreaguvav-podolannya-veto-shhodo-fayliv-epshteyna-shho_n3228512",
    "x": "Президент США Дональд Трамп прокоментував рішення Конгресу подолати його вето на законопроєкт про оприлюднення матеріалів справи Джеффрі Епштейна. Американський лідер заявив, що не боїться публікації документів, адже…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228512.jpg?v=1797543752000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T21:56:00+00:00",
@@ -570,7 +617,7 @@
   {
    "t": "\"У них тремтять коліна\": Трамп різко відреагував на провал свого вето щодо файлів Епштейна",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/tramp-vidreaguvav-podolannya-veto-shhodo-fayliv-epshteyna-shho_n3228512",
+   "u": "https://24tv.ua/geopolitics/ru/tramp-otreagiroval-na-otmenu-veto-v-otnoshenii-del-jepshtejna-chto-skazal-prezident-ssha_n3228514",
    "x": "Президент США Дональд Трамп прокоментував рішення Конгресу подолати його вето на законопроєкт про оприлюднення матеріалів справи Джеффрі Епштейна. Американський лідер заявив, що не боїться публікації документів, адже…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228512.jpg?v=1797543752000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T21:56:00+00:00",
@@ -662,7 +709,7 @@
   {
    "t": "Дрони атакували Липецьк у Росії: вибухи чули неподалік авіабази",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/vzryvy-vozle-aviabazy-lipeck-2-v-rossii-17-dekabrja-chto-izvestno_n3228511",
+   "u": "https://24tv.ua/vibuhi-bilya-aviabazi-lipetsk-2-rosiyi-17-grudnya-shho-vidomo_n3228503",
    "x": "У Липецькій області Росії оголосили \"червоний рівень\" загрози атаки безпілотників, після чого місцеві жителі повідомили про вибухи. OSINT-аналітики встановили, що один із дронів вибухнув поблизу військового аеродрому.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228503.jpg?v=1797542413000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T21:38:00+00:00",
@@ -674,24 +721,13 @@
   {
    "t": "Дрони атакували Липецьк у Росії: вибухи чули неподалік авіабази",
    "s": "24 Канал",
-   "u": "https://24tv.ua/vibuhi-bilya-aviabazi-lipetsk-2-rosiyi-17-grudnya-shho-vidomo_n3228503",
+   "u": "https://24tv.ua/ru/vzryvy-vozle-aviabazy-lipeck-2-v-rossii-17-dekabrja-chto-izvestno_n3228511",
    "x": "У Липецькій області Росії оголосили \"червоний рівень\" загрози атаки безпілотників, після чого місцеві жителі повідомили про вибухи. OSINT-аналітики встановили, що один із дронів вибухнув поблизу військового аеродрому.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228503.jpg?v=1797542413000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T21:38:00+00:00",
    "c": [
     "holovne",
     "vazhlyve"
-   ]
-  },
-  {
-   "t": "Земля під багатоповерхівками: чи зможуть власники квартир отримати її безоплатно",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/realestate24/ru/zemlja-pod-mnogojetazhnymi-domami-smogut-li-vladelcy-kvartir_n3228509",
-   "x": "В Україні власникам квартир пропонують безоплатно передавати у спільну власність землю під багатоповерхівками та прибудинкові території. Однак навіть після оформлення права власності вони не зможуть вільно…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228506.jpg?v=1797542360000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T21:36:10+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -706,15 +742,14 @@
    ]
   },
   {
-   "t": "Виробництво 250 ракет зупинилося: Нарожний розповів, як ЗСУ системно вибивають балістику Росії",
+   "t": "Земля під багатоповерхівками: чи зможуть власники квартир отримати її безоплатно",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/vsu-sistemno-vybivajut-ballistiku-rossii-narozhnyj-ob-ostanovke_n3228507",
-   "x": "Ураження одного з головних підприємств російського оборонного комплексу зірвало графіки постачання сотень балістичних ракет. Ворог намагається врятувати вціліле обладнання, проте швидко відновити втрачені потужності не…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228502.jpg?v=1797541010000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T21:35:27+00:00",
+   "u": "https://24tv.ua/realestate24/ru/zemlja-pod-mnogojetazhnymi-domami-smogut-li-vladelcy-kvartir_n3228509",
+   "x": "В Україні власникам квартир пропонують безоплатно передавати у спільну власність землю під багатоповерхівками та прибудинкові території. Однак навіть після оформлення права власності вони не зможуть вільно…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228506.jpg?v=1797542360000&w=1200&h=675&fit=cover",
+   "d": "2026-12-17T21:36:10+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "holovne"
    ]
   },
   {
@@ -730,9 +765,21 @@
    ]
   },
   {
+   "t": "Виробництво 250 ракет зупинилося: Нарожний розповів, як ЗСУ системно вибивають балістику Росії",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/vsu-sistemno-vybivajut-ballistiku-rossii-narozhnyj-ob-ostanovke_n3228507",
+   "x": "Ураження одного з головних підприємств російського оборонного комплексу зірвало графіки постачання сотень балістичних ракет. Ворог намагається врятувати вціліле обладнання, проте швидко відновити втрачені потужності не…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228502.jpg?v=1797541010000&w=1200&h=675&fit=cover",
+   "d": "2026-12-17T21:35:27+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
    "t": "Це не 200 мільйонів: Туркі Аль-Шейх виступив із заявою щодо гонорарів Джошуа та Ф'юрі",
    "s": "24 Канал",
-   "u": "https://fight.24tv.ua/ru/gonorar-fjuri-dzhoshua-skolko-zarabotali-britanskie-boksery-za_n3228194",
+   "u": "https://fight.24tv.ua/fyuri-dzhoshua-gonorar-skilki-zarobili-britanski-bokseri-za-biy_n3228139",
    "x": "Голова Генерального управління Саудівської Аравії з питань розваг Туркі Аль-Шейх спростував чутки про рекордні гонорари за поєдинок між Ентоні Джошуа та Тайсоном Ф'юрі.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228139.jpg?v=1797510989000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T21:34:00+00:00",
@@ -743,7 +790,7 @@
   {
    "t": "Це не 200 мільйонів: Туркі Аль-Шейх виступив із заявою щодо гонорарів Джошуа та Ф'юрі",
    "s": "24 Канал",
-   "u": "https://fight.24tv.ua/fyuri-dzhoshua-gonorar-skilki-zarobili-britanski-bokseri-za-biy_n3228139",
+   "u": "https://fight.24tv.ua/ru/gonorar-fjuri-dzhoshua-skolko-zarabotali-britanskie-boksery-za_n3228194",
    "x": "Голова Генерального управління Саудівської Аравії з питань розваг Туркі Аль-Шейх спростував чутки про рекордні гонорари за поєдинок між Ентоні Джошуа та Тайсоном Ф'юрі.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228139.jpg?v=1797510989000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T21:34:00+00:00",
@@ -768,7 +815,7 @@
   {
    "t": "Взуття вже не буде ковзати на льоду: елементарний лайфхак на 2 хвилини",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/ru/chto-delat-chtoby-obuv-ne-skolzila-chto-prikleit-k-podoshve_n3228289",
+   "u": "https://24tv.ua/lifehacks24/shho-robiti-shhob-vzuttya-ne-kovzalo-shho-prilipiti-pidoshvu_n3228264",
    "x": "Під час ожеледиці правильне взуття може відділяти вас від падіння. Та бігти в магазин за новою парою черевиків необов'язково, адже простий лайфхак допоможе перетворити те взуття, що вже є вдома, у нековзке.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228264.jpg?v=1797518821000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T21:28:00+00:00",
@@ -779,7 +826,7 @@
   {
    "t": "Взуття вже не буде ковзати на льоду: елементарний лайфхак на 2 хвилини",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/shho-robiti-shhob-vzuttya-ne-kovzalo-shho-prilipiti-pidoshvu_n3228264",
+   "u": "https://24tv.ua/lifehacks24/ru/chto-delat-chtoby-obuv-ne-skolzila-chto-prikleit-k-podoshve_n3228289",
    "x": "Під час ожеледиці правильне взуття може відділяти вас від падіння. Та бігти в магазин за новою парою черевиків необов'язково, адже простий лайфхак допоможе перетворити те взуття, що вже є вдома, у нековзке.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228264.jpg?v=1797518821000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T21:28:00+00:00",
@@ -860,7 +907,7 @@
   {
    "t": "Більшість областей опиняться без світла: які графіки діятимуть в Україні 18 грудня",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/avarijnye-otkljuchenija-sveta-v-ukraine-grafiki-i-perechen-gorodov_n2175827",
+   "u": "https://24tv.ua/avariyni-vidklyuchennya-svitla-v-ukrayini-grafiki-ta-perelik-mist_n2175821",
    "x": "18 грудня в низці регіонів України знову вимикають світло. Обмеження вводяться для стабілізації ситуації в енергосистемі після російських атак.",
    "i": "https://24tv.ua/resources/photos/news/202210/2175821.jpg?v=1765370703000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T21:10:00+00:00",
@@ -871,7 +918,7 @@
   {
    "t": "Більшість областей опиняться без світла: які графіки діятимуть в Україні 18 грудня",
    "s": "24 Канал",
-   "u": "https://24tv.ua/avariyni-vidklyuchennya-svitla-v-ukrayini-grafiki-ta-perelik-mist_n2175821",
+   "u": "https://24tv.ua/ru/avarijnye-otkljuchenija-sveta-v-ukraine-grafiki-i-perechen-gorodov_n2175827",
    "x": "18 грудня в низці регіонів України знову вимикають світло. Обмеження вводяться для стабілізації ситуації в енергосистемі після російських атак.",
    "i": "https://24tv.ua/resources/photos/news/202210/2175821.jpg?v=1765370703000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T21:10:00+00:00",
@@ -932,7 +979,7 @@
   {
    "t": "Фільми нульових, від яких знову молодієш душею: \"Барбі\", \"Аквамарин\" та інші",
    "s": "24 Канал",
-   "u": "https://kino.24tv.ua/ru/filmy-nulevyh-kotorye-stoit-peresmotret-barbi-akvamarin-i-drugie_n3228135",
+   "u": "https://kino.24tv.ua/filmi-nulovih-yaki-varto-pereglyanuti-znovu-barbi-akvamarin-inshi_n3228105",
    "x": "Яскраві пригоди, перше кохання, шкільні інтриги та казкові історії – фільми нульових досі викликають особливу ностальгію. Деякі з них хочеться переглядати знову, навіть якщо добре пам'ятаєш кожну сцену.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228105.jpg?v=1797510029000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T21:00:00+00:00",
@@ -943,7 +990,7 @@
   {
    "t": "Фільми нульових, від яких знову молодієш душею: \"Барбі\", \"Аквамарин\" та інші",
    "s": "24 Канал",
-   "u": "https://kino.24tv.ua/filmi-nulovih-yaki-varto-pereglyanuti-znovu-barbi-akvamarin-inshi_n3228105",
+   "u": "https://kino.24tv.ua/ru/filmy-nulevyh-kotorye-stoit-peresmotret-barbi-akvamarin-i-drugie_n3228135",
    "x": "Яскраві пригоди, перше кохання, шкільні інтриги та казкові історії – фільми нульових досі викликають особливу ностальгію. Деякі з них хочеться переглядати знову, навіть якщо добре пам'ятаєш кожну сцену.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228105.jpg?v=1797510029000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T21:00:00+00:00",
@@ -954,7 +1001,7 @@
   {
    "t": "Забудьте про звичні джинси: 5 фасонів спідниць для стильних зимових виходів",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lady24/ru/modnye-jubki-zimu-2027-5-stilnyh-trendov-vmesto-dzhinsov-ih-modno_n3228500",
+   "u": "https://24tv.ua/lady24/modni-spidnitsi-zimu-2027-5-stilnih-trendiv-zamist-dzhinsiv-yak_n3228493",
    "x": "З настанням холодів ми часто ховаємо спідниці до шафи й автоматично робимо ставку виключно на штани. Проте дизайнери радять згадати про виразні фактури та довжину до коліна, які легко адаптувати до морозів за допомогою…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228493.jpg?v=1797538606000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:55:00+00:00",
@@ -965,7 +1012,7 @@
   {
    "t": "Забудьте про звичні джинси: 5 фасонів спідниць для стильних зимових виходів",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lady24/modni-spidnitsi-zimu-2027-5-stilnih-trendiv-zamist-dzhinsiv-yak_n3228493",
+   "u": "https://24tv.ua/lady24/ru/modnye-jubki-zimu-2027-5-stilnyh-trendov-vmesto-dzhinsov-ih-modno_n3228500",
    "x": "З настанням холодів ми часто ховаємо спідниці до шафи й автоматично робимо ставку виключно на штани. Проте дизайнери радять згадати про виразні фактури та довжину до коліна, які легко адаптувати до морозів за допомогою…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228493.jpg?v=1797538606000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:55:00+00:00",
@@ -1026,7 +1073,7 @@
   {
    "t": "У Путіна передумали щодо перемир'я в Чорному морі: як відреагувало МЗС України",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/peremirie-v-chernom-more-ukraina-otvetila-na-zajavlenie-peskova_n3228499",
+   "u": "https://24tv.ua/peremirya-chornomu-mori-ukrayina-vidpovila-zayavu-pyeskova_n3228494",
    "x": "У Кремлі заявили, що святкове перемир'я поширюватиметься і на акваторію Чорного моря, але лише за певної умови. У відповідь Київ закликав Москву перейти від заяв до конкретних кроків.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228494.jpg?v=1797539149000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:39:22+00:00",
@@ -1040,7 +1087,7 @@
   {
    "t": "У Путіна передумали щодо перемир'я в Чорному морі: як відреагувало МЗС України",
    "s": "24 Канал",
-   "u": "https://24tv.ua/peremirya-chornomu-mori-ukrayina-vidpovila-zayavu-pyeskova_n3228494",
+   "u": "https://24tv.ua/ru/peremirie-v-chernom-more-ukraina-otvetila-na-zajavlenie-peskova_n3228499",
    "x": "У Кремлі заявили, що святкове перемир'я поширюватиметься і на акваторію Чорного моря, але лише за певної умови. У відповідь Київ закликав Москву перейти від заяв до конкретних кроків.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228494.jpg?v=1797539149000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:39:22+00:00",
@@ -1066,7 +1113,7 @@
   {
    "t": "Лукашенко знову розмахує ядеркою перед переговорами: Краєв пояснив, навіщо",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/shantazh-pered-peregovorami-jekspert-objasnil-jadernye-ugrozy_n3228497",
+   "u": "https://24tv.ua/shantazh-pered-peregovorami-yaderni-pogrozi-lukashenka-poyasniv_n3228495",
    "x": "Кремль і Олександр Лукашенко скоординовано посилили ядерні погрози та заяви про удари \"Орешником\". Метою цих провокацій є спроба змусити Захід піти на поступки перед мирними переговорами.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228495.jpg?v=1797538751000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:35:45+00:00",
@@ -1077,7 +1124,7 @@
   {
    "t": "Лукашенко знову розмахує ядеркою перед переговорами: Краєв пояснив, навіщо",
    "s": "24 Канал",
-   "u": "https://24tv.ua/shantazh-pered-peregovorami-yaderni-pogrozi-lukashenka-poyasniv_n3228495",
+   "u": "https://24tv.ua/ru/shantazh-pered-peregovorami-jekspert-objasnil-jadernye-ugrozy_n3228497",
    "x": "Кремль і Олександр Лукашенко скоординовано посилили ядерні погрози та заяви про удари \"Орешником\". Метою цих провокацій є спроба змусити Захід піти на поступки перед мирними переговорами.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228495.jpg?v=1797538751000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:35:45+00:00",
@@ -1274,7 +1321,7 @@
   {
    "t": "Дорога \"ста поворотів\" приведе до незвичного лабіринту: де шукати локацію у Польщі",
    "s": "24 Канал",
-   "u": "https://travel.24tv.ua/ru/mezhdu-skalami-prihoditsja-protiskivatsja-v-polshe-est-labirint-kotoryj-porazhaet-voobrazhenie_n3228256",
+   "u": "https://travel.24tv.ua/mizh-skelyami-treba-protiskatisya-polshhi-ye-labirint-yakiy-vrazhaye_n3228247",
    "x": "У Польщі є природна локація, яка нагадує декорації до фентезійного фільму. Щоб побачити незвичайні краєвиди, достатньо відійти від популярних туристичних маршрутів.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228247.jpg?v=1797517155000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:18:00+00:00",
@@ -1285,7 +1332,7 @@
   {
    "t": "Дорога \"ста поворотів\" приведе до незвичного лабіринту: де шукати локацію у Польщі",
    "s": "24 Канал",
-   "u": "https://travel.24tv.ua/mizh-skelyami-treba-protiskatisya-polshhi-ye-labirint-yakiy-vrazhaye_n3228247",
+   "u": "https://travel.24tv.ua/ru/mezhdu-skalami-prihoditsja-protiskivatsja-v-polshe-est-labirint-kotoryj-porazhaet-voobrazhenie_n3228256",
    "x": "У Польщі є природна локація, яка нагадує декорації до фентезійного фільму. Щоб побачити незвичайні краєвиди, достатньо відійти від популярних туристичних маршрутів.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228247.jpg?v=1797517155000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:18:00+00:00",
@@ -1311,7 +1358,7 @@
   {
    "t": "У Перу є місто на майже пів мільйона людей, куди не ведуть дороги: як тут живуть місцеві",
    "s": "24 Канал",
-   "u": "https://travel.24tv.ua/ru/ikitos-v-peru-gorod-s-naseleniem-v-polmilliona-chelovek-kuda-nevozmozhno-dobratsja-na-avtomobile_n3228425",
+   "u": "https://travel.24tv.ua/ikitos-peru-misto-piv-milyona-zhiteliv-kudi-ne-mozhna-doyihati_n3228182",
    "x": "Уявити життя великого міста без звичного автомобільного сполучення непросто. Проте для сотень тисяч людей у перуанській Амазонії це повсякденна реальність.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228182.jpg?v=1797514267000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:16:00+00:00",
@@ -1322,37 +1369,12 @@
   {
    "t": "У Перу є місто на майже пів мільйона людей, куди не ведуть дороги: як тут живуть місцеві",
    "s": "24 Канал",
-   "u": "https://travel.24tv.ua/ikitos-peru-misto-piv-milyona-zhiteliv-kudi-ne-mozhna-doyihati_n3228182",
+   "u": "https://travel.24tv.ua/ru/ikitos-v-peru-gorod-s-naseleniem-v-polmilliona-chelovek-kuda-nevozmozhno-dobratsja-na-avtomobile_n3228425",
    "x": "Уявити життя великого міста без звичного автомобільного сполучення непросто. Проте для сотень тисяч людей у перуанській Амазонії це повсякденна реальність.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228182.jpg?v=1797514267000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:16:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Колись тут були села й озера: звідки насправді взялася назва Позняки",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/ru/poznjaki-v-kieve-kto-dal-nazvanie-rajonu-i-kakimi-oni-byli-ranshe_n3228364",
-   "x": "Сьогодні Позняки – це нескінченні багатоповерхівки, торговельні центри, затори та жваві вулиці. Важко повірити, але ще кілька десятиліть тому тут можна було побачити приватні будинки, городи, луки й озера. А історія…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228354.jpg?v=1797524515000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T20:15:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Світла не буде по декілька годин: як вимикатимуть електроенергію в Івано-Франківську 18 грудня",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/grafiki-otkljuchenija-sveta-ivano-frankovsk-gruppy-adress-gde-i-kogda-ne-budet-sveta_n2955513",
-   "x": "18 грудня на Прикарпатті обмежать споживання електроенергії. Відомий графік, за яким можуть вимикати світло.",
-   "i": "https://24tv.ua/resources/photos/news/202511/2955512.jpg?v=1763544055000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T20:15:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ivanofrankivsk"
    ]
   },
   {
@@ -1370,6 +1392,31 @@
    "t": "Світла не буде по декілька годин: як вимикатимуть електроенергію в Івано-Франківську 18 грудня",
    "s": "24 Канал",
    "u": "https://24tv.ua/grafiki-vidklyuchennya-svitla-ivano-frankivsk-grupi-adresi-de-i-koli-ne-bude-svitla_n2955512",
+   "x": "18 грудня на Прикарпатті обмежать споживання електроенергії. Відомий графік, за яким можуть вимикати світло.",
+   "i": "https://24tv.ua/resources/photos/news/202511/2955512.jpg?v=1763544055000&w=1200&h=675&fit=cover",
+   "d": "2026-12-17T20:15:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "ivanofrankivsk"
+   ]
+  },
+  {
+   "t": "Колись тут були села й озера: звідки насправді взялася назва Позняки",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/trends24/ru/poznjaki-v-kieve-kto-dal-nazvanie-rajonu-i-kakimi-oni-byli-ranshe_n3228364",
+   "x": "Сьогодні Позняки – це нескінченні багатоповерхівки, торговельні центри, затори та жваві вулиці. Важко повірити, але ще кілька десятиліть тому тут можна було побачити приватні будинки, городи, луки й озера. А історія…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228354.jpg?v=1797524515000&w=1200&h=675&fit=cover",
+   "d": "2026-12-17T20:15:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Світла не буде по декілька годин: як вимикатимуть електроенергію в Івано-Франківську 18 грудня",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/grafiki-otkljuchenija-sveta-ivano-frankovsk-gruppy-adress-gde-i-kogda-ne-budet-sveta_n2955513",
    "x": "18 грудня на Прикарпатті обмежать споживання електроенергії. Відомий графік, за яким можуть вимикати світло.",
    "i": "https://24tv.ua/resources/photos/news/202511/2955512.jpg?v=1763544055000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:15:00+00:00",
@@ -1422,7 +1469,7 @@
   {
    "t": "Українці платитимуть за світло по-різному: кому буде доступний дешевший тариф із січня",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/tarif-na-jelektrojenergiju-s-1-janvarja-2027-goda-cena-za-kilovatt-i-skidki-dlja-naselenija_n3228407",
+   "u": "https://24tv.ua/economy/tarif-svitlo-1-sichnya-2027-tsina-kilovata-znizhki-dlya-naselennya_n3228346",
    "x": "З настанням нового року в Україні традиційно оновлюються ключові соціальні стандарти та фінансові розрахунки. Проте для платіжок за комунальні послуги уряд підготував окремий захисний механізм.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228346.jpg?v=1797528991000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:13:00+00:00",
@@ -1434,7 +1481,7 @@
   {
    "t": "Українці платитимуть за світло по-різному: кому буде доступний дешевший тариф із січня",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/tarif-svitlo-1-sichnya-2027-tsina-kilovata-znizhki-dlya-naselennya_n3228346",
+   "u": "https://24tv.ua/economy/ru/tarif-na-jelektrojenergiju-s-1-janvarja-2027-goda-cena-za-kilovatt-i-skidki-dlja-naselenija_n3228407",
    "x": "З настанням нового року в Україні традиційно оновлюються ключові соціальні стандарти та фінансові розрахунки. Проте для платіжок за комунальні послуги уряд підготував окремий захисний механізм.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228346.jpg?v=1797528991000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:13:00+00:00",
@@ -1528,7 +1575,7 @@
   {
    "t": "Усе вирішив один поворот: як помилка кортежу Франца Фердинанда наблизила Першу світову",
    "s": "24 Канал",
-   "u": "https://24tv.ua/people/ru/franc-ferdinand-sluchajnyj-povorot-kortezha-izmenil-hod-istorii_n3228330",
+   "u": "https://24tv.ua/people/frants-ferdinand-yak-vipadkoviy-povorot-kortezhu-zminiv-hid-istoriyi_n3228303",
    "x": "Франц Фердинанд не хотів війни з Сербією, але його загибель стала поштовхом до подій, які змінили долю всього світу. У червні 1914 року спадкоємець австро-угорського престолу приїхав до Сараєва разом із дружиною Софією…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228303.jpg?v=1797522108000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:06:00+00:00",
@@ -1539,7 +1586,7 @@
   {
    "t": "Усе вирішив один поворот: як помилка кортежу Франца Фердинанда наблизила Першу світову",
    "s": "24 Канал",
-   "u": "https://24tv.ua/people/frants-ferdinand-yak-vipadkoviy-povorot-kortezhu-zminiv-hid-istoriyi_n3228303",
+   "u": "https://24tv.ua/people/ru/franc-ferdinand-sluchajnyj-povorot-kortezha-izmenil-hod-istorii_n3228330",
    "x": "Франц Фердинанд не хотів війни з Сербією, але його загибель стала поштовхом до подій, які змінили долю всього світу. У червні 1914 року спадкоємець австро-угорського престолу приїхав до Сараєва разом із дружиною Софією…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228303.jpg?v=1797522108000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:06:00+00:00",
@@ -1564,7 +1611,7 @@
   {
    "t": "Знеструмлення зачеплять майже всі черги: як діятимуть графіки на Львівщині 18 грудня",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/grafik-otkljuchenija-sveta-lvov-gruppa-gde-i-s-kakogo-chasa-ne-budet-sveta-segodnja-24-kanal_n2579899",
+   "u": "https://24tv.ua/grafik-vidklyuchennya-svitla-lviv-grupa-de-yakoyi-godini-ne-bude_n2579848",
    "x": "18 грудня у Львові та області введуть графіки погодинних відключень світла. Обмеження пов'язані з наслідками масованої ворожої атаки напередодні.",
    "i": "https://24tv.ua/resources/photos/news/202406/2579848.jpg?v=1792221771000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:05:00+00:00",
@@ -1579,7 +1626,7 @@
   {
    "t": "Знеструмлення зачеплять майже всі черги: як діятимуть графіки на Львівщині 18 грудня",
    "s": "24 Канал",
-   "u": "https://24tv.ua/grafik-vidklyuchennya-svitla-lviv-grupa-de-yakoyi-godini-ne-bude_n2579848",
+   "u": "https://24tv.ua/ru/grafik-otkljuchenija-sveta-lvov-gruppa-gde-i-s-kakogo-chasa-ne-budet-sveta-segodnja-24-kanal_n2579899",
    "x": "18 грудня у Львові та області введуть графіки погодинних відключень світла. Обмеження пов'язані з наслідками масованої ворожої атаки напередодні.",
    "i": "https://24tv.ua/resources/photos/news/202406/2579848.jpg?v=1792221771000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:05:00+00:00",
@@ -1594,7 +1641,7 @@
   {
    "t": "\"Я вважаю, що це блеф\": майор ЗСУ відповів, чи кине Росія війська до Калінінграда",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/zajavlenija-o-perebroske-boevyh-podrazdelenij-rossii-v-kaliningrad-razjasnenie-predstavitelja-vsu_n3228489",
+   "u": "https://24tv.ua/zayavi-pro-perekidannya-boyovih-pidrozdiliv-rosiyi-do-kaliningrada_n3228183",
    "x": "Росія не здатна зняти бойові частини з фронту в Україні для посилення свого угруповання в Калінінграді. Будь-які маневри окупантів на цьому напрямку є лише блефом і спробою залякати країни Європи.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228183.jpg?v=1797537765000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:03:00+00:00",
@@ -1605,7 +1652,7 @@
   {
    "t": "\"Я вважаю, що це блеф\": майор ЗСУ відповів, чи кине Росія війська до Калінінграда",
    "s": "24 Канал",
-   "u": "https://24tv.ua/zayavi-pro-perekidannya-boyovih-pidrozdiliv-rosiyi-do-kaliningrada_n3228183",
+   "u": "https://24tv.ua/ru/zajavlenija-o-perebroske-boevyh-podrazdelenij-rossii-v-kaliningrad-razjasnenie-predstavitelja-vsu_n3228489",
    "x": "Росія не здатна зняти бойові частини з фронту в Україні для посилення свого угруповання в Калінінграді. Будь-які маневри окупантів на цьому напрямку є лише блефом і спробою залякати країни Європи.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228183.jpg?v=1797537765000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:03:00+00:00",
@@ -1641,7 +1688,7 @@
   {
    "t": "Путін наказав готувати військові містечка біля кордонів НАТО",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/kreml-rasshirjaet-voennuju-infrastrukturu-vblizi-nato-putin-ozvuchil-novyj-prikaz_n3228488",
+   "u": "https://24tv.ua/kreml-rozbudovuye-viyskovu-infrastrukturu-bilya-nato-putin-ozvuchiv_n3228484",
    "x": "Володимир Путін доручив Міноборони Росії підготувати інфраструктуру військових містечок для розміщення нових з'єднань і військових частин. Зокрема поблизу кордонів країн НАТО.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228484.jpg?v=1797536774000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:02:12+00:00",
@@ -1652,7 +1699,7 @@
   {
    "t": "Путін наказав готувати військові містечка біля кордонів НАТО",
    "s": "24 Канал",
-   "u": "https://24tv.ua/kreml-rozbudovuye-viyskovu-infrastrukturu-bilya-nato-putin-ozvuchiv_n3228484",
+   "u": "https://24tv.ua/ru/kreml-rasshirjaet-voennuju-infrastrukturu-vblizi-nato-putin-ozvuchil-novyj-prikaz_n3228488",
    "x": "Володимир Путін доручив Міноборони Росії підготувати інфраструктуру військових містечок для розміщення нових з'єднань і військових частин. Зокрема поблизу кордонів країн НАТО.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228484.jpg?v=1797536774000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:02:12+00:00",
@@ -1674,7 +1721,7 @@
   {
    "t": "Фінал перекреслить усі ваші здогадки: 5 захопливих детективів",
    "s": "24 Канал",
-   "u": "https://kino.24tv.ua/ru/detektivnye-filmy-s-zaputannym-sjuzhetom-kotorye-zasluzhivajut-vashego-vnimanija_n3228227",
+   "u": "https://kino.24tv.ua/detektivni-filmi-zaplutanim-syuzhetom-yaki-varti-vashoyi-uvagi_n3228219",
    "x": "Якщо романтичні комедії вже набридли, а душа вимагає заплутаних злочинів, загадкових зникнень та несподіваних розв'язок, саме час увімкнути хороший детектив. Щоправда, будьте готові, що ваші геніальні здогадки щодо…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228219.jpg?v=1797515897000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:01:00+00:00",
@@ -1685,7 +1732,7 @@
   {
    "t": "Фінал перекреслить усі ваші здогадки: 5 захопливих детективів",
    "s": "24 Канал",
-   "u": "https://kino.24tv.ua/detektivni-filmi-zaplutanim-syuzhetom-yaki-varti-vashoyi-uvagi_n3228219",
+   "u": "https://kino.24tv.ua/ru/detektivnye-filmy-s-zaputannym-sjuzhetom-kotorye-zasluzhivajut-vashego-vnimanija_n3228227",
    "x": "Якщо романтичні комедії вже набридли, а душа вимагає заплутаних злочинів, загадкових зникнень та несподіваних розв'язок, саме час увімкнути хороший детектив. Щоправда, будьте готові, що ваші геніальні здогадки щодо…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228219.jpg?v=1797515897000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:01:00+00:00",
@@ -1696,7 +1743,7 @@
   {
    "t": "Понад 58 тонн вибухівки, тисячі авіабомб і ракети: що здетонувало на складах у Милій",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/vzryvy-skladah-miloj-chto-vzorvalos-skolko-boepripasov-bylo-unichtozheno_n3228486",
+   "u": "https://24tv.ua/vibuhi-skladiv-miliy-shho-zdetonuvalo-skilki-boyepripasiv-znishheno_n3228482",
    "x": "Після удару російського дрона по складах у селі Мила на Київщині знищено величезний арсенал боєприпасів, зокрема понад 200 авіаційних ракет, тисячі авіабомб і десятки тонн вибухівки.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228482.jpg?v=1797536427000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:00:17+00:00",
@@ -1711,7 +1758,7 @@
   {
    "t": "Понад 58 тонн вибухівки, тисячі авіабомб і ракети: що здетонувало на складах у Милій",
    "s": "24 Канал",
-   "u": "https://24tv.ua/vibuhi-skladiv-miliy-shho-zdetonuvalo-skilki-boyepripasiv-znishheno_n3228482",
+   "u": "https://24tv.ua/ru/vzryvy-skladah-miloj-chto-vzorvalos-skolko-boepripasov-bylo-unichtozheno_n3228486",
    "x": "Після удару російського дрона по складах у селі Мила на Київщині знищено величезний арсенал боєприпасів, зокрема понад 200 авіаційних ракет, тисячі авіабомб і десятки тонн вибухівки.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228482.jpg?v=1797536427000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:00:17+00:00",
@@ -1777,7 +1824,7 @@
   {
    "t": "Не тільки \"Холостячка\": чим дивує Ксенія Мішина та що змінилося в її житті",
    "s": "24 Канал",
-   "u": "https://24tv.ua/show24/ru/gde-sejchas-ksenija-mishina-novye-proekty-lichnaja-zhizn-i-karera-aktrisy_n3228501",
+   "u": "https://24tv.ua/show24/de-zaraz-kseniya-mishina-novi-proyekti-osobiste-zhittya-karyera_n3228498",
    "x": "Ксенія Мішина стала рідше з'являтися на телеекранах, але не зникла з життя шанувальників. Розповідаємо, над якими проєктами працює акторка та що відбувається в її особистому житті.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228498.jpg?v=1797540088000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:00:00+00:00",
@@ -1788,7 +1835,7 @@
   {
    "t": "Не тільки \"Холостячка\": чим дивує Ксенія Мішина та що змінилося в її житті",
    "s": "24 Канал",
-   "u": "https://24tv.ua/show24/de-zaraz-kseniya-mishina-novi-proyekti-osobiste-zhittya-karyera_n3228498",
+   "u": "https://24tv.ua/show24/ru/gde-sejchas-ksenija-mishina-novye-proekty-lichnaja-zhizn-i-karera-aktrisy_n3228501",
    "x": "Ксенія Мішина стала рідше з'являтися на телеекранах, але не зникла з життя шанувальників. Розповідаємо, над якими проєктами працює акторка та що відбувається в її особистому житті.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228498.jpg?v=1797540088000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T20:00:00+00:00",
@@ -2053,7 +2100,7 @@
   {
    "t": "Кремль з'ясовує, як росіяни поставляться до застосування ядерної зброї в Україні, – Bloomberg",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/kreml-provodit-opros-rossijan-o-primenenii-jadernogo-oruzhija_n3228476",
+   "u": "https://24tv.ua/kreml-opituye-rosiyan-pro-zastosuvannya-yadernoyi-zbroyi-proti_n3228474",
    "x": "Кремль хоче зрозуміти, наскільки російське суспільство готове сприйняти можливе застосування ядерної зброї у війні проти України. Для цього державна соціологічна служба почала включати відповідні запитання до закритих…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228474.jpg?v=1797535555000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:35:01+00:00",
@@ -2065,7 +2112,7 @@
   {
    "t": "Кремль з'ясовує, як росіяни поставляться до застосування ядерної зброї в Україні, – Bloomberg",
    "s": "24 Канал",
-   "u": "https://24tv.ua/kreml-opituye-rosiyan-pro-zastosuvannya-yadernoyi-zbroyi-proti_n3228474",
+   "u": "https://24tv.ua/ru/kreml-provodit-opros-rossijan-o-primenenii-jadernogo-oruzhija_n3228476",
    "x": "Кремль хоче зрозуміти, наскільки російське суспільство готове сприйняти можливе застосування ядерної зброї у війні проти України. Для цього державна соціологічна служба почала включати відповідні запитання до закритих…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228474.jpg?v=1797535555000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:35:01+00:00",
@@ -2116,7 +2163,7 @@
   {
    "t": "Логіка Гітлера: чи наважиться Путін відкрити другий фронт проти Європи, пояснив Рейтерович",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/novye-ugrozy-putina-evrope-osmelitsja-li-diktator-otkryt-vtoroj_n3228475",
+   "u": "https://24tv.ua/novi-pogrozi-putina-yevropi-navazhitsya-diktator-vidkriti-drugiy_n3228469",
    "x": "Російський диктатор Володимир Путін суттєво посилив ескалаційну риторику на адресу країн Європи, погрожуючи наслідками та згадуючи часи холодної війни. На тлі заяв західних медіа про загрозу відкриття другого фронту…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228469.jpg?v=1797534914000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:32:00+00:00",
@@ -2128,7 +2175,7 @@
   {
    "t": "Логіка Гітлера: чи наважиться Путін відкрити другий фронт проти Європи, пояснив Рейтерович",
    "s": "24 Канал",
-   "u": "https://24tv.ua/novi-pogrozi-putina-yevropi-navazhitsya-diktator-vidkriti-drugiy_n3228469",
+   "u": "https://24tv.ua/ru/novye-ugrozy-putina-evrope-osmelitsja-li-diktator-otkryt-vtoroj_n3228475",
    "x": "Російський диктатор Володимир Путін суттєво посилив ескалаційну риторику на адресу країн Європи, погрожуючи наслідками та згадуючи часи холодної війни. На тлі заяв західних медіа про загрозу відкриття другого фронту…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228469.jpg?v=1797534914000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:32:00+00:00",
@@ -2162,6 +2209,17 @@
    "v": 1
   },
   {
+   "t": "Конгрес США завдав Трампу нищівної поразки у справі Епштейна",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/usa/konhres-ssha-zavdav-trampu-nishchivnoji-porazki-u-spravi-epshtejna.html",
+   "x": "Навіть найближчі союзники не підтримали Трампа.",
+   "i": "https://zn.ua/img/article/7111/75_main.webp",
+   "d": "2026-12-17T19:28:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "РФ має виплатити \"Форі Рітейл\" 62 мільйони за пошкоджені магазини й ТРЦ на Київщині",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/biznes/zbitki-fora-riteyl-sud-styagnuv-z-rf-62-16-mln-grn-kompensaciji-828838/",
@@ -2172,17 +2230,6 @@
    ],
    "r": [
     "kyivska"
-   ]
-  },
-  {
-   "t": "Конгрес США завдав Трампу нищівної поразки у справі Епштейна",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/usa/konhres-ssha-zavdav-trampu-nishchivnoji-porazki-u-spravi-epshtejna.html",
-   "x": "Навіть найближчі союзники не підтримали Трампа.",
-   "i": "https://zn.ua/img/article/7111/75_main.webp",
-   "d": "2026-12-17T19:28:00+00:00",
-   "c": [
-    "statti"
    ]
   },
   {
@@ -2274,7 +2321,7 @@
   {
    "t": "Сенат США подолав вето Трампа на законопроєкт про оприлюднення файлів Епштейна",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/senat-ssha-otmenil-veto-trampa-zakon-ob-obnarodovanii-dokumentov_n3228472",
+   "u": "https://24tv.ua/geopolitics/senat-ssha-podolav-veto-trampa-zakon-pro-oprilyudnennya-fayliv_n3228468",
    "x": "Сенат США підтримав подолання президентського вето на законопроєкт, який передбачає подальше оприлюднення матеріалів справи Джеффрі Епштейна. Таким чином, обидві палати Конгресу виступили проти рішення Дональда Трампа…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228468.jpg?v=1797535166000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:20:00+00:00",
@@ -2286,7 +2333,7 @@
   {
    "t": "Сенат США подолав вето Трампа на законопроєкт про оприлюднення файлів Епштейна",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/senat-ssha-podolav-veto-trampa-zakon-pro-oprilyudnennya-fayliv_n3228468",
+   "u": "https://24tv.ua/geopolitics/ru/senat-ssha-otmenil-veto-trampa-zakon-ob-obnarodovanii-dokumentov_n3228472",
    "x": "Сенат США підтримав подолання президентського вето на законопроєкт, який передбачає подальше оприлюднення матеріалів справи Джеффрі Епштейна. Таким чином, обидві палати Конгресу виступили проти рішення Дональда Трампа…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228468.jpg?v=1797535166000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:20:00+00:00",
@@ -2298,7 +2345,7 @@
   {
    "t": "Соціальне житло та нові правила оренди: які зміни готує Верховна Рада на 2027 рік",
    "s": "24 Канал",
-   "u": "https://24tv.ua/realestate24/ru/zakon-o-socialnom-zhile-ukraine-chto-predusmatrivaet-zhilishhnaja_n3228387",
+   "u": "https://24tv.ua/realestate24/zakon-pro-sotsialne-zhitlo-ukrayini-shho-peredbachaye-zhitlova_n3228383",
    "x": "У 2027 році Верховна Рада планує ухвалити закон, який визначить правила надання та оренди соціального житла. Нині понад 67% українських родин живуть у перенаселених помешканнях, а серед сімей із дітьми цей показник…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228383.jpg?v=1797527842000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:17:00+00:00",
@@ -2309,7 +2356,7 @@
   {
    "t": "Соціальне житло та нові правила оренди: які зміни готує Верховна Рада на 2027 рік",
    "s": "24 Канал",
-   "u": "https://24tv.ua/realestate24/zakon-pro-sotsialne-zhitlo-ukrayini-shho-peredbachaye-zhitlova_n3228383",
+   "u": "https://24tv.ua/realestate24/ru/zakon-o-socialnom-zhile-ukraine-chto-predusmatrivaet-zhilishhnaja_n3228387",
    "x": "У 2027 році Верховна Рада планує ухвалити закон, який визначить правила надання та оренди соціального житла. Нині понад 67% українських родин живуть у перенаселених помешканнях, а серед сімей із дітьми цей показник…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228383.jpg?v=1797527842000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:17:00+00:00",
@@ -2331,7 +2378,7 @@
   {
    "t": "Білий наліт з крана зникне назавжди: потрібна лише одна дрібничка з кухні",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/ru/kak-udalit-izvestkovyj-nalet-s-kranov-chto-dlja-jetogo-nuzhno_n3228262",
+   "u": "https://24tv.ua/lifehacks24/yak-pribrati-vapnyaniy-nalit-kraniv-shho-dlya-tsogo-potribno_n3228242",
    "x": "З часом на головках кранів починають накопичуватися мінеральні відкладення, мильний наліт та навіть бактерії, а це може не тільки надати крану тьмяного кольору, але й уповільнити потік води.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228242.jpg?v=1797517535000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:15:00+00:00",
@@ -2342,7 +2389,7 @@
   {
    "t": "Білий наліт з крана зникне назавжди: потрібна лише одна дрібничка з кухні",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/yak-pribrati-vapnyaniy-nalit-kraniv-shho-dlya-tsogo-potribno_n3228242",
+   "u": "https://24tv.ua/lifehacks24/ru/kak-udalit-izvestkovyj-nalet-s-kranov-chto-dlja-jetogo-nuzhno_n3228262",
    "x": "З часом на головках кранів починають накопичуватися мінеральні відкладення, мильний наліт та навіть бактерії, а це може не тільки надати крану тьмяного кольору, але й уповільнити потік води.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228242.jpg?v=1797517535000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:15:00+00:00",
@@ -2400,7 +2447,7 @@
   {
    "t": "Відпочинок у Таїланді стане дорожчим: туристам готують новий обов'язковий платіж",
    "s": "24 Канал",
-   "u": "https://travel.24tv.ua/ru/tailand-vvodit-novyj-turisticheskij-sbor-skolko-budut-platit-inostrancy-za-vezd_n3228465",
+   "u": "https://travel.24tv.ua/tayiland-vvodit-noviy-turistichniy-zbir-skilki-platitimut-inozemtsi_n3228438",
    "x": "Поїздка до Таїланду може стати дорожчою для іноземних мандрівників. Влада країни вирішила запровадити новий туристичний збір, частину якого спрямують на страхування відвідувачів.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228438.jpg?v=1797534217000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:09:00+00:00",
@@ -2422,7 +2469,7 @@
   {
    "t": "Відпочинок у Таїланді стане дорожчим: туристам готують новий обов'язковий платіж",
    "s": "24 Канал",
-   "u": "https://travel.24tv.ua/tayiland-vvodit-noviy-turistichniy-zbir-skilki-platitimut-inozemtsi_n3228438",
+   "u": "https://travel.24tv.ua/ru/tailand-vvodit-novyj-turisticheskij-sbor-skolko-budut-platit-inostrancy-za-vezd_n3228465",
    "x": "Поїздка до Таїланду може стати дорожчою для іноземних мандрівників. Влада країни вирішила запровадити новий туристичний збір, частину якого спрямують на страхування відвідувачів.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228438.jpg?v=1797534217000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:09:00+00:00",
@@ -2433,7 +2480,7 @@
   {
    "t": "Від 1 до 3,5 черг цілодобово: як вимикатимуть світло 18 грудня",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/grafiki-otkljuchenija-sveta-18-dekabrja-budut-otkljuchat-jelektrojenergiju_n3228464",
+   "u": "https://24tv.ua/grafiki-vidklyuchennya-svitla-18-grudnya-yak-vimikatimut-elektroenergiyu_n3228457",
    "x": "У п'ятницю, 18 грудня, в Україні продовжать обмежувати споживання електроенергії. Планові відключення охоплять більшість областей і діятимуть протягом усієї доби.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228457.jpg?v=1797533902000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:06:00+00:00",
@@ -2444,7 +2491,7 @@
   {
    "t": "Від 1 до 3,5 черг цілодобово: як вимикатимуть світло 18 грудня",
    "s": "24 Канал",
-   "u": "https://24tv.ua/grafiki-vidklyuchennya-svitla-18-grudnya-yak-vimikatimut-elektroenergiyu_n3228457",
+   "u": "https://24tv.ua/ru/grafiki-otkljuchenija-sveta-18-dekabrja-budut-otkljuchat-jelektrojenergiju_n3228464",
    "x": "У п'ятницю, 18 грудня, в Україні продовжать обмежувати споживання електроенергії. Планові відключення охоплять більшість областей і діятимуть протягом усієї доби.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228457.jpg?v=1797533902000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:06:00+00:00",
@@ -2579,7 +2626,7 @@
   {
    "t": "Не лише кіно та попкорн: хто стоїть за бізнесом \"Планети Кіно\" в Україні",
    "s": "24 Канал",
-   "u": "https://24tv.ua/business/ru/kto-vladeet-setju-planeta-kino-vladelcy-i-struktura-biznesa_n3226968",
+   "u": "https://24tv.ua/business/hto-volodiye-merezheyu-planeta-kino-vlasniki-struktura-biznesu_n3226966",
    "x": "Мережа \"Планета Кіно\" є одним із найбільших гравців українського кінопрокату, проте за відомим брендом стоїть складна структура власності. Серед кінцевих бенефіціарів бізнесу – двоє українських підприємців, які…",
    "i": "https://24tv.ua/resources/photos/news/202612/3226966.jpg?v=1797355796000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T19:00:00+00:00",
@@ -2596,6 +2643,17 @@
    "c": [
     "vazhlyve",
     "zhyttia"
+   ]
+  },
+  {
+   "t": "Не лише кіно та попкорн: хто стоїть за бізнесом \"Планети Кіно\" в Україні",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/business/ru/kto-vladeet-setju-planeta-kino-vladelcy-i-struktura-biznesa_n3226968",
+   "x": "Мережа \"Планета Кіно\" є одним із найбільших гравців українського кінопрокату, проте за відомим брендом стоїть складна структура власності. Серед кінцевих бенефіціарів бізнесу – двоє українських підприємців, які…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3226966.jpg?v=1797355796000&w=1200&h=675&fit=cover",
+   "d": "2026-12-17T19:00:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2617,17 +2675,6 @@
    "d": "2026-12-17T19:00:00+00:00",
    "c": [
     "ekonomika"
-   ]
-  },
-  {
-   "t": "Не лише кіно та попкорн: хто стоїть за бізнесом \"Планети Кіно\" в Україні",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/business/hto-volodiye-merezheyu-planeta-kino-vlasniki-struktura-biznesu_n3226966",
-   "x": "Мережа \"Планета Кіно\" є одним із найбільших гравців українського кінопрокату, проте за відомим брендом стоїть складна структура власності. Серед кінцевих бенефіціарів бізнесу – двоє українських підприємців, які…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3226966.jpg?v=1797355796000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T19:00:00+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -2747,6 +2794,20 @@
   {
    "t": "США передали Україні нові пропозиції щодо миру під час зустрічі в Білорусі, – МЗС",
    "s": "24 Канал",
+   "u": "https://24tv.ua/ssha-peredali-ukrayini-mirni-propozitsiyi-pid-chas-zustrichi_n3228446",
+   "x": "Американські представники передали українській делегації наявні пропозиції щодо завершення війни. Київ уже ознайомлений із ними та опрацьовує можливі варіанти в межах мирного процесу.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228446.jpg?v=1797533537000&w=1200&h=675&fit=cover",
+   "d": "2026-12-17T18:48:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "США передали Україні нові пропозиції щодо миру під час зустрічі в Білорусі, – МЗС",
+   "s": "24 Канал",
    "u": "https://24tv.ua/ru/ssha-peredali-ukraine-mirnye-predlozhenija-vremja-vstrechi-granice_n3228454",
    "x": "Американські представники передали українській делегації наявні пропозиції щодо завершення війни. Київ уже ознайомлений із ними та опрацьовує можливі варіанти в межах мирного процесу.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228446.jpg?v=1797533537000&w=1200&h=675&fit=cover",
@@ -2767,20 +2828,6 @@
    "d": "2026-12-17T18:48:00+00:00",
    "c": [
     "polityka"
-   ]
-  },
-  {
-   "t": "США передали Україні нові пропозиції щодо миру під час зустрічі в Білорусі, – МЗС",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ssha-peredali-ukrayini-mirni-propozitsiyi-pid-chas-zustrichi_n3228446",
-   "x": "Американські представники передали українській делегації наявні пропозиції щодо завершення війни. Київ уже ознайомлений із ними та опрацьовує можливі варіанти в межах мирного процесу.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228446.jpg?v=1797533537000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T18:48:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
    ]
   },
   {
@@ -2832,7 +2879,7 @@
   {
    "t": "Спаринг-партнер Ф'юрі назвав дві ймовірні причини його поразки в бою з Джошуа",
    "s": "24 Канал",
-   "u": "https://fight.24tv.ua/ru/tajson-fjuri-provodil-boj-jentoni-dzhoshua-travmoj-predpolozhenie_n3228023",
+   "u": "https://fight.24tv.ua/tayson-fyuri-provodiv-biy-iz-entoni-dzhoshua-travmoyu-pripushhennya_n3227982",
    "x": "Американський боксер надважкої ваги Джаррелл Міллер, який допомагав Тайсону Ф'юрі готуватися до поєдинку проти Ентоні Джошуа, прокоментував причини невдалого виступу британця. На думку спаринг-партнера, \"Циганський…",
    "i": "https://24tv.ua/resources/photos/news/202612/3227982.jpg?v=1797500885000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T18:43:00+00:00",
@@ -2843,7 +2890,7 @@
   {
    "t": "Спаринг-партнер Ф'юрі назвав дві ймовірні причини його поразки в бою з Джошуа",
    "s": "24 Канал",
-   "u": "https://fight.24tv.ua/tayson-fyuri-provodiv-biy-iz-entoni-dzhoshua-travmoyu-pripushhennya_n3227982",
+   "u": "https://fight.24tv.ua/ru/tajson-fjuri-provodil-boj-jentoni-dzhoshua-travmoj-predpolozhenie_n3228023",
    "x": "Американський боксер надважкої ваги Джаррелл Міллер, який допомагав Тайсону Ф'юрі готуватися до поєдинку проти Ентоні Джошуа, прокоментував причини невдалого виступу британця. На думку спаринг-партнера, \"Циганський…",
    "i": "https://24tv.ua/resources/photos/news/202612/3227982.jpg?v=1797500885000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T18:43:00+00:00",
@@ -2927,7 +2974,7 @@
   {
    "t": "Україна наполягає на продовженні перемир'я після Нового року: у МЗС пояснили позицію",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/ukraina-hochet-prodlenija-peremirija-posle-novogo-goda-zajavlenie-mid_n3228445",
+   "u": "https://24tv.ua/ukrayina-hoche-prodovzhennya-peremirya-pislya-novogo-roku-zayava_n3228434",
    "x": "Україна наполягає, щоб різдвяне та новорічне перемир'я не завершилося після визначених святкових днів. У Міністерстві закордонних справ вважають, що якщо припинення вогню запрацює, немає причин знову починати бойові дії.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228434.jpg?v=1797531627000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T18:35:00+00:00",
@@ -2938,7 +2985,7 @@
   {
    "t": "Україна наполягає на продовженні перемир'я після Нового року: у МЗС пояснили позицію",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ukrayina-hoche-prodovzhennya-peremirya-pislya-novogo-roku-zayava_n3228434",
+   "u": "https://24tv.ua/ru/ukraina-hochet-prodlenija-peremirija-posle-novogo-goda-zajavlenie-mid_n3228445",
    "x": "Україна наполягає, щоб різдвяне та новорічне перемир'я не завершилося після визначених святкових днів. У Міністерстві закордонних справ вважають, що якщо припинення вогню запрацює, немає причин знову починати бойові дії.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228434.jpg?v=1797531627000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T18:35:00+00:00",
@@ -3047,7 +3094,7 @@
   {
    "t": "Китайський суперкомп'ютер перевершив прогноз для квантового обчислення у хімії",
    "s": "24 Канал",
-   "u": "https://24tv.ua/tech/ru/kitajskij-superkompjuter-lineshine-reshil-zadachu-femoco-za-105_n3228277",
+   "u": "https://24tv.ua/tech/kitayskiy-superkompyuter-lineshine-rozvyazav-zadachu-femoco-za_n3228272",
    "x": "Китайський екзафлопсний суперкомп'ютер LineShine розрахував енергетичний стан складного хімічного кластера FeMoco за 105 хвилин. За цю роботу команда дослідників отримала премію Гордона Белла 2026 року.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228272.jpg?v=1797518474000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T18:30:00+00:00",
@@ -3069,7 +3116,7 @@
   {
    "t": "Китайський суперкомп'ютер перевершив прогноз для квантового обчислення у хімії",
    "s": "24 Канал",
-   "u": "https://24tv.ua/tech/kitayskiy-superkompyuter-lineshine-rozvyazav-zadachu-femoco-za_n3228272",
+   "u": "https://24tv.ua/tech/ru/kitajskij-superkompjuter-lineshine-reshil-zadachu-femoco-za-105_n3228277",
    "x": "Китайський екзафлопсний суперкомп'ютер LineShine розрахував енергетичний стан складного хімічного кластера FeMoco за 105 хвилин. За цю роботу команда дослідників отримала премію Гордона Белла 2026 року.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228272.jpg?v=1797518474000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T18:30:00+00:00",
@@ -3142,7 +3189,7 @@
   {
    "t": "П'ятьох українок висадили з літака у Польщі через сварку з екіпажем: що трапилося",
    "s": "24 Канал",
-   "u": "https://24tv.ua/zakordon24/ru/ukrainok-vysadili-iz-samoleta-v-polshe-chto-proizoshlo_n3228157",
+   "u": "https://24tv.ua/zakordon24/ukrayinok-visadili-litaka-polshhi-shho-trapilosya_n3228078",
    "x": "У польському аеропорту Катовіце п'ятеро українок мали конфлікт з екіпажем літака, яким вони мали летіти до іспанського Тенерифе. Та зрештою інцидент закінчився тим, що жінок висадили, а літак полетів без них.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228078.jpg?v=1797511703000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T18:22:00+00:00",
@@ -3153,7 +3200,7 @@
   {
    "t": "П'ятьох українок висадили з літака у Польщі через сварку з екіпажем: що трапилося",
    "s": "24 Канал",
-   "u": "https://24tv.ua/zakordon24/ukrayinok-visadili-litaka-polshhi-shho-trapilosya_n3228078",
+   "u": "https://24tv.ua/zakordon24/ru/ukrainok-vysadili-iz-samoleta-v-polshe-chto-proizoshlo_n3228157",
    "x": "У польському аеропорту Катовіце п'ятеро українок мали конфлікт з екіпажем літака, яким вони мали летіти до іспанського Тенерифе. Та зрештою інцидент закінчився тим, що жінок висадили, а літак полетів без них.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228078.jpg?v=1797511703000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T18:22:00+00:00",
@@ -3198,7 +3245,7 @@
   {
    "t": "Кріштіану Роналду ухвалив рішення щодо завершення кар'єри – відома дата",
    "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/ru/krishtianu-ronaldu-zavershit-kareru-v-al-nasre-v-2027-godu_n3228436",
+   "u": "https://sportnews.24tv.ua/krishtianu-ronaldu-zavershit-karyeru-al-nasri-2027-rotsi_n3228412",
    "x": "Португалець Кріштіану Роналду наближається до свого 42-річчя – але продовжує виступати на клубному рівні, навіть попри завершення кар'єри у збірній. Проте фанам зіркової \"сімки\" вже варто готуватися до остаточного…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228412.jpg?v=1797530112000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T18:19:00+00:00",
@@ -3210,7 +3257,7 @@
   {
    "t": "Кріштіану Роналду ухвалив рішення щодо завершення кар'єри – відома дата",
    "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/krishtianu-ronaldu-zavershit-karyeru-al-nasri-2027-rotsi_n3228412",
+   "u": "https://sportnews.24tv.ua/ru/krishtianu-ronaldu-zavershit-kareru-v-al-nasre-v-2027-godu_n3228436",
    "x": "Португалець Кріштіану Роналду наближається до свого 42-річчя – але продовжує виступати на клубному рівні, навіть попри завершення кар'єри у збірній. Проте фанам зіркової \"сімки\" вже варто готуватися до остаточного…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228412.jpg?v=1797530112000&w=1200&h=675&fit=cover",
    "d": "2026-12-17T18:19:00+00:00",
@@ -3248,6 +3295,17 @@
   {
    "t": "Лапландія набагато цікавіша, ніж здається: що тут побачити, крім Санта-Клауса",
    "s": "24 Канал",
+   "u": "https://travel.24tv.ua/laplandiya-charivna-ne-lishe-selom-santa-klausa-chomu-turisti_n3228185",
+   "x": "У зимову пору пейзажі цього регіону нагадують декорації різдвяного фільму. Тут є готель з льоду, село Санта-Клауса і ще багато інших сюрпризів. Тож якщо замість теплої країни взимку вас приваблює сніг, ліс та близькість…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228185.jpg?v=1797513590000&w=1200&h=675&fit=cover",
+   "d": "2026-12-17T18:17:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Лапландія набагато цікавіша, ніж здається: що тут побачити, крім Санта-Клауса",
+   "s": "24 Канал",
    "u": "https://travel.24tv.ua/ru/laplandija-ocharovatelna-ne-tolko-blagodarja-derevne-santa-klausa-pochemu-turisty-edut-sjuda-zimoj_n3228191",
    "x": "У зимову пору пейзажі цього регіону нагадують декорації різдвяного фільму. Тут є готель з льоду, село Санта-Клауса і ще багато інших сюрпризів. Тож якщо замість теплої країни взимку вас приваблює сніг, ліс та близькість…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228185.jpg?v=1797513590000&w=1200&h=675&fit=cover",
@@ -3265,17 +3323,6 @@
    "d": "2026-12-17T18:17:00+00:00",
    "c": [
     "polityka"
-   ]
-  },
-  {
-   "t": "Лапландія набагато цікавіша, ніж здається: що тут побачити, крім Санта-Клауса",
-   "s": "24 Канал",
-   "u": "https://travel.24tv.ua/laplandiya-charivna-ne-lishe-selom-santa-klausa-chomu-turisti_n3228185",
-   "x": "У зимову пору пейзажі цього регіону нагадують декорації різдвяного фільму. Тут є готель з льоду, село Санта-Клауса і ще багато інших сюрпризів. Тож якщо замість теплої країни взимку вас приваблює сніг, ліс та близькість…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228185.jpg?v=1797513590000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T18:17:00+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -14993,54 +15040,6 @@
    ],
    "r": [
     "cherkasy"
-   ]
-  },
-  {
-   "t": "Шкільне харчування на Дніпропетровщині: що показав моніторинг і які зміни потрібні",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1466552-skilne-harcuvanna-na-dnipropetrovsini-so-pokazav-monitoring-i-aki-zmini-potribni/",
-   "x": "Якість страв, безпека під час повітряних тривог, застаріле обладнання та нестача працівників — із такими викликами стикаються школи Дніпропетровщини, організовуючи харчування дітей. Результати моніторингу",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T08:19:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
-   ]
-  },
-  {
-   "t": "Польща обмежить вантажні перевезення з 2027 року: що чекає на українські компанії",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/ECONOMICS/polshcha-obmezhit-vantazhni-perevezennja-z-2027-roku-shcho-chekaje-na-ukrajinski-kompaniji.html",
-   "x": "Польща скоротить кількість дозволів для українських перевізників.",
-   "i": "https://zn.ua/img/article/7109/97_main.webp",
-   "d": "2026-12-17T08:17:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "💥Рязань, ЗАРАЗ! Потужні ВИБУХИ РОЗНОСЯТЬ РФ: ось куди ВЛУПИЛИ. Путін НЕ ВІРИВ, а ЗСУ це ЗРОБИЛИ",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=Uh89qRtkVfs",
-   "x": "Росія здригнулася від пекельної ночі: масована атака з 408 безпілотників Збройних сил України занурила регіони РФ у суцільний хаос. У Рязані потужні вибухи рознесли стратегічну електропідстанцію \"Лісок\", а на місцевому…",
-   "i": "https://i2.ytimg.com/vi/Uh89qRtkVfs/hqdefault.jpg",
-   "d": "2026-12-17T08:15:11+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "Група європейських країн створила таємний підрозділ для кібероперацій проти Росії — ЗМІ",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/europe/hrupa-jevropejskikh-krajin-stvorila-tajemnij-pidrozdil-dlja-kiberoperatsij-proti-rosiji-zmi.html",
-   "x": "Ключове завдання — протидія російським диверсіям.",
-   "i": "https://zn.ua/img/article/7110/9_main.webp",
-   "d": "2026-12-17T08:15:00+00:00",
-   "c": [
-    "statti"
    ]
   }
  ]
