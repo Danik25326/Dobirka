@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:40:58+00:00",
+ "updated": "2026-12-17T20:50:47+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -386,6 +386,27 @@
    "d": "2026-12-17T10:45:00+00:00"
   },
   {
+   "t": "Росіяни вдарили по Дніпру: є постраждалий, пошкоджено храм",
+   "u": "https://zn.ua/ukr/war/rosijani-vdarili-po-dnipru-je-postrazhdalij-poshkodzheno-khram.html",
+   "i": "https://zn.ua/img/article/7111/85_main.webp",
+   "n": 3,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/rosijani-vdarili-po-dnipru-je-postrazhdalij-poshkodzheno-khram.html"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1254309.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/17/8068280/"
+    }
+   ],
+   "d": "2026-12-17T20:41:00+00:00"
+  },
+  {
    "t": "Арахамія погодився з прогнозом про 25% ймовірності завершення війни у 2027 році",
    "u": "https://interfax.com.ua/news/general/1254306.html",
    "i": "https://media.interfax.com.ua/media/thumbs/images/2019/10/rp7Oq7FdFvsB.jpg",
@@ -405,30 +426,34 @@
     }
    ],
    "d": "2026-12-17T20:10:14+00:00"
-  },
-  {
-   "t": "Президент запросив в Україну нового прем'єра Ізраїля Гаді Айзенкота",
-   "u": "https://suspilne.media/1466959-prezident-zaprosiv-v-ukrainu-novogo-premera-izraila-gadi-ajzenkota/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1466959-prezident-zaprosiv-v-ukrainu-novogo-premera-izraila-gadi-ajzenkota/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/17/8068273/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1254273.html"
-    }
-   ],
-   "d": "2026-12-17T19:34:49+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Нові групи БпЛА вже підлітають до українських міст: де є загроза атаки",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ataka-shahedami-17-grudnya-de-lunayut-vibuhi-yaki-naslidki_n3227760",
+   "x": "Росія продовжує атакувати Україну ударними дронами 17 грудня. У кількох областях оголосили повітряну тривогу.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3227760.jpg?v=1797449776000&w=1200&h=675&fit=cover",
+   "d": "2026-12-17T20:42:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Росіяни вдарили по Дніпру: є постраждалий, пошкоджено храм",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/rosijani-vdarili-po-dnipru-je-postrazhdalij-poshkodzheno-khram.html",
+   "x": "На парковці горять автомобілі, у кількох житлових будинках вибито вікна, на місці працюють екстрені служби.",
+   "i": "https://zn.ua/img/article/7111/85_main.webp",
+   "d": "2026-12-17T20:41:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
   {
    "t": "😮ДОЧЬ ПУТИНА СЛИЛИ! Москву УЖЕ накрывает КАТАСТРОФА. Путин ОШАРАШИЛ новой войной. РОМАНОВА",
    "s": "24 Канал · відео",
@@ -849,10 +874,10 @@
    ]
   },
   {
-   "t": "Армія РФ завдала удару по Дніпру: поранено людину, пошкоджено храм УПЦ (МП)",
+   "t": "Армія РФ завдала удару по Дніпру: є поранені, пошкоджено храм УПЦ (МП)",
    "s": "Суспільне",
    "u": "https://suspilne.media/dnipro/1466971-armia-rf-zavdala-udaru-po-dnipru-poraneno-ludinu/",
-   "x": "Ввечері 17 грудня війська РФ атакували Дніпро. Внаслідок удару поранено людину. Загорілися авто на парковці, а також пошкоджені храм, адмінбудівля та вікна в кількох будинках",
+   "x": "Ввечері 17 грудня війська РФ атакували Дніпро. Внаслідок удару є поранені. Загорілися авто на парковці, а також пошкоджені храм, адмінбудівля та вікна в кількох будинках",
    "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
    "d": "2026-12-17T20:05:14+00:00",
    "c": [
@@ -1010,6 +1035,17 @@
    "c": [
     "holovne",
     "vazhlyve"
+   ]
+  },
+  {
+   "t": "Не тільки \"Холостячка\": чим дивує Ксенія Мішина та що змінилося в її житті",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/show24/de-zaraz-kseniya-mishina-novi-proyekti-osobiste-zhittya-karyera_n3228498",
+   "x": "Ксенія Мішина стала рідше з'являтися на телеекранах, але не зникла з життя шанувальників. Розповідаємо, над якими проєктами працює акторка та що відбувається в її особистому житті.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228498.jpg?v=1797540088000&w=1200&h=675&fit=cover",
+   "d": "2026-12-17T20:00:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1354,6 +1390,17 @@
    "v": 1
   },
   {
+   "t": "Конгрес США завдав Трампу нищівної поразки у справі Епштейна",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/usa/konhres-ssha-zavdav-trampu-nishchivnoji-porazki-u-spravi-epshtejna.html",
+   "x": "Навіть найближчі союзники не підтримали Трампа.",
+   "i": "https://zn.ua/img/article/7111/75_main.webp",
+   "d": "2026-12-17T19:28:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "РФ має виплатити \"Форі Рітейл\" 62 мільйони за пошкоджені магазини й ТРЦ на Київщині",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/biznes/zbitki-fora-riteyl-sud-styagnuv-z-rf-62-16-mln-grn-kompensaciji-828838/",
@@ -1364,17 +1411,6 @@
    ],
    "r": [
     "kyivska"
-   ]
-  },
-  {
-   "t": "Конгрес США завдав Трампу нищівної поразки у справі Епштейна",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/usa/konhres-ssha-zavdav-trampu-nishchivnoji-porazki-u-spravi-epshtejna.html",
-   "x": "Навіть найближчі союзники не підтримали Трампа.",
-   "i": "https://zn.ua/img/article/7111/75_main.webp",
-   "d": "2026-12-17T19:28:00+00:00",
-   "c": [
-    "statti"
    ]
   },
   {
@@ -9663,17 +9699,6 @@
    ]
   },
   {
-   "t": "\"Шахеди\" націлились на українські міста: де зараз є загроза обстрілу",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ataka-shahedami-17-grudnya-de-lunayut-vibuhi-yaki-naslidki_n3227760",
-   "x": "Росія продовжує атакувати Україну ударними дронами 17 грудня. У кількох областях оголосили повітряну тривогу.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3227760.jpg?v=1797449776000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T11:42:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Doechii та її лейбл відповіли на позов Gotye на $10 мільйонів через семпл у пісні Anxiety",
    "s": "Суспільне",
    "u": "https://suspilne.media/culture/1466689-doechii-ta-ii-lejbl-vidpovili-na-pozov-gotye-na-10-miljoniv-cerez-sempl-u-pisni-anxiety/",
@@ -15048,28 +15073,6 @@
    "d": "2026-12-17T06:57:00+00:00",
    "c": [
     "ekonomika"
-   ]
-  },
-  {
-   "t": "Трамп ветував закон про публікацію файлів Епштейна",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1466525-tramp-vetuvav-zakon-pro-publikaciu-fajliv-epstejna/",
-   "x": "Президент США Дональд Трамп наклав вето на законопроєкт, який зобов'яже Міністерство юстиції оприлюднити більше матеріалів розслідування справи покійного засудженого за сексуальні злочини Джеффрі Епштейна",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T06:56:02+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У США хочуть розслідувати зв'язки Кушнера та Віткоффа через можливі \"ризики для контррозвідки\"",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/rozsliduvannya-shhodo-vitkoffa-kushnera-senat-ssha-perevirit_n3227839",
-   "x": "У середу, 16 грудня, сенатор США Марк Ворнер анонсував перевірку іноземних контактів спецпредставників Дональда Трампа. Комітет із розвідки з'ясує, чи несуть зовнішні зв'язки Джареда Кушнера та Стіва Віткоффа загрози…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3227839.jpg?v=1797490167000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T06:55:00+00:00",
-   "c": [
-    "holovne"
    ]
   }
  ]
