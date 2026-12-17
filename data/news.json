@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:10:43+00:00",
+ "updated": "2026-12-17T08:20:36+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -191,6 +191,35 @@
    "d": "2026-12-17T07:34:36+00:00"
   },
   {
+   "t": "Польща обмежить вантажні перевезення з 2027 року: що чекає на українські компанії",
+   "u": "https://zn.ua/ukr/ECONOMICS/polshcha-obmezhit-vantazhni-perevezennja-z-2027-roku-shcho-chekaje-na-ukrajinski-kompaniji.html",
+   "i": "https://zn.ua/img/article/7109/97_main.webp",
+   "n": 5,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/ECONOMICS/polshcha-obmezhit-vantazhni-perevezennja-z-2027-roku-shcho-chekaje-na-ukrajinski-kompaniji.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/transportniy-bezviz-polshha-zmenshit-kilkist-dozvoliv-vantazhni_n3227895"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1466559-polsa-z-2027-roku-skorotit-kilkist-dozvoliv-na-miznarodni-vantazni-perevezenna-dla-ukrainskih-kompanij/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/17/8068149/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/17/7252323/"
+    }
+   ],
+   "d": "2026-12-17T08:17:00+00:00"
+  },
+  {
    "t": "Зеленський прибув до Брюсселя",
    "u": "https://suspilne.media/1466470-zelenskij-pribuv-do-brussela-2/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -276,31 +305,6 @@
     }
    ],
    "d": "2026-12-16T12:41:42+00:00"
-  },
-  {
-   "t": "Польща обмежить кількість дозволів на перевезення вантажів для України з 2027 року",
-   "u": "https://24tv.ua/transportniy-bezviz-polshha-zmenshit-kilkist-dozvoliv-vantazhni_n3227895",
-   "i": "https://24tv.ua/resources/photos/news/202612/3227895.jpg?v=1797494507000&w=1200&h=675&fit=cover",
-   "n": 4,
-   "l": [
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/transportniy-bezviz-polshha-zmenshit-kilkist-dozvoliv-vantazhni_n3227895"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1466559-polsa-z-2027-roku-skorotit-kilkist-dozvoliv-na-miznarodni-vantazni-perevezenna-dla-ukrainskih-kompanij/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/17/8068149/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/17/7252323/"
-    }
-   ],
-   "d": "2026-12-17T08:07:45+00:00"
   },
   {
    "t": "У США хочуть розслідувати зв'язки Кушнера та Віткоффа через можливі \"ризики для контррозвідки\"",
@@ -430,6 +434,53 @@
  ],
  "items": [
   {
+   "t": "Польща обмежить вантажні перевезення з 2027 року: що чекає на українські компанії",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/ECONOMICS/polshcha-obmezhit-vantazhni-perevezennja-z-2027-roku-shcho-chekaje-na-ukrajinski-kompaniji.html",
+   "x": "Польща скоротить кількість дозволів для українських перевізників.",
+   "i": "https://zn.ua/img/article/7109/97_main.webp",
+   "d": "2026-12-17T08:17:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Росія завдала ударів по Харкову: четверо загиблих та 35 поранених",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/rosija-zavdala-udariv-po-kharkovu-chetvero-zahiblikh-ta-35-poranenikh-.html",
+   "x": "Вогнеборці врятували чоловіка, який перебував під завалами будівлі понад 21 годину.",
+   "i": "https://zn.ua/img/article/7110/5_main.webp",
+   "d": "2026-12-17T08:15:47+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
+   "t": "Група європейських країн створила таємний підрозділ для кібероперацій проти Росії — ЗМІ",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/europe/hrupa-jevropejskikh-krajin-stvorila-tajemnij-pidrozdil-dlja-kiberoperatsij-proti-rosiji-zmi.html",
+   "x": "Ключове завдання — протидія російським диверсіям.",
+   "i": "https://zn.ua/img/article/7110/9_main.webp",
+   "d": "2026-12-17T08:15:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Китай заснував дві нові структури для контролю орбіти й загроз у космосі",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/TECHNOLOGIES/kitaj-zasnuvav-dvi-novi-strukturi-dlja-kontrolju-orbiti-j-zahroz-u-kosmosi.html",
+   "x": "Пекін пояснює запуск безпекою орбіти, але експерти вбачають технології подвійного призначення.",
+   "i": "https://zn.ua/img/article/7110/1_main.webp",
+   "d": "2026-12-17T08:14:23+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Голлівуд готує фільм про Зеленського",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/culture/1253715.html",
@@ -448,6 +499,17 @@
    "d": "2026-12-17T08:10:09+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "ЄС офіційно призначив нового президента Європейського центрального банку",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/17/7252331/",
+   "x": "Європейська Рада офіційно призначила президента та членів Виконавчої ради Європейського центрального банку (ЄЦБ).",
+   "i": "https://img.eurointegration.com.ua/images/doc/8/2/828b2c4----.jpg",
+   "d": "2026-12-17T08:09:00+00:00",
+   "c": [
+    "polityka"
    ]
   },
   {
@@ -505,6 +567,18 @@
    ]
   },
   {
+   "t": "😲Эти ВИДЕО ИЗ РФ РВУТ СЕТЬ! Россияне в УЖАСЕ, дикий ШТУРМ заправок. Там СУЩЕЕ АДИЩЕ@DRUGAYA_STRANA",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=dqElm6n5d1c",
+   "x": "В рамках “Другого Шоу” на канале @DRUGAYA_STRANA ведущий Олег Белоусов разобрал пугающие кадры из российских регионов, где нарастает паника и хаос на фоне углубляющегося кризиса внутри самой РФ. В центре внимания –…",
+   "i": "https://i1.ytimg.com/vi/dqElm6n5d1c/hqdefault.jpg",
+   "d": "2026-12-17T08:00:42+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
    "t": "💥ЗАЛІЗНИЧНА СТАНЦІЯ та НПЗ🔥 Рязань ВИБУХАЄ під прицілом ДРОНІВ💣| Час новин 09:00 17.12.2026 5 канал",
    "s": "5 канал · відео",
    "u": "https://www.youtube.com/watch?v=oOzm1_Guk64",
@@ -515,17 +589,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "ООН, ймовірно, призначить першого тимчасового генсекретаря за останні 65 років — The Guardian",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/WORLD/oon-jmovirno-priznachit-pershoho-timchasovoho-hensekretarja-za-ostanni-65-rokiv-the-guardian.html",
-   "x": "Радбез вкотре не обрав наступника Антоніу Гутерріша.",
-   "i": "https://zn.ua/img/article/7109/99_main.webp",
-   "d": "2026-12-17T08:00:10+00:00",
-   "c": [
-    "statti"
-   ]
   },
   {
    "t": "Нацвідбір-2027: у «Дії» стартувало голосування за останнього фіналіста",
@@ -570,6 +633,17 @@
    "d": "2026-12-17T08:00:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "ООН, ймовірно, призначить першого тимчасового генсекретаря за останні 65 років — The Guardian",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/WORLD/oon-jmovirno-priznachit-pershoho-timchasovoho-hensekretarja-za-ostanni-65-rokiv-the-guardian.html",
+   "x": "Радбез вкотре не обрав наступника Антоніу Гутерреша.",
+   "i": "https://zn.ua/img/article/7109/99_main.webp",
+   "d": "2026-12-17T08:00:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -680,6 +754,17 @@
    "d": "2026-12-17T07:52:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Північні країни НАТО формують спільні ВПС для швидшого реагування на кризи",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/17/7252330/",
+   "x": "Країни Північної Європи фактично створюють регіональні військово-повітряні сили, до складу яких увійдуть близько 250 сучасних бойових літаків, з метою стримування Росії.",
+   "i": "https://img.eurointegration.com.ua/images/doc/1/d/1de4782---.jpg",
+   "d": "2026-12-17T07:50:00+00:00",
+   "c": [
+    "polityka"
    ]
   },
   {
@@ -959,15 +1044,6 @@
    ]
   },
   {
-   "t": "Нафта відреагувала на нові атаки на танкери",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/energetika/nafta-podorozhchala-na-2-pislya-atak-na-tankeri-828794/",
-   "d": "2026-12-17T07:25:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Угода про надра зі США: що Україна отримала за рік роботи спільного фонду",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/ECONOMICS/uhoda-pro-nadra-zi-ssha-shcho-ukrajina-otrimala-za-rik-roboti-spilnoho-fondu.html",
@@ -979,6 +1055,15 @@
    ],
    "r": [
     "sumy"
+   ]
+  },
+  {
+   "t": "Нафта відреагувала на нові атаки на танкери",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/energetika/nafta-podorozhchala-na-2-pislya-atak-na-tankeri-828794/",
+   "d": "2026-12-17T07:25:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -1104,20 +1189,6 @@
    ]
   },
   {
-   "t": "У місті на Тернопільщині до донації долучилися 114 людей",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1466459-u-misti-na-ternopilsini-do-donacii-dolucilisa-114-ludej/",
-   "x": "У Теребовлі на Тернопільщині до донації крові долучилися 114 людей. Загалом вдалося зібрати понад 50 літрів крові. Виїзна донація відбулася в середу, 16 грудня",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T07:10:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
-   ]
-  },
-  {
    "t": "У Харкові врятували чоловіка, який понад 21 годину був під завалами",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/17/8068150/",
@@ -1142,6 +1213,20 @@
    "c": [
     "holovne",
     "kino"
+   ]
+  },
+  {
+   "t": "У місті на Тернопільщині до донації долучилися 114 людей",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ternopil/1466459-u-misti-na-ternopilsini-do-donacii-dolucilisa-114-ludej/",
+   "x": "У Теребовлі на Тернопільщині до донації крові долучилися 114 людей. Загалом вдалося зібрати понад 50 літрів крові. Виїзна донація відбулася в середу, 16 грудня",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-17T07:10:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "ternopil"
    ]
   },
   {
@@ -1280,6 +1365,16 @@
    "v": 1
   },
   {
+   "t": "У США схвалили аналіз крові для виявлення 100 видів раку: медики сумніваються в його ефективності",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/u-ssha-fda-shvalilo-test-krovi-dlya-viyavlennya-raku-galleri-319816/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/8/0/153367/809c49ea0cc9dfe117b3c4cfaf2a6671.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-17T07:00:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
    "t": "Просять адвент-календар, «Лабубу» та ноутбук: буковинські волонтери пропонують благодійникам втілити дитячі мрії",
    "s": "Суспільне",
    "u": "https://suspilne.media/chernivtsi/1466166-prosat-advent-kalendar-labubu-ta-noutbuk-bukovinski-volonteri-proponuut-blagodijnikam-vtiliti-ditaci-mrii/",
@@ -1304,16 +1399,6 @@
    ],
    "r": [
     "kyivska"
-   ]
-  },
-  {
-   "t": "У США схвалили аналіз крові для виявлення 100 видів раку: медики сумніваються в його ефективності",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/u-ssha-fda-shvalilo-test-krovi-dlya-viyavlennya-raku-galleri-319816/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/8/0/153367/809c49ea0cc9dfe117b3c4cfaf2a6671.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-17T07:00:00+00:00",
-   "c": [
-    "zhyttia"
    ]
   },
   {
@@ -2230,17 +2315,6 @@
    "v": 1
   },
   {
-   "t": "Трамп наклав вето на законопроєкт щодо \"файлів Епштейна\"",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/17/7252320/",
-   "x": "Американський президент Дональд Трамп ветував законопроєкт, який мав на меті зобов’язати Міністерство юстиції оприлюднити додаткові матеріали розслідування щодо засудженого сексуального злочинця Джеффрі Епштейна.",
-   "i": "https://img.eurointegration.com.ua/images/doc/a/f/af8310e--------.jpg",
-   "d": "2026-12-17T05:45:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
    "t": "У МО Сербії заперечують, що Prva Iskra був перевантажений: використовувалися лише 59% складів",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/WORLD/u-mo-serbiji-zaerechujut-shcho-prva-iskra-buv-perevantazhenij-bojepripasami-vikoristovuvalisja-lishe-59-skladiv.html",
@@ -2249,6 +2323,17 @@
    "d": "2026-12-17T05:45:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Трамп наклав вето на законопроєкт щодо \"файлів Епштейна\"",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/17/7252320/",
+   "x": "Американський президент Дональд Трамп ветував законопроєкт, який мав на меті зобов’язати Міністерство юстиції оприлюднити додаткові матеріали розслідування щодо засудженого сексуального злочинця Джеффрі Епштейна.",
+   "i": "https://img.eurointegration.com.ua/images/doc/a/f/af8310e--------.jpg",
+   "d": "2026-12-17T05:45:00+00:00",
+   "c": [
+    "polityka"
    ]
   },
   {
@@ -2308,17 +2393,6 @@
    "v": 1
   },
   {
-   "t": "Трамп подякував Зеленському та Путіну за обмін полоненими",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/17/7252319/",
-   "x": "Американський президент Дональд Трамп прокоментував обмін полоненими, зазначивши, що \"був чудовий день для тисяч сімей в Україні та Росії\".",
-   "i": "https://img.eurointegration.com.ua/images/doc/9/0/90da5c6-------16.jpg",
-   "d": "2026-12-17T05:30:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
    "t": "⚡️Россияне МАССОВО ИСТЕРЯТ НА ВИДЕО! Вот что НАЧАЛОСЬ ПРЯМО НА ГРАНИЦАХ. Коллапс в АЭРОПОРТАХ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=8B5Lf2Z7LFo",
@@ -2329,6 +2403,17 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Трамп подякував Зеленському та Путіну за обмін полоненими",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/17/7252319/",
+   "x": "Американський президент Дональд Трамп прокоментував обмін полоненими, зазначивши, що \"був чудовий день для тисяч сімей в Україні та Росії\".",
+   "i": "https://img.eurointegration.com.ua/images/doc/9/0/90da5c6-------16.jpg",
+   "d": "2026-12-17T05:30:00+00:00",
+   "c": [
+    "polityka"
+   ]
   },
   {
    "t": "На Вінниччині 17 грудня прогнозують туман та ожеледицю на дорогах",
@@ -2823,16 +2908,6 @@
    "v": 1
   },
   {
-   "t": "Боргова бомба Парижа: як фінансові проблеми Франції тягнуть євро донизу",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/svit/derzhavniy-borg-franciji-rekordne-zrostannya-i-naslidki-dlya-yevrozoni-828780/",
-   "x": "Державний борг Франції сягнув 119% ВВП, а Париж платить за відсотками більше, ніж витрачає на оборону. Чим це загрожує?",
-   "d": "2026-12-17T04:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "\"Постріл собі в ногу\". Навіщо МОЗ пропонує лікарям стажуватися ще кілька років і які зміни обурили студентів",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/moz-proponuye-zaprovaditi-stazhuvannya-likariv-319822/",
@@ -2840,6 +2915,16 @@
    "d": "2026-12-17T04:00:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "Боргова бомба Парижа: як фінансові проблеми Франції тягнуть євро донизу",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/svit/derzhavniy-borg-franciji-rekordne-zrostannya-i-naslidki-dlya-yevrozoni-828780/",
+   "x": "Державний борг Франції сягнув 119% ВВП, а Париж платить за відсотками більше, ніж витрачає на оборону. Чим це загрожує?",
+   "d": "2026-12-17T04:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -14945,96 +15030,6 @@
    "d": "2026-12-16T11:24:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "У світі є ще один Лондон і Польща: ця країна єдина розташована в усіх 4 півкулях",
-   "s": "24 Канал",
-   "u": "https://travel.24tv.ua/ru/kiribati-edinstvennaja-strana-raspolozhennaja-v-chetyreh-polusharijah-kak-zdes-est-svoi-london-i-polsha_n3227398",
-   "x": "Лише одна держава у світі розташована одночасно в Північній, Південній, Східній та Західній півкулях. І попри невелику площу суші, її острови займають величезний простір Тихого океану.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3227365.jpg?v=1797418718000&w=1200&h=675&fit=cover",
-   "d": "2026-12-16T11:24:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "7 тисяч доларів за незаконний перетин кордону: затримали підозрюваного закарпатця",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/uzhhorod/1466186-7-tisac-dolariv-za-nezakonnij-peretin-kordonu-zatrimali-pidozruvanogo-zakarpatca/",
-   "x": "За підозрою в незаконному переправленні військовозобов'язаних чоловіків через кордон до Словаччини правоохоронці затримали 30-річного жителя Ужгородського району.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-16T11:23:52+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zakarpattia"
-   ]
-  },
-  {
-   "t": "Наразі в Україні не існує моделі, яка б гарантувала бронювання працівників за додаткову плату — міністр Кравченко",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1466136-narazi-v-ukraini-ne-isnue-modeli-aka-b-garantuvala-bronuvanna-pracivnikiv-za-dodatkovu-platu-ministr-kravcenko/",
-   "x": "Міністр економіки та довкілля Олександр Кравченко заявив, що наразі в Україні не існує такої економічної моделі, яка гарантує бронювання працівників за додаткову плату",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-16T11:20:59+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "⚡ФЕДОРОВ: В Калининграде началось НЕЧТО! Срочный ПРИКАЗ Путина. Украины достала ВАЖНЫЕ данные",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=TPD0J4VCBds",
-   "x": "Россияне готовят новые операции по дестабилизации в Европе, в частности, наращивая численность войск в Калининградской области. Об этом заявил президент Украины Владимир Зеленский после встречи с руководителем ГУР…",
-   "i": "https://i1.ytimg.com/vi/TPD0J4VCBds/hqdefault.jpg",
-   "d": "2026-12-16T11:20:43+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "У Миколаєві перерозподілять 46 млн грн, щоб виплатити зарплати працівникам культури, спорту та електротранспорту",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1466159-u-mikolaevi-pererozpodilat-46-mln-grn-sob-viplatiti-zarplati-pracivnikam-kulturi-sportu-ta-elektrotransportu/",
-   "x": "Бюджетна комісія Миколаївської міськради погодила перерозподіл 46 млн грн на виплату зарплат працівникам культури, спорту та КП «Миколаївелектротранс» до кінця 2026 року",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-16T11:19:24+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "mykolaiv"
-   ]
-  },
-  {
-   "t": "\"Запоріжсталь\" пройшла близько 90 атак, на відновлення потрібні десятки мільйонів доларів – СЕО для ЗМІ",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1253135.html",
-   "x": "Запорізький металургійний комбінат \"Запоріжсталь\" пережив близько 90 атак, безпосередньо по території підприємства прилетіло 23 ракети, 25 КАБів, понад 50 безпілотників і безліч FPV, заявив в.о.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/10/bdbhu/Eyqi2Eh0mUR9.jpg",
-   "d": "2026-12-16T11:17:10+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "На Чернігівщині у дитячих іграшках виявили значне перевищення вмісту кадмію та свинцю",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1466116-na-cernigivsini-u-ditacih-igraskah-viavili-znacne-perevisenna-vmistu-kadmiu-ta-svincu/",
-   "x": "На Чернігівщині у дитячій іграшці виявили значне перевищення вмісту кадмію та свинцю. Про це повідомляє Держпродспоживслужба в Чернігівській області на своїй сторінці у Facebook",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-16T11:17:10+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
    ]
   }
  ]
