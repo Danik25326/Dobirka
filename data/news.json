@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:20:41+00:00",
+ "updated": "2026-12-18T22:29:35+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -336,6 +336,27 @@
    "d": "2026-12-18T11:46:59+00:00"
   },
   {
+   "t": "У Вільнюсі знайшли тіло експолітув'язненої з Білорусі: вона наклала на себе руки",
+   "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/18/8068446/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252492/"
+    }
+   ],
+   "d": "2026-12-18T22:26:21+00:00"
+  },
+  {
    "t": "Знеструмлення зачеплять всі черги: як діятимуть графіки на Львівщині 19 грудня",
    "u": "https://24tv.ua/grafik-vidklyuchennya-svitla-lviv-grupa-de-yakoyi-godini-ne-bude_n2579848",
    "i": "https://24tv.ua/resources/photos/news/202406/2579848.jpg?v=1792221771000&w=1200&h=675&fit=cover",
@@ -397,30 +418,34 @@
     }
    ],
    "d": "2026-12-18T19:48:00+00:00"
-  },
-  {
-   "t": "Хакери атакували державну службу фінансів Бельгії, стався витік 600 тисяч даних",
-   "u": "https://suspilne.media/1467433-hakeri-atakuvali-derzavnu-sluzbu-finansiv-belgii-stavsa-vitik-600-tisac-danih/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1467433-hakeri-atakuvali-derzavnu-sluzbu-finansiv-belgii-stavsa-vitik-600-tisac-danih/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/18/8068434/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252485/"
-    }
-   ],
-   "d": "2026-12-18T19:13:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Російська армія вдарила по Запоріжжю: двоє постраждалих, пошкоджена багатоповерхівка",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/19/8068456/",
+   "x": "Внаслідок обстрілу Вознесенівського району Запоріжжя пошкоджений чотириповерховий будинок, травмовано двох людей. Кількість постраждалих уточнюється.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/5/980417/65049927be02e6a5997a3ea96e95f697.jpeg",
+   "d": "2026-12-18T22:27:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "У Вільнюсі знайшли тіло експолітув'язненої з Білорусі: вона наклала на себе руки",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/",
+   "x": "У Вільнюсі у віці 50 років наклала на себе руки колишня політв'язнена Олена Мовшук: у Білорусі її ув'язнили за участь у протестах проти режиму Лукашенка у 2020 році. У жінки залишилися чоловік у Литві та діти в Білорусі",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T22:26:21+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Наступ та звільнення біля Великої Новосілки, зачистка Добропілля. Фронт на Донеччині та Луганщині 19 грудня 2026 року",
    "s": "Суспільне",
@@ -895,6 +920,17 @@
    ],
    "r": [
     "vinnytsia"
+   ]
+  },
+  {
+   "t": "Албанія попередньо закрила сьомий переговорний розділ щодо вступу до ЄС",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467461-albania-poperedno-zakrila-somij-peregovornij-rozdil-sodo-vstupu-do-es/",
+   "x": "Албанія та ЄС попередньо завершили переговори щодо транс'європейських мереж. Країна закрила сім із 33 переговорних розділів щодо вступу до Євросоюзу",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T20:45:35+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1887,17 +1923,6 @@
    ]
   },
   {
-   "t": "Хакери атакували державну службу фінансів Бельгії, стався витік 600 тисяч даних",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467433-hakeri-atakuvali-derzavnu-sluzbu-finansiv-belgii-stavsa-vitik-600-tisac-danih/",
-   "x": "Федеральна державна служба (ДФС) фінансів Бельгії заявила, що останніми днями зазнала кібератаки, під час якої було викрадено персональні дані, 600 тисяч бельгійців",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T19:13:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "У Дергачах жінка п'ятий рік чекає компенсації за «єВідновленням»: що заважає отримати сертифікат",
    "s": "Суспільне",
    "u": "https://suspilne.media/kharkiv/1466751-u-dergacah-zinka-patij-rik-cekae-kompensacii-za-evidnovlennam-so-zavazae-otrimati-sertifikat/",
@@ -2248,17 +2273,6 @@
    "d": "2026-12-18T18:46:00+00:00",
    "c": [
     "polityka"
-   ]
-  },
-  {
-   "t": "Албанія попередньо закрила сьомий переговорний розділ щодо вступу до ЄС",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467461-albania-poperedno-zakrila-somij-peregovornij-rozdil-sodo-vstupu-do-es/",
-   "x": "Албанія та ЄС попередньо завершили переговори щодо транс'європейських мереж. Країна закрила сім із 33 переговорних розділів щодо вступу до Євросоюзу",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T18:45:35+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -3291,6 +3305,15 @@
    ]
   },
   {
+   "t": "Відновлення відкладається: економісти переписали прогноз для України",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/ekonomisti-prognozuyut-padinnya-vvp-ukrajini-na-1-u-2027-roci-828880/",
+   "d": "2026-12-18T17:25:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "\"Був помітним\": Лунін отримав дивну оцінку від преси за матч Кубка Іспанії",
    "s": "24 Канал",
    "u": "https://24tv.ua/sporttopnews/andriy-lunin-zigrav-za-real-kubku-ispaniyi-otsinka-ukrayintsya_n3229086",
@@ -3299,15 +3322,6 @@
    "d": "2026-12-18T17:25:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Відновлення відкладається: економісти переписали прогноз для України",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/ekonomisti-prognozuyut-padinnya-vvp-ukrajini-na-1-u-2027-roci-828880/",
-   "d": "2026-12-18T17:25:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -3600,6 +3614,17 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Хакери атакували державну службу фінансів Бельгії, стався витік 600 тисяч даних",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467433-hakeri-atakuvali-derzavnu-sluzbu-finansiv-belgii-stavsa-vitik-600-tisac-danih/",
+   "x": "Федеральна державна служба (ДФС) фінансів Бельгії заявила, що останніми днями зазнала кібератаки, під час якої було викрадено персональні дані, 600 тисяч бельгійців",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T17:13:00+00:00",
+   "c": [
+    "holovne"
+   ]
   },
   {
    "t": "Правоохоронці затримали в Києві 17-річного підозрюваного у підриві авто в Одесі, кваліфікованому як теракт",
@@ -5192,18 +5217,12 @@
    ]
   },
   {
-   "t": "Росія атакувала школу на Вінниччині: є поранені",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/napadenie-na-shkolu-v-vinnickoj-oblasti-kakie-posledstvija_n3229068",
-   "x": "У Вінницькій області 18 грудня внаслідок російського удару зазнала руйнувань одна зі шкіл. Через атаку ворога постраждали двоє молодих людей, а в навчальному закладі спалахнула пожежа.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229066.jpg?v=1797609467000&w=1200&h=675&fit=cover",
+   "t": "Рік нових викликів і визнання: як BuketLand зміцнює позиції на українському квітковому ринку",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/rik-novih-viklikiv-i-viznannya-yak-buketland-zmicnyuye-poziciji-na-ukrajinskomu-kvitkovomu-rinku-828850/",
    "d": "2026-12-18T16:00:00+00:00",
    "c": [
-    "viyna",
-    "holovne"
-   ],
-   "r": [
-    "vinnytsia"
+    "ekonomika"
    ]
   },
   {
@@ -5217,12 +5236,18 @@
    ]
   },
   {
-   "t": "Рік нових викликів і визнання: як BuketLand зміцнює позиції на українському квітковому ринку",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/rik-novih-viklikiv-i-viznannya-yak-buketland-zmicnyuye-poziciji-na-ukrajinskomu-kvitkovomu-rinku-828850/",
+   "t": "Росія атакувала школу на Вінниччині: є поранені",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/napadenie-na-shkolu-v-vinnickoj-oblasti-kakie-posledstvija_n3229068",
+   "x": "У Вінницькій області 18 грудня внаслідок російського удару зазнала руйнувань одна зі шкіл. Через атаку ворога постраждали двоє молодих людей, а в навчальному закладі спалахнула пожежа.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229066.jpg?v=1797609467000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T16:00:00+00:00",
    "c": [
-    "ekonomika"
+    "viyna",
+    "holovne"
+   ],
+   "r": [
+    "vinnytsia"
    ]
   },
   {
@@ -6106,6 +6131,16 @@
    ]
   },
   {
+   "t": "Visa розширює програму, яка допомагає тестувати роботу з ШІ-агентами",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/visa-rozshiryuye-programu-yaka-dopomagaye-testuvati-robotu-z-shi-agentami-828875/",
+   "x": "Visa розширює програму Visa Agentic Ready, яка допомагає підготуватися до транзакцій, ініційованих ШІ-агентами: до неї долучилися українські компанії COMFY, Епіцентр, EVA, NovaPay, OKKO та інші.",
+   "d": "2026-12-18T15:24:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Трамп живе в паралельному світі: Городницький розповів про кулуарні ігри Білого дому",
    "s": "24 Канал",
    "u": "https://24tv.ua/ru/tramp-zhivet-parallelnom-mire-jekspert-rasskazal-o-zakulisnyh_n3229028",
@@ -6118,16 +6153,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Visa розширює програму, яка допомагає тестувати роботу з ШІ-агентами",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/visa-rozshiryuye-programu-yaka-dopomagaye-testuvati-robotu-z-shi-agentami-828875/",
-   "x": "Visa розширює програму Visa Agentic Ready, яка допомагає підготуватися до транзакцій, ініційованих ШІ-агентами: до неї долучилися українські компанії COMFY, Епіцентр, EVA, NovaPay, OKKO та інші.",
-   "d": "2026-12-18T15:24:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -7478,6 +7503,16 @@
    ]
   },
   {
+   "t": "ЄС взяв на абордаж танкер \"тіньового флоту\" РФ біля берегів Оману",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/svit/yes-uzyav-na-abordazh-tanker-tinovogo-flotu-rf-bilya-omanu-828871/",
+   "x": "Військово-морські сили Євросоюзу (EUNAVFOR) обшукали нафтовий танкер в Аденській затоці, який, за підозрами блоку, пов'язаний із \"тіньовим флотом\" Росії.",
+   "d": "2026-12-18T14:20:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "\"Оскар\" як прожектор і невидимі перемоги українського кандидата у боротьбі зі стигмою",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/yak-zminyuyetsya-stavlennya-do-postrazhdalih-vid-viyni-cherez-film-slidi-319862/",
@@ -7499,16 +7534,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "ЄС взяв на абордаж танкер \"тіньового флоту\" РФ біля берегів Оману",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/svit/yes-uzyav-na-abordazh-tanker-tinovogo-flotu-rf-bilya-omanu-828871/",
-   "x": "Військово-морські сили Євросоюзу (EUNAVFOR) обшукали нафтовий танкер в Аденській затоці, який, за підозрами блоку, пов'язаний із \"тіньовим флотом\" Росії.",
-   "d": "2026-12-18T14:20:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -15111,32 +15136,6 @@
    "d": "2026-12-18T08:43:00+00:00",
    "c": [
     "polityka"
-   ]
-  },
-  {
-   "t": "🚨 ТЕРМІНОВО! ВГАТИЛИ ПО КЕРЧЕНСЬКОМУ МОСТУ!🚀💥 Рух ПЕРЕКРИТИЙ❌| НОВИНИ 18.12.2026 5 канал",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=cveIsVNRMow",
-   "x": "💥 У районі Кримського мосту лунали вибухи. Місцеві жителі повідомляють про пошкодження. 🇸🇪 Швеція виділить Україні близько 47 млн євро на енергетичну та гуманітарну допомогу. Гроші спрямують на відновлення енергетики —…",
-   "i": "https://i4.ytimg.com/vi/cveIsVNRMow/hqdefault.jpg",
-   "d": "2026-12-18T08:42:45+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1,
-   "r": [
-    "crimea"
-   ]
-  },
-  {
-   "t": "МОК знову закликав захистити російських спортсменів від політичного тиску",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/SPORT/mok-znovu-zaklikav-zakhistiti-rosijskikh-sportsmeniv-vid-politichnoho-tisku.html",
-   "x": "Організація оприлюднила свою реакцію на санкції ЄС.",
-   "i": "https://zn.ua/img/article/7112/97_main.webp",
-   "d": "2026-12-18T08:42:00+00:00",
-   "c": [
-    "statti"
    ]
   }
  ]
