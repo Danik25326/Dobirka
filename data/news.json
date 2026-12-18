@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:31:08+00:00",
+ "updated": "2026-12-18T01:40:37+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -417,9 +417,9 @@
    "t": "Зі США виїжджає більше людей, ніж приїжджає: скількох вже депортували та що буде з українцями",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/usa/zi-ssha-vijizhdzhaje-bilshe-ljudej-nizh-prijizhdzhaje-skilkokh-vzhe-deportuvali-ta-shcho-bude-z-ukrajintsjami.html",
-   "x": "Бюро перепису населення США вперше з 1930 року зафіксувало негативне сальдо.",
+   "x": "Бюро перепису населення США вперше з 1930 року зафіксувало від'ємне сальдо.",
    "i": "https://zn.ua/img/article/7112/43_main.webp",
-   "d": "2026-12-18T01:08:07+00:00",
+   "d": "2026-12-18T01:08:00+00:00",
    "c": [
     "statti"
    ]
@@ -2459,6 +2459,17 @@
    "v": 1
   },
   {
+   "t": "Конгрес США завдав Трампу нищівної поразки у справі Епштейна",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/usa/konhres-ssha-zavdav-trampu-nishchivnoji-porazki-u-spravi-epshtejna.html",
+   "x": "Навіть найближчі союзники не підтримали Трампа.",
+   "i": "https://zn.ua/img/article/7111/75_main.webp",
+   "d": "2026-12-17T19:28:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "РФ має виплатити \"Форі Рітейл\" 62 мільйони за пошкоджені магазини й ТРЦ на Київщині",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/biznes/zbitki-fora-riteyl-sud-styagnuv-z-rf-62-16-mln-grn-kompensaciji-828838/",
@@ -2469,17 +2480,6 @@
    ],
    "r": [
     "kyivska"
-   ]
-  },
-  {
-   "t": "Конгрес США завдав Трампу нищівної поразки у справі Епштейна",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/usa/konhres-ssha-zavdav-trampu-nishchivnoji-porazki-u-spravi-epshtejna.html",
-   "x": "Навіть найближчі союзники не підтримали Трампа.",
-   "i": "https://zn.ua/img/article/7111/75_main.webp",
-   "d": "2026-12-17T19:28:00+00:00",
-   "c": [
-    "statti"
    ]
   },
   {
