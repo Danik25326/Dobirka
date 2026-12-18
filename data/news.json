@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:50:49+00:00",
+ "updated": "2026-12-18T02:01:10+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -303,31 +303,6 @@
    "d": "2026-12-17T17:46:00+00:00"
   },
   {
-   "t": "Прокопенко: Серед 1002 звільнених з полону нуль бійців \"Азову\"",
-   "u": "https://www.pravda.com.ua/news/2026/12/17/8068194/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/d/979365/bdff93a771ba0a606834a6732c93a1cb.jpeg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/17/8068194/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/obmin-polonenimi-gruden-2026-azovtsiv-znovu-ne-povernuli-zayava_n3227974"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1253786.html"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/prokopenko-zajaviv-shcho-sered-1002-zvilnenikh-iz-polonu-ukrajinskikh-vijskovikh-nemaje-zhodnoho-bijtsja-azovu.html"
-    }
-   ],
-   "d": "2026-12-17T12:15:00+00:00"
-  },
-  {
    "t": "У Росії зірвали виробництво ракет «Іскандер» і «Ярс» — Генштаб",
    "u": "https://zn.ua/ukr/war/u-rosiji-zirvali-virobnitstvo-raket-iskander-i-jars-henshtab.html",
    "i": "https://zn.ua/img/article/7112/29_main.webp",
@@ -410,9 +385,66 @@
     }
    ],
    "d": "2026-12-17T19:34:49+00:00"
+  },
+  {
+   "t": "У Швейцарії двох росіян звинуватили у кібератаках на бізнеси",
+   "u": "https://suspilne.media/1466934-u-svejcarii-dvoh-rosian-zvinuvatili-u-kiberatakah-na-biznesi/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1466934-u-svejcarii-dvoh-rosian-zvinuvatili-u-kiberatakah-na-biznesi/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/17/7252384/"
+    },
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/svit/shveycariya-zvinuvatila-rosiyan-u-kiberatakah-828827/"
+    }
+   ],
+   "d": "2026-12-17T17:44:21+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Вибори під час війни можуть зіграти на руку Кремлю: політексперт пояснив небезпеку",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/vibori-ukrayini-pid-chas-viyni-zagorodniy-poyasniv-riziki-dlya_n3228523",
+   "x": "Володимир Зеленський в інтерв'ю Reuters заявив про готовність залишити посаду та не балотуватися на наступних виборах, якщо Володимир Путін припинить війну. Дональд Трамп натомість продовжує порушувати питання зміни…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228523.jpg?v=1797553060000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T02:01:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Експрем’єр Франції Атталь прямує до Києва: заявив, що безпека Європи сьогодні вирішується в Україні",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/18/8068292/",
+   "x": "Колишній прем'єр Франції Габріель Атталь прибуде до Києва, щоб підтвердити підтримку України з боку Франції.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/e/979700/fea4fd3fe1abdfc88a34a82b7610b7bd.jpeg",
+   "d": "2026-12-18T01:56:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Під час російського обстрілу 16 грудня загинула артистка балету Наталя Коробочка",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1254331.html",
+   "x": "Артистка балету Театру Танцю театральної платформи \"Дім актора\" Наталя Коробочка загинула під час російського обстрілу 16 грудня, повідомив театр у Facebook у понеділок.",
+   "d": "2026-12-18T01:55:46+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Зі США виїжджає більше людей, ніж приїжджає: скількох вже депортували та що буде з українцями",
    "s": "ZN.UA",
@@ -1132,17 +1164,6 @@
    ]
   },
   {
-   "t": "«Діяти на межі можливостей». Титулований гірськолижник з віковим рекордом здобув перемогу на Кубку світу в даунгілі",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1466970-diati-na-mezi-mozlivostej-titulovanij-girskoliznik-z-vikovim-rekordom-zdobuv-peremogu-na-kubku-svitu-v-daungili/",
-   "x": "Італійський гірськолижник Домінік Паріс вирвав перемогу в даунгілі на етапі Кубка світу у Валле Гардені та оновив віковий рекорд: результат, коментар",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T21:10:44+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "⚡️СРОЧНО из США! Экстренное РЕШЕНИЕ по Трампу: ПОВОРОТ в ДЕЛЕ ЭПШТЕЙНА. СКАНДАЛ рвёт сеть",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=9mhsEJ1572o",
@@ -1153,6 +1174,17 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "«Діяти на межі можливостей». Титулований гірськолижник з віковим рекордом здобув перемогу на Кубку світу в даунгілі",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1466970-diati-na-mezi-mozlivostej-titulovanij-girskoliznik-z-vikovim-rekordom-zdobuv-peremogu-na-kubku-svitu-v-daungili/",
+   "x": "Італійський гірськолижник Домінік Паріс вирвав перемогу в даунгілі на етапі Кубка світу у Валле Гардені та оновив віковий рекорд: результат, коментар",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-17T21:10:44+00:00",
+   "c": [
+    "holovne"
+   ]
   },
   {
    "t": "Більшість областей опиняться без світла: які графіки діятимуть в Україні 18 грудня",
@@ -14963,42 +14995,6 @@
    "d": "2026-12-17T08:55:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Прокопенко заявив, що серед 1002 звільнених із полону українських військових немає жодного бійця \"Азову\"",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/war/prokopenko-zajaviv-shcho-sered-1002-zvilnenikh-iz-polonu-ukrajinskikh-vijskovikh-nemaje-zhodnoho-bijtsja-azovu.html",
-   "x": "Бригадний генерал розповів, скільки військових цієї бригади перебувають у критичному стані.",
-   "i": "https://zn.ua/img/article/7110/13_main.webp",
-   "d": "2026-12-17T08:54:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Атаки армії РФ на Запоріжжя та область 17 грудня: є поранена",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1466495-ataki-armii-rf-na-zaporizza-ta-oblast-17-grudna-so-vidomo/",
-   "x": "Головні новини Запоріжжя та області 17 грудня: ситуація на фронті, обстріли регіону, інформація про поранених і загиблих, а також пошкодження інфраструктури та майна",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T08:53:25+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Хорватія блокує Чорногорії закриття фінальних розділів переговорів про вступ до ЄС",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/17/7252337/",
-   "x": "Уряд Хорватії відмовляється закривати чотири з шести переговорних розділів, що залишилися на перемовинах про вступ Чорногорії до ЄС.",
-   "i": "https://img.eurointegration.com.ua/images/doc/6/c/6c5a89f-----.jpg",
-   "d": "2026-12-17T08:52:00+00:00",
-   "c": [
-    "polityka"
    ]
   }
  ]
