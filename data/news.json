@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:30:59+00:00",
+ "updated": "2026-12-18T13:41:02+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -299,6 +299,102 @@
    "d": "2026-12-18T12:05:00+00:00"
   },
   {
+   "t": "На Львівщині після атаки дрона знеструмлена шахта",
+   "u": "https://zn.ua/ukr/UKRAINE/na-lvivshchini-pislja-ataki-drona-znestrumlena-shakhta.html",
+   "i": "https://zn.ua/img/article/7113/49_main.webp",
+   "n": 4,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/UKRAINE/na-lvivshchini-pislja-ataki-drona-znestrumlena-shakhta.html"
+    },
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/biznes/energetika-znestrumlennya-vugilnoji-shahti-u-sheptickomu-rayoni-lvivshchini-828864/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1254581.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/lviv/1467170-na-lvivsini-pid-cas-povitranoi-trivogi-znestrumilo-sahtu/"
+    }
+   ],
+   "d": "2026-12-18T11:46:59+00:00"
+  },
+  {
+   "t": "Внаслідок атаки РФ пошкоджено офіс Work.ua у Дніпрі",
+   "u": "https://epravda.com.ua/biznes/vnaslidok-ataki-rf-poshkodzheno-ofis-work-ua-u-dnipri-828862/",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/01/lgpku/JiX0WiRq5mLY.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/biznes/vnaslidok-ataki-rf-poshkodzheno-ofis-work-ua-u-dnipri-828862/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1254354.html"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/rosijani-vdarili-po-dnipru-je-postrazhdalij-poshkodzheno-khram.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/17/8068280/"
+    }
+   ],
+   "d": "2026-12-18T11:15:00+00:00"
+  },
+  {
+   "t": "«В Україні вирішується безпека Європи»: експрем'єр Франції Атталь прямує до Києва",
+   "u": "https://suspilne.media/1467011-v-ukraini-virisuetsa-bezpeka-evropi-ekspremer-francii-attal-pramue-do-kieva/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1467011-v-ukraini-virisuetsa-bezpeka-evropi-ekspremer-francii-attal-pramue-do-kieva/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/18/8068302/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252408/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1254329.html"
+    }
+   ],
+   "d": "2026-12-18T07:07:10+00:00"
+  },
+  {
+   "t": "Ексканцлер Німеччини Шредер залишає посаду в російській компанії на тлі санкцій ЄС",
+   "u": "https://suspilne.media/1467309-ekskancler-nimeccini-sreder-zalisae-posadu-v-rosijskij-kompanii-na-tli-sankcij-es/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1467309-ekskancler-nimeccini-sreder-zalisae-posadu-v-rosijskij-kompanii-na-tli-sankcij-es/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/shreder-zalishiv-posadu-rosiyskiy-kompaniyi-cherez-sanktsiyi_n3228758"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/18/8068321/"
+    }
+   ],
+   "d": "2026-12-18T13:39:10+00:00"
+  },
+  {
    "t": "У Німеччині створили робочу групу для вивчення можливості заборони «Альтернативи для Німеччини»",
    "u": "https://zn.ua/ukr/europe/u-nimechchini-stvorili-robochu-hrupu-dlja-vivchennja-mozhlivosti-zaboroni-alternativi-dlja-nimechchini.html",
    "i": "https://zn.ua/img/article/7113/73_main.webp",
@@ -318,93 +414,277 @@
     }
    ],
    "d": "2026-12-18T13:24:00+00:00"
-  },
-  {
-   "t": "CNN: у США розробляють плани військової операції на Кубі",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252451/",
-   "i": "https://img.eurointegration.com.ua/images/doc/6/f/6f11037-c-gettyimages-2291477642.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252451/"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1467049-cnn-vijskove-komanduvanna-ssa-rozroblae-plani-potencijnoi-vijskovoi-operacii-na-kubi/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/18/8068295/"
-    }
-   ],
-   "d": "2026-12-18T12:13:00+00:00"
-  },
-  {
-   "t": "На Львівщині після атаки дрона знеструмлена шахта",
-   "u": "https://zn.ua/ukr/UKRAINE/na-lvivshchini-pislja-ataki-drona-znestrumlena-shakhta.html",
-   "i": "https://zn.ua/img/article/7113/49_main.webp",
-   "n": 3,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/UKRAINE/na-lvivshchini-pislja-ataki-drona-znestrumlena-shakhta.html"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1254581.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/lviv/1467170-na-lvivsini-pid-cas-povitranoi-trivogi-znestrumilo-sahtu/"
-    }
-   ],
-   "d": "2026-12-18T11:46:59+00:00"
-  },
-  {
-   "t": "Воротаря збірної України з футзалу визнали найкращим голкіпером світу у 2026 році",
-   "u": "https://www.pravda.com.ua/news/2026/12/18/8068338/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/d/979897/1d9b10d2a8d26cf28b15b0db7766f548.jpeg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/18/8068338/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://sportnews.24tv.ua/oleksandr-suhov-vorotar-zbirnoyi-ukrayini-stav-naykrashhim-sviti_n3228712"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/sport/1467044-vorotar-zbirnoi-ukraini-z-futzalu-suhov-viznanij-najkrasim-golkiperom-svitu-2026-roku/"
-    }
-   ],
-   "d": "2026-12-18T10:47:00+00:00"
-  },
-  {
-   "t": "Кримський міст знову атакували ракети та БпЛА: усе про ураження та наслідки",
-   "u": "https://24tv.ua/udar-po-krimskomu-mostu-16112026-shho-zaraz-vidbuvayetsya-krimskomu_n3181369",
-   "i": "https://24tv.ua/resources/photos/news/202611/3181369.jpg?v=1794832862000&w=1200&h=675&fit=cover",
-   "n": 3,
-   "l": [
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/udar-po-krimskomu-mostu-16112026-shho-zaraz-vidbuvayetsya-krimskomu_n3181369"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1254362.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/18/8068294/"
-    }
-   ],
-   "d": "2026-12-18T08:30:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Пошкоджено арку та залізничне полотно: опубліковано супутникові знімки наслідків атаки на залізничну частину Кримського мосту",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/poshkodzheno-arku-ta-zaliznichne-polotno-opublikovano-suputnikovi-znimki-naslidkiv-ataki-na-zaliznichnu-chastinu-krimskoho-mostu.html",
+   "x": "У Кремлі запевнили, що елементи Кримського мосту відновлять якомога швидше.",
+   "i": "https://zn.ua/img/article/7113/83_main.webp",
+   "d": "2026-12-18T13:40:58+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "crimea"
+   ]
+  },
+  {
+   "t": "У \"Києві Цифровому\" проходить опитування про нематеріальну культспадщину столиці",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/culture/1254712.html",
+   "x": "У застосунку \"Київ Цифровий\" у жителів столиці запитують, що має увійти до переліку нематеріальної культурної спадщини Києва.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2020/11/1j-_bR6Ri7qw.jpg",
+   "d": "2026-12-18T13:40:44+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Ексканцлер Німеччини Шредер залишає посаду в російській компанії на тлі санкцій ЄС",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467309-ekskancler-nimeccini-sreder-zalisae-posadu-v-rosijskij-kompanii-na-tli-sankcij-es/",
+   "x": "Ексканцлер Німеччини Герхард Шредер залишає наглядову раду російської компанії «Гіперглобус» на тлі 22-го пакета санкцій ЄС проти Росії",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T13:39:10+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У Шостці планують запустити два безплатні автобусні маршрути за державною програмою",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1465903-u-sostci-planuut-zapustiti-dva-bezplatni-avtobusni-marsruti-za-derzavnou-programou/",
+   "x": "У Шостці планують запустити два безплатні автобусні маршрути в межах програми «Державні маршрути підтримки». Таке рішення ухвалили депутати Шосткинської міської ради під час сесії 15 грудня",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T13:38:21+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Кутя до Різдва: яка ціна на продукти для святкової страви у Харкові",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1467158-kuta-do-rizdva-aka-cina-na-produkti-dla-svatkovoi-stravi-u-harkovi/",
+   "x": "У Харкові набір для різдвяної куті здорожчав на 10-20% у порівнянні з 2025 роком. За даними міськради, ціна продуктів для куті складе від 50 до 320 грн",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T13:37:36+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
+   "t": "Російський дрон атакував волонтерів під час евакуації людей зі Слов'янська 18 грудня: наслідки",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1467296-rosijskij-dron-atakuvav-volonteriv-pid-cas-evakuacii-ludej-zi-slovanska-18-grudna-naslidki/",
+   "x": "Російський FPV-дрон атакував автомобіль волонтерів під час евакуації двох жінок зі Слов'янська. Людей встигли врятувати за мить до влучання",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T13:37:28+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
+   ]
+  },
+  {
+   "t": "До 3 тисяч будинків можуть лишитися без тепла: як Київ готується до зими",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/opalyuvalniy-sezon-yak-kiyiv-gotuyetsya-do-skladnoyi-zimi_n3228909",
+   "x": "Київ у грудні 2026 року входить в опалювальний сезон під ударами російських ракет і безпілотників. За попередніми прогнозами, через можливі пошкодження мереж до 3000 будинків ризикують залишитися без тепла під час…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228909.jpg?v=1797600976000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T13:37:27+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "У Києві пролунали вибухи: столицю атакував реактивний дрон",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/kiyevi-prolunali-vibuhi-misto-letiv-bpla_n3228928",
+   "x": "У Києві вдень 18 грудня пролунали вибухи на тлі атаки російського реактивного безпілотника. Повітряні сили попереджали про рух ворожої цілі у напрямку столиці зі сходу.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228928.jpg?v=1797601022000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T13:37:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "«Кожен об'єкт унікальний. Другого такого немає» — оцифровували мозаїки біля «Текстильника» у Рівному",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/rivne/1467263-kozen-obekt-unikalnij-drugogo-takogo-nemae-ocifrovuvali-mozaiki-bila-tekstilnika-u-rivnomu/",
+   "x": "Мозаїки біля «Текстильника» у Рівному оцифровують фахівці із НУВГП разом з командою Центру цифрової історії. Проєкт покликаний зафіксувати монументальну спадщину міста та області",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T13:36:31+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "rivne"
+   ]
+  },
+  {
+   "t": "Ада Роговцева стала почесною громадянкою Полтави",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/poltava/1467301-ada-rogovceva-stala-pocesnou-gromadankou-poltavi/",
+   "x": "18 грудня депутати Полтавської міськради проголосували за надання Аді Роговцевій звання почесної громадянки міста. Рішення підтримали 24 депутати",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T13:34:52+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "poltava"
+   ]
+  },
+  {
+   "t": "Булінг, корупція та брак практики: на що студенти-медики поскаржилися нардепу",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/education/problemi-medichnoyi-osviti-ukrayini-studenti-rozpovili-pro-buling_n3228910",
+   "x": "Українські студенти та випускники медичних університетів розповіли про проблеми, з якими зіткнулися під час навчання. Серед скарг – застарілі програми, нестача практичних занять, приниження з боку викладачів та труднощі…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228910.jpg?v=1797599979000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T13:34:33+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Обмежена видимість: черкащан попереджають про туман",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/cherkasy/1467220-obmezena-vidimist-cerkasan-poperedzaut-pro-tuman-3/",
+   "x": "На Черкащині ввечері 18 грудня, вночі та в першій половині дня 19 грудня утвориться туман, тому на дорогах видимість буде обмеженою",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T13:34:14+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Двоє піхотинців 100-ї бригади понад 14 місяців тримали оборону на Донеччині – їх евакуювали",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/18/8068374/",
+   "x": "Двох бійців 3-го механізованого батальйону 100-ї окремої механізованої бригади – Василя Сторожука та Аркадія Кирпотенка – 16 грудня евакуювали з позицій на Костянтинівському напрямку, які вони безперервно утримували…",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/b/979990/fb3333315bc87a1bd06206d8b21bc429.jpeg",
+   "d": "2026-12-18T13:34:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ],
+   "r": [
+    "donetsk"
+   ]
+  },
+  {
+   "t": "Мокрий сніг, туман та ожеледиця: прогноз погоди для Харківщини на 19-20 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1467292-mokrij-snig-tuman-ta-ozeledica-prognoz-pogodi-dla-harkivsini-na-19-20-grudna/",
+   "x": "19 та 20 грудня на Харківщині синоптики прогнозують хмарну погоду. Вночі 19 грудня можливий мокрий сніг. Також очікується туман та ожеледиця на дорогах. Температура повітря максимально прогріється до 3° тепла. Детальний…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T13:33:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
+   "t": "«Не знаю, хто мене зурочив»: Олександра Меркушина — про травму спини, хворобу та рекордний фініш на Кубку IBU",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1467143-ne-znau-hto-mene-zurociv-oleksandra-merkusina-pro-travmu-spini-hvorobu-ta-rekordnij-finis-na-kubku-ibu/",
+   "x": "Українська біатлоністка Олександра Меркушина після 9 місця у спринті на етапі Кубка IBU в Обертілліаху розповіла про травму спин через яку пропустила останній етап Кубка світу у 2026 році, та труднощі перед поверненням…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T13:32:55+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Кос вірить, що Молдова може підписати договір про вступ до ЄС у 2028 році",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/18/8068373/",
+   "d": "2026-12-18T13:32:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "З підрядником, який не розпочав ремонт аварійного схилу на вулиці Руській у Чернівцях, розірвуть договір",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernivtsi/1467203-z-pidradnikom-akij-ne-rozpocav-remont-avarijnogo-shilu-na-vulici-ruskij-u-cernivcah-rozirvut-dogovir/",
+   "x": "Підрядника, який не розпочав ремонт аварійного схилу над колією на вулиці Руській у Чернівцях, оштрафують та розірвуть з ним договір. Тендер на робот планують оголосили втретє. Що відомо про ситуацію",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T13:31:15+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "chernivtsi"
+   ]
+  },
+  {
+   "t": "У Краматорську росіяни з дрона атакували авто міськгазу: загинув водій",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/18/8068371/",
+   "x": "Російський FPV-дрон у Краматорську атакував службове авто «Донецькоблгазу»: загинув водій, ще один працівник поранений.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/7/979988/372790256b852373abe33ba38e951f99.jpeg",
+   "d": "2026-12-18T13:31:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ],
+   "r": [
+    "donetsk"
+   ]
+  },
+  {
+   "t": "НБУ встановив офіційний курс долара на початок нового тижня, 21 грудня",
+   "s": "24 Канал",
+   "u": "https://financy.24tv.ua/kurs-dolara-ponedilok-21-grudnya-2026-podorozhchaye-valyuta-nastupnogo_n3228905",
+   "x": "Напередодні завершення року гривня й надалі перебуває під впливом як внутрішніх економічних чинників, так і ситуації на міжнародних ринках. За яким курсом українці зможуть купувати та продавати валюту найближчим часом –…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228905.jpg?v=1797599377000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T13:31:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Японський модуль знайшов докази того, що Місяць колись вивернувся навиворіт",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/tech/yaponskiy-aparat-slim-znayshov-dokazi-perevertannya-nadr-misyatsi_n3228605",
+   "x": "Японський посадковий апарат SLIM виявив сліди давнього перевороту місячних надр біля кратера Шіолі. Дослідження підтвердило, що супутник колись був розплавленим океаном магми й буквально вивернувся навиворіт.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228605.jpg?v=1797586102000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T13:31:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Віткофф затримує процес визнання випадків незаконного утримання американців у Росії — Reuters",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/usa/vitkoff-zatrimuje-protses-viznannja-vipadkiv-nezakonnoho-utrimannja-amerikantsiv-u-rosiji-reuters.html",
+   "x": "Стів Віткофф може рекомендувати держсекретарю визнати тих чи інших американців незаконно утримуваними.",
+   "i": "https://zn.ua/img/article/7113/79_main.webp",
+   "d": "2026-12-18T13:31:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
   {
    "t": "Японський модуль знайшов докази того, що Місяць колись вивернувся навиворіт",
    "s": "24 Канал",
@@ -429,6 +709,41 @@
    ]
   },
   {
+   "t": "ЗАДИМІЛИСЯ ВАТНІ МІЗКИ",
+   "s": "5 канал · відео",
+   "u": "https://www.youtube.com/watch?v=IS2ELKn3sTY",
+   "x": "Відео надано каналом @Військовий_Екстрасенс Патреон: https://patreon.com/projects5 Долучайтеся до збору на рації для ЗСУ: 🔗https://send.monobank.ua/jar/5AEPyNCvkG Номер карти: 5375411204592088 PayPal…",
+   "i": "https://i2.ytimg.com/vi/IS2ELKn3sTY/hqdefault.jpg",
+   "d": "2026-12-18T13:30:09+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
+   "t": "Ціни на капусту в Україні: скільки коштує овоч після чергового здешевлення",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/economy/tsina-kapustu-ukrayini-skilki-koshtuye-kilogram-ovocha-grudni_n3228918",
+   "x": "Цінники на один із головних базових овочів в Україні знову пішли донизу через надлишок пропозиції на ринку. Зміна погодних умов та ситуація в овочесховищах змусили багатьох продавців терміново переглядати свої прайси.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228918.jpg?v=1797600386000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T13:30:00+00:00",
+   "c": [
+    "holovne",
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Сяяти на всі 100%: 5 модних мініатюрних сумок на Новий рік, які завершать святковий образ",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/lady24/modni-sumki-noviy-rik-2027-yaki-miniatyurni-modeli-stali-favoritami_n3228753",
+   "x": "Маленька сумочка – це головний фінальний штрих новорічного аутфіту. Розбираємося, які трендові моделі стануть ідеальним доповненням до вашої сукні чи костюма цієї святкової ночі.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228753.jpg?v=1797590958000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T13:30:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Сяяти на всі 100%: 5 модних мініатюрних сумок на Новий рік, які завершать святковий образ",
    "s": "24 Канал",
    "u": "https://24tv.ua/lady24/ru/modnye-sumki-novyj-god-2027-kakie-miniatjurnye-modeli-stali-favoritami_n3228794",
@@ -446,17 +761,6 @@
    "x": "Центр протидії корупції (ЦПК) звернувся до Кваліфікаційно-дисциплінарної комісії прокурорів (КДКП) зі скаргою, у якій вимагає звільнити виконувача обов'язків генерального прокурора Антона Ковальського; причина –…",
    "i": "https://media.interfax.com.ua/media/thumbs/images/2021/02/FhF-ragh5xJL.jpg",
    "d": "2026-12-18T13:28:40+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У Шостці планують запустити два безплатні автобусні маршрути за державною програмою",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1465903-u-sostci-planuut-zapustiti-dva-bezplatni-avtobusni-marsruti-za-derzavnou-programou/",
-   "x": "У Шостці планують запустити два безплатні автобусні маршрути в межах програми «Державні маршрути підтримки». Таке рішення ухвалили депутати Шосткинської міської ради під час сесії 15 грудня",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T13:28:27+00:00",
    "c": [
     "holovne"
    ]
@@ -560,12 +864,23 @@
    ]
   },
   {
+   "t": "Автор хітів \"Спи собі сама\" та \"Мовчати\" Підлужний одружився і показав ніжні кадри з розпису",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/show24/andriy-pidluzhniy-odruzhivsya-foto-vesillya-lidera-gurtu-nichlava_n3228907",
+   "x": "Відомий музикант, чиї пісні знає та підспівує вся країна, а нині захисник України офіційно одружився.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228907.jpg?v=1797599726000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T13:20:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Кожен шостий без повноцінної роботи: у Росії рекордно зросло приховане безробіття",
    "s": "24 Канал",
    "u": "https://24tv.ua/economy/bezrobittya-rosiyi-chomu-rekordno-zrosla-nepovna-zaynyatist-pratsivnikiv_n3228863",
    "x": "Російський ринок праці зіткнувся з масштабною кризою, яку Кремль намагається замаскувати красивою офіційною статистикою. Підприємства Росії дедалі частіше економлять на персоналі, уникаючи формальних скорочень.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228863.jpg?v=1797596976000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T13:20:02+00:00",
+   "d": "2026-12-18T13:20:00+00:00",
    "c": [
     "holovne",
     "ekonomika"
@@ -595,23 +910,12 @@
    ]
   },
   {
-   "t": "Автор хітів \"Спи собі сама\" та \"Мовчати\" Підлужний одружився і показав ніжні кадри з розпису",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/show24/andriy-pidluzhniy-odruzhivsya-foto-vesillya-lidera-gurtu-nichlava_n3228907",
-   "x": "Відомий музикант, чиї пісні знає та підспівує вся країна, а нині захисник України офіційно одружився.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228907.jpg?v=1797599726000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T13:20:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Росіяни розганяють фейк про здачу Запоріжжя: кореспондент розповів про реальну ситуацію в міст",
+   "t": "Росіяни розганяють фейк про здачу Запоріжжя: кореспондент розповів про реальну ситуацію в місті",
    "s": "24 Канал",
    "u": "https://24tv.ua/rosiyani-rozganyayut-feyk-pro-zdachu-zaporizhzhya-pro-realnu_n3228883",
    "x": "На тлі постійних обстрілів у соцмережах активізувалася хвиля дезінформації про підготовку до евакуації обласного центру та критичну ситуацію на переправах. Водночас на лінії зіткнення погодні умови суттєво змінили…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228883.jpg?v=1797598043000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T13:19:39+00:00",
+   "d": "2026-12-18T13:19:00+00:00",
    "c": [
     "holovne",
     "viyna"
@@ -656,6 +960,16 @@
    "d": "2026-12-18T13:17:23+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Укрзалізниця оновила портал постачальника: що змінилося",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/ukrzaliznicya-onovila-portal-postachalnika-shcho-zminilosya-828869/",
+   "x": "Укрзалізниця повністю оновила портал постачальника, щоб компаніям було простіше знаходити закупівлі, дізнаватися про потреби залізниці та напряму спілкуватися із замовниками.",
+   "d": "2026-12-18T13:17:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -720,9 +1034,20 @@
    ]
   },
   {
+   "t": "Японія оновила стратегію безпеки на тлі загроз з боку Китаю та КНДР і поширення нових методів ведення війни",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467239-aponia-onovila-strategiu-bezpeki-na-tli-zagroz-z-boku-kitau-ta-kndr-i-posirenna-novih-metodiv-vedenna-vijni/",
+   "x": "Японія оновила стратегію безпеки на тлі зростання загроз з боку Китаю та КНДР. Оновлена стратегія передбачає збільшення військових витрат, розвиток безпілотників і ШІ та розгляд можливості придбання атомних підводних…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T13:11:58+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Голлівудський серцеїд Меттью Макконагі стане президентом США у новій комедії Netflix",
    "s": "24 Канал",
-   "u": "https://kino.24tv.ua/ru/netflix-snimet-romanticheskuju-komediju-s-mjettju-makkonehi-kotoryj-sygraet-prezidenta-ssha_n3228858",
+   "u": "https://kino.24tv.ua/netflix-znime-romkom-mettyu-makkonagi-yakiy-zigraye-prezidenta_n3228849",
    "x": "Після багатьох років серйозних драматичних ролей Меттью Макконагі вирішив повернутися до жанру, завдяки якому свого часу став улюбленцем мільйонів жінок. Щоправда, цього разу підкорюватиме серце коханої не звичайний…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228849.jpg?v=1797596380000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:11:00+00:00",
@@ -734,7 +1059,7 @@
   {
    "t": "Голлівудський серцеїд Меттью Макконагі стане президентом США у новій комедії Netflix",
    "s": "24 Канал",
-   "u": "https://kino.24tv.ua/netflix-znime-romkom-mettyu-makkonagi-yakiy-zigraye-prezidenta_n3228849",
+   "u": "https://kino.24tv.ua/ru/netflix-snimet-romanticheskuju-komediju-s-mjettju-makkonehi-kotoryj-sygraet-prezidenta-ssha_n3228858",
    "x": "Після багатьох років серйозних драматичних ролей Меттью Макконагі вирішив повернутися до жанру, завдяки якому свого часу став улюбленцем мільйонів жінок. Щоправда, цього разу підкорюватиме серце коханої не звичайний…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228849.jpg?v=1797596380000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:11:00+00:00",
@@ -786,7 +1111,7 @@
   {
    "t": "\"Шахеди\" знов атакують українські міста: в Одесі ворог вдарив по автостоянці",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/ataka-shahedov-18-dekabrja-gde-slyshny-vzryvy-kakie-posledstvija_n3228732",
+   "u": "https://24tv.ua/ataka-shahedami-18-grudnya-de-lunayut-vibuhi-yaki-naslidki_n3228720",
    "x": "Росія продовжує атакувати Україну ударними дронами 18 грудня. У кількох областях оголосили повітряну тривогу.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228720.jpg?v=1797587672000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:10:00+00:00",
@@ -813,7 +1138,7 @@
   {
    "t": "\"Шахеди\" знов атакують українські міста: в Одесі ворог вдарив по автостоянці",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ataka-shahedami-18-grudnya-de-lunayut-vibuhi-yaki-naslidki_n3228720",
+   "u": "https://24tv.ua/ru/ataka-shahedov-18-dekabrja-gde-slyshny-vzryvy-kakie-posledstvija_n3228732",
    "x": "Росія продовжує атакувати Україну ударними дронами 18 грудня. У кількох областях оголосили повітряну тривогу.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228720.jpg?v=1797587672000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:10:00+00:00",
@@ -852,7 +1177,7 @@
   {
    "t": "Від провалу до другого дихання: розробники Garry's Mod зробили s&box повністю безплатною у Steam",
    "s": "24 Канал",
-   "u": "https://games.24tv.ua/ru/igra-sbox-ot-sozdatelej-garrys-mod-stala-besplatnoj-v-steam-podrobnosti-obnovlenija_n3228808",
+   "u": "https://games.24tv.ua/gra-sbox-vid-tvortsiv-garrys-mod-stala-bezplatnoyu-steam-detali_n3228796",
    "x": "Студія Facepunch Studios вирішила врятувати свій новий проект s&box, який називали наступником легендарного Garry's Mod, зробивши його безкоштовним.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228796.jpg?v=1797592778000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:09:00+00:00",
@@ -863,7 +1188,7 @@
   {
    "t": "Від провалу до другого дихання: розробники Garry's Mod зробили s&box повністю безплатною у Steam",
    "s": "24 Канал",
-   "u": "https://games.24tv.ua/gra-sbox-vid-tvortsiv-garrys-mod-stala-bezplatnoyu-steam-detali_n3228796",
+   "u": "https://games.24tv.ua/ru/igra-sbox-ot-sozdatelej-garrys-mod-stala-besplatnoj-v-steam-podrobnosti-obnovlenija_n3228808",
    "x": "Студія Facepunch Studios вирішила врятувати свій новий проект s&box, який називали наступником легендарного Garry's Mod, зробивши його безкоштовним.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228796.jpg?v=1797592778000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:09:00+00:00",
@@ -903,7 +1228,7 @@
   {
    "t": "Мільйони батьків у Польщі можуть залишитися без фінансової допомоги: в чому причина",
    "s": "24 Канал",
-   "u": "https://24tv.ua/zakordon24/ru/nalogovaja-lgota-dlja-roditelej-v-polshe-kto-v-strane-mozhet-ostatsja-bez-nee_n3228763",
+   "u": "https://24tv.ua/zakordon24/podatkova-pilga-dlya-batkiv-polshhi-hto-krayini-mozhe-zalishitisya_n3228740",
    "x": "У Польщі податкова пільга на дітей є найпопулярнішою під час розрахунку PIT. І нею користуються понад 4 мільйони платників податків.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228740.jpg?v=1797589806000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:08:00+00:00",
@@ -914,7 +1239,7 @@
   {
    "t": "Російський обстріл знищив храм на Хортиці: згоріла одна із символічних святинь Запорозької Січі",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/pozhar-na-zaporozhskoj-sechi-na-hortice-zagorelsja-hram-pokrova_n3228633",
+   "u": "https://24tv.ua/pozhezha-zaporozkiy-sichi-hortitsi-zagorivsya-hram-pokrovi_n3228631",
    "x": "Вранці 18 грудня внаслідок російського обстрілу на острові Хортиця в Запоріжжі загорілася дерев'яна церква Покрови Пресвятої Богородиці. Вона була центральною архітектурною спорудою історико-культурного комплексу…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228631.jpg?v=1797582098000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:08:00+00:00",
@@ -929,7 +1254,7 @@
   {
    "t": "Мільйони батьків у Польщі можуть залишитися без фінансової допомоги: в чому причина",
    "s": "24 Канал",
-   "u": "https://24tv.ua/zakordon24/podatkova-pilga-dlya-batkiv-polshhi-hto-krayini-mozhe-zalishitisya_n3228740",
+   "u": "https://24tv.ua/zakordon24/ru/nalogovaja-lgota-dlja-roditelej-v-polshe-kto-v-strane-mozhet-ostatsja-bez-nee_n3228763",
    "x": "У Польщі податкова пільга на дітей є найпопулярнішою під час розрахунку PIT. І нею користуються понад 4 мільйони платників податків.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228740.jpg?v=1797589806000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:08:00+00:00",
@@ -940,7 +1265,7 @@
   {
    "t": "Російський обстріл знищив храм на Хортиці: згоріла одна із символічних святинь Запорозької Січі",
    "s": "24 Канал",
-   "u": "https://24tv.ua/pozhezha-zaporozkiy-sichi-hortitsi-zagorivsya-hram-pokrovi_n3228631",
+   "u": "https://24tv.ua/ru/pozhar-na-zaporozhskoj-sechi-na-hortice-zagorelsja-hram-pokrova_n3228633",
    "x": "Вранці 18 грудня внаслідок російського обстрілу на острові Хортиця в Запоріжжі загорілася дерев'яна церква Покрови Пресвятої Богородиці. Вона була центральною архітектурною спорудою історико-культурного комплексу…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228631.jpg?v=1797582098000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:08:00+00:00",
@@ -994,7 +1319,7 @@
   {
    "t": "На Харківщині загинув колишній футболіст, який відмовився від УПЛ і керував безпілотниками",
    "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/ru/stanislav-lozickij-chto-izvestno-o-byvshem-futboliste-pogibshem_n3228903",
+   "u": "https://24tv.ua/sporttopnews/stanislav-lozitskiy-shho-vidomo-pro-kolishnogo-futbolista-yakiy_n3228873",
    "x": "Чергова сумна звістка для українського спорту надійшла з фронту. Під час виконання бойового завдання загинув колишній професійний футболіст Станіслав Лозицький.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228873.jpg?v=1797599070000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:06:00+00:00",
@@ -1008,7 +1333,7 @@
   {
    "t": "На Харківщині загинув колишній футболіст, який відмовився від УПЛ і керував безпілотниками",
    "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/stanislav-lozitskiy-shho-vidomo-pro-kolishnogo-futbolista-yakiy_n3228873",
+   "u": "https://24tv.ua/sporttopnews/ru/stanislav-lozickij-chto-izvestno-o-byvshem-futboliste-pogibshem_n3228903",
    "x": "Чергова сумна звістка для українського спорту надійшла з фронту. Під час виконання бойового завдання загинув колишній професійний футболіст Станіслав Лозицький.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228873.jpg?v=1797599070000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:06:00+00:00",
@@ -1036,7 +1361,7 @@
   {
    "t": "Прізвище, ім'я, по матері: чи можуть українці оновлювати особисті дані за бажанням",
    "s": "24 Канал",
-   "u": "https://24tv.ua/law/ru/ukraine-razresheno-menjat-imja-mozhno-li-vzjat-imja-materi-vmesto_n3228816",
+   "u": "https://24tv.ua/law/zmina-imeni-ukrayini-dozvolyayetsya-mozhe-buti-imya-po-materi_n3228754",
    "x": "В Україні дозволено змінювати ім'я по батькові, утворивши його від імені матері. Тобто людина може прописати в себе в паспорті, що вона, наприклад, Наталіївна – і це буде законно.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228754.jpg?v=1797593720000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:04:00+00:00",
@@ -1047,7 +1372,7 @@
   {
    "t": "Прізвище, ім'я, по матері: чи можуть українці оновлювати особисті дані за бажанням",
    "s": "24 Канал",
-   "u": "https://24tv.ua/law/zmina-imeni-ukrayini-dozvolyayetsya-mozhe-buti-imya-po-materi_n3228754",
+   "u": "https://24tv.ua/law/ru/ukraine-razresheno-menjat-imja-mozhno-li-vzjat-imja-materi-vmesto_n3228816",
    "x": "В Україні дозволено змінювати ім'я по батькові, утворивши його від імені матері. Тобто людина може прописати в себе в паспорті, що вона, наприклад, Наталіївна – і це буде законно.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228754.jpg?v=1797593720000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:04:00+00:00",
@@ -1071,9 +1396,18 @@
    ]
   },
   {
+   "t": "Ajax Systems стала генеральним партнером нової вистави Уривського \"Войцек.json\"",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/ajax-systems-stala-generalnim-partnerom-novoji-vistavi-urivskogo-voycek-json-828858/",
+   "d": "2026-12-18T13:02:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Cкільки градусів морозу витримують кури: про це знають не всі",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/ru/kakoj-moroz-mozhet-vyderzhat-kurica-ne-vse-hozjaeva-znajut_n3228625",
+   "u": "https://24tv.ua/lifehacks24/yakiy-moroz-mozhe-vitrimati-kurka-ne-vsi-gospodari-znayut_n3228616",
    "x": "Кури здатні пристосуватися до різних погодних умов, зокрема й до холодної пори року. Проте низькі температури можуть погано позначитися на їхній несучості, тому господарям важливо знати, за яких умов кури зможуть…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228616.jpg?v=1797581065000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:01:00+00:00",
@@ -1084,7 +1418,7 @@
   {
    "t": "Cкільки градусів морозу витримують кури: про це знають не всі",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/yakiy-moroz-mozhe-vitrimati-kurka-ne-vsi-gospodari-znayut_n3228616",
+   "u": "https://24tv.ua/lifehacks24/ru/kakoj-moroz-mozhet-vyderzhat-kurica-ne-vse-hozjaeva-znajut_n3228625",
    "x": "Кури здатні пристосуватися до різних погодних умов, зокрема й до холодної пори року. Проте низькі температури можуть погано позначитися на їхній несучості, тому господарям важливо знати, за яких умов кури зможуть…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228616.jpg?v=1797581065000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:01:00+00:00",
@@ -1133,7 +1467,7 @@
   {
    "t": "Різдвяний пудинг зберігали 52 роки: родина скуштувала його і не очікувала такого смаку",
    "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/ru/rozhdestvenskij-puding-52-letnej-davnosti-semja-poprobovala-desert-1974-goda-trendy_n3228374",
+   "u": "https://24tv.ua/trends24/rizdvyaniy-puding-52-richnoyi-davnini-rodina-skushtuvala-desert_n3228369",
    "x": "Різдвяні страви зазвичай зберігають кілька днів, але деякі сімейні традиції виявляються значно довговічнішими. Щоправда, навряд чи хтось очікує знайти на святковому столі десерт, якому вже понад пів століття.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228369.jpg?v=1797525993000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:00:00+00:00",
@@ -1144,7 +1478,7 @@
   {
    "t": "Різдвяний пудинг зберігали 52 роки: родина скуштувала його і не очікувала такого смаку",
    "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/rizdvyaniy-puding-52-richnoyi-davnini-rodina-skushtuvala-desert_n3228369",
+   "u": "https://24tv.ua/trends24/ru/rozhdestvenskij-puding-52-letnej-davnosti-semja-poprobovala-desert-1974-goda-trendy_n3228374",
    "x": "Різдвяні страви зазвичай зберігають кілька днів, але деякі сімейні традиції виявляються значно довговічнішими. Щоправда, навряд чи хтось очікує знайти на святковому столі десерт, якому вже понад пів століття.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228369.jpg?v=1797525993000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T13:00:00+00:00",
@@ -1155,7 +1489,7 @@
   {
    "t": "Дальність до 900 кілометрів: Росія вже била по Україні північнокорейською ракетою KN-30",
    "s": "24 Канал",
-   "u": "https://24tv.ua/military/ru/kn-30-rossija-uzhe-sovershila-ataku-na-harkov-s-pomoshhju-severokorejskoj-rakety_n3228898",
+   "u": "https://24tv.ua/military/kn-30-rosiya-uzhe-atakuvala-harkiv-pivnichnokoreyskoyu-raketoyu_n3228876",
    "x": "Російські війська ще 2 січня 2024 року атакували Харків важкою балістичною ракетою KN-30 північнокорейського виробництва. Ця модифікація здатна нести до 2,5 тонни вибухівки або летіти на відстань до 900 кілометрів.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228876.jpg?v=1797598626000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:59:19+00:00",
@@ -1170,7 +1504,7 @@
   {
    "t": "Дальність до 900 кілометрів: Росія вже била по Україні північнокорейською ракетою KN-30",
    "s": "24 Канал",
-   "u": "https://24tv.ua/military/kn-30-rosiya-uzhe-atakuvala-harkiv-pivnichnokoreyskoyu-raketoyu_n3228876",
+   "u": "https://24tv.ua/military/ru/kn-30-rossija-uzhe-sovershila-ataku-na-harkov-s-pomoshhju-severokorejskoj-rakety_n3228898",
    "x": "Російські війська ще 2 січня 2024 року атакували Харків важкою балістичною ракетою KN-30 північнокорейського виробництва. Ця модифікація здатна нести до 2,5 тонни вибухівки або летіти на відстань до 900 кілометрів.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228876.jpg?v=1797598626000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:59:19+00:00",
@@ -1213,7 +1547,7 @@
   {
    "t": "Земля на 1,5 мільйона доларів і елітне житло: що знайшли у родин працівників МСЕК",
    "s": "24 Канал",
-   "u": "https://24tv.ua/realestate24/ru/nedvizhimost-byvshih-sotrudnikov-vinnickoj-msjek-danilenko-bychaka_n3228889",
+   "u": "https://24tv.ua/realestate24/neruhomist-kolishnih-pratsivnikiv-vinnitskoyi-msek-danilenko_n3228878",
    "x": "Колишні працівники Вінницької обласної МСЕК та їхні родини за останні кілька років придбали нерухомість у Києві та в Карпатах. Журналісти виявили земельні ділянки родини Даниленко вартістю близько 1,5 мільйона доларів…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228878.jpg?v=1797597823000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:54:45+00:00",
@@ -1228,7 +1562,7 @@
   {
    "t": "Земля на 1,5 мільйона доларів і елітне житло: що знайшли у родин працівників МСЕК",
    "s": "24 Канал",
-   "u": "https://24tv.ua/realestate24/neruhomist-kolishnih-pratsivnikiv-vinnitskoyi-msek-danilenko_n3228878",
+   "u": "https://24tv.ua/realestate24/ru/nedvizhimost-byvshih-sotrudnikov-vinnickoj-msjek-danilenko-bychaka_n3228889",
    "x": "Колишні працівники Вінницької обласної МСЕК та їхні родини за останні кілька років придбали нерухомість у Києві та в Карпатах. Журналісти виявили земельні ділянки родини Даниленко вартістю близько 1,5 мільйона доларів…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228878.jpg?v=1797597823000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:54:45+00:00",
@@ -1255,27 +1589,16 @@
    ]
   },
   {
-   "t": "ЄС запровадив санкції проти російського спорту: чи зміниться щось у тенісі",
-   "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/ru/sankcii-es-protiv-rossii-kak-zapret-na-vezd-dlja-rossijan-i-belorusov-povlijal-na-tennis_n3228890",
-   "x": "Євросоюз офіційно заборонив росіянам та білорусам брати участь у змаганнях на території країн блоку під власною національною символікою. Командам не буде допуску на турніри навіть у нейтральному статусі.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228848.jpg?v=1797596636000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T12:53:00+00:00",
+   "t": "У Дніпрі звільнили директора Міськзеленбуду, підлеглі якого \"косили сніг\"",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/u-dnipri-zvilnili-direktora-miskzelenbudu-pidlegli-yakogo-kosili-snig-828868/",
+   "x": "У місті Дніпро звільнили директора КП \"Міськзеленбуд\" і його бригадирів через \"роботи з косіння снігу\".",
+   "d": "2026-12-18T12:54:00+00:00",
    "c": [
-    "holovne",
-    "sport"
-   ]
-  },
-  {
-   "t": "Мирні переговори щодо війни в Україні: що зараз відомо",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/mirnye-peregovory-mezhdu-ukrainoj-rossiej-poslednie-zajavlenija_n3170728",
-   "x": "У листопаді заплановані тристоронні переговори України, Росії та США. Крім того, можуть відбутися зустрічі Путіна та Трампа. На цьому тлі з'являються нові заяви та інформація зі ЗМІ щодо війни в Україні.",
-   "i": "https://24tv.ua/resources/photos/news/202610/3170603.jpg?v=1793361690000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T12:53:00+00:00",
-   "c": [
-    "holovne",
-    "viyna"
+    "ekonomika"
+   ],
+   "r": [
+    "dnipro"
    ]
   },
   {
@@ -1294,6 +1617,30 @@
    "t": "Мирні переговори щодо війни в Україні: що зараз відомо",
    "s": "24 Канал",
    "u": "https://24tv.ua/mirni-peregovori-ukrayini-rosiyi-ostanni-zayavi-putina-trampa_n3170603",
+   "x": "У листопаді заплановані тристоронні переговори України, Росії та США. Крім того, можуть відбутися зустрічі Путіна та Трампа. На цьому тлі з'являються нові заяви та інформація зі ЗМІ щодо війни в Україні.",
+   "i": "https://24tv.ua/resources/photos/news/202610/3170603.jpg?v=1793361690000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T12:53:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "ЄС запровадив санкції проти російського спорту: чи зміниться щось у тенісі",
+   "s": "24 Канал",
+   "u": "https://sportnews.24tv.ua/ru/sankcii-es-protiv-rossii-kak-zapret-na-vezd-dlja-rossijan-i-belorusov-povlijal-na-tennis_n3228890",
+   "x": "Євросоюз офіційно заборонив росіянам та білорусам брати участь у змаганнях на території країн блоку під власною національною символікою. Командам не буде допуску на турніри навіть у нейтральному статусі.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228848.jpg?v=1797596636000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T12:53:00+00:00",
+   "c": [
+    "holovne",
+    "sport"
+   ]
+  },
+  {
+   "t": "Мирні переговори щодо війни в Україні: що зараз відомо",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/mirnye-peregovory-mezhdu-ukrainoj-rossiej-poslednie-zajavlenija_n3170728",
    "x": "У листопаді заплановані тристоронні переговори України, Росії та США. Крім того, можуть відбутися зустрічі Путіна та Трампа. На цьому тлі з'являються нові заяви та інформація зі ЗМІ щодо війни в Україні.",
    "i": "https://24tv.ua/resources/photos/news/202610/3170603.jpg?v=1793361690000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:53:00+00:00",
@@ -1377,7 +1724,7 @@
   {
    "t": "Суркіс пояснив, чому не призначив Маркевича тренером Динамо",
    "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/ru/igor-surkis-objasnil-pochemu-ne-naznachil-markeivcha-trenerom-dinamo_n3228885",
+   "u": "https://24tv.ua/sporttopnews/igor-surkis-poyaniv-chomu-ne-priznachiv-markeivcha-trenuvati_n3228862",
    "x": "Президент Динамо Ігор Суркіс пояснив, чому після звільнення Ігоря Костюка з посади головного тренера клуб не призначив на його місце когось із українських фахівців.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228862.jpg?v=1797597136000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:48:00+00:00",
@@ -1388,7 +1735,7 @@
   {
    "t": "Суркіс пояснив, чому не призначив Маркевича тренером Динамо",
    "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/igor-surkis-poyaniv-chomu-ne-priznachiv-markeivcha-trenuvati_n3228862",
+   "u": "https://24tv.ua/sporttopnews/ru/igor-surkis-objasnil-pochemu-ne-naznachil-markeivcha-trenerom-dinamo_n3228885",
    "x": "Президент Динамо Ігор Суркіс пояснив, чому після звільнення Ігоря Костюка з посади головного тренера клуб не призначив на його місце когось із українських фахівців.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228862.jpg?v=1797597136000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:48:00+00:00",
@@ -1504,6 +1851,16 @@
    ]
   },
   {
+   "t": "Південна Корея хоче подвоїти терміни за хакерські злочини",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/svit/pivdenna-koreya-podvoyuye-maksimalni-stroki-za-hakerski-zlochini-828867/",
+   "x": "Південна Корея планує подвоїти максимальні терміни ув'язнення за хакерські злочини та посилити розслідування кіберзлочинів.",
+   "d": "2026-12-18T12:38:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Пільг не дасть, але наблизить донорів і полегшить роботу бізнесу: що змінить статус «Місто-герой» для Запоріжжя",
    "s": "Суспільне",
    "u": "https://suspilne.media/zaporizhzhia/1465589-pilg-ne-dast-ale-nablizit-donoriv-i-polegsit-robotu-biznesu-so-zminit-status-misto-geroj-dla-zaporizza/",
@@ -1531,7 +1888,7 @@
   {
    "t": "Шестеро проти пів сотні: у ДШВ розкрили деталі звільнення Красногірського",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/operacija-kit-v-dshv-raskryli-podrobnosti-osvobozhdenija-krasnogorskogo-v-zaporozhskoj-oblasti_n3228874",
+   "u": "https://24tv.ua/operatsiya-kit-dshv-rozkrili-detali-zvilnennya-krasnogirskogo_n3228843",
    "x": "Українські десантники розкрили подробиці першого етапу операції \"Кит\" та боїв за село Красногірське у Запорізькій області. Шестеро захисників протистояли пів сотні окупантів і не зазнали жодних втрат.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228843.jpg?v=1797597267000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:35:09+00:00",
@@ -1546,7 +1903,7 @@
   {
    "t": "Шестеро проти пів сотні: у ДШВ розкрили деталі звільнення Красногірського",
    "s": "24 Канал",
-   "u": "https://24tv.ua/operatsiya-kit-dshv-rozkrili-detali-zvilnennya-krasnogirskogo_n3228843",
+   "u": "https://24tv.ua/ru/operacija-kit-v-dshv-raskryli-podrobnosti-osvobozhdenija-krasnogorskogo-v-zaporozhskoj-oblasti_n3228874",
    "x": "Українські десантники розкрили подробиці першого етапу операції \"Кит\" та боїв за село Красногірське у Запорізькій області. Шестеро захисників протистояли пів сотні окупантів і не зазнали жодних втрат.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228843.jpg?v=1797597267000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:35:09+00:00",
@@ -1642,7 +1999,7 @@
   {
    "t": "Учені виявили сліди невідомої хвилі міграції людей з Африки",
    "s": "24 Канал",
-   "u": "https://24tv.ua/tech/ru/rannjaja-migracija-ljudej-iz-afriki-sledy-drevnih-homo-sapiens-obnaruzhili-na-juge-omana_n3228675",
+   "u": "https://24tv.ua/tech/rannya-migratsiya-lyudey-afriki-slidi-davnih-homo-sapiens-znayshli_n3228671",
    "x": "Уперше Homo sapiens вийшли з Африки набагато раніше за предків більшості сучасних людей, проте одна з перших міграцій завершилася невдачею і вимиранням. Науковці довели це завдяки сотням кам'яних знарядь на плато в…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228671.jpg?v=1797584854000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:31:00+00:00",
@@ -1653,7 +2010,7 @@
   {
    "t": "Учені виявили сліди невідомої хвилі міграції людей з Африки",
    "s": "24 Канал",
-   "u": "https://24tv.ua/tech/rannya-migratsiya-lyudey-afriki-slidi-davnih-homo-sapiens-znayshli_n3228671",
+   "u": "https://24tv.ua/tech/ru/rannjaja-migracija-ljudej-iz-afriki-sledy-drevnih-homo-sapiens-obnaruzhili-na-juge-omana_n3228675",
    "x": "Уперше Homo sapiens вийшли з Африки набагато раніше за предків більшості сучасних людей, проте одна з перших міграцій завершилася невдачею і вимиранням. Науковці довели це завдяки сотням кам'яних знарядь на плато в…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228671.jpg?v=1797584854000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:31:00+00:00",
@@ -1672,6 +2029,28 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Квітковій дорікнули, що в її житті немає місця для чоловіка: блогерка не стала мовчати",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/show24/dasha-kvitkova-ne-pokazuye-cholovika-blogerka-poyasnila-heyteram_n3228830",
+   "x": "Відома українська блогерка Даша Квіткова стикнулася з критикою щодо свого особистого життя. Підписники блогерки дорікнули їй, що вона мало показує свого чоловіка, футболіста Володимира Бражка. Квіткова знайшла що…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228830.jpg?v=1797594763000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T12:30:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Стрижка, яка личить усім: що таке пір'ясте біксі та чому зірки масово повертають зачіску 90-х",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/lady24/strizhka-piryaste-biksi-yakiy-viglyad-maye-naymodnisha-strizhka_n3228710",
+   "x": "Пошуки свіжої стрижки на новий сезон часто заводять у глухий кут між класичним бобом і надто сміливим піксі. Проте гібридна форма біксі має безліч несподіваних варіацій, серед яких саме пір'яста версія стала головним…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228710.jpg?v=1797587117000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T12:30:00+00:00",
+   "c": [
+    "holovne"
+   ]
   },
   {
    "t": "17-річний український сноубордист Лучкін здобув «золото» і «срібло» на етапі Кубка Європи у Швейцарії: результати",
@@ -1699,28 +2078,6 @@
    "t": "Стрижка, яка личить усім: що таке пір'ясте біксі та чому зірки масово повертають зачіску 90-х",
    "s": "24 Канал",
    "u": "https://24tv.ua/lady24/ru/strizhka-perevoj-biksi-vygljadit-samaja-modnaja-strizhka-jetoj_n3228730",
-   "x": "Пошуки свіжої стрижки на новий сезон часто заводять у глухий кут між класичним бобом і надто сміливим піксі. Проте гібридна форма біксі має безліч несподіваних варіацій, серед яких саме пір'яста версія стала головним…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228710.jpg?v=1797587117000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T12:30:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Квітковій дорікнули, що в її житті немає місця для чоловіка: блогерка не стала мовчати",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/show24/dasha-kvitkova-ne-pokazuye-cholovika-blogerka-poyasnila-heyteram_n3228830",
-   "x": "Відома українська блогерка Даша Квіткова стикнулася з критикою щодо свого особистого життя. Підписники блогерки дорікнули їй, що вона мало показує свого чоловіка, футболіста Володимира Бражка. Квіткова знайшла що…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228830.jpg?v=1797594763000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T12:30:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Стрижка, яка личить усім: що таке пір'ясте біксі та чому зірки масово повертають зачіску 90-х",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/lady24/strizhka-piryaste-biksi-yakiy-viglyad-maye-naymodnisha-strizhka_n3228710",
    "x": "Пошуки свіжої стрижки на новий сезон часто заводять у глухий кут між класичним бобом і надто сміливим піксі. Проте гібридна форма біксі має безліч несподіваних варіацій, серед яких саме пір'яста версія стала головним…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228710.jpg?v=1797587117000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:30:00+00:00",
@@ -1859,7 +2216,7 @@
   {
    "t": "Конспект за хвилину і жодної паперової тяганини: як \"Мрія․Дошкілля\" змінює роботу дитсадків",
    "s": "24 Канал",
-   "u": "https://24tv.ua/education/ru/kak-mrija-doshkolnogo-obrazovanija-oblegchaet-rabotu-vospitatelej-v-detskih-sadah_n3228839",
+   "u": "https://24tv.ua/education/yak-mriya-doshkillya-polegshuye-robotu-vihovateliv-ditsadkah_n3228727",
    "x": "Майже тисяча вихователів і керівників дитячих садків із шести областей України долучилися до тестування безоплатної платформи \"Мрія.Дошкілля\". Вона допомагає педагогам готувати заняття за допомогою штучного інтелекту…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228727.jpg?v=1797595221000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:21:00+00:00",
@@ -1868,9 +2225,19 @@
    ]
   },
   {
+   "t": "Росія почала економити на закупівлях зброї для \"стабілізації бюджету\"",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/svit/rosiya-ekonomit-na-zakupivlyah-zbroji-cherez-deficit-byudzhetu-828866/",
+   "x": "Дефіцит держфінансів вперше з початку вторгнення в Україну змусив РФ скоротити видатки на військові потреби.",
+   "d": "2026-12-18T12:21:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Конспект за хвилину і жодної паперової тяганини: як \"Мрія․Дошкілля\" змінює роботу дитсадків",
    "s": "24 Канал",
-   "u": "https://24tv.ua/education/yak-mriya-doshkillya-polegshuye-robotu-vihovateliv-ditsadkah_n3228727",
+   "u": "https://24tv.ua/education/ru/kak-mrija-doshkolnogo-obrazovanija-oblegchaet-rabotu-vospitatelej-v-detskih-sadah_n3228839",
    "x": "Майже тисяча вихователів і керівників дитячих садків із шести областей України долучилися до тестування безоплатної платформи \"Мрія.Дошкілля\". Вона допомагає педагогам готувати заняття за допомогою штучного інтелекту…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228727.jpg?v=1797595221000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:21:00+00:00",
@@ -1895,7 +2262,7 @@
   {
    "t": "Тут відпочивали Франко, Леся Українка та Грушевський: яке село в Карпатах їх підкорило",
    "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/ru/krivorovnja-pochemu-ukrainskaja-intelligencija-vybirala-derevnju-dlja-otdyha_n3228059",
+   "u": "https://24tv.ua/trends24/krivorivnya-chomu-ukrayinska-inteligentsiya-obirala-selo-dlya_n3227961",
    "x": "На початку XX століття одне з гуцульських сіл стало улюбленим місцем літнього відпочинку української інтелігенції. За мальовничу природу та м'який клімат його навіть називали \"Надчеремоською Рив'єрою\".",
    "i": "https://24tv.ua/resources/photos/news/202612/3227961.jpg?v=1797504103000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:20:00+00:00",
@@ -1906,7 +2273,7 @@
   {
    "t": "Тут відпочивали Франко, Леся Українка та Грушевський: яке село в Карпатах їх підкорило",
    "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/krivorivnya-chomu-ukrayinska-inteligentsiya-obirala-selo-dlya_n3227961",
+   "u": "https://24tv.ua/trends24/ru/krivorovnja-pochemu-ukrainskaja-intelligencija-vybirala-derevnju-dlja-otdyha_n3228059",
    "x": "На початку XX століття одне з гуцульських сіл стало улюбленим місцем літнього відпочинку української інтелігенції. За мальовничу природу та м'який клімат його навіть називали \"Надчеремоською Рив'єрою\".",
    "i": "https://24tv.ua/resources/photos/news/202612/3227961.jpg?v=1797504103000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:20:00+00:00",
@@ -2033,7 +2400,7 @@
   {
    "t": "Вп'яте за рік: Путін знову збільшив штатну чисельність армії Росії",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/putin-uvelichil-chislennost-rossijskoj-armii-skolko-voennosluzhashhih_n3228850",
+   "u": "https://24tv.ua/putin-zbilshiv-chiselnist-armiyi-rosiyi-skilki-viyskovih-teper_n3228845",
    "x": "Володимир Путін підписав новий указ про збільшення штатної чисельності російської армії. Цього разу зміни не такі масштабні, як попередні.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228845.jpg?v=1797595677000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:12:10+00:00",
@@ -2045,7 +2412,7 @@
   {
    "t": "Вп'яте за рік: Путін знову збільшив штатну чисельність армії Росії",
    "s": "24 Канал",
-   "u": "https://24tv.ua/putin-zbilshiv-chiselnist-armiyi-rosiyi-skilki-viyskovih-teper_n3228845",
+   "u": "https://24tv.ua/ru/putin-uvelichil-chislennost-rossijskoj-armii-skolko-voennosluzhashhih_n3228850",
    "x": "Володимир Путін підписав новий указ про збільшення штатної чисельності російської армії. Цього разу зміни не такі масштабні, як попередні.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228845.jpg?v=1797595677000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:12:10+00:00",
@@ -2084,29 +2451,6 @@
   {
    "t": "Одні з найбільших покупців нафти хочуть змінити правила торгівлі з Близьким Сходом",
    "s": "24 Канал",
-   "u": "https://financy.24tv.ua/ru/kitaj-indija-hotjat-izmenit-pravila-torgovli-neftju-pochemu-voznikli_n3228842",
-   "x": "Нафтопереробні компанії Китаю та Індії домагаються вигідніших умов закупівлі близькосхідної сировини на 2027 рік. Це загрожує похитнути багаторічні торговельні зв'язки та послабити позиції експортерів Перської затоки на…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228804.jpg?v=1797592948000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T12:10:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Ціна на дизель впала нижче 90 гривень: що відбувається на АЗС України",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/ceny-na-toplivo-skolko-stoit-benzin-dizel-i-gaz-na-zapravkah-okko-wog-upg_n3172367",
-   "x": "Після загострення ситуації на Близькому Сході ціни на пальне в Україні суттєво піднялися. Задля стабілізації ринку уряд запровадив комплекс заходів, однак чи вдалося стримати подорожчання, читайте далі.",
-   "i": "https://24tv.ua/resources/photos/news/202611/3172282.jpg?v=1793712207000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T12:10:00+00:00",
-   "c": [
-    "holovne",
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "Одні з найбільших покупців нафти хочуть змінити правила торгівлі з Близьким Сходом",
-   "s": "24 Канал",
    "u": "https://financy.24tv.ua/kitay-indiya-hochut-zminiti-pravila-torgivli-naftoyu-chomu-vinikli_n3228804",
    "x": "Нафтопереробні компанії Китаю та Індії домагаються вигідніших умов закупівлі близькосхідної сировини на 2027 рік. Це загрожує похитнути багаторічні торговельні зв'язки та послабити позиції експортерів Перської затоки на…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228804.jpg?v=1797592948000&w=1200&h=675&fit=cover",
@@ -2119,6 +2463,29 @@
    "t": "Ціна на дизель впала нижче 90 гривень: що відбувається на АЗС України",
    "s": "24 Канал",
    "u": "https://24tv.ua/economy/tsini-palne-skilki-koshtuye-benzin-dizel-gaz-zapravkah-okko-wog_n3172282",
+   "x": "Після загострення ситуації на Близькому Сході ціни на пальне в Україні суттєво піднялися. Задля стабілізації ринку уряд запровадив комплекс заходів, однак чи вдалося стримати подорожчання, читайте далі.",
+   "i": "https://24tv.ua/resources/photos/news/202611/3172282.jpg?v=1793712207000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T12:10:00+00:00",
+   "c": [
+    "holovne",
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Одні з найбільших покупців нафти хочуть змінити правила торгівлі з Близьким Сходом",
+   "s": "24 Канал",
+   "u": "https://financy.24tv.ua/ru/kitaj-indija-hotjat-izmenit-pravila-torgovli-neftju-pochemu-voznikli_n3228842",
+   "x": "Нафтопереробні компанії Китаю та Індії домагаються вигідніших умов закупівлі близькосхідної сировини на 2027 рік. Це загрожує похитнути багаторічні торговельні зв'язки та послабити позиції експортерів Перської затоки на…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228804.jpg?v=1797592948000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T12:10:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Ціна на дизель впала нижче 90 гривень: що відбувається на АЗС України",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/economy/ru/ceny-na-toplivo-skolko-stoit-benzin-dizel-i-gaz-na-zapravkah-okko-wog-upg_n3172367",
    "x": "Після загострення ситуації на Близькому Сході ціни на пальне в Україні суттєво піднялися. Задля стабілізації ринку уряд запровадив комплекс заходів, однак чи вдалося стримати подорожчання, читайте далі.",
    "i": "https://24tv.ua/resources/photos/news/202611/3172282.jpg?v=1793712207000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:10:00+00:00",
@@ -2175,7 +2542,7 @@
   {
    "t": "Лише п'ять голосів проти в Конгресі: Попов пояснив, чому криза Трампа на руку Україні",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/vsego-pjat-golosov-protiv-kongresse-pochemu-krizis-trampa-vygoden_n3228844",
+   "u": "https://24tv.ua/lishe-pyat-golosiv-proti-kongresi-chomu-kriza-trampa-vigidna_n3228831",
    "x": "Конгрес США подолав вето Дональда Трампа щодо розкриття файлів Джеффрі Епштейна, де проти виступили лише п'ять конгресменів. Водночас політична криза в Білому домі та тиск на Ілона Маска грають на користь Україні.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228831.jpg?v=1797594726000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:08:00+00:00",
@@ -2187,7 +2554,7 @@
   {
    "t": "Лише п'ять голосів проти в Конгресі: Попов пояснив, чому криза Трампа на руку Україні",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lishe-pyat-golosiv-proti-kongresi-chomu-kriza-trampa-vigidna_n3228831",
+   "u": "https://24tv.ua/ru/vsego-pjat-golosov-protiv-kongresse-pochemu-krizis-trampa-vygoden_n3228844",
    "x": "Конгрес США подолав вето Дональда Трампа щодо розкриття файлів Джеффрі Епштейна, де проти виступили лише п'ять конгресменів. Водночас політична криза в Білому домі та тиск на Ілона Маска грають на користь Україні.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228831.jpg?v=1797594726000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:08:00+00:00",
@@ -2273,29 +2640,6 @@
   {
    "t": "Meta програла суд у Лондоні: компанії загрожують штрафи до 10% від світового виторгу",
    "s": "24 Канал",
-   "u": "https://24tv.ua/business/ru/meta-proigrala-sudebnyj-process-v-velikobritanii-kompanii-grozjat-gigantskie-shtrafy_n3228841",
-   "x": "Високий суд Лондона відхилив позов корпорації Meta проти британського медіарегулятора Ofcom щодо розрахунку потенційних штрафів. Тепер власнику Facebook та Instagram загрожують фінансові стягнення в розмірі до 10% від…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228833.jpg?v=1797594776000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T12:03:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Інфляція виросла до максимуму: у Японії здорожчають понад 4 тисячі продуктів",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/infljacija-v-japonii-pochemu-rastut-ceny-i-chto-ozhidat-ot-stavki_n3228840",
-   "x": "Вартість комунальних послуг та енергетичний тиск розкрутили інфляцію в Японії до найвищого рівня за рік. Виробники країни вже планують масштабне підвищення цін на початку наступного року.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228814.jpg?v=1797593762000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T12:03:00+00:00",
-   "c": [
-    "holovne",
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "Meta програла суд у Лондоні: компанії загрожують штрафи до 10% від світового виторгу",
-   "s": "24 Канал",
    "u": "https://24tv.ua/business/meta-prograla-sud-britaniyi-kompaniyi-zagrozhuyut-gigantski-shtrafi_n3228833",
    "x": "Високий суд Лондона відхилив позов корпорації Meta проти британського медіарегулятора Ofcom щодо розрахунку потенційних штрафів. Тепер власнику Facebook та Instagram загрожують фінансові стягнення в розмірі до 10% від…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228833.jpg?v=1797594776000&w=1200&h=675&fit=cover",
@@ -2308,6 +2652,29 @@
    "t": "Інфляція виросла до максимуму: у Японії здорожчають понад 4 тисячі продуктів",
    "s": "24 Канал",
    "u": "https://24tv.ua/economy/inflyatsiya-yaponiyi-chomu-zrostayut-tsini-chogo-chekati-vid_n3228814",
+   "x": "Вартість комунальних послуг та енергетичний тиск розкрутили інфляцію в Японії до найвищого рівня за рік. Виробники країни вже планують масштабне підвищення цін на початку наступного року.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228814.jpg?v=1797593762000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T12:03:00+00:00",
+   "c": [
+    "holovne",
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Meta програла суд у Лондоні: компанії загрожують штрафи до 10% від світового виторгу",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/business/ru/meta-proigrala-sudebnyj-process-v-velikobritanii-kompanii-grozjat-gigantskie-shtrafy_n3228841",
+   "x": "Високий суд Лондона відхилив позов корпорації Meta проти британського медіарегулятора Ofcom щодо розрахунку потенційних штрафів. Тепер власнику Facebook та Instagram загрожують фінансові стягнення в розмірі до 10% від…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228833.jpg?v=1797594776000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T12:03:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Інфляція виросла до максимуму: у Японії здорожчають понад 4 тисячі продуктів",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/economy/ru/infljacija-v-japonii-pochemu-rastut-ceny-i-chto-ozhidat-ot-stavki_n3228840",
    "x": "Вартість комунальних послуг та енергетичний тиск розкрутили інфляцію в Японії до найвищого рівня за рік. Виробники країни вже планують масштабне підвищення цін на початку наступного року.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228814.jpg?v=1797593762000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:03:00+00:00",
@@ -2348,21 +2715,6 @@
   {
    "t": "Українські ракети долітають до Уралу: Загородній пояснив, як це змінює позиції Києва на переговорах",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/mirnye-peregovory-i-davlenie-trampa-zagorodnij-objasnil-pochemu-putin-izbegaet-vstrechi_n3228515",
-   "x": "Політичний експерт Тарас Загородній пояснив, як розвиток української ракетної програми та падіння цін на російську нафту можуть змінити ситуацію у війні. Він також проаналізував тиск Трампа на Зеленського, ризики…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228279.jpg?v=1797519604000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T12:01:00+00:00",
-   "c": [
-    "holovne",
-    "viyna"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Українські ракети долітають до Уралу: Загородній пояснив, як це змінює позиції Києва на переговорах",
-   "s": "24 Канал",
    "u": "https://24tv.ua/mirni-peregovori-tisk-trampa-zagorodniy-poyasniv-chomu-putin_n3228279",
    "x": "Політичний експерт Тарас Загородній пояснив, як розвиток української ракетної програми та падіння цін на російську нафту можуть змінити ситуацію у війні. Він також проаналізував тиск Трампа на Зеленського, ризики…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228279.jpg?v=1797519604000&w=1200&h=675&fit=cover",
@@ -2371,6 +2723,21 @@
     "holovne",
     "viyna",
     "vazhlyve"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Українські ракети долітають до Уралу: Загородній пояснив, як це змінює позиції Києва на переговорах",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/mirnye-peregovory-i-davlenie-trampa-zagorodnij-objasnil-pochemu-putin-izbegaet-vstrechi_n3228515",
+   "x": "Політичний експерт Тарас Загородній пояснив, як розвиток української ракетної програми та падіння цін на російську нафту можуть змінити ситуацію у війні. Він також проаналізував тиск Трампа на Зеленського, ризики…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228279.jpg?v=1797519604000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T12:01:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
    ],
    "r": [
     "kyiv"
@@ -2423,7 +2790,7 @@
   {
    "t": "Легенда Голлівуду: 5 найкращих фільмів із Бредом Піттом, які варті перегляду",
    "s": "24 Канал",
-   "u": "https://kino.24tv.ua/ru/brjed-pitt-filmy-uchastiem-legendarnogo-aktera-kotorye-mozhno_n3226149",
+   "u": "https://kino.24tv.ua/bred-pitt-filmi-legendarnim-aktorom-shhob-podivitis-vvecheri_n3226141",
    "x": "18 грудня день народження святкує один із найвідоміших акторів сучасного Голлівуду – Бред Пітт. За свою кар'єру він встиг зіграти бунтарів, детективів, перегонників і романтичних героїв, здобувши визнання критиків та…",
    "i": "https://24tv.ua/resources/photos/news/202612/3226141.jpg?v=1797259279000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:00:00+00:00",
@@ -2434,7 +2801,7 @@
   {
    "t": "Легенда Голлівуду: 5 найкращих фільмів із Бредом Піттом, які варті перегляду",
    "s": "24 Канал",
-   "u": "https://kino.24tv.ua/bred-pitt-filmi-legendarnim-aktorom-shhob-podivitis-vvecheri_n3226141",
+   "u": "https://kino.24tv.ua/ru/brjed-pitt-filmy-uchastiem-legendarnogo-aktera-kotorye-mozhno_n3226149",
    "x": "18 грудня день народження святкує один із найвідоміших акторів сучасного Голлівуду – Бред Пітт. За свою кар'єру він встиг зіграти бунтарів, детективів, перегонників і романтичних героїв, здобувши визнання критиків та…",
    "i": "https://24tv.ua/resources/photos/news/202612/3226141.jpg?v=1797259279000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T12:00:00+00:00",
@@ -2504,6 +2871,16 @@
    ]
   },
   {
+   "t": "Експосадовця Держпродспоживслужби засудили до п’яти років в’язниці за хабарі",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/eksposadovcya-derzhprodspozhivsluzhbi-zasudili-do-p-yati-rokiv-v-yaznici-za-habari-828865/",
+   "x": "Колишнього посадовця Держпродспоживслужби, який вимагав гроші у підприємців за оформлення документів для експорту агропродукції, засудили до п'яти років позбавлення волі.",
+   "d": "2026-12-18T11:55:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Візуальна велич і моральна прірва: якою вийшла третя «Дюна» Дені Вільнева | РЕЦЕНЗІЯ",
    "s": "Суспільне",
    "u": "https://suspilne.media/culture/1467089-vizualna-velic-i-moralna-prirva-akou-vijsla-treta-duna-deni-vilneva-recenzia/",
@@ -2545,7 +2922,7 @@
   {
    "t": "У Кремлі вперше відреагували на атаку по Кримському мосту",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/krymskij-most-podvergsja-atake-18-dekabrja-chto-zajavil-kreml_n3228834",
+   "u": "https://24tv.ua/krimskiy-mist-atakuvali-18-grudnya-shho-zayaviv-kreml_n3228822",
    "x": "У Росії вперше відреагували на повідомлення про нову атаку на Кримський міст. Заяву Кремля оприлюднили на тлі інформації про вибухи в районі Керчі та пошкодження переправи.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228822.jpg?v=1797594419000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T11:54:00+00:00",
@@ -2561,7 +2938,7 @@
   {
    "t": "У Кремлі вперше відреагували на атаку по Кримському мосту",
    "s": "24 Канал",
-   "u": "https://24tv.ua/krimskiy-mist-atakuvali-18-grudnya-shho-zayaviv-kreml_n3228822",
+   "u": "https://24tv.ua/ru/krymskij-most-podvergsja-atake-18-dekabrja-chto-zajavil-kreml_n3228834",
    "x": "У Росії вперше відреагували на повідомлення про нову атаку на Кримський міст. Заяву Кремля оприлюднили на тлі інформації про вибухи в районі Керчі та пошкодження переправи.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228822.jpg?v=1797594419000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T11:54:00+00:00",
@@ -2651,7 +3028,7 @@
   {
    "t": "Різатдінова зустрілась із Вупі Голдберг у Нью-Йорку: що українка подарувала голлівудській зірці",
    "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/ru/rizatdinova-nju-jorke-ukrainka-poznakomilas-vupi-goldberg-chto_n3228826",
+   "u": "https://sportnews.24tv.ua/rizatdinova-nyu-yorku-yak-ukrayinka-poznayomilas-iz-vupi-goldberg_n3228811",
    "x": "Видатна українська гімнастка Ганна Різатдінова відвідала Нью-Йорк. Там вона взяла участь у церемонії міжнародної нагороди за внесок у розвиток жіночого спорту.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228811.jpg?v=1797594278000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T11:48:00+00:00",
@@ -2662,7 +3039,7 @@
   {
    "t": "Різатдінова зустрілась із Вупі Голдберг у Нью-Йорку: що українка подарувала голлівудській зірці",
    "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/rizatdinova-nyu-yorku-yak-ukrayinka-poznayomilas-iz-vupi-goldberg_n3228811",
+   "u": "https://sportnews.24tv.ua/ru/rizatdinova-nju-jorke-ukrainka-poznakomilas-vupi-goldberg-chto_n3228826",
    "x": "Видатна українська гімнастка Ганна Різатдінова відвідала Нью-Йорк. Там вона взяла участь у церемонії міжнародної нагороди за внесок у розвиток жіночого спорту.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228811.jpg?v=1797594278000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T11:48:00+00:00",
@@ -2760,6 +3137,16 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Набір продуктів для Святвечора за рік подорожчав на 18% – УКАБ",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/nabir-produktiv-dlya-svyatvechora-podorozhchav-na-18-vidsotkiv-828863/",
+   "x": "У грудні 2026 року набір продуктів для приготування 12 традиційних пісних страв на родину з чотирьох осіб коштує 1150 грн за цінами торговельних мереж – це на 18% більше, ніж у грудні 2025 року.",
+   "d": "2026-12-18T11:45:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
   },
   {
    "t": "PROSTOR відкриває три нові магазини за тиждень: де з'являться нові локації",
@@ -3040,6 +3427,19 @@
    ]
   },
   {
+   "t": "На Львівщині через обстріл відбулось знеструмлення шахти",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/energetika-znestrumlennya-vugilnoji-shahti-u-sheptickomu-rayoni-lvivshchini-828864/",
+   "x": "У Шептицькому районі Львівської області одна з шахт залишилась без електропостачання внаслідок атаки росіян.",
+   "d": "2026-12-18T11:33:00+00:00",
+   "c": [
+    "ekonomika"
+   ],
+   "r": [
+    "lviv"
+   ]
+  },
+  {
    "t": "Україна серйозно ставиться до занепокоєння фермерів ЄС і готова знайти спільну мову",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/UKRAINE/ukrajina-serjozno-stavitsja-do-zanepokojennja-fermeriv-jes-i-hotova-znajti-spilnu-movu.html",
@@ -3105,17 +3505,6 @@
    "v": 1
   },
   {
-   "t": "Стильний парний вихід: як скласти гармонійний образ на Новий рік за прикладом подружжя Обама",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/lady24/ru/mishel-barak-obama-pokazali-parnyj-prazdnichnyj-narjad-povtorit_n3228680",
-   "x": "Пошук бездоганного спільного образу для новорічної вечірки нерідко викликає сумніви щодо доречності однакових деталей. Мішель та Барак Обама показали зразкову формулу парного виходу, де чорний монохром працює завдяки…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228663.jpg?v=1797584728000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T11:30:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "У платіжках українців з'явиться новий рядок: Кабмін готує зміни для власників квартир",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/ECONOMICS/u-platizhkakh-ukrajintsiv-zjavitsja-novij-rjadok-kabmin-hotuje-zmini-dlja-vlasnikiv-kvartir.html",
@@ -3124,6 +3513,17 @@
    "d": "2026-12-18T11:30:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Стильний парний вихід: як скласти гармонійний образ на Новий рік за прикладом подружжя Обама",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/lady24/ru/mishel-barak-obama-pokazali-parnyj-prazdnichnyj-narjad-povtorit_n3228680",
+   "x": "Пошук бездоганного спільного образу для новорічної вечірки нерідко викликає сумніви щодо доречності однакових деталей. Мішель та Барак Обама показали зразкову формулу парного виходу, де чорний монохром працює завдяки…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228663.jpg?v=1797584728000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T11:30:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -3354,6 +3754,16 @@
    ]
   },
   {
+   "t": "Технологічна (не)залежність",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/tehnologiji/visokotehnologichne-virobnictvo-import-ta-stimuli-dlya-rozvitku-galuzi-v-ukrajini-828855/",
+   "x": "Україна стала однією з найбільших дронових економік світу, але більшість деталей досі імпортує, передусім з Китаю. Як перейти від імпорту до власного виробництва електронних компонентів і які ніші в напівпровідниковій…",
+   "d": "2026-12-18T11:20:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Масованих штурмів немає, але військо РФ активізувалося в районі Добропілля — «Азов»",
    "s": "Суспільне",
    "u": "https://suspilne.media/donbas/1467112-masovanih-sturmiv-nemae-ale-vijsko-rf-aktivizuvalosa-v-rajoni-dobropilla-azov/",
@@ -3463,6 +3873,19 @@
    ]
   },
   {
+   "t": "Внаслідок атаки РФ пошкоджено офіс Work.ua у Дніпрі",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/vnaslidok-ataki-rf-poshkodzheno-ofis-work-ua-u-dnipri-828862/",
+   "x": "Під час нічної атаки російських БпЛА на місто Дніпро було пошкоджено офіс Work.ua.",
+   "d": "2026-12-18T11:15:00+00:00",
+   "c": [
+    "ekonomika"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
    "t": "\"Інтергал-Буд\" відкрив продаж паркомісць у комплексі Kaskad Residence",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/promo/1254611.html",
@@ -3480,17 +3903,6 @@
    "x": "Литвин висловив здивування повідомленням видання, наголосивши, що український президент постійно підтримує звʼязок із різними представниками адміністрації Трампа, включно із самим американським президентом",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2026-12-18T11:13:26+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Японія оновила стратегію безпеки на тлі загроз з боку Китаю та КНДР і поширення нових методів ведення війни",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467239-aponia-onovila-strategiu-bezpeki-na-tli-zagroz-z-boku-kitau-ta-kndr-i-posirenna-novih-metodiv-vedenna-vijni/",
-   "x": "Японія оновила стратегію безпеки на тлі зростання загроз з боку Китаю та КНДР. Оновлена стратегія передбачає збільшення військових витрат, розвиток безпілотників і ШІ та розгляд можливості придбання атомних підводних…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T11:11:58+00:00",
    "c": [
     "holovne"
    ]
@@ -3751,20 +4163,6 @@
    ]
   },
   {
-   "t": "Гості премії \"Підприємець року 2026\" від Forbes Ukraine зібрали понад 5 млн грн для фонду \"Діти Героїв\"",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/promo/1254652.html",
-   "x": "17 грудня в Києві Forbes Ukraine вшосте вручив премію \"Підприємець року\".",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/pjjxj/-1sa0kxZ-Nq6.jpg",
-   "d": "2026-12-18T11:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
    "t": "Пошкоджено арку і не тільки: в соцмережах розповіли про наслідки удару по Кримському мосту",
    "s": "24 Канал",
    "u": "https://24tv.ua/krimskiy-mist-udar-18-grudnya-poshkodiv-arku-zaliznichne-polotno_n3228780",
@@ -3778,6 +4176,25 @@
    ],
    "r": [
     "crimea"
+   ]
+  },
+  {
+   "t": "Як бізнесу не втратити гроші через кіберзагрози: п'ять ризиків і способи захисту",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/yak-biznesu-ne-vtratiti-groshi-cherez-kiberzagrozi-p-yat-rizikiv-i-sposobi-zahistu-828813/",
+   "d": "2026-12-18T11:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "MEGOGO скоротить частину розробників",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/megogo-skorotit-chastinu-rozrobnikiv-828861/",
+   "x": "У MEGOGO переглядають організаційну структуру компанії і скоротять сотню працівників.",
+   "d": "2026-12-18T11:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -3823,6 +4240,20 @@
    "d": "2026-12-18T11:00:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Гості премії \"Підприємець року 2026\" від Forbes Ukraine зібрали понад 5 млн грн для фонду \"Діти Героїв\"",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/promo/1254652.html",
+   "x": "17 грудня в Києві Forbes Ukraine вшосте вручив премію \"Підприємець року\".",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/pjjxj/-1sa0kxZ-Nq6.jpg",
+   "d": "2026-12-18T11:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
    ]
   },
   {
@@ -3930,6 +4361,19 @@
    ],
    "r": [
     "rivne"
+   ]
+  },
+  {
+   "t": "Окупанти продовжують тримати ЗАЕС в небезпечному стані, але поступово \"інтегрують\" її в законодавство РФ",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/energetika/zaporizka-aes-licenzuvannya-energoblokiv-ta-tehnichniy-stan-pid-okupaciyeyu-828860/",
+   "x": "Російські загарбники продовжують утримувати Запорізьку АЕС в небезпечному стані та створюють умови для її інтеграції в Росію.",
+   "d": "2026-12-18T10:52:00+00:00",
+   "c": [
+    "ekonomika"
+   ],
+   "r": [
+    "zaporizhzhia"
    ]
   },
   {
@@ -4068,6 +4512,16 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Субсидії Росії на паливо наближаються до річного рекорду",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/energetika/rosiya-rekordno-zbilshila-subsidiji-dlya-paliva-828859/",
+   "x": "Згідно з розрахунками Reuters на основі урядових даних, субсидії Росії для підприємств, що виробляють паливо, цього року зросли більш ніж удвічі і наближаються до річного рекорду, що змушує владу розглянути зміни в…",
+   "d": "2026-12-18T10:45:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
   },
   {
    "t": "«Не дозволяють бути поруч із коханою людиною»: чемпіонці Вімблдону заборонили бути на трибунах на Australian Open-2027",
@@ -7268,8 +7722,7 @@
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252417/",
    "x": "Бундесрат, верхня палата німецького парламенту, у п’ятницю має намір створити робочу групу, якій доручать провести перевірку щодо можливості заборони партії \"Альтернатива для Німеччини\".",
-   "i": "https://img.eurointegration.com.ua/images/doc/8/1/811fcec----.jpg",
-   "d": "2026-12-18T07:38:00+00:00",
+   "d": "2026-12-18T07:38:38+00:00",
    "c": [
     "polityka"
    ]
@@ -7290,17 +7743,6 @@
    ]
   },
   {
-   "t": "The Economist назвав країну 2026 року",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/europe/the-economist-nazvav-krajinu-2026-roku.html",
-   "x": "Загалом було п'ять основних претендентів.",
-   "i": "https://zn.ua/img/article/7112/83_main.webp",
-   "d": "2026-12-18T07:33:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
    "t": "ЗМІ: Державний департамент США зазнав \"кіберінциденту\"",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252416/",
@@ -7309,6 +7751,17 @@
    "d": "2026-12-18T07:33:00+00:00",
    "c": [
     "polityka"
+   ]
+  },
+  {
+   "t": "The Economist назвав країну 2026 року",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/europe/the-economist-nazvav-krajinu-2026-roku.html",
+   "x": "Загалом було п'ять основних претендентів.",
+   "i": "https://zn.ua/img/article/7112/83_main.webp",
+   "d": "2026-12-18T07:33:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -7684,6 +8137,17 @@
    ]
   },
   {
+   "t": "У США закликали звільнити заступника Гегсета",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252413/",
+   "x": "Член Палати представників від Республіканської партії Джейк Елзі закликав звільнити заступника міністра оборони Елбріджа Колбі.",
+   "i": "https://img.eurointegration.com.ua/images/doc/0/9/09e7dce------.jpg",
+   "d": "2026-12-18T07:00:00+00:00",
+   "c": [
+    "polityka"
+   ]
+  },
+  {
    "t": "Що буде з серцем, якщо їсти твердий сир щодня? Вчені перевірили поширені побоювання",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/health/tverdiy-sir-mozhe-buti-korisnim-dlya-sercya-319844/",
@@ -7704,17 +8168,6 @@
    ],
    "r": [
     "mykolaiv"
-   ]
-  },
-  {
-   "t": "У США закликали звільнити заступника Гегсета",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252413/",
-   "x": "Член Палати представників від Республіканської партії Джейк Елзі закликав звільнити заступника міністра оборони Елбріджа Колбі.",
-   "i": "https://img.eurointegration.com.ua/images/doc/0/9/09e7dce------.jpg",
-   "d": "2026-12-18T07:00:00+00:00",
-   "c": [
-    "polityka"
    ]
   },
   {
@@ -8068,6 +8521,17 @@
    ]
   },
   {
+   "t": "У США засудили до понад 8 років за ґратами росіянина за кібератаки на критичну інфраструктуру",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252411/",
+   "x": "США засудили до позбавлення волі мешканця Москви за змову з російською хакерською групою, яку підтримує уряд РФ, з метою здійснення кібератак на нафтогазову інфраструктуру у США, Україні та інших країнах Європи.",
+   "i": "https://img.eurointegration.com.ua/images/doc/a/2/a2c2b5e-------2.jpg",
+   "d": "2026-12-18T06:36:00+00:00",
+   "c": [
+    "polityka"
+   ]
+  },
+  {
    "t": "У Британії засудили до тюремного ув’язнення двох іранців за шпигунство за журналістами",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068304/",
@@ -8382,17 +8846,6 @@
    ]
   },
   {
-   "t": "Маршрут мобілізованого знатимуть рідні: Міноборони розробило спеціальні правила",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/law/ru/rodstvennikam-uznat-gde-nahoditsja-mobilizovannyj-minoborony_n3228299",
-   "x": "Зміни, ініційовані Міноборони, дозволять близьким не здогадуватися, де перебуває їхній родич, якого мобілізували. ТЦК, імовірно, забезпечуватимуть зв'язок телефоном та повідомлятимуть про всі переміщення чоловіка – від…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228251.jpg?v=1797519612000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T06:13:00+00:00",
-   "c": [
-    "mobilizatsiya"
-   ]
-  },
-  {
    "t": "В Австрії понад 10 людей постраждали у ДТП з прогулянковим кінним екіпажем",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252410/",
@@ -8401,6 +8854,17 @@
    "d": "2026-12-18T06:13:00+00:00",
    "c": [
     "polityka"
+   ]
+  },
+  {
+   "t": "Маршрут мобілізованого знатимуть рідні: Міноборони розробило спеціальні правила",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/law/ru/rodstvennikam-uznat-gde-nahoditsja-mobilizovannyj-minoborony_n3228299",
+   "x": "Зміни, ініційовані Міноборони, дозволять близьким не здогадуватися, де перебуває їхній родич, якого мобілізували. ТЦК, імовірно, забезпечуватимуть зв'язок телефоном та повідомлятимуть про всі переміщення чоловіка – від…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228251.jpg?v=1797519612000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T06:13:00+00:00",
+   "c": [
+    "mobilizatsiya"
    ]
   },
   {
@@ -8836,6 +9300,20 @@
    ]
   },
   {
+   "t": "Експрем’єр Франції Атталь прямує до Києва",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252408/",
+   "x": "Колишній прем’єр-міністр Габріель Атталь відвідає Київ, аби підтвердити підтримку України з боку своєї країни.",
+   "i": "https://img.eurointegration.com.ua/images/doc/9/6/963ad33-------.jpg",
+   "d": "2026-12-18T05:40:00+00:00",
+   "c": [
+    "polityka"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
    "t": "У Німеччині на різдвяній вечірці отруїлися чадним газом понад 20 людей",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068299/",
@@ -8941,6 +9419,17 @@
    ],
    "r": [
     "cherkasy"
+   ]
+  },
+  {
+   "t": "У Німеччині на різдвяній вечірці отруїлися чадним газом понад 20 людей",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252407/",
+   "x": "У німецькому місті у землі Баден-Вюртемберг на різдвяній вечірці понад два десятки людей отруїлися чадним газом.",
+   "i": "https://img.eurointegration.com.ua/images/doc/c/3/c30a0ae-------------.jpg",
+   "d": "2026-12-18T05:27:00+00:00",
+   "c": [
+    "polityka"
    ]
   },
   {
@@ -14685,510 +15174,6 @@
    ],
    "r": [
     "dnipro"
-   ]
-  },
-  {
-   "t": "Безоплатний проїзд у Києві: з 21 грудня метро й тролейбуси без квитків",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/local-government/bezoplatnij-projizd-u-kijevi-z-21-hrudnja-metro-j-trolejbusi-bez-kvitkiv.html",
-   "x": "Столиця запускає безоплатні поїздки на чотири місяці, хоча досі чекає від уряду майже 8 млрд грн боргу за пільговиків.",
-   "i": "https://zn.ua/img/article/7111/49_main.webp",
-   "d": "2026-12-17T16:17:00+00:00",
-   "c": [
-    "statti"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "У Черкасах громада провела в останню путь двох захисників",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/cherkasy/1466282-u-cerkasah-gromada-provela-v-ostannu-put-dvoh-zahisnikiv/",
-   "x": "У Черкасах 17 грудня громада провела в останню путь двох військовослужбовців — 42-річного Олександра Коновала та 52-річного Олександра Білуху",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:16:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "cherkasy"
-   ]
-  },
-  {
-   "t": "😱ПОНАД 4 РОКИ ПОЛОНУ! РЕДІС зробив ГУЧНУ ЗАЯВУ одразу ПІСЛЯ ОБМІНУ. Почуйте ПРАВДУ про АЗОВЦІВ",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=xylsOwCROUY",
-   "x": "Серед 1002 українських військовослужбовців, які повернулися з російського полону не виявилося жодного бійця \"Азову\". Командир угруповання військ \"Азов\" НГУ Денис \"Редіс\" Прокопенко зробив різку заяву, наголосивши, що…",
-   "i": "https://i1.ytimg.com/vi/xylsOwCROUY/hqdefault.jpg",
-   "d": "2026-12-17T16:15:22+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "Від фейкового запрошення на форум до підриву авто | Деталі теракту у Києві, де загинули військові",
-   "s": "Суспільне Новини · відео",
-   "u": "https://www.youtube.com/watch?v=MnqS6yBst6Y",
-   "x": "Зʼявилися нові деталі теракту у центрі Києва, який стався 11 грудня, де внаслідок відриву автомобіля загинули четверо людей: бригадний генерал Сергій Сірченко, офіцери управління ОК «Північ» Богдан Калинюк, Віктор…",
-   "i": "https://i2.ytimg.com/vi/MnqS6yBst6Y/hqdefault.jpg",
-   "d": "2026-12-17T16:15:15+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1,
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Суд оголосив перерву до 20 січня у справі за скаргою ПГЗК щодо вимог низки осіб про стягнення компенсації за \"примусово вилучені акції\"",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1254192.html",
-   "x": "Східний апеляційний господарський суд у складі колегії суддів оголосив перерву до 20 січня 2027 року у розгляді скарги ПрАТ \"Полтавський гірничо-збагачувальний комбінат\" (ПГЗК), основного активу групи Ferrexpo, у справі…",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2021/02/IEuWPRY2zLYx.jpg",
-   "d": "2026-12-17T16:14:44+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "poltava"
-   ]
-  },
-  {
-   "t": "ВАКС зменшив заставу ексзаступнику міністра енергетики Хейлу",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/vaks-zmenshiv-zastavu-ekszastupniku-ministra-energetiki-heylu-828829/",
-   "x": "Вищий антикорупціний суд частково задовольнив клопотання захисту колишнього заступника міністра енергетики Олександра Хейла та зменшив розмір застави з 5,3 млн грн до 4,6 млн грн.",
-   "d": "2026-12-17T16:14:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "Анастасія Скальницька повідомила про офіційне розлучення та показала, як виводить тату",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/show24/anastasiya-skalnitska-povidomila-pro-ofitsiyne-rozluchennya-pokazala_n3228336",
-   "x": "На зап’ясті блогерки досі є перша літера імені її колишнього чоловіка. Анастасія показала, як переробляє це татуювання на назву свого квіткового бренду.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228336.jpg?v=1797523263000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:14:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Найкрасивіший готель світу 2026 року – вирубаний у скелі: такого ви ще не бачили",
-   "s": "24 Канал",
-   "u": "https://travel.24tv.ua/gotel-virubaniy-skelyah-yogo-viznali-naykrasivishim-sviti_n3228128",
-   "x": "Курортний комплекс Desert Rock Resort у Саудівській Аравії здобув головну нагороду Prix Versailles за 2026 рік, випередивши низку європейських готелів. Саме він став найкрасивішим у 2026 році.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228128.jpg?v=1797510126000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:14:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У Сумах ОСББ та ЖБК зможуть отримати гранти до 4450 доларів на підготовку будинків до зими, – міськрада",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1466887-u-sumah-osbb-ta-zbk-zmozut-otrimati-granti-do-4450-dolariv-na-pidgotovku-budinkiv-do-zimi-miskrada/",
-   "x": "У Сумах ОСББ, ЖБК та ініціативні групи можуть отримати до 4450 доларів на підготовку будинків до зими. Про умови грантової програми Winterization від HIA розповіли на зустрічі в місті",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:13:57+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
-   ]
-  },
-  {
-   "t": "Фестиваль випічки, концерти та вистави для дітей: куди піти в Ужгороді 18–20 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/uzhhorod/1466894-festival-vipicki-koncerti-ta-vistavi-dla-ditej-kudi-piti-v-uzgorodi-18-20-grudna/",
-   "x": "Фестиваль «Закарпатські шитимині», благодійний концерт та вистави для дітей відбудуться 18–20 грудня в Ужгороді. Суспільне підготувало добірку подій, які можна відвідати в місті наприкінці тижня.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:13:12+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zakarpattia"
-   ]
-  },
-  {
-   "t": "Декомунізація й деколонізація на Чернігівщині: скільки назв та пам'яток потребують врегулювання",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1466880-dekomunizacia-j-dekolonizacia-na-cernigivsini-skilki-nazv-ta-pamatok-potrebuut-vreguluvanna/",
-   "x": "Понад 5 тисяч об'єктів топонімії перейменовано на Чернігівщині з 2014 до 2026 року. Детальніше про це читайте на сайті Суспільного",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:13:05+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
-   ]
-  },
-  {
-   "t": "Загинув унаслідок вибуху в центрі Києва: на Закарпатті провели в останню путь генерала Сірченка",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/mukachevi-poproshhalisya-generalom-sergiyem-sirchenkom-zagiblim_n3228334",
-   "x": "У четвер, 17 грудня, у Мукачеві провели в останню путь Героя України, бригадного генерала ЗСУ Сергія Сірченка. Він загинув 11 грудня внаслідок вибуху автомобіля на вулиці Великій Житомирській у центрі Києва.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228334.jpg?v=1797523620000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:13:00+00:00",
-   "c": [
-    "vazhlyve",
-    "viyna",
-    "holovne"
-   ],
-   "r": [
-    "kyiv",
-    "zakarpattia"
-   ]
-  },
-  {
-   "t": "Загинув унаслідок вибуху в центрі Києва: на Закарпатті провели в останню путь генерала Сірченка",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/v-mukachevo-prostilis-s-generalom-sergeem-sirchenko-pogibshim-v-rezultate-terakta-v-kieve_n3228347",
-   "x": "У четвер, 17 грудня, у Мукачеві провели в останню путь Героя України, бригадного генерала ЗСУ Сергія Сірченка. Він загинув 11 грудня внаслідок вибуху автомобіля на вулиці Великій Житомирській у центрі Києва.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228334.jpg?v=1797523620000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:13:00+00:00",
-   "c": [
-    "vazhlyve",
-    "viyna"
-   ],
-   "r": [
-    "kyiv",
-    "zakarpattia"
-   ]
-  },
-  {
-   "t": "Суспільне покаже спецефір «Перша зірка на Першому» до Святвечора: коли дивитися",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1466896-suspilne-pokaze-specefir-persa-zirka-na-persomu-do-svatvecora-koli-divitisa/",
-   "x": "24 грудня Суспільне проведе спецефір «Перша зірка на Першому»: розповість про різдвяні традиції регіонів, військових і появу першої зірки над Україною. Початок о 15:20",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:12:34+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "World of Warcraft Forever запустить хардкорний режим",
-   "s": "24 Канал",
-   "u": "https://games.24tv.ua/world-of-warcraft-forever-otrimaye-hardkorniy-rezhim-self-found_n3228005",
-   "x": "Blizzard оголосила, що World of Warcraft Forever отримає власний хардкорний режим 4 лютого. Це один із найпопулярніших способів гри в World of Warcraft Classic, особливо серед стримерів.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228005.jpg?v=1797501858000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:12:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Українцям радять зробити одну річ з паспортом перед виїздом за кордон: може знадобитися потім",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/zakordon24/navishho-prositi-staviti-shtamp-zakordonnomu-pasporti-komu-vin_n3228179",
-   "x": "Українців, що планують поїхати за кордон цього року, попереджають, що на кордоні слід зробити одну річ. Особливо це стосується людей, що хочуть згодом отримати тимчасовий захист у Європі.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228179.jpg?v=1797515089000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:11:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Молдова вперше отримає системи ППО малої дальності",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/17/7252386/",
-   "x": "Міністерство оборони Молдови та шведська компанія Saab 17 грудня підписали контракт на закупівлю систем протиповітряної оборони малої дальності для оснащення Національної армії країни.",
-   "i": "https://img.eurointegration.com.ua/images/doc/8/c/8ce9162-2dfa6390fe8581695e8d1374f212df11.jpg",
-   "d": "2026-12-17T16:10:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "Чемпіон світу з футболу Марк Кукурелья отримав коїн від бригади Сил оборони України",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1466879-cempion-svitu-z-futbolu-mark-kukurela-otrimav-koin-vid-brigadi-sil-oboroni-ukraini/",
-   "x": "Футбол: чемпіон світу з футболу у складі збірної Іспанії Марк Кукурелья отримав пам'ятний коїн бригади «Форпост» за допомогу Силам оборони України",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:08:28+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "ТЦК перевіряють документи в автобусах і тролейбусах: чи дозволено це в Україні",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/law/ttsk-pereviryayut-dokumenti-transporti-zakonni-pidstavi-prava_n3228204",
-   "x": "Бувають випадки, коли службовці територіальних центрів комплектування проводять перевірки військово-облікових документів пасажирів безпосередньо в міському громадському транспорті. Подібні рейди дивують громадян і…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228204.jpg?v=1797515995000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:08:00+00:00",
-   "c": [
-    "mobilizatsiya",
-    "holovne"
-   ]
-  },
-  {
-   "t": "ТЦК перевіряють документи в автобусах і тролейбусах: чи дозволено це в Україні",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/law/ru/tck-proverjajut-dokumenty-transporte-zakonnye-osnovanija-prava_n3228232",
-   "x": "Бувають випадки, коли службовці територіальних центрів комплектування проводять перевірки військово-облікових документів пасажирів безпосередньо в міському громадському транспорті. Подібні рейди дивують громадян і…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228204.jpg?v=1797515995000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:08:00+00:00",
-   "c": [
-    "mobilizatsiya"
-   ]
-  },
-  {
-   "t": "У США Палата представників подолала вето Трампа на законопроєкт щодо \"файлів Епштейна\"",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/17/7252385/",
-   "x": "У четвер, 17 грудня, у США Палата представників подолала вето президента Дональда Трампа на законопроєкт, який зобов’яже Міністерство юстиції оприлюднити більше матеріалів розслідування щодо засудженого сексуального…",
-   "i": "https://img.eurointegration.com.ua/images/doc/5/6/56e2192-senat-usa-resize.png",
-   "d": "2026-12-17T16:08:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "На Тернопільщині в останню дорогу провели полеглого Романа Говорова",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1466882-na-ternopilsini-v-ostannu-dorogu-proveli-poleglogo-romana-govorova/",
-   "x": "На Тернопільщині, в селі Джурин Білобожницької громади, 17 грудня попрощалися із загиблим на російсько-українській війні захисником Романом Говоровим. Про це написали на фейсбук-сторінці громади",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:07:01+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
-   ]
-  },
-  {
-   "t": "Що означають \"легіт\", \"бігме\" й \"отава\": слова, які додають мовленню шарму",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/education/legit-bigme-otava-chomu-tsi-slova-dodadut-movlennyu-sharmu_n3228258",
-   "x": "Багатство мовлення визначається не кількістю складних слів, а вмінням точно висловлювати думки. Іноді одне влучне слово здатне замінити ціле словосполучення. Саме такі слова зберегла для нас українська мова.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228258.jpg?v=1797518995000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:07:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Вибухи на оборонному заводі в Сербії: десяток жертв, понад 1600 постраждали",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/vibuhi-oboronnomu-zavodi-serbiyi-11-grudnya-yaki-naslidki-skilki_n3225144",
-   "x": "У сербському селищі Барич унаслідок серії вибухів на заводі боєприпасів Prva Iskra загинули щонайменше 11 людей. Кількість постраждалих перевищила 1600 осіб, влада не виключає диверсію.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3225144.jpg?v=1797082870000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:07:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Лукашенко пригрозив НАТО «Орєшніком» і заявив, що мобілізує до 700 тисяч людей у разі конфлікту",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1466863-lukasenko-prigroziv-nato-oresnikom-i-zaaviv-so-mobilizue-do-700-tisac-ludej-u-razi-konfliktu/",
-   "x": "За його словами білоруського лідера Олександра Лукашенка, спроби підготувати Білорусь до «анексії, інтервенції, захоплення влади маріонетковими урядами будуть найжорстокішим чином придушуватися»",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:06:52+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Доба без світла і перебої з напругою: що відомо про знеструмлення одного з гуртожитків Чернівецького університету",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernivtsi/1466744-doba-bez-svitla-i-pereboi-z-naprugou-so-vidomo-pro-znestrumlenna-odnogo-z-gurtozitkiv-cerniveckogo-universitetu/",
-   "x": "У гуртожитку №2 ЧНУ в Чернівцях повністю зникла електроенергія. Перед цим кілька днів там були перебої з напругою. Що стало причиною та як це вплинуло на студентів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:05:04+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernivtsi"
-   ]
-  },
-  {
-   "t": "Безкоштовний проїзд у Києві: коли запрацює нова пільга",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/bezkoshtovniy-proyizd-kiyevi-koli-pochne-diyati-pilga_n3228315",
-   "x": "Столиця готується до масштабних змін у правилах перевезень. Після тривалих консультацій із урядом міська влада нарешті визначила остаточний формат роботи комунального транспорту.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228315.jpg?v=1797521584000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:05:00+00:00",
-   "c": [
-    "ekonomika",
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Безкоштовний проїзд у Києві: коли запрацює нова пільга",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/besplatnyj-proezd-v-kieve-kogda-nachnet-dejstvovat-lgota_n3228342",
-   "x": "Столиця готується до масштабних змін у правилах перевезень. Після тривалих консультацій із урядом міська влада нарешті визначила остаточний формат роботи комунального транспорту.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228315.jpg?v=1797521584000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:05:00+00:00",
-   "c": [
-    "ekonomika"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "У Калинівській громаді на Херсонщині провели в останню путь бійця Євгенія Войтнова",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1466883-u-kalinivskij-gromadi-na-hersonsini-proveli-v-ostannu-put-bijca-evgenia-vojtnova/",
-   "x": "У Калинівській громаді на Херсонщині попрощались із військовим Євгенієм Войтновим. Йому було 23 роки. Євгеній загинув на Донеччині",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:02:31+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kherson"
-   ]
-  },
-  {
-   "t": "Естонія заборонила громадянам РФ і Білорусі купувати нерухомість у країні",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1466878-estonia-zaboronila-gromadanam-rf-i-bilorusi-kupuvati-neruhomist-u-kraini/",
-   "x": "Уряд Естонії заборонив купувати нерухомість в країні громадянами РФ і Білорусі без дозволу на довгострокове проживання. Рішення має запобігти використанню нерухомості для російських розвідувальних і диверсійних операцій",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:02:29+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Дрон атакував автомобіль: у Федорівці на Херсонщині поранений 15-річний хлопець",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1466895-dron-atakuvav-avtomobil-u-fedorivci-na-hersonsini-poranenij-15-ricnij-hlopec/",
-   "x": "17 грудня близько 15:00 російський дрон атакував автомобіль у селі Федорівка Дар'ївської громади на Херсонщині. 15-річний хлопець отримав вибухову травму, контузію і поранення ноги, його госпіталізували",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:01:42+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kherson"
-   ]
-  },
-  {
-   "t": "П'ятеро рятувальників дістали поранень унаслідок повторного удару російського БпЛА у Запоріжжі – ДСНС",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1254187.html",
-   "x": "У Запоріжжі внаслідок повторного ворожого удару безпілотником удень 17 грудня постраждали п'ятеро співробітників Державної служби України з надзвичайних ситуацій (ДСНС), вони отримали поранення різного ступеня тяжкості…",
-   "d": "2026-12-17T16:01:32+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "У Львові пропонують підвищити тариф на воду до 76 грн за кубометр",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lviv/1466856-u-lvovi-proponuut-pidvisiti-tarif-na-vodu-do-76-grn-za-kubometr/",
-   "x": "У Львові пропонують підвищити тариф на воду з 56 до 76 грн за кубометр. Для середньої сім'ї платіж може зрости на 121 грн щомісяця. Коли можуть затвердити новий тариф та на що спрямують кошти",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:01:02+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "lviv"
-   ]
-  },
-  {
-   "t": "\"Готовий побудувати сім'ю\": Льюїс Гемілтон планує одружитися з Кім Кардашян",
-   "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/lyuyis-gemilton-kim-kardashyan-odruzhuyutsya-pilot-ferrari-nazvav_n3228290",
-   "x": "Схоже, у команді Ferrari у Формулі-1 невдовзі не залишиться пілотів-холостяків. У лютому одружився Шарль Леклер, а тепер готовність до шлюбу висловив і семиразовий чемпіон світу Льюїс Гемілтон.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228290.jpg?v=1797519483000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:01:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Якщо \"Реальне кохання\" вже знаєте напам'ять: 5 сучасних різдвяних ромкомів",
-   "s": "24 Канал",
-   "u": "https://kino.24tv.ua/naykrashhi-rizdvyani-romantichni-komediyi-yaki-pidnimut-vam-nastriy_n3228265",
-   "x": "Якщо \"Реальне кохання\" та \"Відпустку за обміном\" ви вже знаєте напам'ять, саме час поповнити список улюблених різдвяних ромкомів. За останні роки вийшло чимало святкових стрічок із романтичними пригодами, незручними…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228265.jpg?v=1797518938000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:01:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Учені привезли 1700 комарів до відвідувачів фестивалю, щоб перевірити, хто їх привабить",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/tech/vcheni-perevirili-komu-viddayut-perevagu-komari_n3227883",
-   "x": "Нідерландські дослідники привезли приблизно 1700 комарів на музичний фестиваль Lowlands, щоб з'ясувати справжні вподобання цих комах. У триденному експерименті взяли участь сотні гостей, проте обрали комарі далеко не…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3227883.jpg?v=1797498445000&w=1200&h=675&fit=cover",
-   "d": "2026-12-17T16:01:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "⚡Угорщина вразила Україну рішенням #shorts",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/shorts/Udh1gmco4yQ",
-   "x": "24 Канал запускає подкасти! Шукайте нас на різних, зручних для вас платформах: https://linktr.ee/podcast24tv.ua",
-   "i": "https://i2.ytimg.com/vi/Udh1gmco4yQ/hqdefault.jpg",
-   "d": "2026-12-17T16:00:39+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "😲Эта НОВОСТЬ УЖАСНУЛА Кремль! Киев РАЗРАБОТАЛ НОВУЮ РАКЕТУ. Такого, у Путина ТОЧНО НЕ ЖДАЛИ",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=xRV9EBtTDRw",
-   "x": "Президент Украины Владимир Зеленский на пресс-конференции с Эмманюэлем Макроном в Париже заявил, что система ПРО Freyja должна заработать уже в 2027 году – на фоне нехватки и задержек с перехватчиками вроде Patriot для…",
-   "i": "https://i1.ytimg.com/vi/xRV9EBtTDRw/hqdefault.jpg",
-   "d": "2026-12-17T16:00:35+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "🚀ЛУКАШЕНКО ШАРАХНЕ ОРЄШНІКОМ ПО НАТО!🚨ПРЯМА ПОГРОЗА з Білорусі!😨Реакція буде?👀",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=0biu5s2Zn7w",
-   "x": "Лукашенко анонсує запуск “Орєшніка” по країнах НАТО, якщо “Захід нападе на росію”. Самопроголошений Президент Білорусі залякує Європу. Трамп розлютився на Зеленського через удари по російських НПЗ, а ще знову звинуватив…",
-   "i": "https://i1.ytimg.com/vi/0biu5s2Zn7w/hqdefault.jpg",
-   "d": "2026-12-17T16:00:26+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "Дві жіночі сорочки ХХ століття поповнили фонди музею на Волині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1466806-dvi-zinoci-sorocki-hh-stolitta-popovnili-fondi-muzeu-na-volini/",
-   "x": "Камінь-Каширський музей отримав дві жіночі автентичні сорочки, датовані 20 століттям. Їх виготовили жительки Волині. Нині експонати передали у фонди музею",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-17T16:00:24+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
    ]
   }
  ]
