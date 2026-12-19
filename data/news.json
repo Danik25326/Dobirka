@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:50:56+00:00",
+ "updated": "2026-12-19T23:01:15+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -315,6 +315,31 @@
    "d": "2026-12-19T08:59:00+00:00"
   },
   {
+   "t": "Спікер парламенту Чехії хоче заборонити продаж житла українцям",
+   "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/chehiyi-zaklikali-zaboroniti-prodazh-kvartir-ukrayintsyam-zayava_n3229507"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/19/8068534/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252523/"
+    }
+   ],
+   "d": "2026-12-19T22:22:50+00:00"
+  },
+  {
    "t": "Графіки відключень охоплять більшість областей України: де не буде світла 20 грудня",
    "u": "https://24tv.ua/avariyni-vidklyuchennya-svitla-v-ukrayini-grafiki-ta-perelik-mist_n2175821",
    "i": "https://24tv.ua/resources/photos/news/202210/2175821.jpg?v=1765370703000&w=1200&h=675&fit=cover",
@@ -338,31 +363,6 @@
     }
    ],
    "d": "2026-12-19T20:26:00+00:00"
-  },
-  {
-   "t": "Спікер парламенту Чехії хоче заборонити продаж житла українцям",
-   "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/chehiyi-zaklikali-zaboroniti-prodazh-kvartir-ukrayintsyam-zayava_n3229507"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/19/8068534/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252523/"
-    }
-   ],
-   "d": "2026-12-19T20:22:50+00:00"
   },
   {
    "t": "Розвідка США пов’язала ГРУ Росії зі смертоносними вибухами на заводі Prva Iskra в Сербії — NYT",
@@ -503,6 +503,17 @@
    ]
   },
   {
+   "t": "Спікер парламенту Чехії хоче заборонити продаж житла українцям",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/",
+   "x": "Спікер нижньої палати парламенту Чехії, лідер популістської партії «Свобода і пряма демократія» Томіо Окамура виступив за введення заборони на продаж житла іноземцям з-за меж Європейського союзу, зокрема, українцям",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T22:22:50+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Відправляють у піхоту навіть саперів: окупанти на Херсонщині латають дірки тиловиками",
    "s": "24 Канал",
    "u": "https://24tv.ua/nestacha-okupatsiynih-viyskah-shturmi-vidpravlyayut-ridkisnih_n3229253",
@@ -596,6 +607,7 @@
    "t": "У Німеччині у швидкісному потязі з 380 пасажирами спалахнула пожежа",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/19/8068547/",
+   "i": "https://img.eurointegration.com.ua/images/doc/e/f/ef58584---.jpg",
    "d": "2026-12-19T21:56:00+00:00",
    "c": [
     "holovne",
@@ -731,6 +743,7 @@
    "t": "Президентка Естонії затвердила обмеження купівлі нерухомості громадянами РФ і Білорусі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/19/8068546/",
+   "i": "https://img.eurointegration.com.ua/images/doc/5/6/563b895----.jpg",
    "d": "2026-12-19T21:16:00+00:00",
    "c": [
     "holovne",
@@ -1043,17 +1056,6 @@
    ]
   },
   {
-   "t": "Спікер парламенту Чехії хоче заборонити продаж житла українцям",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/",
-   "x": "Спікер нижньої палати парламенту Чехії, лідер популістської партії «Свобода і пряма демократія» Томіо Окамура виступив за введення заборони на продаж житла іноземцям з-за меж Європейського союзу, зокрема, українцям",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T20:22:50+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "💥СКАНДАЛЬНЫЙ ОПРОС в Петербурге! Россияне высказались о Путине и \"СВО\". Ответы ОШАРАШИЛИ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=bTKDcB_UV_0",
@@ -1102,6 +1104,17 @@
    ],
    "r": [
     "lviv"
+   ]
+  },
+  {
+   "t": "Кабмін спрямує додаткові 18 млн грн на придбання житла для переселенців",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467702-kabmin-spramue-dodatkovi-18-mln-grn-na-pridbanna-zitla-dla-pereselenciv/",
+   "x": "Кабінет міністрів спрямує додаткові майже 18 мільйонів гривень на придбання житла для внутрішньо переміщених та евакуйованих людей.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T20:11:26+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1403,6 +1416,17 @@
    ]
   },
   {
+   "t": "Лубінець щодо відсутності «азовців» в обміні 15-16 грудня: «Всі \"азовці\" є у списках»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467714-lubinec-sodo-vidsutnosti-azovciv-v-obmini-15-16-grudna-vsi-azovci-e-u-spiskah/",
+   "x": "Уповноважений Верховної Ради з прав людини Дмитро Лубінець відповів на заяву командира корпусу «Азов» Дениса Прокопенка про те, що під час обміну 15-16 грудня не вдалося повернути жодного «азовця»",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T19:21:23+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Попит знизився, а ціни зросли: скільки коштує оренда житла в Україні",
    "s": "24 Канал",
    "u": "https://24tv.ua/realestate24/tsini-orendu-zhitla-ukrayini-2026-rotsi-skilki-koshtuyut-kvartiri_n3229502",
@@ -1518,6 +1542,17 @@
    ]
   },
   {
+   "t": "Олег Плотницький вчетверте разом із «Перуджею» вийшов у фінал клубного ЧС з волейболу",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1467693-oleg-plotnickij-vcetverte-razom-iz-perudzeu-vijsov-u-final-klubnogo-cs-z-volejbolu/",
+   "x": "Олег Плотницький: український догравальник італійської «Перуджі», півфінальний матч клубного чемпіонату світу-2026, як пройшла гра",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T19:01:51+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "В Вознесенівському районі Запоріжжя загинула людина, четверо поранені",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1255156.html",
@@ -1622,6 +1657,7 @@
    "t": "У НАТО відреагували на заяву Румунії, що судна у Чорному морі атакувала Росія",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/19/8068538/",
+   "i": "https://img.eurointegration.com.ua/images/doc/4/0/4033259-----.jpg",
    "d": "2026-12-19T18:49:00+00:00",
    "c": [
     "holovne",
@@ -1851,6 +1887,20 @@
    ]
   },
   {
+   "t": "Сили оборони знищили ремонтний підрозділ російської армії на ТОТ Херсонщини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1467696-sili-oboroni-znisili-remontnij-pidrozdil-rosijskoi-armii-na-tot-hersonsini/",
+   "x": "Сили оборони в ніч на 19 грудня 2026 року знищили ремонтний підрозділ російської армії на тимчасово окупованому лівобережжі Херсонської області",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T18:27:43+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
    "t": "Графік відключення світла на Миколаївщині 20 грудня: коли не буде електроенергії",
    "s": "Суспільне",
    "u": "https://suspilne.media/mykolaiv/1467705-grafik-vidklucenna-svitla-na-mikolaivsini-20-grudna-koli-ne-bude-elektroenergii/",
@@ -1899,6 +1949,20 @@
    "d": "2026-12-19T18:24:52+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "На Закарпатті 20 грудня застосують графіки погодинних відключень електроенергії",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1467698-na-zakarpatti-20-grudna-zastosuut-grafiki-pogodinnih-vidklucen-elektroenergii/",
+   "x": "На Закарпатті 20 грудня застосують графіки погодинних відключень електроенергії. Про це повідомили в Закарпаттяобленерго напередодні",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T18:23:02+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zakarpattia"
    ]
   },
   {
@@ -2064,17 +2128,6 @@
    "x": "Майбутній голова комітету з міжнародних відносин Сенату США Кріс Кунс планує провести слухання, щоб з'ясувати, як президент Дональд Трамп ухвалив рішення втягнути Сполучені Штати у війну з Іраном.",
    "i": "https://24tv.ua/resources/photos/news/202612/3229475.jpg?v=1797702749000&w=1200&h=675&fit=cover",
    "d": "2026-12-19T18:12:31+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Кабмін спрямує додаткові 18 млн грн на придбання житла для переселенців",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467702-kabmin-spramue-dodatkovi-18-mln-grn-na-pridbanna-zitla-dla-pereselenciv/",
-   "x": "Кабінет міністрів спрямує додаткові майже 18 мільйонів гривень на придбання житла для внутрішньо переміщених та евакуйованих людей.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T18:11:26+00:00",
    "c": [
     "holovne"
    ]
@@ -2577,17 +2630,6 @@
    ]
   },
   {
-   "t": "Лубінець щодо відсутності «азовців» в обміні 15-16 грудня: «Всі \"азовці\" є у списках»",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467714-lubinec-sodo-vidsutnosti-azovciv-v-obmini-15-16-grudna-vsi-azovci-e-u-spiskah/",
-   "x": "Уповноважений Верховної Ради з прав людини Дмитро Лубінець відповів на заяву командира корпусу «Азов» Дениса Прокопенка про те, що під час обміну 15-16 грудня не вдалося повернути жодного «азовця»",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T17:21:23+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Чи можна забрати знайдену річ собі, якщо власник не відгукується: відповідь священника",
    "s": "24 Канал",
    "u": "https://24tv.ua/traditions24/znayshov-rich-vlasnik-ne-shukaye-shho-robiti-zi-znahidkoyu-poyasnennya_n3227288",
@@ -2819,17 +2861,6 @@
    ],
    "r": [
     "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Олег Плотницький вчетверте разом із «Перуджею» вийшов у фінал клубного ЧС з волейболу",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1467693-oleg-plotnickij-vcetverte-razom-iz-perudzeu-vijsov-u-final-klubnogo-cs-z-volejbolu/",
-   "x": "Олег Плотницький: український догравальник італійської «Перуджі», півфінальний матч клубного чемпіонату світу-2026, як пройшла гра",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T17:01:51+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -3194,20 +3225,6 @@
    ],
    "r": [
     "volyn"
-   ]
-  },
-  {
-   "t": "Сили оборони знищили ремонтний підрозділ російської армії на ТОТ Херсонщини",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1467696-sili-oboroni-znisili-remontnij-pidrozdil-rosijskoi-armii-na-tot-hersonsini/",
-   "x": "Сили оборони в ніч на 19 грудня 2026 року знищили ремонтний підрозділ російської армії на тимчасово окупованому лівобережжі Херсонської області",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T16:27:43+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kherson"
    ]
   },
   {
@@ -15236,17 +15253,6 @@
    ],
    "r": [
     "poltava"
-   ]
-  },
-  {
-   "t": "Майже половина українців святкує Різдво 25 грудня, 7 січня удвічі менше, майже стільки ж два рази – соцопитування",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1254910.html",
-   "x": "Майже дві третини українців (64%) так чи інакше відзначають Різдво Христове 25 грудня, йдеться в результатах опитування, проведеного 14-15 грудня Rating Group.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2022/12/HML_Nck0fvMf.jpg",
-   "d": "2026-12-18T17:16:12+00:00",
-   "c": [
-    "holovne"
    ]
   }
  ]
