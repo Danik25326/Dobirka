@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:01:15+00:00",
+ "updated": "2026-12-19T23:10:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -193,39 +193,6 @@
     }
    ],
    "d": "2026-12-19T21:57:00+00:00"
-  },
-  {
-   "t": "Залужний звільняється з посади посла Британії, ЗСУ уразили аеродром в Росії. 1760 день війни",
-   "u": "https://suspilne.media/1467457-zaluznij-zvilnaetsa-z-posadi-posla-britanii-zsu-urazili-aerodrom-v-rosii-1760-den-vijni/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 6,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1467457-zaluznij-zvilnaetsa-z-posadi-posla-britanii-zsu-urazili-aerodrom-v-rosii-1760-den-vijni/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252490/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1254932.html"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/POLITICS/zaluzhnij-ide-z-posadi-posla-u-britaniji-zajavu-vzhe-napisano.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/op-prokomentuvali-zayavi-pro-vidstavku-zaluzhnogo_n3229128"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/18/8068421/"
-    }
-   ],
-   "d": "2026-12-19T18:24:52+00:00"
   },
   {
    "t": "Румунські винищувачі знищили безпілотник над Чорним морем",
@@ -438,6 +405,31 @@
     }
    ],
    "d": "2026-12-19T10:34:09+00:00"
+  },
+  {
+   "t": "ЗМІ повідомили про відставку Залужного з посади посла в Британії",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252490/",
+   "i": "https://img.eurointegration.com.ua/images/doc/9/4/9436d88-69741824-605.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252490/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1467427-zaluznij-podav-zaavu-pro-zvilnenna-z-posadi-posla-ukraini-u-velikij-britanii/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/POLITICS/zaluzhnij-ide-z-posadi-posla-u-britaniji-zajavu-vzhe-napisano.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/op-prokomentuvali-zayavi-pro-vidstavku-zaluzhnogo_n3229128"
+    }
+   ],
+   "d": "2026-12-18T18:29:00+00:00"
   }
  ],
  "items": [
@@ -477,6 +469,17 @@
    ]
   },
   {
+   "t": "Франція готова надати Румунії додаткову підтримку після російських атак на судна",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/20/8068549/",
+   "i": "https://img.eurointegration.com.ua/images/doc/9/b/9b1e6b8-fwedas.jpg",
+   "d": "2026-12-19T22:43:00+00:00",
+   "c": [
+    "holovne",
+    "polityka"
+   ]
+  },
+  {
    "t": "Прикривають русифікацію: росіяни проводять маніпулятивне опитування на Запоріжжі",
    "s": "24 Канал",
    "u": "https://24tv.ua/okupanti-provodyat-opituvannya-zaporizhzhi-pro-shho-vono_n3229299",
@@ -486,6 +489,21 @@
    "c": [
     "holovne",
     "viyna"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "У Запоріжжі кількість загиблих через обстріл багатоповерхівки зросла до 2, постраждалих – до 17",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/20/8068548/",
+   "x": "Внаслідок атаки на багатоповерхівку у Вознесенському районі Запоріжжя 2 людини загинули, ще 17 отримали поранення. Пошкоджено житлові будинки та автомобілі.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/3/980809/8328bd19166cbf21736ad47c514b3a7d.jpeg",
+   "d": "2026-12-19T22:31:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
    ],
    "r": [
     "zaporizhzhia"
@@ -529,7 +547,7 @@
    ]
   },
   {
-   "t": "Тривога на Тернопільщині, Прикарпатті та Буковині: де зараз загроза \"Шахедів\"",
+   "t": "\"Шахеди\" продовжують атакувати Україну: де зараз загроза атаки",
    "s": "24 Канал",
    "u": "https://24tv.ua/ataka-droniv-ukrayinu-20-grudnya-de-letyat-shahedi-reaktivni_n3229488",
    "x": "Російські війська продовжують масовану атаку ударними безпілотниками по Україні. Повітряну загрозу фіксували одразу в кількох областях",
@@ -538,10 +556,6 @@
    "c": [
     "holovne",
     "viyna"
-   ],
-   "r": [
-    "ternopil",
-    "ivanofrankivsk"
    ]
   },
   {
@@ -773,10 +787,10 @@
    ]
   },
   {
-   "t": "Кошта засудив російські атаки на кораблі поблизу Румунії",
+   "t": "У ЄС засудили російські атаки на кораблі поблизу Румунії",
    "s": "Суспільне",
    "u": "https://suspilne.media/1467722-kosta-zasudiv-rosijski-ataki-na-korabli-poblizu-rumunii/",
-   "x": "Президент Європейської ради Антоніу Кошта засудив атаки російських безпілотників на комерційні судна в територіальних водах Румунії",
+   "x": "Європейські політики засудили засудили атаки російських безпілотників на комерційні судна в територіальних водах Румунії і закликали до посилення тиску на Москву",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2026-12-19T21:05:49+00:00",
    "c": [
@@ -882,20 +896,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Росіяни скинули КАБи на село на Харківщині, де живуть двоє людей",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1467725-rosiani-skinuli-kabi-na-selo-na-harkivsini-de-zivut-dvoe-ludej/",
-   "x": "Близько 22:05 19 грудня РФ скинула два КАБи на прикордонну Баранівку Золочівської громади. У селі залишаються двоє людей, повідомив керівник СВА Віктор Коваленко",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T20:50:31+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
    ]
   },
   {
@@ -1643,6 +1643,20 @@
    "v": 1
   },
   {
+   "t": "Росіяни скинули КАБи на село на Харківщині, де живуть двоє людей",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1467725-rosiani-skinuli-kabi-na-selo-na-harkivsini-de-zivut-dvoe-ludej/",
+   "x": "Близько 22:05 19 грудня РФ скинула два КАБи на прикордонну Баранівку Золочівської громади. У селі залишаються двоє людей, повідомив керівник СВА Віктор Коваленко",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T18:50:31+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
    "t": "Українець Лапін здобув перемогу у першому бою після втрати чемпіонських титулів",
    "s": "Суспільне",
    "u": "https://suspilne.media/sport/1467686-ukrainec-lapin-zdobuv-peremogu-u-persomu-bou-pisla-vtrati-cempionskih-tituliv/",
@@ -1714,21 +1728,6 @@
    "d": "2026-12-19T18:47:58+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "Без дощу та снігу. Прогноз погоди на 20 грудня для Донецької та Луганської областей",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1467595-bez-dosu-ta-snigu-prognoz-pogodi-na-20-grudna-dla-doneckoi-ta-luganskoi-oblastej/",
-   "x": "У неділю, 20 грудня, у Донецькій та Луганській областях очікується переважно хмарна погода. Температура повітря коливатиметься поблизу нуля, вночі зберігатимуться морози. Місцями можливі невеликі опади, тумани та…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T18:46:35+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk",
-    "luhansk"
    ]
   },
   {
@@ -3004,6 +3003,21 @@
    ],
    "r": [
     "dnipro"
+   ]
+  },
+  {
+   "t": "Без дощу та снігу. Прогноз погоди на 20 грудня для Донецької та Луганської областей",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1467595-bez-dosu-ta-snigu-prognoz-pogodi-na-20-grudna-dla-doneckoi-ta-luganskoi-oblastej/",
+   "x": "У неділю, 20 грудня, у Донецькій та Луганській областях очікується переважно хмарна погода. Температура повітря коливатиметься поблизу нуля, вночі зберігатимуться морози. Місцями можливі невеликі опади, тумани та…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T16:46:35+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "luhansk"
    ]
   },
   {
@@ -5153,8 +5167,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/d/980634/7d406c02559be4cb50f59bd1ff4b8c35.jpeg",
    "d": "2026-12-19T13:53:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -15228,32 +15242,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Залужний написав заяву на звільнення з посади посла України у Британії – УП",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/18/8068421/",
-   "x": "Валерій Залужний написав заяву на звільнення з посади посла України у Великій Британії.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/5/980239/358b60531e438e58a198709e8e4060ab.jpeg",
-   "d": "2026-12-18T17:17:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ]
-  },
-  {
-   "t": "«Випікається з борошна, молока, яйця»: на Полтавщині у селищі Котельва провели захід «Панянка-фест»",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/poltava/1467385-vipikaetsa-z-borosna-moloka-ajca-na-poltavsini-u-selisi-kotelva-proveli-zahid-pananka-fest/",
-   "x": "У селищі Котельва на Полтавщині провели етнофестиваль «Панянка-фест». На заході майстрині з трьох областей України представили власноруч приготоване обрядове різдвяне печиво – панянки, а також інщі традиційні солодощі…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T17:16:24+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "poltava"
-   ]
   }
  ]
 }
