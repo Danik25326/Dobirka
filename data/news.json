@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:30:59+00:00",
+ "updated": "2026-12-19T03:40:37+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -336,6 +336,27 @@
    "d": "2026-12-18T11:46:59+00:00"
   },
   {
+   "t": "У Вільнюсі знайшли тіло експолітув'язненої з Білорусі: вона наклала на себе руки",
+   "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/18/8068446/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252492/"
+    }
+   ],
+   "d": "2026-12-18T22:26:21+00:00"
+  },
+  {
    "t": "Знеструмлення зачеплять всі черги: як діятимуть графіки на Львівщині 19 грудня",
    "u": "https://24tv.ua/grafik-vidklyuchennya-svitla-lviv-grupa-de-yakoyi-godini-ne-bude_n2579848",
    "i": "https://24tv.ua/resources/photos/news/202406/2579848.jpg?v=1792221771000&w=1200&h=675&fit=cover",
@@ -355,27 +376,6 @@
     }
    ],
    "d": "2026-12-18T20:30:00+00:00"
-  },
-  {
-   "t": "У Вільнюсі знайшли тіло експолітув'язненої з Білорусі: вона наклала на себе руки",
-   "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/18/8068446/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252492/"
-    }
-   ],
-   "d": "2026-12-18T20:26:21+00:00"
   },
   {
    "t": "Через атаку РФ по центру Дніпра поранено двоє людей, пошкоджено корпус коледжу",
@@ -421,6 +421,29 @@
   }
  ],
  "items": [
+  {
+   "t": "Росія ховає \"Іскандери\" так, що їх важко знайти: де окупанти маскують ракети",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/rosiyski-iskanderi-bryanshhini-yak-okupanti-hovayut-raketi-vid_n3228846",
+   "x": "Російські війська продовжують запускати балістичні ракети по українських містах, а Сили оборони намагаються знаходити та знищувати пускові установки ще до того, як окупанти встигнуть завдати удару. Одним із районів…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228846.jpg?v=1797595561000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T03:37:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Три стани України",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/articles/2026/12/19/8068251/",
+   "x": "Українське суспільство поділене на нове дворянство, духовенство та простолюдинів. Аналіз ролі силовиків, ідеологів і змін у політичній структурі під час війни.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/5/980348/d53c93db7e01b6239773cf2df0d060f3.jpeg",
+   "d": "2026-12-19T03:30:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
   {
    "t": "Привітання з Днем адвокатури 2026 – листівки та проза для знайомих і друзів",
    "s": "24 Канал",
@@ -611,6 +634,17 @@
    ]
   },
   {
+   "t": "У територіальних водах Румунії дрони атакувати три торгівельні судна",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467475-u-teritorialnih-vodah-rumunii-droni-atakuvati-tri-torgivelni-sudna/",
+   "x": "У Чорному морі безпілотники атакували три торговельні судна поблизу Румунії: один моряк зник безвісти, є поранений. Дрони прилетіли з боку острова Зміїний",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T00:41:30+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Дипломати ЄС закликають Зеленського пом'якшити критику Трампа – ЗМІ",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1255006.html",
@@ -641,6 +675,17 @@
    "x": "Одним із найбільших викликів у боротьбі з реактивними БпЛА залишається їхня висока швидкість. Через це військовослужбовцям складно вчасно навести на ціль засоби перехоплення.",
    "i": "https://24tv.ua/resources/photos/news/202612/3229147.jpg?v=1797619009000&w=1200&h=675&fit=cover",
    "d": "2026-12-19T00:27:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У Швеції засудили вчительку, яка заклеювала рот дітям скотчем",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467474-u-svecii-zasudili-vcitelku-aka-zakleuvala-rot-ditam-skotcem/",
+   "x": "Вчительку у Швеції визнали винною у домагання через те, що вона заклеювала роти кільком вихованцям дошкільного закладу. Таким чином вона намагалась підтримувати дисципліну в групі, віком 5-6 років",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T00:09:57+00:00",
    "c": [
     "holovne"
    ]
@@ -792,17 +837,6 @@
    ]
   },
   {
-   "t": "У територіальних водах Румунії дрони атакувати три торгівельні судна",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467475-u-teritorialnih-vodah-rumunii-droni-atakuvati-tri-torgivelni-sudna/",
-   "x": "У Чорному морі безпілотники атакували три торговельні судна поблизу Румунії: один моряк зник безвісти, є поранений. Дрони прилетіли з боку острова Зміїний",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T22:41:30+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Чоловік поранений унаслідок атаки на Запоріжжя, пошкоджені приватні будинки – ОВА",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1254996.html",
@@ -891,6 +925,17 @@
    ]
   },
   {
+   "t": "У Вільнюсі знайшли тіло експолітув'язненої з Білорусі: вона наклала на себе руки",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/",
+   "x": "У Вільнюсі у віці 50 років наклала на себе руки колишня політв'язнена Олена Мовшук: у Білорусі її ув'язнили за участь у протестах проти режиму Лукашенка у 2020 році. У жінки залишилися чоловік у Литві та діти в Білорусі",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T22:26:21+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Наступ та звільнення біля Великої Новосілки, зачистка Добропілля. Фронт на Донеччині та Луганщині 19 грудня 2026 року",
    "s": "Суспільне",
    "u": "https://suspilne.media/donbas/1459605-nastup-ta-zvilnenna-bila-velikoi-novosilki-zacistka-dobropilla-front-na-doneccini-ta-lugansini-19-grudna-2026-roku/",
@@ -927,17 +972,6 @@
    "x": "Жіноча збірна Норвегії з гандболу: серія перемог на великих турнірах, програш у півфіналі чемпіонату Європи-2026, скільки тривала серія",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2026-12-18T22:12:39+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У Швеції засудили вчительку, яка заклеювала рот дітям скотчем",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467474-u-svecii-zasudili-vcitelku-aka-zakleuvala-rot-ditam-skotcem/",
-   "x": "Вчительку у Швеції визнали винною у домагання через те, що вона заклеювала роти кільком вихованцям дошкільного закладу. Таким чином вона намагалась підтримувати дисципліну в групі, віком 5-6 років",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T22:09:57+00:00",
    "c": [
     "holovne"
    ]
@@ -1034,6 +1068,7 @@
    "t": "Швейцарія виділить майже 1,6 млн євро на допомогу енергетиці та водопостачанню Києва",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068454/",
+   "i": "https://img.eurointegration.com.ua/images/doc/0/c/0c7597d-switzerland.png",
    "d": "2026-12-18T21:43:00+00:00",
    "c": [
     "holovne",
@@ -1186,6 +1221,7 @@
    "t": "У Болгарії заявили, що не блокуватимуть вступ України до ЄС, але країна має відповідати вимогам",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068452/",
+   "i": "https://img.eurointegration.com.ua/images/doc/9/3/9348096-bulgaria-resize.png",
    "d": "2026-12-18T21:12:00+00:00",
    "c": [
     "holovne",
@@ -1380,17 +1416,6 @@
    ]
   },
   {
-   "t": "Албанія попередньо закрила сьомий переговорний розділ щодо вступу до ЄС",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467461-albania-poperedno-zakrila-somij-peregovornij-rozdil-sodo-vstupu-do-es/",
-   "x": "Албанія та ЄС попередньо завершили переговори щодо транс'європейських мереж. Країна закрила сім із 33 переговорних розділів щодо вступу до Євросоюзу",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T20:45:35+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Четверо людей, серед них дитина, постраждали внаслідок ворожої атаки на житлові будинки в Житомирі – ОВА",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1254988.html",
@@ -1488,17 +1513,6 @@
    ],
    "r": [
     "lviv"
-   ]
-  },
-  {
-   "t": "У Вільнюсі знайшли тіло експолітув'язненої з Білорусі: вона наклала на себе руки",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/",
-   "x": "У Вільнюсі у віці 50 років наклала на себе руки колишня політв'язнена Олена Мовшук: у Білорусі її ув'язнили за участь у протестах проти режиму Лукашенка у 2020 році. У жінки залишилися чоловік у Литві та діти в Білорусі",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T20:26:21+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -1933,6 +1947,7 @@
    "t": "Португалія прискорює процедуру в’їзду кваліфікованих мігрантів на тлі дефіциту робочої сили",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068448/",
+   "i": "https://img.eurointegration.com.ua/images/doc/f/e/fe8fbe6-portugal-resize.png",
    "d": "2026-12-18T19:50:00+00:00",
    "c": [
     "holovne",
@@ -2117,8 +2132,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3229162.jpg?v=1797621621000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T19:38:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -2318,6 +2333,7 @@
    "t": "У Вільнюсі знайшли тіло колишньої політув'язненої з Білорусі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068446/",
+   "i": "https://img.eurointegration.com.ua/images/doc/3/3/339fc50-939709572-2438251203663726-5911685099367973266-n.jpg",
    "d": "2026-12-18T19:17:00+00:00",
    "c": [
     "holovne",
@@ -2750,6 +2766,17 @@
    "d": "2026-12-18T18:46:00+00:00",
    "c": [
     "polityka"
+   ]
+  },
+  {
+   "t": "Албанія попередньо закрила сьомий переговорний розділ щодо вступу до ЄС",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467461-albania-poperedno-zakrila-somij-peregovornij-rozdil-sodo-vstupu-do-es/",
+   "x": "Албанія та ЄС попередньо завершили переговори щодо транс'європейських мереж. Країна закрила сім із 33 переговорних розділів щодо вступу до Євросоюзу",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T18:45:35+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -7714,20 +7741,20 @@
    "v": 1
   },
   {
-   "t": "Вічне теперішнє і мистецтво застрягання",
+   "t": "Не лише семаглутид: у США схвалили новий препарат для схуднення із ще однією діючою речовиною",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/vistavka-v-dnipri-yak-mistectvo-uyavlyaye-maybutnye-pislya-viyni-319864/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/7/0/153605/7053d50e523ccf0992fea26eafa5b361.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/health/u-ssha-shvalili-noviy-kombinovaniy-preparat-dlya-shudnennya-319863/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/d/9/153609/d91c0f163825138ccefe4ecd39c75a9b.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-18T14:30:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Не лише семаглутид: у США схвалили новий препарат для схуднення із ще однією діючою речовиною",
+   "t": "Вічне теперішнє і мистецтво застрягання",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/health/u-ssha-shvalili-noviy-kombinovaniy-preparat-dlya-shudnennya-319863/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/d/9/153609/d91c0f163825138ccefe4ecd39c75a9b.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/vistavka-v-dnipri-yak-mistectvo-uyavlyaye-maybutnye-pislya-viyni-319864/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/7/0/153605/7053d50e523ccf0992fea26eafa5b361.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-18T14:30:00+00:00",
    "c": [
     "zhyttia"
@@ -15090,28 +15117,6 @@
    "c": [
     "viyna",
     "holovne"
-   ]
-  },
-  {
-   "t": "Єдина в Україні: \"Українська бронетехніка\" виробляє 155-мм боєприпаси дальністю понад 40 км",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/military/ru/ukrainskaja-bronetehnika-proizvodit-155-mm-boepripasy-chto-izvestno-o-lokalizacii-proizvodstva_n3228001",
-   "x": "Оборонна компанія \"Українська бронетехніка\" налагодила серійне виробництво артилерійських боєприпасів калібру 155 міліметрів із дальністю понад 40 кілометрів. Підприємство також поступово локалізує в Україні…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3227944.jpg?v=1797499198000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T09:07:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "Погрожував підпалити себе: на базі \"Баварії\" було затримано невідомого в масці",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/SPORT/pohrozhuvav-pidpaliti-sebe-na-bazi-bavariji-bulo-zatrimano-nevidomoho-v-mastsi.html",
-   "x": "Чоловік проник на тренування мюнхенської команди.",
-   "i": "https://zn.ua/img/article/7112/99_main.webp",
-   "d": "2026-12-18T09:07:00+00:00",
-   "c": [
-    "statti"
    ]
   }
  ]
