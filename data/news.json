@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:10:43+00:00",
+ "updated": "2026-12-19T11:20:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -332,6 +332,27 @@
    "d": "2026-12-19T10:34:05+00:00"
   },
   {
+   "t": "Кандидат у президенти Франції звинуватив Трампа у підігруванню наративам Кремля",
+   "u": "https://www.pravda.com.ua/news/2026/12/19/8068503/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/c/0/980591/c0305250c718c594810c011a5c876ca1.jpeg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/19/8068503/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/WORLD/zajavi-trampa-shchodo-ukrajini-pidihrujut-narativam-kremlja-kandidat-u-prezidenti-frantsiji.html"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252507/"
+    }
+   ],
+   "d": "2026-12-19T11:20:00+00:00"
+  },
+  {
    "t": "Трамп заявив, що зустріч із Кім Чен Ином може відбутися наступного року",
    "u": "https://suspilne.media/1467544-tramp-zaaviv-so-zustric-iz-kim-cen-inom-moze-vidbutisa-nastupnogo-roku/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -393,30 +414,60 @@
     }
    ],
    "d": "2026-12-19T07:42:00+00:00"
-  },
-  {
-   "t": "Через атаку дронів у Ростові-на-Дону під удар міг потрапити авіазавод «Роствертол»",
-   "u": "https://suspilne.media/1467498-cerez-ataku-droniv-u-rostovi-na-donu-pid-udar-mig-potrapiti-aviazavod-rostvertol/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1467498-cerez-ataku-droniv-u-rostovi-na-donu-pid-udar-mig-potrapiti-aviazavod-rostvertol/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/droni-atakuvali-rostov-na-donu-tsillju-mih-stati-aviazavod-rostvertol.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/19/8068464/"
-    }
-   ],
-   "d": "2026-12-19T06:55:06+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Росіяни завдали ударів по Миколаївській області: є поранені та руйнування",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/rosijani-zavdali-udariv-po-mikolajivskij-oblasti-je-poraneni-ta-rujnuvannja.html",
+   "x": "Пошкоджено цивільну та критичну інфраструктуру.",
+   "i": "https://zn.ua/img/article/7115/89_main.webp",
+   "d": "2026-12-19T11:20:11+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "mykolaiv"
+   ]
+  },
+  {
+   "t": "Кандидат у президенти Франції звинуватив Трампа у підігруванню наративам Кремля",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/19/8068503/",
+   "x": "Габріель Атталь у Києві заявив, що слова Дональда Трампа про Україну сприяють позиціям Кремля та потребують активнішої підтримки Європою.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/c/0/980591/c0305250c718c594810c011a5c876ca1.jpeg",
+   "d": "2026-12-19T11:20:00+00:00",
+   "c": [
+    "holovne",
+    "polityka"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Була пустеля, а тепер пасуться вівці: як сонячні панелі випадково озеленили Тибет",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/interesting24/yak-sonyachni-paneli-kitayi-vipadkovo-peretvorili-pustelyu-zeleni_n3229322",
+   "x": "Коли будують гігантські сонячні електростанції посеред пустелі, зазвичай думають лише про мегавати чистої енергії. Проте на Тибетському нагір'ї в Китаї сталося те, чого спершу ніхто не планував: сонячні панелі випадково…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229322.jpg?v=1797678204000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T11:15:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Рух опору ССО показав відео про боротьбу в тилу ворога на окупованих територіях",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ruh-oporu-sso-pokazav-video-pro-sprotiv-okupovanih-teritoriyah_n3229324",
+   "x": "Навіть в умовах окупації українці продовжують допомагати Силам оборони та протидіяти російським військам. Нове відео ССО розповідає про тих, чия робота здебільшого залишається за лаштунками.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229324.jpg?v=1797677971000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T11:11:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Вісім країн закликали до негайного перемир'я в Чорному морі для забезпечення експорту зерна",
    "s": "Суспільне",
@@ -479,6 +530,16 @@
    ]
   },
   {
+   "t": "Крихітні, але наполегливі: полярники показали крихітних пінгвінят, які пробують уперше подати голос",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/yak-zvuchat-pingvinyata-v-antarktidi-video-vid-polyarnikiv-319878/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/6/1/153688/618476d957aa3065f835a62c3c0ac3e0.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-19T11:01:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
    "t": "Кабмін передав об'єкти водопостачання ж/м Північний у Дніпрі у власність Піщанської громади",
    "s": "Суспільне",
    "u": "https://suspilne.media/dnipro/1467559-kabmin-peredav-obekti-vodopostacanna-zm-pivnicnij-u-dnipri-u-vlasnist-pisanskoi-gromadi/",
@@ -490,16 +551,6 @@
    ],
    "r": [
     "dnipro"
-   ]
-  },
-  {
-   "t": "Крихітні, але наполегливі: полярники показали крихітних пінгвінят, які пробують уперше подати голос",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/yak-zvuchat-pingvinyata-v-antarktidi-video-vid-polyarnikiv-319878/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/6/1/153688/618476d957aa3065f835a62c3c0ac3e0.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-19T11:01:00+00:00",
-   "c": [
-    "zhyttia"
    ]
   },
   {
@@ -527,6 +578,30 @@
    "r": [
     "kyiv"
    ]
+  },
+  {
+   "t": "⚡ПРЯМО В ЭТИ ЧАСЫ! Крым: такого РАЗМАХА КАТАСТРОФЫ никто НЕ ПРЕДСТАВЛЯЛ. Местные в УЖАСЕ. ОСЫЧЕНКО",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=-12ZN_U4aEU",
+   "x": "Бывший президент Мариупольского телевидения, волонтер и общественный деятель Николай Осыченко @osychenko_nickolay вместе с ведущей 24 Канала Екатериной Соляр @soliarqueen обсудили последние новости. В частности, тренд…",
+   "i": "https://i2.ytimg.com/vi/-12ZN_U4aEU/hqdefault.jpg",
+   "d": "2026-12-19T11:00:18+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
+   "t": "⚡️ОТВЕТ Уиткоффа и Кушнера ПОРАЗИЛ! Такого ПОЗОРА еще не было #shorts",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/shorts/_uk_BOQWES4",
+   "x": "24 Канал запускає подкасти! Шукайте нас на різних, зручних для вас платформах: https://linktr.ee/podcast24tv.ua",
+   "i": "https://i4.ytimg.com/vi/_uk_BOQWES4/hqdefault.jpg",
+   "d": "2026-12-19T11:00:12+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
   },
   {
    "t": "Залужний, Трамп і загроза Європі: Безсмертний пояснив, до чого може призвести криза у США",
@@ -1337,20 +1412,6 @@
    ]
   },
   {
-   "t": "Поблизу Львова внаслідок наїзду вантажівки загинув 26-річний пішохід",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lviv/1467547-poblizu-lvova-pid-kolesami-vantazivki-zaginuv-26-ricnij-pisohid/",
-   "x": "Поблизу села Зубра на Львівщині вантажівка Mercedes-Benz Atego збила 26-річного пішохода. Чоловік загинув на місці аварії. Поліція розслідує ДТП.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T10:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "lviv"
-   ]
-  },
-  {
    "t": "\"Маємо справу з брехунами\": Волошина розкрила, як Лукашенко шукає вихід із залежності від Путіна, поки той \"зайнятий\" Європою",
    "s": "24 Канал",
    "u": "https://24tv.ua/geopolitics/putin-pogrozhuye-yevropi-lukashenko-zayaviv-pro-mobilizatsiyu_n3228829",
@@ -1371,6 +1432,20 @@
    "d": "2026-12-19T10:00:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Поблизу Львова внаслідок наїзду вантажівки загинув 26-річний пішохід",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lviv/1467547-poblizu-lvova-pid-kolesami-vantazivki-zaginuv-26-ricnij-pisohid/",
+   "x": "Поблизу села Зубра на Львівщині вантажівка Mercedes-Benz Atego збила 26-річного пішохода. Чоловік загинув на місці аварії. Поліція розслідує ДТП.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T10:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "lviv"
    ]
   },
   {
@@ -1575,17 +1650,6 @@
    ]
   },
   {
-   "t": "Трамп заявив, що зустріч із Кім Чен Ином може відбутися наступного року",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467544-tramp-zaaviv-so-zustric-iz-kim-cen-inom-moze-vidbutisa-nastupnogo-roku/",
-   "x": "Дональд Трамп також висловив побажання, щоб Південна Корея провела діалог із Північною Кореєю, додавши, що було б добре, якби вони поговорили",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T09:34:48+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "РФ за тиждень вісім разів атакувала об'єкти \"Нафтогазу\", загинув працівник, ще один поранений",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1255034.html",
@@ -1596,6 +1660,17 @@
    ],
    "r": [
     "donetsk"
+   ]
+  },
+  {
+   "t": "Трамп заявив, що зустріч із Кім Чен Ином може відбутися наступного року",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467544-tramp-zaaviv-so-zustric-iz-kim-cen-inom-moze-vidbutisa-nastupnogo-roku/",
+   "x": "Дональд Трамп також висловив побажання, щоб Південна Корея провела діалог із Північною Кореєю, додавши, що було б добре, якби вони поговорили",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T09:34:48+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2878,8 +2953,8 @@
    "i": "https://24tv.ua/resources/photos/news/202406/2579848.jpg?v=1792221771000&w=1200&h=675&fit=cover",
    "d": "2026-12-19T07:42:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "lviv"
@@ -15088,81 +15163,6 @@
    "d": "2026-12-18T12:21:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Конспект за хвилину і жодної паперової тяганини: як \"Мрія․Дошкілля\" змінює роботу дитсадків",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/education/ru/kak-mrija-doshkolnogo-obrazovanija-oblegchaet-rabotu-vospitatelej-v-detskih-sadah_n3228839",
-   "x": "Майже тисяча вихователів і керівників дитячих садків із шести областей України долучилися до тестування безоплатної платформи \"Мрія.Дошкілля\". Вона допомагає педагогам готувати заняття за допомогою штучного інтелекту…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228727.jpg?v=1797595221000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T12:21:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Росіяни атакують евакуаційні шляхи на Донеччині: волонтери змушені шукати альтернативні маршрути — «Проліска»",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1467164-rosiani-atakuut-evakuacijni-slahi-na-doneccini-volonteri-zmuseni-sukati-alternativni-marsruti-proliska/",
-   "x": "На Донеччині росіяни атакують евакуаційні дороги, мости та переправи. Волонтери «Проліски» шукають альтернативні маршрути та продовжують вивозити людей",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T12:20:25+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
-   ]
-  },
-  {
-   "t": "Тут відпочивали Франко, Леся Українка та Грушевський: яке село в Карпатах їх підкорило",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/krivorivnya-chomu-ukrayinska-inteligentsiya-obirala-selo-dlya_n3227961",
-   "x": "На початку XX століття одне з гуцульських сіл стало улюбленим місцем літнього відпочинку української інтелігенції. За мальовничу природу та м'який клімат його навіть називали \"Надчеремоською Рив'єрою\".",
-   "i": "https://24tv.ua/resources/photos/news/202612/3227961.jpg?v=1797504103000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T12:20:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Тут відпочивали Франко, Леся Українка та Грушевський: яке село в Карпатах їх підкорило",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/ru/krivorovnja-pochemu-ukrainskaja-intelligencija-vybirala-derevnju-dlja-otdyha_n3228059",
-   "x": "На початку XX століття одне з гуцульських сіл стало улюбленим місцем літнього відпочинку української інтелігенції. За мальовничу природу та м'який клімат його навіть називали \"Надчеремоською Рив'єрою\".",
-   "i": "https://24tv.ua/resources/photos/news/202612/3227961.jpg?v=1797504103000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T12:20:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Росія має виплатити «Форі» понад 62 млн грн за зруйновані магазини на Київщині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1467218-rosia-mae-viplatiti-fori-ponad-62-mln-grn-za-zrujnovani-magazini-na-kiivsini/",
-   "x": "Господарський суд Київської області постановив стягнути з Росії 62,16 млн грн на користь «Фора Рітейл». Компанія заявила про пошкодження магазину в Бородянці та Гостомелі під час бойових дій у 2022 році",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T12:19:33+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyivska"
-   ]
-  },
-  {
-   "t": "\"У нас завжди були вулики\": пасічниця з Тернопільщини розповіла про улюблену справу",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1466827-u-nas-zavzdi-buli-vuliki-pasicnica-z-ternopilsini-rozpovila-pro-ulublenu-spravu/",
-   "x": "Людмила Терещук із Лановецької громади на Тернопільщині займається пасічництвом. Жінка розповіла Суспільному, що це є родинною традицією. Бджолярем був ще її прадідусь",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T12:19:21+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
    ]
   }
  ]
