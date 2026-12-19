@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:50:39+00:00",
+ "updated": "2026-12-19T19:01:13+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -158,11 +158,15 @@
  ],
  "top": [
   {
-   "t": "Румунія підтвердила російське походження дронів, що атакували судна в Чорному морі",
-   "u": "https://zn.ua/ukr/war/rumunija-pidtverdila-rosijske-pokhodzhennja-droniv-shcho-atakuvali-sudna-v-chornomu-mori.html",
-   "i": "https://zn.ua/img/article/7116/79_main.webp",
+   "t": "У НАТО відреагували на заяву Румунії, що судна у Чорному морі атакувала Росія",
+   "u": "https://www.pravda.com.ua/news/2026/12/19/8068538/",
+   "i": "https://img.eurointegration.com.ua/images/doc/4/0/4033259-----.jpg",
    "n": 7,
    "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/19/8068538/"
+    },
     {
      "s": "ZN.UA",
      "u": "https://zn.ua/ukr/war/rumunija-pidtverdila-rosijske-pokhodzhennja-droniv-shcho-atakuvali-sudna-v-chornomu-mori.html"
@@ -174,10 +178,6 @@
     {
      "s": "Економічна правда",
      "u": "https://epravda.com.ua/svit/prezident-rumuniji-zvinuvachuye-rosiyu-v-udarah-u-chornomu-mori-828892/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/19/8068519/"
     },
     {
      "s": "24 Канал",
@@ -192,7 +192,7 @@
      "u": "https://suspilne.media/crimea/1467621-prezident-rumunii-zaaviv-so-rosijski-droni-aki-atakuvali-torgovelni-sudna-v-cornomu-mori-zapustili-z-krimu/"
     }
    ],
-   "d": "2026-12-19T15:44:00+00:00"
+   "d": "2026-12-19T18:49:00+00:00"
   },
   {
    "t": "Залужний звільняється з посади посла Британії, ЗСУ уразили аеродром в Росії. 1760 день війни",
@@ -225,7 +225,7 @@
      "u": "https://www.pravda.com.ua/news/2026/12/18/8068421/"
     }
    ],
-   "d": "2026-12-19T16:24:52+00:00"
+   "d": "2026-12-19T18:24:52+00:00"
   },
   {
    "t": "Румунські винищувачі знищили безпілотник над Чорним морем",
@@ -254,7 +254,7 @@
      "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252518/"
     }
    ],
-   "d": "2026-12-19T18:46:45+00:00"
+   "d": "2026-12-19T18:46:00+00:00"
   },
   {
    "t": "Демократи готують розслідування проти Трампа через війну з Іраном",
@@ -415,28 +415,101 @@
    "d": "2026-12-19T10:34:09+00:00"
   },
   {
-   "t": "На об’єкті авіабудівної та оборонної групи Safran у Франції спалахнула пожежа",
-   "u": "https://www.pravda.com.ua/news/2026/12/19/8068533/",
-   "i": "https://zn.ua/img/article/7116/45_main.webp",
+   "t": "В Вознесенівському районі Запоріжжя загинула людина, четверо поранені – ОВА",
+   "u": "https://interfax.com.ua/news/general/1255156.html",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/anbov/NczHfy3BA4iV.jpg",
    "n": 3,
    "l": [
     {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/19/8068533/"
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1255156.html"
     },
     {
      "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/europe/pozhezha-na-oboronnomu-pidprijemstvi-safran-u-frantsiji-je-postrazhdali.html"
+     "u": "https://zn.ua/ukr/war/rosijani-atakuvali-dva-rajoni-zaporizhzhja-zahinula-ljudina-je-poraneni.html"
     },
     {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252511/"
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/19/8068508/"
     }
    ],
-   "d": "2026-12-19T17:19:00+00:00"
+   "d": "2026-12-19T19:00:31+00:00"
   }
  ],
  "items": [
+  {
+   "t": "В Вознесенівському районі Запоріжжя загинула людина, четверо поранені – ОВА",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1255156.html",
+   "x": "Кількість постраждалих внаслідок російського удару по Вознесенівському району Запоріжжя зросла до чотирьох осіб, також відомо про одного загиблого, повідомив очільник обласної військової адміністрації Михайло Семікін.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/anbov/NczHfy3BA4iV.jpg",
+   "d": "2026-12-19T19:00:31+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "🔥ПОВНИЙ РОЗГРОМ!💥ЗСУ СТЕРЛИ пункт дронів, рембазу та РОЗНЕСЛИ штурмовиків у РФ|Час новин 19.12.2026",
+   "s": "5 канал · відео",
+   "u": "https://www.youtube.com/watch?v=FxZoMS0cUWo",
+   "x": "✅ Гра на випередження чи старт передвиборної кампанії. Валерій Залужний подав у відставку з посади посла України у Великій Британії. Президент свого рішення ще не оголосив. У медіа кажуть: заява колишнього Головкома…",
+   "i": "https://i3.ytimg.com/vi/FxZoMS0cUWo/hqdefault.jpg",
+   "d": "2026-12-19T19:00:09+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
+   "t": "Шість open-source застосунків, які замінять стандартні програми Samsung і Google",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/tech/6-open-source-zastosunkiv-dlya-zamini-program-samsung-google_n3229333",
+   "x": "Стандартні застосунки на смартфонах Samsung і Google поступово отримують більше ШІ-функцій, реклами та додаткових сервісів. Однак на Android є безкоштовні open-source альтернативи, які пропонують простіший інтерфейс і…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229333.jpg?v=1797678862000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T19:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Лапін здобув перемогу на вечорі боксу Усика у Львові: українець \"закрив\" поразку",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/sporttopnews/daniel-lapin-rezultat-boyu-vechori-boksu-kompaniyi-oleksandra_n3229481",
+   "x": "У суботу, 19 грудня, Даніель Лапін вперше з травня вийшов на професійний ринг. Його суперником був італієць Нікола Чіріані.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229481.jpg?v=1797703285000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T18:51:45+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "lviv"
+   ]
+  },
+  {
+   "t": "Українець Лапін здобув перемогу у першому бою після втрати чемпіонських титулів",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1467686-ukrainec-lapin-zdobuv-peremogu-u-persomu-bou-pisla-vtrati-cempionskih-tituliv/",
+   "x": "Бокс, Rising Stars III: Даніель Лапін переміг Ніколу Чіріані у співголовному бою вечора у Винниках, як пройшов поєдинок та результат повернення українця",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T18:49:56+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У НАТО відреагували на заяву Румунії, що судна у Чорному морі атакувала Росія",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/19/8068538/",
+   "i": "https://img.eurointegration.com.ua/images/doc/4/0/4033259-----.jpg",
+   "d": "2026-12-19T18:49:00+00:00",
+   "c": [
+    "holovne",
+    "polityka"
+   ]
+  },
   {
    "t": "Україну накрила атака БпЛА, постраждали Запоріжжя й Харків: куди летіли дрони",
    "s": "24 Канал",
@@ -490,17 +563,6 @@
    ]
   },
   {
-   "t": "Румунські винищувачі знищили безпілотник над Чорним морем",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/europe/rumunski-vinishchuvachi-znishchili-bezpilotnik-nad-chornim-morem.html",
-   "x": "Перед цим жителів східної частини повіту Тулча двічі попереджали про повітряну загрозу.",
-   "i": "https://zn.ua/img/article/7117/1_main.webp",
-   "d": "2026-12-19T18:46:45+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
    "t": "Без дощу та снігу. Прогноз погоди на 20 грудня для Донецької та Луганської областей",
    "s": "Суспільне",
    "u": "https://suspilne.media/donbas/1467595-bez-dosu-ta-snigu-prognoz-pogodi-na-20-grudna-dla-doneckoi-ta-luganskoi-oblastej/",
@@ -513,6 +575,17 @@
    "r": [
     "donetsk",
     "luhansk"
+   ]
+  },
+  {
+   "t": "Румунські винищувачі знищили безпілотник над Чорним морем",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/europe/rumunski-vinishchuvachi-znishchili-bezpilotnik-nad-chornim-morem.html",
+   "x": "Перед цим жителів східної частини повіту Тулча двічі попереджали про повітряну загрозу.",
+   "i": "https://zn.ua/img/article/7117/1_main.webp",
+   "d": "2026-12-19T18:46:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -535,7 +608,7 @@
    "u": "https://24tv.ua/ataka-droniv-ukrayinu-20-grudnya-de-letyat-shahedi-reaktivni_n3229488",
    "x": "Російські війська продовжують масовану атаку ударними безпілотниками по Україні. Повітряну загрозу фіксували одразу в кількох областях",
    "i": "https://24tv.ua/resources/photos/news/202612/3229488.jpg?v=1797705473000&w=1200&h=675&fit=cover",
-   "d": "2026-12-19T18:41:40+00:00",
+   "d": "2026-12-19T18:41:00+00:00",
    "c": [
     "holovne",
     "viyna"
@@ -618,18 +691,6 @@
    "c": [
     "holovne"
    ]
-  },
-  {
-   "t": "🔥ПОВНИЙ РОЗГРОМ!💥ЗСУ СТЕРЛИ пункт дронів, рембазу та РОЗНЕСЛИ штурмовиків у РФ|Час новин 19.12.2026",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=FxZoMS0cUWo",
-   "x": "✅ Гра на випередження чи старт передвиборної кампанії. Валерій Залужний подав у відставку з посади посла України у Великій Британії. Президент свого рішення ще не оголосив. У медіа кажуть: заява колишнього Головкома…",
-   "i": "https://i3.ytimg.com/vi/FxZoMS0cUWo/hqdefault.jpg",
-   "d": "2026-12-19T18:31:03+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
   },
   {
    "t": "⚡️Екстрено, ЧП! В ЄС СПАЛАХНУЛА ПОЖЕЖА. ВИБУХ НА ВІЙСЬКОВОМУ ЗАВОДІ. ВСЯ Франція НА ВУХАХ",
@@ -735,6 +796,17 @@
    ],
    "r": [
     "ivanofrankivsk"
+   ]
+  },
+  {
+   "t": "Залужний звільняється з посади посла Британії, ЗСУ уразили аеродром в Росії. 1760 день війни",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467457-zaluznij-zvilnaetsa-z-posadi-posla-britanii-zsu-urazili-aerodrom-v-rosii-1760-den-vijni/",
+   "x": "Залужний звільняється з посади посла у Великій Британії. Через російський обстріл загорілася церква на Хортиці. Сили оборони уразили аероднром в Брянській області",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T18:24:52+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2013,17 +2085,6 @@
    ]
   },
   {
-   "t": "Залужний звільняється з посади посла Британії, ЗСУ уразили аеродром в Росії. 1760 день війни",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467457-zaluznij-zvilnaetsa-z-posadi-posla-britanii-zsu-urazili-aerodrom-v-rosii-1760-den-vijni/",
-   "x": "Залужний звільняється з посади посла у Великій Британії. Через російський обстріл загорілася церква на Хортиці. Сили оборони уразили аероднром в Брянській області",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T16:24:52+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "З військовими Юрієм Коржем та Дмитром Кодрулом попрощалися у Рівному",
    "s": "Суспільне",
    "u": "https://suspilne.media/rivne/1467662-z-vijskovimi-uriem-korzem-ta-dmitrom-kodrulom-poprosalisa-u-rivnomu/",
@@ -2171,7 +2232,7 @@
    ]
   },
   {
-   "t": "РФ вчергове атакувала Запоріжжя: палала багатоповерхівка, пошкоджені оселі, є загибла і поранені",
+   "t": "РФ вчергове атакувала Запоріжжя: палала багатоповерхівка, пошкоджено оселі, є загибла і поранені",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/19/8068530/",
    "x": "У Запоріжжі після атаки РФ загорілися квартири на трьох поверхах багатоповерхівки та автомобілі. Інформація про постраждалих уточнюється.",
@@ -2553,8 +2614,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3229435.jpg?v=1797693994000&w=1200&h=675&fit=cover",
    "d": "2026-12-19T15:36:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -3010,7 +3071,7 @@
    ]
   },
   {
-   "t": "Розпад Росії, загроза НАТО і нові союзи: до чого готується Україна та Європа",
+   "t": "Розпад Росії, загроза НАТО та нові союзи: до чого готується Україна та Європа",
    "s": "24 Канал",
    "u": "https://24tv.ua/rozpad-rosiyi-zagroza-nato-chomu-ssha-boyatsya-kremlya-shho-maye_n3228886",
    "x": "Військовослужбовець ЗСУ та політичний консультант Олександр Антонюк у розмові з журналісткою Іриною Узловою на ютуб-каналі 24 Каналу розібрав логіку Вашингтона щодо переговорів із Кремлем і пояснив, чому західні еліти…",
@@ -3774,20 +3835,20 @@
    "v": 1
   },
   {
-   "t": "Скасування НМТ: турбота про дітей чи повернення до корупції?",
+   "t": "Сонце заходить над Червоноградом: художник Юрій Болса і його світ",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/columns/chomu-ne-mozhna-skasovuvati-nmt-pro-osvitu-ta-maybutnye-ukrajini-319882/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/b/5/153707/b5b4d1240d4289d18adf7472e392df2b.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/hto-takiy-yuriy-bolsa-mistectvo-chervonograd-i-suchasna-identichnist-319855/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/8/e/153618/8e83addd5a2fce7f0146f27cd76d12d7.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-19T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Сонце заходить над Червоноградом: художник Юрій Болса і його світ",
+   "t": "Скасування НМТ: турбота про дітей чи повернення до корупції?",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/hto-takiy-yuriy-bolsa-mistectvo-chervonograd-i-suchasna-identichnist-319855/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/8/e/153618/8e83addd5a2fce7f0146f27cd76d12d7.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/columns/chomu-ne-mozhna-skasovuvati-nmt-pro-osvitu-ta-maybutnye-ukrajini-319882/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/b/5/153707/b5b4d1240d4289d18adf7472e392df2b.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-19T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15171,66 +15232,6 @@
    ],
    "r": [
     "kharkiv"
-   ]
-  },
-  {
-   "t": "У міській лікарні №2 та пологовому будинку в Чернігові створять наглядові ради",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1467393-u-miskij-likarni-no2-ta-pologovomu-budinku-v-cernigovi-stvorat-nagladovi-radi/",
-   "x": "У Чернігівській міській лікарні №2 та пологовому будинку створять наглядові ради. Відповідне рішення одноголосно ухвалили члени виконавчого комітету міської ради 18 грудня",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T16:23:30+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
-   ]
-  },
-  {
-   "t": "В Україні кажуть, що обмеження Польщі для вантажівок не стосуються \"транспортного безвізу\"",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/18/8068400/",
-   "x": "Заяви Польщі щодо обмеження дозволів для українських перевізників із 1 січня не зачіпають двосторонні та транзитні вантажні перевезення України, які залишаються бездозвільними в межах подовженого \"транспортного безвізу\".",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/a/980061/7a3f4d860fd4d9024b9cd15e533dbb99.jpeg",
-   "d": "2026-12-18T16:23:00+00:00",
-   "c": [
-    "holovne",
-    "polityka"
-   ]
-  },
-  {
-   "t": "Поки чоловік воював, дружина щодня знімала на відео, як ростуть їхні діти: історія родини майстра лісу з Черкащини",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/cherkasy/1466514-poki-colovik-vouvav-druzina-sodna-znimala-na-video-ak-rostut-ihni-diti-istoria-rodini-majstra-lisu-z-cerkasini/",
-   "x": "Лісівник з Черкащини Олександр Гуляєв з перших днів повномасштабної війни долучився до лав ТрО. Через це пропустив перші кроки сина",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T16:23:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Виготовлення паперу і картону в Україні у листопаді скоротилося на 24%, гофротари зросло на 34% – \"УкрПапір\"",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/economic/1254858.html",
-   "x": "Виробництво паперу і картону основними підприємствами галузі у листопвді цього року зменшилося на 24,1% порівняно показником рік тому – до 41 тис.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2020/10/GXLMUs5a9kQf.jpg",
-   "d": "2026-12-18T16:22:52+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "\"Вряди-годи\" чи \"в ряди годи\": правопис цікавого українського слова",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/education/vryadi-godi-ryadi-godi-yak-pravilno-pisati-slovo-chomu_n3229062",
-   "x": "В українській є чимало прислівників, написання яких не завжди можна визначити на слух. \"Вряди-годи\" – один із них. Хоча вислів здається простим, у його написанні часто припускаються помилок.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229062.jpg?v=1797609907000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T16:21:00+00:00",
-   "c": [
-    "osvita",
-    "holovne"
    ]
   }
  ]
