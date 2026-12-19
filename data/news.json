@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:01:12+00:00",
+ "updated": "2026-12-19T02:10:48+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -437,7 +437,7 @@
    "u": "https://zn.ua/ukr/usa/tramp-zustrinetsja-z-liderom-pivnichnoji-koreji-kim-chen-inom-koli-planujetsja-samit.html",
    "x": "Трамп похвалився хорошими відносинами з північнокорейським диктатором під час зустрічі з президентом Південної Кореї.",
    "i": "https://zn.ua/img/article/7115/1_main.webp",
-   "d": "2026-12-19T01:49:01+00:00",
+   "d": "2026-12-19T01:49:00+00:00",
    "c": [
     "statti"
    ]
@@ -470,7 +470,7 @@
    "u": "https://zn.ua/ukr/TECHNOLOGIES/vcheni-stvorili-derevinu-jaka-rokami-mozhe-svititisja-bez-elektriki.html",
    "x": "Несподіване рішення знайшли в природі.",
    "i": "https://zn.ua/img/article/7114/99_main.webp",
-   "d": "2026-12-19T01:09:15+00:00",
+   "d": "2026-12-19T01:09:00+00:00",
    "c": [
     "statti"
    ]
@@ -926,7 +926,6 @@
    "t": "Швейцарія виділить майже 1,6 млн євро на допомогу енергетиці та водопостачанню Києва",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068454/",
-   "i": "https://img.eurointegration.com.ua/images/doc/0/c/0c7597d-switzerland.png",
    "d": "2026-12-18T21:43:00+00:00",
    "c": [
     "holovne",
@@ -1079,7 +1078,6 @@
    "t": "У Болгарії заявили, що не блокуватимуть вступ України до ЄС, але країна має відповідати вимогам",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068452/",
-   "i": "https://img.eurointegration.com.ua/images/doc/9/3/9348096-bulgaria-resize.png",
    "d": "2026-12-18T21:12:00+00:00",
    "c": [
     "holovne",
@@ -1816,7 +1814,6 @@
    "t": "Португалія прискорює процедуру в’їзду кваліфікованих мігрантів на тлі дефіциту робочої сили",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068448/",
-   "i": "https://img.eurointegration.com.ua/images/doc/f/e/fe8fbe6-portugal-resize.png",
    "d": "2026-12-18T19:50:00+00:00",
    "c": [
     "holovne",
@@ -2202,7 +2199,6 @@
    "t": "У Вільнюсі знайшли тіло колишньої політув'язненої з Білорусі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068446/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/3/339fc50-939709572-2438251203663726-5911685099367973266-n.jpg",
    "d": "2026-12-18T19:17:00+00:00",
    "c": [
     "holovne",
@@ -2249,17 +2245,6 @@
    ]
   },
   {
-   "t": "Рубіо може відмовитися від президентських виборів 2028 року заради Венса — Bloomberg",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/usa/rubio-mozhe-vidmovitisja-vid-prezidentskikh-viboriv-2028-roku-zaradi-vensa-bloomberg.html",
-   "x": "Хоча впливові донори хочуть бачити президентом саме Рубіо.",
-   "i": "https://zn.ua/img/article/7114/51_main.webp",
-   "d": "2026-12-18T19:13:47+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
    "t": "На уроці вистрілила в учительку з рогатки. У Франківську суд оштрафував матір учениці 6 класу",
    "s": "Суспільне",
    "u": "https://suspilne.media/ivano-frankivsk/1467405-na-uroci-vistrilila-v-ucitelku-z-rogatki-u-frankivsku-sud-ostrafuvav-matir-ucenici-6-klasu/",
@@ -2271,6 +2256,17 @@
    ],
    "r": [
     "ivanofrankivsk"
+   ]
+  },
+  {
+   "t": "Рубіо може відмовитися від президентських виборів 2028 року заради Венса — Bloomberg",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/usa/rubio-mozhe-vidmovitisja-vid-prezidentskikh-viboriv-2028-roku-zaradi-vensa-bloomberg.html",
+   "x": "Хоча впливові донори хочуть бачити президентом саме Рубіо.",
+   "i": "https://zn.ua/img/article/7114/51_main.webp",
+   "d": "2026-12-18T19:13:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -2447,17 +2443,6 @@
    ]
   },
   {
-   "t": "Дослідники з Оксфорда знайшли три статистичні помилки у списку Санта-Клауса",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/tech/ucheni-oksforda-znayshli-tri-pomilki-spisku-santa-klausa_n3229129",
-   "x": "Дослідники з Оксфордського університету проаналізували традиційну систему оцінювання поведінки дітей Санта-Клаусом і виявили три статистичні помилки. Через них діти можуть опинитися не в тій категорії, а ефективність…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229129.jpg?v=1797615301000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T19:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Новини 18 грудня: флот для українського зерна, безоплатний проїзд у Києві",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/finances/novini-18-grudnya-flot-dlya-zerna-projizd-u-kiyevi-ta-krimskiy-mist-828884/",
@@ -2467,6 +2452,17 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "Дослідники з Оксфорда знайшли три статистичні помилки у списку Санта-Клауса",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/tech/ucheni-oksforda-znayshli-tri-pomilki-spisku-santa-klausa_n3229129",
+   "x": "Дослідники з Оксфордського університету проаналізували традиційну систему оцінювання поведінки дітей Санта-Клаусом і виявили три статистичні помилки. Через них діти можуть опинитися не в тій категорії, а ефективність…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229129.jpg?v=1797615301000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T19:00:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -5568,19 +5564,19 @@
    ]
   },
   {
-   "t": "Уряд запускає проєкт з обміну електронними інвойсами",
+   "t": "Рік нових викликів і визнання: як BuketLand зміцнює позиції на українському квітковому ринку",
    "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/uryad-zapuskaye-proyekt-z-obminu-elektronnimi-invoysami-828877/",
-   "x": "Уряд схвалив дворічний експериментальний проєкт з обміну електронними інвойсами для спрощення ведення бізнесу \"єІнвойс\".",
+   "u": "https://epravda.com.ua/biznes/rik-novih-viklikiv-i-viznannya-yak-buketland-zmicnyuye-poziciji-na-ukrajinskomu-kvitkovomu-rinku-828850/",
    "d": "2026-12-18T16:00:00+00:00",
    "c": [
     "ekonomika"
    ]
   },
   {
-   "t": "Рік нових викликів і визнання: як BuketLand зміцнює позиції на українському квітковому ринку",
+   "t": "Уряд запускає проєкт з обміну електронними інвойсами",
    "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/rik-novih-viklikiv-i-viznannya-yak-buketland-zmicnyuye-poziciji-na-ukrajinskomu-kvitkovomu-rinku-828850/",
+   "u": "https://epravda.com.ua/biznes/uryad-zapuskaye-proyekt-z-obminu-elektronnimi-invoysami-828877/",
+   "x": "Уряд схвалив дворічний експериментальний проєкт з обміну електронними інвойсами для спрощення ведення бізнесу \"єІнвойс\".",
    "d": "2026-12-18T16:00:00+00:00",
    "c": [
     "ekonomika"
@@ -7854,16 +7850,6 @@
    ]
   },
   {
-   "t": "\"Оскар\" як прожектор і невидимі перемоги українського кандидата у боротьбі зі стигмою",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/yak-zminyuyetsya-stavlennya-do-postrazhdalih-vid-viyni-cherez-film-slidi-319862/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/2/5/153599/25c1af4238cc19a66dcc9c5b68fec856.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-18T14:20:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "ЄС взяв на абордаж танкер \"тіньового флоту\" РФ біля берегів Оману",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/svit/yes-uzyav-na-abordazh-tanker-tinovogo-flotu-rf-bilya-omanu-828871/",
@@ -7871,6 +7857,16 @@
    "d": "2026-12-18T14:20:00+00:00",
    "c": [
     "ekonomika"
+   ]
+  },
+  {
+   "t": "\"Оскар\" як прожектор і невидимі перемоги українського кандидата у боротьбі зі стигмою",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/culture/yak-zminyuyetsya-stavlennya-do-postrazhdalih-vid-viyni-cherez-film-slidi-319862/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/2/5/153599/25c1af4238cc19a66dcc9c5b68fec856.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-18T14:20:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
