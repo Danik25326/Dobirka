@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:10:43+00:00",
+ "updated": "2026-12-19T00:20:56+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -336,6 +336,27 @@
    "d": "2026-12-18T11:46:59+00:00"
   },
   {
+   "t": "У Вільнюсі знайшли тіло експолітув'язненої з Білорусі: вона наклала на себе руки",
+   "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/18/8068446/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252492/"
+    }
+   ],
+   "d": "2026-12-18T22:26:21+00:00"
+  },
+  {
    "t": "Знеструмлення зачеплять всі черги: як діятимуть графіки на Львівщині 19 грудня",
    "u": "https://24tv.ua/grafik-vidklyuchennya-svitla-lviv-grupa-de-yakoyi-godini-ne-bude_n2579848",
    "i": "https://24tv.ua/resources/photos/news/202406/2579848.jpg?v=1792221771000&w=1200&h=675&fit=cover",
@@ -355,27 +376,6 @@
     }
    ],
    "d": "2026-12-18T20:30:00+00:00"
-  },
-  {
-   "t": "У Вільнюсі знайшли тіло експолітув'язненої з Білорусі: вона наклала на себе руки",
-   "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/18/8068446/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252492/"
-    }
-   ],
-   "d": "2026-12-18T20:26:21+00:00"
   },
   {
    "t": "Через атаку РФ по центру Дніпра поранено двоє людей, пошкоджено корпус коледжу",
@@ -421,6 +421,17 @@
   }
  ],
  "items": [
+  {
+   "t": "У Швеції засудили вчительку, яка заклеювала рот дітям скотчем",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467474-u-svecii-zasudili-vcitelku-aka-zakleuvala-rot-ditam-skotcem/",
+   "x": "Вчительку у Швеції визнали винною у домагання через те, що вона заклеювала роти кільком вихованцям дошкільного закладу. Таким чином вона намагалась підтримувати дисципліну в групі, віком 5-6 років",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T00:09:57+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Чоловік загинув, троє людей постраждали внаслідок атаки на Запоріжжя – ОВА",
    "s": "Інтерфакс-Україна",
@@ -469,20 +480,6 @@
    ],
    "r": [
     "donetsk"
-   ]
-  },
-  {
-   "t": "Харків атакували «Шахеди» вночі 19 грудня: що відомо",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1467472-harkiv-atakuvali-sahedi-vnoci-19-grudna-so-vidomo/",
-   "x": "Вночі 19 грудня у Харкові пролунали вибухи. Влучання двох «Шахедів» зафіксували у Київському та Немишлянському районах Харкова, повідомив міський голова Ігор Терехов",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T23:26:56+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
    ]
   },
   {
@@ -656,6 +653,17 @@
    ]
   },
   {
+   "t": "У Вільнюсі знайшли тіло експолітув'язненої з Білорусі: вона наклала на себе руки",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/",
+   "x": "У Вільнюсі у віці 50 років наклала на себе руки колишня політв'язнена Олена Мовшук: у Білорусі її ув'язнили за участь у протестах проти режиму Лукашенка у 2020 році. У жінки залишилися чоловік у Литві та діти в Білорусі",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T22:26:21+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Наступ та звільнення біля Великої Новосілки, зачистка Добропілля. Фронт на Донеччині та Луганщині 19 грудня 2026 року",
    "s": "Суспільне",
    "u": "https://suspilne.media/donbas/1459605-nastup-ta-zvilnenna-bila-velikoi-novosilki-zacistka-dobropilla-front-na-doneccini-ta-lugansini-19-grudna-2026-roku/",
@@ -799,7 +807,6 @@
    "t": "Швейцарія виділить майже 1,6 млн євро на допомогу енергетиці та водопостачанню Києва",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068454/",
-   "i": "https://img.eurointegration.com.ua/images/doc/0/c/0c7597d-switzerland.png",
    "d": "2026-12-18T21:43:00+00:00",
    "c": [
     "holovne",
@@ -888,6 +895,20 @@
    ]
   },
   {
+   "t": "Харків атакували «Шахеди» вночі 19 грудня: що відомо",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1467472-harkiv-atakuvali-sahedi-vnoci-19-grudna-so-vidomo/",
+   "x": "Вночі 19 грудня у Харкові пролунали вибухи. Влучання двох «Шахедів» зафіксували у Київському та Немишлянському районах Харкова, повідомив міський голова Ігор Терехов",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T21:26:56+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
    "t": "Чому крабовий салат перетворюється на \"гумку\": помилки, які зіпсують навіть найкращі продукти",
    "s": "24 Канал",
    "u": "https://24tv.ua/smachnonews24/chomu-kraboviy-salat-staye-gumovim-yak-prigotuvati-yogo-pravilno_n3229193",
@@ -941,7 +962,6 @@
    "t": "У Болгарії заявили, що не блокуватимуть вступ України до ЄС, але країна має відповідати вимогам",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068452/",
-   "i": "https://img.eurointegration.com.ua/images/doc/9/3/9348096-bulgaria-resize.png",
    "d": "2026-12-18T21:12:00+00:00",
    "c": [
     "holovne",
@@ -1244,17 +1264,6 @@
    ],
    "r": [
     "lviv"
-   ]
-  },
-  {
-   "t": "У Вільнюсі знайшли тіло експолітув'язненої з Білорусі: вона наклала на себе руки",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467467-u-vilnusi-znajsli-tilo-ekspolituvaznenoi-z-bilorusi-vona-naklala-na-sebe-ruki/",
-   "x": "У Вільнюсі у віці 50 років наклала на себе руки колишня політв'язнена Олена Мовшук: у Білорусі її ув'язнили за участь у протестах проти режиму Лукашенка у 2020 році. У жінки залишилися чоловік у Литві та діти в Білорусі",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T20:26:21+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -1641,6 +1650,17 @@
    ]
   },
   {
+   "t": "У більшості областей 19 грудня цілодобово діятимуть графіки відключень світла — Укренерго",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467453-u-bilsosti-oblastej-19-grudna-cilodobovo-diatimut-grafiki-vidklucen-svitla-ukrenergo/",
+   "x": "В суботу, 19 грудня у більшості областей України цілодобово діятимуть графіки відключень електроенергії обсягом від однієї до 3,5 черги",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T19:51:05+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "У Болгарії заявили, що не блокуватимуть вступ України до ЄС, але країна має відповідати вимогам",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252496/",
@@ -1678,7 +1698,6 @@
    "t": "Португалія прискорює процедуру в’їзду кваліфікованих мігрантів на тлі дефіциту робочої сили",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068448/",
-   "i": "https://img.eurointegration.com.ua/images/doc/f/e/fe8fbe6-portugal-resize.png",
    "d": "2026-12-18T19:50:00+00:00",
    "c": [
     "holovne",
@@ -1868,20 +1887,6 @@
    ]
   },
   {
-   "t": "Вижив під завалами від авіабомби: історія 17-річного школяра із Запоріжжя (Відео)",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467446-viziv-pid-zavalami-vid-aviabombi-istoria-17-ricnogo-skolara-iz-zaporizza-video/",
-   "x": "Макар Осипенко вижив під завалами будинку, в який влучили російська керована авіабомба. Рятувальники дістали його з численними переломами та ушкодженнями внутрішніх органів. Нині він перебуває під наглядом лікарів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T19:37:22+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
    "t": "Загинули 72 людини: в AP розкрили деталі прицільного удару Росії по Комишувасі",
    "s": "24 Канал",
    "u": "https://24tv.ua/udar-po-komishuvasi-2-listopada-2026-detali-udaru-rosiyi-po-pidzemnomu_n3229163",
@@ -2064,7 +2069,6 @@
    "t": "У Вільнюсі знайшли тіло колишньої політув'язненої з Білорусі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068446/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/3/339fc50-939709572-2438251203663726-5911685099367973266-n.jpg",
    "d": "2026-12-18T19:17:00+00:00",
    "c": [
     "holovne",
@@ -2133,6 +2137,17 @@
    ],
    "r": [
     "ivanofrankivsk"
+   ]
+  },
+  {
+   "t": "Хакери атакували державну службу фінансів Бельгії, стався витік 600 тисяч даних",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467433-hakeri-atakuvali-derzavnu-sluzbu-finansiv-belgii-stavsa-vitik-600-tisac-danih/",
+   "x": "Федеральна державна служба (ДФС) фінансів Бельгії заявила, що останніми днями зазнала кібератаки, під час якої було викрадено персональні дані, 600 тисяч бельгійців",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T19:13:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2384,6 +2399,15 @@
    "v": 1
   },
   {
+   "t": "США обмежили доступ Лівії до мільярдів доларів, ускладнивши оплату імпорту",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/svit/ssha-prizupinili-operaciji-z-centrobankom-liviji-828883/",
+   "d": "2026-12-18T18:50:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Мама Кравцова влаштувала Діані Зотовій допит: що неочікувано розкрила учасниця \"Холостяка\"",
    "s": "24 Канал",
    "u": "https://24tv.ua/show24/holostyak-15-10-vipusk-znayomstvo-diani-zotovoyi-batkami-vyacheslava_n3229149",
@@ -2392,15 +2416,6 @@
    "d": "2026-12-18T18:50:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "США обмежили доступ Лівії до мільярдів доларів, ускладнивши оплату імпорту",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/svit/ssha-prizupinili-operaciji-z-centrobankom-liviji-828883/",
-   "d": "2026-12-18T18:50:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -3213,17 +3228,6 @@
    ]
   },
   {
-   "t": "У більшості областей 19 грудня цілодобово діятимуть графіки відключень світла — Укренерго",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467453-u-bilsosti-oblastej-19-grudna-cilodobovo-diatimut-grafiki-vidklucen-svitla-ukrenergo/",
-   "x": "В суботу, 19 грудня у більшості областей України цілодобово діятимуть графіки відключень електроенергії обсягом від однієї до 3,5 черги",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T17:51:05+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "«Я не зрадила». Ольга Кутявіна з Рубіжного: полон, повернення, мрія про власний дім (відео)",
    "s": "Суспільне",
    "u": "https://suspilne.media/donbas/1467369-a-ne-zradila-olga-kutavina-z-rubiznogo-polon-povernenna-mria-pro-vlasnij-dim-video/",
@@ -3364,6 +3368,20 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Вижив під завалами від авіабомби: історія 17-річного школяра із Запоріжжя (Відео)",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467446-viziv-pid-zavalami-vid-aviabombi-istoria-17-ricnogo-skolara-iz-zaporizza-video/",
+   "x": "Макар Осипенко вижив під завалами будинку, в який влучили російська керована авіабомба. Рятувальники дістали його з численними переломами та ушкодженнями внутрішніх органів. Нині він перебуває під наглядом лікарів",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-18T17:37:22+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
   },
   {
    "t": "Україна купить цілий флот, щоб вивозити зерно",
@@ -3838,17 +3856,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Хакери атакували державну службу фінансів Бельгії, стався витік 600 тисяч даних",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467433-hakeri-atakuvali-derzavnu-sluzbu-finansiv-belgii-stavsa-vitik-600-tisac-danih/",
-   "x": "Федеральна державна служба (ДФС) фінансів Бельгії заявила, що останніми днями зазнала кібератаки, під час якої було викрадено персональні дані, 600 тисяч бельгійців",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T17:13:00+00:00",
-   "c": [
-    "holovne"
-   ]
   },
   {
    "t": "Правоохоронці затримали в Києві 17-річного підозрюваного у підриві авто в Одесі, кваліфікованому як теракт",
@@ -5441,19 +5448,19 @@
    ]
   },
   {
-   "t": "Рік нових викликів і визнання: як BuketLand зміцнює позиції на українському квітковому ринку",
+   "t": "Уряд запускає проєкт з обміну електронними інвойсами",
    "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/rik-novih-viklikiv-i-viznannya-yak-buketland-zmicnyuye-poziciji-na-ukrajinskomu-kvitkovomu-rinku-828850/",
+   "u": "https://epravda.com.ua/biznes/uryad-zapuskaye-proyekt-z-obminu-elektronnimi-invoysami-828877/",
+   "x": "Уряд схвалив дворічний експериментальний проєкт з обміну електронними інвойсами для спрощення ведення бізнесу \"єІнвойс\".",
    "d": "2026-12-18T16:00:00+00:00",
    "c": [
     "ekonomika"
    ]
   },
   {
-   "t": "Уряд запускає проєкт з обміну електронними інвойсами",
+   "t": "Рік нових викликів і визнання: як BuketLand зміцнює позиції на українському квітковому ринку",
    "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/uryad-zapuskaye-proyekt-z-obminu-elektronnimi-invoysami-828877/",
-   "x": "Уряд схвалив дворічний експериментальний проєкт з обміну електронними інвойсами для спрощення ведення бізнесу \"єІнвойс\".",
+   "u": "https://epravda.com.ua/biznes/rik-novih-viklikiv-i-viznannya-yak-buketland-zmicnyuye-poziciji-na-ukrajinskomu-kvitkovomu-rinku-828850/",
    "d": "2026-12-18T16:00:00+00:00",
    "c": [
     "ekonomika"
@@ -7727,16 +7734,6 @@
    ]
   },
   {
-   "t": "\"Оскар\" як прожектор і невидимі перемоги українського кандидата у боротьбі зі стигмою",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/yak-zminyuyetsya-stavlennya-do-postrazhdalih-vid-viyni-cherez-film-slidi-319862/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/2/5/153599/25c1af4238cc19a66dcc9c5b68fec856.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-18T14:20:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "ЄС взяв на абордаж танкер \"тіньового флоту\" РФ біля берегів Оману",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/svit/yes-uzyav-na-abordazh-tanker-tinovogo-flotu-rf-bilya-omanu-828871/",
@@ -7744,6 +7741,16 @@
    "d": "2026-12-18T14:20:00+00:00",
    "c": [
     "ekonomika"
+   ]
+  },
+  {
+   "t": "\"Оскар\" як прожектор і невидимі перемоги українського кандидата у боротьбі зі стигмою",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/culture/yak-zminyuyetsya-stavlennya-do-postrazhdalih-vid-viyni-cherez-film-slidi-319862/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/2/5/153599/25c1af4238cc19a66dcc9c5b68fec856.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-18T14:20:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
@@ -15124,20 +15131,6 @@
    "d": "2026-12-18T09:00:00+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "Близько 30 тисяч жителів Хмельниччини хворіють на псоріаз: причини захворювання та як лікувати",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/khmelnytskiy/1467092-blizko-30-tisac-ziteliv-hmelniccini-hvoriut-na-psoriaz-pricini-zahvoruvanna-ta-ak-likuvati-2/",
-   "x": "Близько 30 тисяч жителів Хмельниччини хворіють на псоріаз. У європейських країнах це захворювання має 3-5% населення. Псоріаз можна контролювати. Якщо ігнорувати лікування, стан буде погіршуватися в осінньо-зимовий…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T09:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "khmelnytskyi"
    ]
   }
  ]
