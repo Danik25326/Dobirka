@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:50:40+00:00",
+ "updated": "2026-12-19T18:01:08+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -257,14 +257,39 @@
    "d": "2026-12-19T08:59:00+00:00"
   },
   {
-   "t": "Як на Полтавщині 20 грудня відключатимуть світло: графіки",
-   "u": "https://suspilne.media/poltava/1467532-ak-na-poltavsini-20-grudna-vidklucatimut-svitlo-grafiki/",
+   "t": "У Сенаті США планують слухання про рішення Трампа почати війну з Іраном — Reuters",
+   "u": "https://zn.ua/ukr/usa/u-senati-ssha-planujut-slukhannja-pro-rishennja-trampa-pochati-vijnu-z-iranom-reuters.html",
+   "i": "https://zn.ua/img/article/7116/97_main.webp",
+   "n": 4,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/usa/u-senati-ssha-planujut-slukhannja-pro-rishennja-trampa-pochati-vijnu-z-iranom-reuters.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1467643-u-senati-ssa-hocut-rozsliduvati-risenna-trampa-pocati-vijnu-z-iranom/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/19/8068527/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252513/"
+    }
+   ],
+   "d": "2026-12-19T17:51:00+00:00"
+  },
+  {
+   "t": "На Львівщині 20 грудня діятимуть графіки погодинного вимкнення світла",
+   "u": "https://suspilne.media/lviv/1467659-na-lvivsini-20-grudna-diatimut-grafiki-pogodinnogo-vimknenna-svitla/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "n": 4,
    "l": [
     {
      "s": "Суспільне",
-     "u": "https://suspilne.media/poltava/1467532-ak-na-poltavsini-20-grudna-vidklucatimut-svitlo-grafiki/"
+     "u": "https://suspilne.media/lviv/1467659-na-lvivsini-20-grudna-diatimut-grafiki-pogodinnogo-vimknenna-svitla/"
     },
     {
      "s": "24 Канал",
@@ -279,7 +304,7 @@
      "u": "https://epravda.com.ua/energetika/vidklyuchennya-svitla-19-grudnya-grafiki-diyatimut-cilodobovo-828881/"
     }
    ],
-   "d": "2026-12-19T17:35:18+00:00"
+   "d": "2026-12-19T17:45:57+00:00"
   },
   {
    "t": "Румунські винищувачі F-16 збили дрон над Чорним морем",
@@ -397,30 +422,138 @@
     }
    ],
    "d": "2026-12-19T15:54:57+00:00"
-  },
-  {
-   "t": "У Сенаті США хочуть розслідувати рішення Трампа почати війну з Іраном",
-   "u": "https://suspilne.media/1467643-u-senati-ssa-hocut-rozsliduvati-risenna-trampa-pocati-vijnu-z-iranom/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1467643-u-senati-ssa-hocut-rozsliduvati-risenna-trampa-pocati-vijnu-z-iranom/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/19/8068527/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252513/"
-    }
-   ],
-   "d": "2026-12-19T15:28:46+00:00"
   }
  ],
  "items": [
+  {
+   "t": "\"Хвиля тепла посилиться\": синоптик назвав, де цими днями очікуються теплі +17 градусів",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/poteplinnya-ukrayini-grudni-2026-hvilya-tepla-nese-vesnyanu-temperaturu_n3229466",
+   "x": "У період із 19 до 22 грудня в Україні очікується відносно тепла погода з температурами, вищими за норму для цього періоду зими на 8 – 10 градусів. Подекуди стовпчики термометрів сягатимуть \"весняних\" +17 градусів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229466.jpg?v=1797700688000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T18:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "\"Фрея\" проти балістики: які нюанси можуть відтермінувати появу української системи",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ukrayinska-sistema-pro-freya-koli-zmozhe-perehoplyuvati-balistichni_n3229372",
+   "x": "Публічні заяви про те, що нова українська протибалістична система \"Фрея\" має запрацювати орієнтовно у 2027 році, викликали хвилю оптимізму в суспільстві. Дехто сприйняв цю дату як момент, коли небо над Україною…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229372.jpg?v=1797687600000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T18:00:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Російські війська не полишають спроб захопити Добропілля: військовий розповів про ситуацію",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1467605-rosijski-vijska-ne-polisaut-sprob-zahopiti-dobropilla-vijskovij-rozpoviv-pro-situaciu/",
+   "x": "Російські війська продовжують спроби захопити Добропілля. Командир полку «Рись» Андрій Чепурко розповів про бої, вплив зимової погоди та евакуацію цивільних",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T17:59:40+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Глава МЗС Німеччини: чи то Росія, чи Іран – деструктивні гравці загрожують судноплавству",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/19/8068535/",
+   "d": "2026-12-19T17:55:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У Роменській громаді створили 12 відеофільмів про місцеві традиції, обряди та народні ремесла",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1467674-u-romenskij-gromadi-stvorili-12-videofilmiv-pro-miscevi-tradicii-obradi-ta-narodni-remesla/",
+   "x": "У Роменській громаді створили 12 відеофільмів про місцеві традиції, народні ремесла, обряди та старовинні рецепти. Їх підготували в межах проєкту PROсвоє: оцифрування нематеріальної культурної спадщини Роменської громади",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T17:52:14+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У Сенаті США планують слухання про рішення Трампа почати війну з Іраном — Reuters",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/usa/u-senati-ssha-planujut-slukhannja-pro-rishennja-trampa-pochati-vijnu-z-iranom-reuters.html",
+   "x": "Демократи розглядають фінансування Пентагону як спосіб домогтися більшої підтримки України.",
+   "i": "https://zn.ua/img/article/7116/97_main.webp",
+   "d": "2026-12-19T17:51:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Сноубордистка Данча вперше в сезоні виступила в раундах на вибування Кубка світу: результат",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1467676-snoubordistka-danca-vperse-v-sezoni-vistupila-v-raundah-na-vibuvanna-kubka-svitu/",
+   "x": "Аннамарі Данча: українська сноубордистка, вихід у раунди на вибування, як виступила українська атлетка, результат виступу на Кубку світу",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T17:47:23+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "На Запорізькому напрямку загинув військовий Дмитро Лосєв з Миколаївщини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1467691-na-zaporizkomu-napramku-zaginuv-vijskovij-dmitro-losev-z-mikolaivsini/",
+   "x": "На Запорізькому напрямку загинув Дмитро Лосєв з Арбузинки Миколаївської області. Військовий вважався зниклим безвісти з вересня 2023 року",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T17:46:02+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia",
+    "mykolaiv"
+   ]
+  },
+  {
+   "t": "На Львівщині 20 грудня діятимуть графіки погодинного вимкнення світла",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lviv/1467659-na-lvivsini-20-grudna-diatimut-grafiki-pogodinnogo-vimknenna-svitla/",
+   "x": "20 грудня у Львові та на Львівщині діятимуть графіки погодинних відключень електроенергії. Про це повідомили у пресслукжбі Львівобленерго.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T17:45:57+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "lviv"
+   ]
+  },
+  {
+   "t": "⚡А ВОТ ЧТО НАЧАЛОСЬ прямо в СЕНАТЕ США! ЖУТКИЙ БУНТ ПРОТИВ ТРАМПА – ФЕЙГИН взорвал эфир прогнозом",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=hVssmGzbHx4",
+   "x": "Публицист Марк Фейгин @FeyginLive проанализировал последние резонансные события в мире. В частности, что ждёт Дональда Трампа после Нового года, может ли публикация файлов Эпштейна привести к импичменту президента США и…",
+   "i": "https://i1.ytimg.com/vi/hVssmGzbHx4/hqdefault.jpg",
+   "d": "2026-12-19T17:45:17+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
+   "t": "У Ялті окупанти продовжують мілітаризувати дітей: до кадетського руху залучили ще 35 школярів",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/crimea/1467616-u-alti-okupanti-prodovzuut-militarizuvati-ditej-do-kadetskogo-ruhu-zalucili-se-35-skolariv/",
+   "x": "В Ялті російська влада залучила до кадетського руху ще 35 школярів. Під час церемонії діти склали присягу, зокрема пообіцяли бути вірними Росії. Такі заходи є частиною системної політики РФ із мілітаризації дітей",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T17:45:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Поліція Берліна превентивно затримала сирійця через ризик теракту на ярмарку — DW",
    "s": "ZN.UA",
@@ -442,6 +575,31 @@
    "c": [
     "holovne",
     "viyna"
+   ]
+  },
+  {
+   "t": "«Це не наша забаганка, реалії життя такі». У Павлограді вартість води з 1 січня зросте до 150 грн/м³: що думають містяни",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1466020-ce-ne-nasa-zabaganka-realii-zitta-taki-u-pavlogradi-vartist-vodi-z-1-sicna-zroste-do-150-grnm-so-dumaut-mistani/",
+   "x": "У Павлограді на Дніпропетровщині з 1 січня 2027 року вартість води зросте майже на 30 %. За водопостачання та водовідведення містянам доведеться платити 147,22 грн. Нині жителі сплачують за куб води 113,47 грн",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T17:41:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
+   "t": "В аварії на Роменщині загинула жінка, ще одну — госпіталізували",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1467690-v-avarii-na-romensini-zaginula-zinka-se-odnu-gospitalizuvali/",
+   "x": "Аварія сталася у селі Віхове Роменського району близько 13:00. 75-річна жінка загинула на місці, 77-річну з травмами доправили до лікарні, повідомили у поліції",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T17:40:29+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -686,6 +844,17 @@
    ]
   },
   {
+   "t": "20 грудня у більшості областей України цілодобово діятимуть графіки відключень світла — Укренерго",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467683-20-grudna-u-bilsosti-oblastej-ukraini-cilodobovo-diatimut-grafiki-vidklucen-svitla-ukrenergo/",
+   "x": "В неділю, 20 грудня у більшості областей України цілодобово діятимуть графіки відключень електроенергії обсягом від 0,5 до трьох черг",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T17:14:30+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "У 50-метровий колодязь впала жінка на Рівненщині",
    "s": "Суспільне",
    "u": "https://suspilne.media/rivne/1467678-u-50-metrovij-kolodaz-vpala-zinka-na-rivnensini/",
@@ -881,30 +1050,6 @@
    "v": 1
   },
   {
-   "t": "\"Путіна загнали в глухий кут\": ексклюзивне інтерв'ю ветерана США про стратегію Драпатого і кінець війни",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/samit-g20-general-mihaylo-drapatiy-peremirya-intervyu-pola-levandovski_n3229355",
-   "x": "Ветеран бойових дій та автор YouTube-каналу про війну й міжнародну безпеку Пол Левандовські в ексклюзивному інтерв'ю 24 Каналу проаналізував саміт G20, мотивацію оточення Дональда Трампа та реальний стан російських…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229355.jpg?v=1797689060000&w=1200&h=675&fit=cover",
-   "d": "2026-12-19T17:00:00+00:00",
-   "c": [
-    "holovne",
-    "vazhlyve",
-    "viyna"
-   ]
-  },
-  {
-   "t": "Metro 2039, повернення Fable і Макконахі в космосі: 5 головних ігор 2027 року",
-   "s": "24 Канал",
-   "u": "https://games.24tv.ua/igri-yaki-viydut-2027-metro-2039-tomb-raider-god-of-war-laufey_n3224472",
-   "x": "Ігрова індустрія готується до потужного 2027 року, який обіцяє гучні релізи та повернення культових франшиз. Про найочікуваніші проєкти – у матеріалі.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224472.jpg?v=1797334057000&w=1200&h=675&fit=cover",
-   "d": "2026-12-19T17:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "На Кіровоградщині попрощалися з трьома військовослужбовцями",
    "s": "Суспільне",
    "u": "https://suspilne.media/kropyvnytskiy/1467649-na-kirovogradsini-poprosalisa-z-troma-vijskovosluzbovcami/",
@@ -916,6 +1061,30 @@
    ],
    "r": [
     "kirovohrad"
+   ]
+  },
+  {
+   "t": "\"Путіна загнали в глухий кут\": ексклюзивне інтерв'ю ветерана США про стратегію Драпатого і кінець війни",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/samit-g20-general-mihaylo-drapatiy-peremirya-intervyu-pola-levandovski_n3229355",
+   "x": "Ветеран бойових дій та автор YouTube-каналу про війну й міжнародну безпеку Пол Левандовські в ексклюзивному інтерв'ю 24 Каналу проаналізував саміт G20, мотивацію оточення Дональда Трампа та реальний стан російських…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229355.jpg?v=1797689060000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T17:00:00+00:00",
+   "c": [
+    "holovne",
+    "viyna",
+    "vazhlyve"
+   ]
+  },
+  {
+   "t": "Metro 2039, повернення Fable і Макконахі в космосі: 5 головних ігор 2027 року",
+   "s": "24 Канал",
+   "u": "https://games.24tv.ua/igri-yaki-viydut-2027-metro-2039-tomb-raider-god-of-war-laufey_n3224472",
+   "x": "Ігрова індустрія готується до потужного 2027 року, який обіцяє гучні релізи та повернення культових франшиз. Про найочікуваніші проєкти – у матеріалі.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3224472.jpg?v=1797334057000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T17:00:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1139,17 +1308,6 @@
    ]
   },
   {
-   "t": "Нового керівника Департаменту військової освіти і науки обрали серед 20 кандидатів",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/UKRAINE/novoho-kerivnika-departamentu-vijskovoji-osviti-i-nauki-obrali-sered-20-kandidativ.html",
-   "x": "Переможець має бойовий досвід, науковий ступінь кандидата педагогічних наук та досвід викладання у військовій освіті.",
-   "i": "https://zn.ua/img/article/7116/85_main.webp",
-   "d": "2026-12-19T16:32:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
    "t": "Від випікання круасанів до маркетингових послуг: як на Вінниччині допомагають започаткувати власну справу",
    "s": "Суспільне",
    "u": "https://suspilne.media/vinnytsia/1467340-vid-vipikanna-kruasaniv-do-marketingovih-poslug-ak-na-vinniccini-dopomagaut-zapocatkuvati-vlasnu-spravu/",
@@ -1161,6 +1319,17 @@
    ],
    "r": [
     "vinnytsia"
+   ]
+  },
+  {
+   "t": "Нового керівника Департаменту військової освіти і науки обрали серед 20 кандидатів",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/novoho-kerivnika-departamentu-vijskovoji-osviti-i-nauki-obrali-sered-20-kandidativ.html",
+   "x": "Переможець має бойовий досвід, науковий ступінь кандидата педагогічних наук та досвід викладання у військовій освіті.",
+   "i": "https://zn.ua/img/article/7116/85_main.webp",
+   "d": "2026-12-19T16:32:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -1480,6 +1649,20 @@
    "v": 1
   },
   {
+   "t": "За викрадення генераторів у Дніпрі затримали 59-річного чоловіка",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1467648-za-vikradenna-generatoriv-u-dnipri-zatrimali-59-ricnogo-colovika/",
+   "x": "У Дніпрі затримали підозрюваного у вчиненні серії крадіжок генераторів із закладів міста. За даними слідчих, до злочинів причетний 59-річний чоловік. За добу він украв три генератори",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T16:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
    "t": "Від дівочого гурту YAKTAK до пісні про бабусин хліб: що слухати з українських прем'єр тижня",
    "s": "24 Канал",
    "u": "https://24tv.ua/show24/ukrayinski-muzichni-premyeri-tizhnya-novi-pisni-yaktak-grosu_n3229367",
@@ -1514,20 +1697,6 @@
    ],
    "r": [
     "crimea"
-   ]
-  },
-  {
-   "t": "За викрадення генераторів у Дніпрі затримали 59-річного чоловіка",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1467648-za-vikradenna-generatoriv-u-dnipri-zatrimali-59-ricnogo-colovika/",
-   "x": "У Дніпрі затримали підозрюваного у вчиненні серії крадіжок генераторів із закладів міста. За даними слідчих, до злочинів причетний 59-річний чоловік. За добу він украв три генератори",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T16:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
    ]
   },
   {
@@ -2014,17 +2183,6 @@
    ]
   },
   {
-   "t": "20 грудня у більшості областей України цілодобово діятимуть графіки відключень світла — Укренерго",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467683-20-grudna-u-bilsosti-oblastej-ukraini-cilodobovo-diatimut-grafiki-vidklucen-svitla-ukrenergo/",
-   "x": "В неділю, 20 грудня у більшості областей України цілодобово діятимуть графіки відключень електроенергії обсягом від 0,5 до трьох черг",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T15:14:30+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "У Миколаєві планують витратити понад 1,2 млн грн на копання могил для загиблих військових у 2027 році",
    "s": "Суспільне",
    "u": "https://suspilne.media/mykolaiv/1467650-u-mikolaevi-planuut-vitratiti-ponad-12-mln-grn-na-kopanna-mogil-dla-zagiblih-vijskovih-u-2027-roci/",
@@ -2485,8 +2643,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3229411.jpg?v=1797690149000&w=1200&h=675&fit=cover",
    "d": "2026-12-19T14:35:47+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -2637,8 +2795,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3229410.jpg?v=1797690019000&w=1200&h=675&fit=cover",
    "d": "2026-12-19T14:24:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "crimea"
@@ -2717,6 +2875,22 @@
    ],
    "r": [
     "chernihiv"
+   ]
+  },
+  {
+   "t": "💥СКРІЗЬ ВИБУХАЄ!🚀ЗСУ РОЗНЕСЛИ базу ОКУПАНТІВ на Донеччині, Херсонщині та в РФ! | Час новин. Підсумки",
+   "s": "5 канал · відео",
+   "u": "https://www.youtube.com/watch?v=rBovnAB_cjA",
+   "x": "✅ Гра на випередження чи старт передвиборної кампанії. Валерій Залужний подав у відставку з посади посла України у Великій Британії. Президент свого рішення ще не оголосив. У медіа кажуть: заява колишнього Головкома…",
+   "i": "https://i3.ytimg.com/vi/rBovnAB_cjA/hqdefault.jpg",
+   "d": "2026-12-19T14:20:32+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1,
+   "r": [
+    "donetsk",
+    "kherson"
    ]
   },
   {
@@ -2952,20 +3126,20 @@
    "v": 1
   },
   {
-   "t": "Сонце заходить над Червоноградом: художник Юрій Болса і його світ",
+   "t": "Скасування НМТ: турбота про дітей чи повернення до корупції?",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/hto-takiy-yuriy-bolsa-mistectvo-chervonograd-i-suchasna-identichnist-319855/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/8/e/153618/8e83addd5a2fce7f0146f27cd76d12d7.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/columns/chomu-ne-mozhna-skasovuvati-nmt-pro-osvitu-ta-maybutnye-ukrajini-319882/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/b/5/153707/b5b4d1240d4289d18adf7472e392df2b.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-19T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Скасування НМТ: турбота про дітей чи повернення до корупції?",
+   "t": "Сонце заходить над Червоноградом: художник Юрій Болса і його світ",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/columns/chomu-ne-mozhna-skasovuvati-nmt-pro-osvitu-ta-maybutnye-ukrajini-319882/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/b/5/153707/b5b4d1240d4289d18adf7472e392df2b.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/hto-takiy-yuriy-bolsa-mistectvo-chervonograd-i-suchasna-identichnist-319855/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/8/e/153618/8e83addd5a2fce7f0146f27cd76d12d7.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-19T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -3332,7 +3506,7 @@
   {
    "t": "Життя в цих областях дає право на доплату: кому нарахують плюс 20% до пенсії",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/doplata-do-pensiyi-20-vidsotkiv-hto-maye-pravo-viplati-yak-oformiti_n3227762",
+   "u": "https://24tv.ua/economy/ru/doplata-k-pensii-v-razmere-20-procentov-kto-imeet-pravo-na-vyplaty-i-kak-ih-oformit_n3227766",
    "x": "Держава передбачила суттєві фінансові бонуси для мешканців місцевостей зі складним кліматом. Проте тисячі українців щомісяця втрачають законні виплати лише через незнання юридичних тонкощів.",
    "i": "https://24tv.ua/resources/photos/news/202612/3227762.jpg?v=1797450193000&w=1200&h=675&fit=cover",
    "d": "2026-12-19T13:41:00+00:00",
@@ -3355,13 +3529,13 @@
   {
    "t": "Життя в цих областях дає право на доплату: кому нарахують плюс 20% до пенсії",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/doplata-k-pensii-v-razmere-20-procentov-kto-imeet-pravo-na-vyplaty-i-kak-ih-oformit_n3227766",
+   "u": "https://24tv.ua/economy/doplata-do-pensiyi-20-vidsotkiv-hto-maye-pravo-viplati-yak-oformiti_n3227762",
    "x": "Держава передбачила суттєві фінансові бонуси для мешканців місцевостей зі складним кліматом. Проте тисячі українців щомісяця втрачають законні виплати лише через незнання юридичних тонкощів.",
    "i": "https://24tv.ua/resources/photos/news/202612/3227762.jpg?v=1797450193000&w=1200&h=675&fit=cover",
    "d": "2026-12-19T13:41:00+00:00",
    "c": [
-    "holovne",
-    "ekonomika"
+    "ekonomika",
+    "holovne"
    ]
   },
   {
@@ -5486,6 +5660,17 @@
   {
    "t": "Індексація пенсій у 2027 році: кому не підвищать виплати навесні",
    "s": "24 Канал",
+   "u": "https://24tv.ua/economy/ru/indeksacija-pensij-v-2027-godu-kto-ne-poluchit-nadbavku-s-1-marta_n3227752",
+   "x": "Держава готує черговий етап перегляду пенсійних виплат для мільйонів громадян на заслуженому відпочинку. Проте оновлені правила містять жорсткі обмеження, через які частина літніх людей взагалі не відчує обіцяного…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3227737.jpg?v=1797448552000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T10:56:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Індексація пенсій у 2027 році: кому не підвищать виплати навесні",
+   "s": "24 Канал",
    "u": "https://24tv.ua/economy/indeksatsiya-pensiy-2027-hto-ne-otrimaye-nadbavku-1-bereznya_n3227737",
    "x": "Держава готує черговий етап перегляду пенсійних виплат для мільйонів громадян на заслуженому відпочинку. Проте оновлені правила містять жорсткі обмеження, через які частина літніх людей взагалі не відчує обіцяного…",
    "i": "https://24tv.ua/resources/photos/news/202612/3227737.jpg?v=1797448552000&w=1200&h=675&fit=cover",
@@ -5493,17 +5678,6 @@
    "c": [
     "ekonomika",
     "holovne"
-   ]
-  },
-  {
-   "t": "Індексація пенсій у 2027 році: кому не підвищать виплати навесні",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/indeksacija-pensij-v-2027-godu-kto-ne-poluchit-nadbavku-s-1-marta_n3227752",
-   "x": "Держава готує черговий етап перегляду пенсійних виплат для мільйонів громадян на заслуженому відпочинку. Проте оновлені правила містять жорсткі обмеження, через які частина літніх людей взагалі не відчує обіцяного…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3227737.jpg?v=1797448552000&w=1200&h=675&fit=cover",
-   "d": "2026-12-19T10:56:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -7686,6 +7860,17 @@
   {
    "t": "Пенсії перерахують уже з січня: хто отримає збільшені виплати",
    "s": "24 Канал",
+   "u": "https://24tv.ua/economy/ru/pensija-v-svjazi-s-poterej-kormilca-uvelichitsja-kak-izmenjatsja-vyplaty-s-1-janvarja-2027-goda_n3227749",
+   "x": "Українцям оновлять базові соціальні нормативи, які визначають щомісячні нарахування для сотень тисяч родин. Заплановані державою перерахунки відбуватимуться у кілька етапів протягом року.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3227736.jpg?v=1797447373000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T07:56:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Пенсії перерахують уже з січня: хто отримає збільшені виплати",
+   "s": "24 Канал",
    "u": "https://24tv.ua/economy/pensiya-cherez-vtratu-goduvalnika-zroste-yak-zminyatsya-viplati_n3227736",
    "x": "Українцям оновлять базові соціальні нормативи, які визначають щомісячні нарахування для сотень тисяч родин. Заплановані державою перерахунки відбуватимуться у кілька етапів протягом року.",
    "i": "https://24tv.ua/resources/photos/news/202612/3227736.jpg?v=1797447373000&w=1200&h=675&fit=cover",
@@ -7693,17 +7878,6 @@
    "c": [
     "ekonomika",
     "holovne"
-   ]
-  },
-  {
-   "t": "Пенсії перерахують уже з січня: хто отримає збільшені виплати",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/pensija-v-svjazi-s-poterej-kormilca-uvelichitsja-kak-izmenjatsja-vyplaty-s-1-janvarja-2027-goda_n3227749",
-   "x": "Українцям оновлять базові соціальні нормативи, які визначають щомісячні нарахування для сотень тисяч родин. Заплановані державою перерахунки відбуватимуться у кілька етапів протягом року.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3227736.jpg?v=1797447373000&w=1200&h=675&fit=cover",
-   "d": "2026-12-19T07:56:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -9256,6 +9430,17 @@
   {
    "t": "Пенсія в Польщі: чи можуть українці отримувати виплати за кордоном з 1 січня",
    "s": "24 Канал",
+   "u": "https://24tv.ua/economy/ru/pensija-v-polshe-s-1-janvarja-kak-perevesti-ukrainskie-vyplaty-za-granicu_n3226370",
+   "x": "Українські пенсіонери, які наразі перебувають у сусідній країні, мають право безперешкодно отримувати свої законні виплати. Проте для стабільного нарахування коштів діють суворі дедлайни.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3226359.jpg?v=1797285590000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T05:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Пенсія в Польщі: чи можуть українці отримувати виплати за кордоном з 1 січня",
+   "s": "24 Канал",
    "u": "https://24tv.ua/economy/pensiya-polshhi-1-sichnya-yak-perevesti-ukrayinski-viplati-za_n3226359",
    "x": "Українські пенсіонери, які наразі перебувають у сусідній країні, мають право безперешкодно отримувати свої законні виплати. Проте для стабільного нарахування коштів діють суворі дедлайни.",
    "i": "https://24tv.ua/resources/photos/news/202612/3226359.jpg?v=1797285590000&w=1200&h=675&fit=cover",
@@ -9263,17 +9448,6 @@
    "c": [
     "ekonomika",
     "holovne"
-   ]
-  },
-  {
-   "t": "Пенсія в Польщі: чи можуть українці отримувати виплати за кордоном з 1 січня",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/pensija-v-polshe-s-1-janvarja-kak-perevesti-ukrainskie-vyplaty-za-granicu_n3226370",
-   "x": "Українські пенсіонери, які наразі перебувають у сусідній країні, мають право безперешкодно отримувати свої законні виплати. Проте для стабільного нарахування коштів діють суворі дедлайни.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3226359.jpg?v=1797285590000&w=1200&h=675&fit=cover",
-   "d": "2026-12-19T05:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -10682,6 +10856,17 @@
   {
    "t": "Пенсії перерахують уже скоро: на яке підвищення можуть розраховувати українці",
    "s": "24 Канал",
+   "u": "https://24tv.ua/economy/ru/indeksacija-pensij-v-marte-2027-goda-kto-poluchit-povyshenie-i-pochemu-doplata-umenshitsja_n3229184",
+   "x": "Українські пенсіонери вже навесні відчують перегляд своїх щомісячних виплат завдяки щорічній урядовій програмі. Проте хитрощі формули нарахування можуть позбавити багатьох громадян очікуваного фінансового зиску.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229122.jpg?v=1797624017000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T20:26:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Пенсії перерахують уже скоро: на яке підвищення можуть розраховувати українці",
+   "s": "24 Канал",
    "u": "https://24tv.ua/economy/indeksatsiya-pensiy-berezni-2027-hto-otrimaye-pidvishhennya-chomu_n3229122",
    "x": "Українські пенсіонери вже навесні відчують перегляд своїх щомісячних виплат завдяки щорічній урядовій програмі. Проте хитрощі формули нарахування можуть позбавити багатьох громадян очікуваного фінансового зиску.",
    "i": "https://24tv.ua/resources/photos/news/202612/3229122.jpg?v=1797624017000&w=1200&h=675&fit=cover",
@@ -10689,17 +10874,6 @@
    "c": [
     "ekonomika",
     "holovne"
-   ]
-  },
-  {
-   "t": "Пенсії перерахують уже скоро: на яке підвищення можуть розраховувати українці",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/indeksacija-pensij-v-marte-2027-goda-kto-poluchit-povyshenie-i-pochemu-doplata-umenshitsja_n3229184",
-   "x": "Українські пенсіонери вже навесні відчують перегляд своїх щомісячних виплат завдяки щорічній урядовій програмі. Проте хитрощі формули нарахування можуть позбавити багатьох громадян очікуваного фінансового зиску.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229122.jpg?v=1797624017000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T20:26:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -11642,6 +11816,17 @@
   {
    "t": "Субсидія на опалювальний сезон: хто може втратити допомогу за два місяці",
    "s": "24 Канал",
+   "u": "https://24tv.ua/economy/ru/subsidija-otopitelnyj-sezon-komu-ne-vyplatjat-za-dva-mesjaca_n3228496",
+   "x": "Оплата комунальних послуг залишається однією з найвідчутніших статей витрат для мільйонів українських родин. Проте навіть за наявності права на державну підтримку порядок нарахування коштів може суттєво відрізнятися…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228490.jpg?v=1797538134000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T19:08:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Субсидія на опалювальний сезон: хто може втратити допомогу за два місяці",
+   "s": "24 Канал",
    "u": "https://24tv.ua/economy/subsidiya-opalyuvalniy-sezon-komu-ne-zaplatyat-za-dva-misyatsi_n3228490",
    "x": "Оплата комунальних послуг залишається однією з найвідчутніших статей витрат для мільйонів українських родин. Проте навіть за наявності права на державну підтримку порядок нарахування коштів може суттєво відрізнятися…",
    "i": "https://24tv.ua/resources/photos/news/202612/3228490.jpg?v=1797538134000&w=1200&h=675&fit=cover",
@@ -11649,17 +11834,6 @@
    "c": [
     "ekonomika",
     "holovne"
-   ]
-  },
-  {
-   "t": "Субсидія на опалювальний сезон: хто може втратити допомогу за два місяці",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/subsidija-otopitelnyj-sezon-komu-ne-vyplatjat-za-dva-mesjaca_n3228496",
-   "x": "Оплата комунальних послуг залишається однією з найвідчутніших статей витрат для мільйонів українських родин. Проте навіть за наявності права на державну підтримку порядок нарахування коштів може суттєво відрізнятися…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228490.jpg?v=1797538134000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T19:08:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -12839,6 +13013,17 @@
   {
    "t": "З 1 січня українцям уріжуть виплати: за що спишуть до 75% пенсії",
    "s": "24 Канал",
+   "u": "https://24tv.ua/economy/ru/pensija-v-ukraine-u-kogo-budut-uderzhivat-50-s-1-janvarja-2027-goda_n3228827",
+   "x": "Українські пенсіонери можуть втратити частину виплат. Це відбувається з різних причин. Зокрема, внаслідок переплати. Чому з пенсії вирахують понад 70%, читайте далі.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228406.jpg?v=1797529378000&w=1200&h=675&fit=cover",
+   "d": "2026-12-18T17:42:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "З 1 січня українцям уріжуть виплати: за що спишуть до 75% пенсії",
+   "s": "24 Канал",
    "u": "https://24tv.ua/economy/pensiya-ukrayini-kogo-virahuyut-50-1-sichnya-2027-roku_n3228406",
    "x": "Українські пенсіонери можуть втратити частину виплат. Це відбувається з різних причин. Зокрема, внаслідок переплати. Чому з пенсії вирахують понад 70%, читайте далі.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228406.jpg?v=1797529378000&w=1200&h=675&fit=cover",
@@ -12846,17 +13031,6 @@
    "c": [
     "ekonomika",
     "holovne"
-   ]
-  },
-  {
-   "t": "З 1 січня українцям уріжуть виплати: за що спишуть до 75% пенсії",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/pensija-v-ukraine-u-kogo-budut-uderzhivat-50-s-1-janvarja-2027-goda_n3228827",
-   "x": "Українські пенсіонери можуть втратити частину виплат. Це відбувається з різних причин. Зокрема, внаслідок переплати. Чому з пенсії вирахують понад 70%, читайте далі.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228406.jpg?v=1797529378000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T17:42:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -13684,7 +13858,7 @@
   {
    "t": "Заправлятися стало дешевше: скільки тепер коштує повний бак бензину",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/de-naydeshevshiy-benzin-95-aktualni-tsini-azs-ukrayini-grudni_n3228430",
+   "u": "https://24tv.ua/economy/ru/gde-samyj-deshevyj-benzin-95-aktualnye-ceny-azs-ukrainy-dekabre_n3228828",
    "x": "У грудні в Україні продовжує знижуватися вартість бензину А-95. Розповідаємо, скільки зараз коштує літр пального на українських АЗС, як змінилися ціни у поточному місяці та де водіям заправитися дешевше.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228430.jpg?v=1797592599000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T17:00:00+00:00",
@@ -13697,7 +13871,7 @@
   {
    "t": "Заправлятися стало дешевше: скільки тепер коштує повний бак бензину",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/gde-samyj-deshevyj-benzin-95-aktualnye-ceny-azs-ukrainy-dekabre_n3228828",
+   "u": "https://24tv.ua/economy/de-naydeshevshiy-benzin-95-aktualni-tsini-azs-ukrayini-grudni_n3228430",
    "x": "У грудні в Україні продовжує знижуватися вартість бензину А-95. Розповідаємо, скільки зараз коштує літр пального на українських АЗС, як змінилися ціни у поточному місяці та де водіям заправитися дешевше.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228430.jpg?v=1797592599000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T17:00:00+00:00",
@@ -14395,7 +14569,7 @@
   {
    "t": "Безкоштовний транспорт у Харкові: що нова програма змінює для міста",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/bezkoshtovniy-proyizd-harkovi-shho-zminitsya-misti_n3229059",
+   "u": "https://24tv.ua/economy/ru/besplatnyj-proezd-harkove-chto-izmenitsja-gorode_n3229083",
    "x": "Утримання нульового тарифу в міському транспорті прифронтового обласного центру вимагає фінансового ресурсу. Навантаження на місцевий бюджет суттєво зменшиться завдяки новому механізму державної підтримки.",
    "i": "https://24tv.ua/resources/photos/news/202612/3229059.jpg?v=1797610985000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T16:24:00+00:00",
@@ -14410,7 +14584,7 @@
   {
    "t": "Безкоштовний транспорт у Харкові: що нова програма змінює для міста",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/besplatnyj-proezd-harkove-chto-izmenitsja-gorode_n3229083",
+   "u": "https://24tv.ua/economy/bezkoshtovniy-proyizd-harkovi-shho-zminitsya-misti_n3229059",
    "x": "Утримання нульового тарифу в міському транспорті прифронтового обласного центру вимагає фінансового ресурсу. Навантаження на місцевий бюджет суттєво зменшиться завдяки новому механізму державної підтримки.",
    "i": "https://24tv.ua/resources/photos/news/202612/3229059.jpg?v=1797610985000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T16:24:00+00:00",
@@ -14473,7 +14647,7 @@
   {
    "t": "\"Вряди-годи\" чи \"в ряди годи\": правопис цікавого українського слова",
    "s": "24 Канал",
-   "u": "https://24tv.ua/education/ru/vrjadi-godi-rjadi-godi-pravilno-pisat-jeto-slovo-pochemu_n3229078",
+   "u": "https://24tv.ua/education/vryadi-godi-ryadi-godi-yak-pravilno-pisati-slovo-chomu_n3229062",
    "x": "В українській є чимало прислівників, написання яких не завжди можна визначити на слух. \"Вряди-годи\" – один із них. Хоча вислів здається простим, у його написанні часто припускаються помилок.",
    "i": "https://24tv.ua/resources/photos/news/202612/3229062.jpg?v=1797609907000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T16:21:00+00:00",
@@ -14485,7 +14659,7 @@
   {
    "t": "\"Вряди-годи\" чи \"в ряди годи\": правопис цікавого українського слова",
    "s": "24 Канал",
-   "u": "https://24tv.ua/education/vryadi-godi-ryadi-godi-yak-pravilno-pisati-slovo-chomu_n3229062",
+   "u": "https://24tv.ua/education/ru/vrjadi-godi-rjadi-godi-pravilno-pisat-jeto-slovo-pochemu_n3229078",
    "x": "В українській є чимало прислівників, написання яких не завжди можна визначити на слух. \"Вряди-годи\" – один із них. Хоча вислів здається простим, у його написанні часто припускаються помилок.",
    "i": "https://24tv.ua/resources/photos/news/202612/3229062.jpg?v=1797609907000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T16:21:00+00:00",
@@ -14509,7 +14683,7 @@
   {
    "t": "Європа попрощається з російським газом посеред зими, але буде важко",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/zaborona-rosiyskogo-spg-yes-chomu-yevropi-bude-skladno-bez-gazu_n3229055",
+   "u": "https://24tv.ua/economy/ru/zapret-na-postavki-rossijskogo-spg-v-es-pochemu-evrope-budet-slozhno-obojtis-bez-gaza-iz-rossii_n3229079",
    "x": "Європейський Союз завершує підготовку до відмови від російського скрапленого газу. Заборона запрацює в розпал опалювального сезону і стане справжнім випробуванням для країн блоку.",
    "i": "https://24tv.ua/resources/photos/news/202612/3229055.jpg?v=1797608273000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T16:16:00+00:00",
@@ -14521,7 +14695,7 @@
   {
    "t": "Європа попрощається з російським газом посеред зими, але буде важко",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/zapret-na-postavki-rossijskogo-spg-v-es-pochemu-evrope-budet-slozhno-obojtis-bez-gaza-iz-rossii_n3229079",
+   "u": "https://24tv.ua/economy/zaborona-rosiyskogo-spg-yes-chomu-yevropi-bude-skladno-bez-gazu_n3229055",
    "x": "Європейський Союз завершує підготовку до відмови від російського скрапленого газу. Заборона запрацює в розпал опалювального сезону і стане справжнім випробуванням для країн блоку.",
    "i": "https://24tv.ua/resources/photos/news/202612/3229055.jpg?v=1797608273000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T16:16:00+00:00",
@@ -14936,7 +15110,7 @@
   {
    "t": "Зарплати за кордоном у рази вищі: скільки пропонують українцям у Європі та Ізраїлі",
    "s": "24 Канал",
-   "u": "https://24tv.ua/business/zarplati-za-kordonom-2026-rotsi-skilki-platyat-ukrayintsyam-polshhi_n3228882",
+   "u": "https://24tv.ua/business/ru/zarplaty-za-rubezhom-v-2026-godu-skolko-platjat-ukraincam-v-polshe-i-germanii_n3228892",
    "x": "Працевлаштування за межами країни залишається затребуваним способом заробітку для українців, які шукають вищі доходи. Напередодні зими експерти фіксують відновлення попиту на сезонну зайнятість.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228882.jpg?v=1797597886000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T16:00:00+00:00",
@@ -14948,7 +15122,7 @@
   {
    "t": "Зарплати за кордоном у рази вищі: скільки пропонують українцям у Європі та Ізраїлі",
    "s": "24 Канал",
-   "u": "https://24tv.ua/business/ru/zarplaty-za-rubezhom-v-2026-godu-skolko-platjat-ukraincam-v-polshe-i-germanii_n3228892",
+   "u": "https://24tv.ua/business/zarplati-za-kordonom-2026-rotsi-skilki-platyat-ukrayintsyam-polshhi_n3228882",
    "x": "Працевлаштування за межами країни залишається затребуваним способом заробітку для українців, які шукають вищі доходи. Напередодні зими експерти фіксують відновлення попиту на сезонну зайнятість.",
    "i": "https://24tv.ua/resources/photos/news/202612/3228882.jpg?v=1797597886000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T16:00:00+00:00",
@@ -15043,175 +15217,6 @@
    "d": "2026-12-18T15:58:00+00:00",
    "c": [
     "sport",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Без Світоліної та Костюк: п'ять українок увійшли до заявки парного розряду Australian Open-2027",
-   "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/ru/otkrytyj-chempionat-avstralii-2027-goda-stal-izvesten-sostav-uchastnikov-parnogo-razrjada-kto-budet-predstavljat-ukrainu_n3228935",
-   "x": "Організатори Відкритого чемпіонату Австралії з тенісу оприлюднили список учасниць парного турніру 2027 року. До нього увійшли п'ять представниць України.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228919.jpg?v=1797600549000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T15:58:00+00:00",
-   "c": [
-    "holovne",
-    "sport"
-   ]
-  },
-  {
-   "t": "Українська діаспора стає головним мостом для майбутніх інвестицій у відбудову – гендиректорка МОМ",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/investments/1254839.html",
-   "x": "Генеральна директорка Міжнародної організації міграції (МОМ) Емі Поуп (Amy Pope) відзначила велику роль української діаспори в інтеграції українців за кордоном, підтримці зв'язків з Україною, а також зацікавленість в…",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/ldxfs/WFs9M0DtI_Ur.jpg",
-   "d": "2026-12-18T15:56:27+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "\"Є кілька додаткових варіантів\": Зеленський розповів про призначення посла України в США",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/priznachennya-posla-ukrayini-ssha-shho-vidpoviv-zelenskiy_n3229051",
-   "x": "Зеленський має кілька кандидатур на посаду посла України у Сполучених Штатах Америки. Він анонсував зустрічі з дипломатами вже за кілька днів, після чого очікується низка кадрових рішень.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229051.jpg?v=1797609217000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T15:54:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "\"Є кілька додаткових варіантів\": Зеленський розповів про призначення посла України в США",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/naznachenie-posla-ukrainy-v-ssha-chto-otvetil-zelenskij_n3229063",
-   "x": "Зеленський має кілька кандидатур на посаду посла України у Сполучених Штатах Америки. Він анонсував зустрічі з дипломатами вже за кілька днів, після чого очікується низка кадрових рішень.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229051.jpg?v=1797609217000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T15:54:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Повернувся з фронту та відкрив власну справу: історія ветерана Антона Трояна з Новоселівки, що біля Чернігова",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1467060-povernuvsa-z-frontu-ta-vidkriv-vlasnu-spravu-istoria-veterana-antona-troana-z-novoselivki-so-bila-cernigova/",
-   "x": "До повномасштабного вторгнення Антон мав власну птахоферму у Новоселівці. Не покинув її і в період активних бойових дій у лютому-березні 2022 року, коли армія РФ штурмувала село, щоб прорватися до міста",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T15:53:50+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
-   ]
-  },
-  {
-   "t": "Військові РФ FPV-дроном убили водія \"Донецькоблгазу\" та тяжко поранили іншого працівника",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1254840.html",
-   "x": "Унаслідок атаки РФ FPV-дроном на автомобіль \"Донецькоблгазу\" загинув водій, інший правцівник компанії важко поранений, повідомив т.в.о.",
-   "d": "2026-12-18T15:53:49+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
-   ]
-  },
-  {
-   "t": "У Києві до кінця року встановлять п'ять із 22 мобільних укриттів від литовських партнерів – Кличко",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1254905.html",
-   "x": "У Києві розпочали монтаж другого мобільного укриття з 22, які столиці надають литовські партнери, до кінця року планують встановити п'ять таких споруд, повідомив міський голова Віталій Кличко.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/11/ivykz/PAOSszE8rmH9.jpg",
-   "d": "2026-12-18T15:53:04+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Молдова може підписати договір про вступ до ЄС у 2028 році",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467391-moldova-moze-pidpisati-dogovir-pro-vstup-do-es-u-2028-roci/",
-   "x": "Єврокомісарка Марта Кос назвала реалістичним підписання договору про вступ Молдови до ЄС у 2028 році. У 2027 році країна може закрити до 25 переговорних розділів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T15:52:42+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Ворог кардинально змінив тактику: зенітник \"Брамс\" розповів про загрози в небі",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/military/vorog-kardinalno-zminiv-taktiku-zenitnik-sergiy-brams-rozpoviv_n3229056",
-   "x": "Російські загарбники суттєво змінили тактику повітряних ударів по Україні, поєднуючи новітні типи озброєння з масованими комбінованими атаками. Проте протиповітряна оборона адаптується до нових викликів та ліквідує…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229056.jpg?v=1797608338000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T15:52:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Ворог кардинально змінив тактику: зенітник \"Брамс\" розповів про загрози в небі",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/military/ru/vrag-kardinalno-izmenil-taktiku-zenitchik-sergej-brams-rasskazal_n3229061",
-   "x": "Російські загарбники суттєво змінили тактику повітряних ударів по Україні, поєднуючи новітні типи озброєння з масованими комбінованими атаками. Проте протиповітряна оборона адаптується до нових викликів та ліквідує…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229056.jpg?v=1797608338000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T15:52:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Путін уп'яте за рік збільшив чисельність російської армії й доручив підготувати інфраструктуру на кордонах із НАТО",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467371-putin-upate-za-rik-zbilsiv-ciselnist-rosijskoi-armii-i-doruciv-pidgotuvati-infrastruktura-na-kordonah-z-nato/",
-   "x": "Очільник Кремля Володимир Путін збільшив чисельність Збройних сил Росії ще на 2200 осіб. Він також доручив підготувати військову інфраструктуру для розгортання додаткових військ поблизу кордонів нових членів НАТО",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T15:50:45+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Росіяни атакували школу на Вінниччині: постраждали хлопець і дівчина – ОВА",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/18/8068398/",
-   "x": "Російські війська атакували школу на Вінниччині, пошкодивши спортзал. Двох постраждалих доставили до лікарні.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/5/980044/4535af37dfeade0f0cb6a36a4e40c413.jpeg",
-   "d": "2026-12-18T15:50:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ],
-   "r": [
-    "vinnytsia"
-   ]
-  },
-  {
-   "t": "\"Лляний\", \"ссавець\", \"ззаду\": 6 українських слів, у написанні яких легко припуститися помилки",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/education/ru/vvichlivij-vvecheri-zzadu-zzovni-ssavec-lljanij-pochemu-jetih_n3229054",
-   "x": "Дві однакові літери на початку слова – незвичне видовище. Рука так і тягнеться прибрати одну з них або засумніватися, чи справді потрібні обидві.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228864.jpg?v=1797597333000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T15:49:00+00:00",
-   "c": [
-    "osvita",
-    "holovne"
-   ]
-  },
-  {
-   "t": "\"Лляний\", \"ссавець\", \"ззаду\": 6 українських слів, у написанні яких легко припуститися помилки",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/education/vvichliviy-vvecheri-zzadu-zzovni-ssavets-llyaniy-chomu-tsih-slovah_n3228864",
-   "x": "Дві однакові літери на початку слова – незвичне видовище. Рука так і тягнеться прибрати одну з них або засумніватися, чи справді потрібні обидві.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228864.jpg?v=1797597333000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T15:49:00+00:00",
-   "c": [
-    "osvita",
     "holovne"
    ]
   }
