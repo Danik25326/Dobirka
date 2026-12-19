@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:40:40+00:00",
+ "updated": "2026-12-19T02:50:40+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -422,6 +422,22 @@
  ],
  "items": [
   {
+   "t": "У Луцьку прогриміли вибухи: Волинь продовжують атакувати безпілотники",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/vibuhi-lutsku-19-grudnya-volin-atakuvali-vorozhi-bezpilotniki_n3229235",
+   "x": "Російська армія атакувала Захід України реактивними безпілотниками вночі 19 грудня. У Луцьку прогриміла серія вибухів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229235.jpg?v=1797648057000&w=1200&h=675&fit=cover",
+   "d": "2026-12-19T02:48:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ],
+   "r": [
+    "volyn"
+   ]
+  },
+  {
    "t": "19 грудня 1915 – дебют \"Чорного квадрата\": чому полотно українця назвали кінцем мистецтва",
    "s": "24 Канал",
    "u": "https://24tv.ua/history/kinets-mistetstva-noviy-pochatok-istoriya-chornogo-kvadrata-malevicha_n3229229",
@@ -578,6 +594,17 @@
    "x": "Одним із найбільших викликів у боротьбі з реактивними БпЛА залишається їхня висока швидкість. Через це військовослужбовцям складно вчасно навести на ціль засоби перехоплення.",
    "i": "https://24tv.ua/resources/photos/news/202612/3229147.jpg?v=1797619009000&w=1200&h=675&fit=cover",
    "d": "2026-12-19T00:27:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У Швеції засудили вчительку, яка заклеювала рот дітям скотчем",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467474-u-svecii-zasudili-vcitelku-aka-zakleuvala-rot-ditam-skotcem/",
+   "x": "Вчительку у Швеції визнали винною у домагання через те, що вона заклеювала роти кільком вихованцям дошкільного закладу. Таким чином вона намагалась підтримувати дисципліну в групі, віком 5-6 років",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T00:09:57+00:00",
    "c": [
     "holovne"
    ]
@@ -869,17 +896,6 @@
    ]
   },
   {
-   "t": "У Швеції засудили вчительку, яка заклеювала рот дітям скотчем",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467474-u-svecii-zasudili-vcitelku-aka-zakleuvala-rot-ditam-skotcem/",
-   "x": "Вчительку у Швеції визнали винною у домагання через те, що вона заклеювала роти кільком вихованцям дошкільного закладу. Таким чином вона намагалась підтримувати дисципліну в групі, віком 5-6 років",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T22:09:57+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Україну накриває нова атака БпЛА, постраждали Запоріжжя й Харків: де оголосили тривогу",
    "s": "24 Канал",
    "u": "https://24tv.ua/ataka-shahediv-ukrayinu-19-grudnya-de-ye-zagroza-shho-vidomo_n3229187",
@@ -971,6 +987,7 @@
    "t": "Швейцарія виділить майже 1,6 млн євро на допомогу енергетиці та водопостачанню Києва",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068454/",
+   "i": "https://img.eurointegration.com.ua/images/doc/0/c/0c7597d-switzerland.png",
    "d": "2026-12-18T21:43:00+00:00",
    "c": [
     "holovne",
@@ -1123,6 +1140,7 @@
    "t": "У Болгарії заявили, що не блокуватимуть вступ України до ЄС, але країна має відповідати вимогам",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068452/",
+   "i": "https://img.eurointegration.com.ua/images/doc/9/3/9348096-bulgaria-resize.png",
    "d": "2026-12-18T21:12:00+00:00",
    "c": [
     "holovne",
@@ -1859,6 +1877,7 @@
    "t": "Португалія прискорює процедуру в’їзду кваліфікованих мігрантів на тлі дефіциту робочої сили",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068448/",
+   "i": "https://img.eurointegration.com.ua/images/doc/f/e/fe8fbe6-portugal-resize.png",
    "d": "2026-12-18T19:50:00+00:00",
    "c": [
     "holovne",
@@ -2244,6 +2263,7 @@
    "t": "У Вільнюсі знайшли тіло колишньої політув'язненої з Білорусі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/18/8068446/",
+   "i": "https://img.eurointegration.com.ua/images/doc/3/3/339fc50-939709572-2438251203663726-5911685099367973266-n.jpg",
    "d": "2026-12-18T19:17:00+00:00",
    "c": [
     "holovne",
@@ -7640,20 +7660,20 @@
    "v": 1
   },
   {
-   "t": "Не лише семаглутид: у США схвалили новий препарат для схуднення із ще однією діючою речовиною",
+   "t": "Вічне теперішнє і мистецтво застрягання",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/health/u-ssha-shvalili-noviy-kombinovaniy-preparat-dlya-shudnennya-319863/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/d/9/153609/d91c0f163825138ccefe4ecd39c75a9b.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/vistavka-v-dnipri-yak-mistectvo-uyavlyaye-maybutnye-pislya-viyni-319864/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/7/0/153605/7053d50e523ccf0992fea26eafa5b361.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-18T14:30:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Вічне теперішнє і мистецтво застрягання",
+   "t": "Не лише семаглутид: у США схвалили новий препарат для схуднення із ще однією діючою речовиною",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/vistavka-v-dnipri-yak-mistectvo-uyavlyaye-maybutnye-pislya-viyni-319864/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/7/0/153605/7053d50e523ccf0992fea26eafa5b361.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/health/u-ssha-shvalili-noviy-kombinovaniy-preparat-dlya-shudnennya-319863/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/d/9/153609/d91c0f163825138ccefe4ecd39c75a9b.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-18T14:30:00+00:00",
    "c": [
     "zhyttia"
@@ -12530,8 +12550,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3228752.jpg?v=1797591553000&w=1200&h=675&fit=cover",
    "d": "2026-12-18T11:06:00+00:00",
    "c": [
-    "viyna",
     "ekonomika",
+    "viyna",
     "holovne"
    ]
   },
@@ -15106,17 +15126,6 @@
    "c": [
     "ekonomika",
     "holovne"
-   ]
-  },
-  {
-   "t": "Інфляція може знову прискоритися: найбільша економіка Європи б'є трирічний рекорд",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/ceny-proizvoditelej-v-germanii-pochemu-rekordnyj-rost-mozhet-uskorit-infljaciju_n3228667",
-   "x": "Подорожчання енергоносіїв створює нові ризики для європейської економіки. У Німеччині ціни на продукцію промислових підприємств різко підскочили, що може розкрутити інфляцію у наступні місяці.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228636.jpg?v=1797582593000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T09:03:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   }
  ]
