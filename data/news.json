@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:01:18+00:00",
+ "updated": "2026-12-20T22:10:57+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -278,35 +278,6 @@
    "d": "2026-12-20T16:30:00+00:00"
   },
   {
-   "t": "Румунські винищувачі знищили безпілотник над Чорним морем",
-   "u": "https://zn.ua/ukr/europe/rumunski-vinishchuvachi-znishchili-bezpilotnik-nad-chornim-morem.html",
-   "i": "https://zn.ua/img/article/7117/1_main.webp",
-   "n": 5,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/europe/rumunski-vinishchuvachi-znishchili-bezpilotnik-nad-chornim-morem.html"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1255144.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/rumuniya-zbila-dron-nad-chornim-morem-19-grudnya-shho-vidomo_n3229447"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/19/8068526/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252518/"
-    }
-   ],
-   "d": "2026-12-19T18:46:00+00:00"
-  },
-  {
    "t": "Канада ухвалила рішення, що дозволить залучити близько $3,15 млрд підтримки України – Зеленський",
    "u": "https://www.pravda.com.ua/news/2026/12/20/8068644/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/3/981141/934c3caf5766beecac951bd524bb3f38.jpeg",
@@ -430,9 +401,82 @@
     }
    ],
    "d": "2026-12-20T11:50:00+00:00"
+  },
+  {
+   "t": "Спікер парламенту Чехії хоче заборонити продаж житла українцям",
+   "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/chehiyi-zaklikali-zaboroniti-prodazh-kvartir-ukrayintsyam-zayava_n3229507"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/19/8068534/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252523/"
+    }
+   ],
+   "d": "2026-12-19T22:22:50+00:00"
   }
  ],
  "items": [
+  {
+   "t": "\"Шахеди\" атакують Україну: де пролітають російські БпЛА",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ataka-shahedami-21-grudnya-de-lunayut-vibuhi-yaki-naslidki_n3229874",
+   "x": "Російські війська продовжують масовану атаку ударними безпілотниками по Україні. Повітряну загрозу фіксували одразу в кількох областях",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229874.jpg?v=1797792491000&w=1200&h=675&fit=cover",
+   "d": "2026-12-20T22:04:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Наступ та звільнення біля Великої Новосілки, зачистка Добропілля. Фронт на Донеччині та Луганщині 21 грудня 2026 року",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1459605-nastup-ta-zvilnenna-bila-velikoi-novosilki-zacistka-dobropilla-front-na-doneccini-ta-lugansini-21-grudna-2026-roku/",
+   "x": "Хроніка боїв на фронті в Донецькій та Луганській областях, дані Генштабу у грудні 2026, мапа і ситуація на фронті, чи захопили Костянтинівку, що на Покровському напрямку, звільнення біля Лимана — фото, відео, коментарі…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-20T22:03:55+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "luhansk"
+   ]
+  },
+  {
+   "t": "ШІ-відповіді Google забирають у медіа читачів і гроші — WP",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/TECHNOLOGIES/shi-vidpovidi-google-zabirajut-u-media-chitachiv-i-hroshi-wp.html",
+   "x": "Готовий огляд у пошуку заощаджує час, але сайти, що збирають інформацію, лишаються без переходів, реклами й заробітку.",
+   "i": "https://zn.ua/img/article/7118/61_main.webp",
+   "d": "2026-12-20T22:03:30+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Двоє боксерів під час бою в Англії одночасно відправили один одного в нокдаун",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/SPORT/dvoje-bokseriv-pid-chas-pojedinku-v-anhliji-odnochasno-vidpravili-odin-odnoho-v-nokdaun.html",
+   "x": "У підсумку суддя зумів визначити переможця.",
+   "i": "https://zn.ua/img/article/7118/63_main.webp",
+   "d": "2026-12-20T22:03:13+00:00",
+   "c": [
+    "statti"
+   ]
+  },
   {
    "t": "Трамп повідомив про підготовку засекреченого звіту про фальсифікації на виборах та іноземне втручання",
    "s": "Інтерфакс-Україна",
@@ -506,17 +550,6 @@
    ]
   },
   {
-   "t": "Український волейболіст вчетверте виграв клубний чемпіонат світу у складі італійського клубу",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/SPORT/ukrajinskij-volejbolist-vchetverte-vihrav-klubnij-chempionat-svitu-u-skladi-italijskoho-klubu.html",
-   "x": "Лідер збірної України здобув черговий трофей.",
-   "i": "https://zn.ua/img/article/7118/57_main.webp",
-   "d": "2026-12-20T21:39:37+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
    "t": "Пенсія та зарплата одночасно: чи дозволяє закон отримувати два доходи",
    "s": "24 Канал",
    "u": "https://financy.24tv.ua/pensiya-zarplata-odnochasno-mozhna-otrimuvati-dvi-viplati-2026_n3229904",
@@ -525,6 +558,17 @@
    "d": "2026-12-20T21:39:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Український волейболіст вчетверте виграв клубний чемпіонат світу у складі італійського клубу",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/SPORT/ukrajinskij-volejbolist-vchetverte-vihrav-klubnij-chempionat-svitu-u-skladi-italijskoho-klubu.html",
+   "x": "Лідер збірної України здобув черговий трофей.",
+   "i": "https://zn.ua/img/article/7118/57_main.webp",
+   "d": "2026-12-20T21:39:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -566,7 +610,7 @@
    "u": "https://zn.ua/ukr/SPORT/manchester-junajted-prohrav-arsenalu-i-opustivsja-na-ostannje-mistse-v-apl.html",
    "x": "Лондонці при цьому зміцнили своє лідерство.",
    "i": "https://zn.ua/img/article/7118/55_main.webp",
-   "d": "2026-12-20T21:17:55+00:00",
+   "d": "2026-12-20T21:17:00+00:00",
    "c": [
     "statti"
    ]
@@ -1405,17 +1449,6 @@
    ]
   },
   {
-   "t": "\"Шахеди\" атакують Україну: де пролітають російські БпЛА",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ataka-shahedami-21-grudnya-de-lunayut-vibuhi-yaki-naslidki_n3229874",
-   "x": "Російські війська продовжують масовану атаку ударними безпілотниками по Україні. Повітряну загрозу фіксували одразу в кількох областях",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229874.jpg?v=1797792491000&w=1200&h=675&fit=cover",
-   "d": "2026-12-20T18:57:21+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Понад 8,5 тисячі збитих БпЛА за тиждень: зведення ЗСУ",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/war/ponad-8-5-tisjachi-zbitikh-bpla-za-tizhden-zvedennja-zsu.html",
@@ -1502,6 +1535,20 @@
    ],
    "r": [
     "odesa"
+   ]
+  },
+  {
+   "t": "На Луганщині окупанти позбавляють родини соцпідтримки за ухилення від примусової мобілізації",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1467909-na-lugansini-okupanti-pozbavlaut-rodini-socpidtrimki-za-uhilenna-vid-primusovoi-mobilizacii/",
+   "x": "Російські окупанти на Луганщині позбавляють соціальної підтримки людей, у котрих один з членів родини намагається ухилятись від призову до російської армії. Про це повідомив очільник Луганської ОДА Олексій Харченко",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-20T18:47:40+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "luhansk"
    ]
   },
   {
@@ -2490,6 +2537,7 @@
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/20/8068636/",
    "x": "У Франції затримали двох підлітків за підозрою у підготовці терористичного нападу на паризьку штаб-квартиру ультралівої партії \"Нескорена Франція\", очолюваній Жаном-Люком Меленшоном.",
+   "i": "https://img.eurointegration.com.ua/images/doc/c/0/c01a4b8-images--77-.jpeg",
    "d": "2026-12-20T17:17:00+00:00",
    "c": [
     "holovne",
@@ -2819,20 +2867,6 @@
    ]
   },
   {
-   "t": "На Луганщині окупанти позбавляють родини соцпідтримки за ухилення від примусової мобілізації",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1467909-na-lugansini-okupanti-pozbavlaut-rodini-socpidtrimki-za-uhilenna-vid-primusovoi-mobilizacii/",
-   "x": "Російські окупанти на Луганщині позбавляють соціальної підтримки людей, у котрих один з членів родини намагається ухилятись від призову до російської армії. Про це повідомив очільник Луганської ОДА Олексій Харченко",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-20T16:47:40+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "luhansk"
-   ]
-  },
-  {
    "t": "Майже 20 ударів FPV-дронами та артилерією: війська РФ атакували Нікопольський район Дніпропетровщини",
    "s": "Суспільне",
    "u": "https://suspilne.media/dnipro/1467913-majze-20-udariv-fpv-dronami-ta-artilerieu-vijska-rf-atakuvali-nikopolskij-rajon-dnipropetrovsini/",
@@ -2982,6 +3016,17 @@
    "v": 1
   },
   {
+   "t": "Росія підірвала Сербію, Залужний отримав відмову, Венса освистали: новини вихідних",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/20/7252557/",
+   "x": "У Конгресі США прогнозують широку підтримку нової військової допомоги Україні, а Нідерланди хочуть взяти на себе ремонт українських F-16 через затримки в Бельгії.",
+   "i": "https://img.eurointegration.com.ua/images/doc/0/0/0020cde-------1.jpg",
+   "d": "2026-12-20T16:30:00+00:00",
+   "c": [
+    "polityka"
+   ]
+  },
+  {
    "t": "Смертельна аварія у Волинській області: підполковника СБУ взяли під варту",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/UKRAINE/smertelna-avarija-u-volinskij-oblasti-pidpolkovnika-sbu-vzjali-pid-vartu.html",
@@ -2993,17 +3038,6 @@
    ],
    "r": [
     "volyn"
-   ]
-  },
-  {
-   "t": "Росія підірвала Сербію, Залужний отримав відмову, Венса освистали: новини вихідних",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/20/7252557/",
-   "x": "У Конгресі США прогнозують широку підтримку нової військової допомоги Україні, а Нідерланди хочуть взяти на себе ремонт українських F-16 через затримки в Бельгії.",
-   "i": "https://img.eurointegration.com.ua/images/doc/0/0/0020cde-------1.jpg",
-   "d": "2026-12-20T16:30:00+00:00",
-   "c": [
-    "polityka"
    ]
   },
   {
@@ -3207,6 +3241,7 @@
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/20/8068629/",
    "x": "Президент США Дональд Трамп заявив у неділю, що урядовий звіт про фальсифікації на виборах та іноземне втручання було подано вчасно, не уточнивши, про яке саме голосування йдеться.",
+   "i": "https://img.eurointegration.com.ua/images/doc/0/4/0466630-gettyimages-2308965825-20261212-203455.jpg",
    "d": "2026-12-20T16:07:00+00:00",
    "c": [
     "holovne",
@@ -3302,6 +3337,16 @@
    "v": 1
   },
   {
+   "t": "Нацбанк за тиждень продав півтора мільярда доларів валюти",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/",
+   "x": "За тиждень з 14 по 18 грудня Національний банк України продав на міжбанку 1,59 млрд дол, при цьому купив 800 тисяч дол.",
+   "d": "2026-12-20T16:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "\"Кремльов обіцяв умови\": колишній адвокат Усика розповів про дії росіян перед боєм з Гассієвим",
    "s": "24 Канал",
    "u": "https://sportnews.24tv.ua/oleksandr-usik-shho-robila-rosiyska-storona-proti-ukrayintsya_n3229786",
@@ -3311,16 +3356,6 @@
    "c": [
     "sport",
     "holovne"
-   ]
-  },
-  {
-   "t": "Нацбанк за тиждень продав півтора мільярда доларів валюти",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/",
-   "x": "За тиждень з 14 по 18 грудня Національний банк України продав на міжбанку 1,59 млрд дол, при цьому купив 800 тисяч дол.",
-   "d": "2026-12-20T16:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -3531,6 +3566,7 @@
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/20/8068627/",
    "x": "Кандидатка в президенти Франції від ультраправого \"Національного об'єднання\" Марін Ле Пен заявила, що хоче, аби російсько-українська війна завершилася мирними переговорами на \"найкращих можливих умовах\" для України.",
+   "i": "https://img.eurointegration.com.ua/images/doc/9/8/98a733d-images--74-.jpeg",
    "d": "2026-12-20T15:36:00+00:00",
    "c": [
     "holovne",
@@ -15319,43 +15355,6 @@
    "c": [
     "viyna",
     "holovne"
-   ]
-  },
-  {
-   "t": "Учені розробили тканину, здатну охолодити шкіру на 18 градусів під час сильної спеки",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/TECHNOLOGIES/vcheni-rozrobili-tkaninu-zdatnu-okholoditi-shkiru-na-18-hradusiv-pid-chas-silnoji-speki.html",
-   "x": "Потреба в таких розробках стає актуальною у світі, що нагрівається.",
-   "i": "https://zn.ua/img/article/7116/37_main.webp",
-   "d": "2026-12-19T14:35:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Румунія збила дрон над Чорним морем",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252518/",
-   "x": "Міністерство національної оборони повідомило про збиття у суботу дрона, який увійшов у повітряний простір країни.",
-   "i": "https://img.eurointegration.com.ua/images/doc/8/6/8662ad9--------.jpg",
-   "d": "2026-12-19T14:32:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "Президент Румунії заявив, що дрони, які атакували 3 комерційні судна, РФ запустила з Криму",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/19/8068519/",
-   "x": "Президент Румунії заявив про відповідальність Росії за удари безпілотників по трьох комерційних суднах у Чорному морі 18 грудня.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/0/980637/f00e6498b877fc57cd8b718b00f5fd5c.jpeg",
-   "d": "2026-12-19T14:31:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ],
-   "r": [
-    "crimea"
    ]
   }
  ]
