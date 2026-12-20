@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:30:57+00:00",
+ "updated": "2026-12-20T03:40:40+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -282,6 +282,31 @@
    "d": "2026-12-19T08:59:00+00:00"
   },
   {
+   "t": "Через російську атаку в Дніпровському районі Запоріжжя 1 людина загинула, 8 постраждали",
+   "u": "https://www.pravda.com.ua/news/2026/12/20/8068556/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/5/980835/a5e67ef2011cd86f263371daefc1a5d9.jpeg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/20/8068556/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1255156.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/zaporizhzhia/1467535-rosiani-atakuvali-dniprovskij-rajon-zaporizza-vranci-19-grudna-naslidki/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/rosijani-atakuvali-dva-rajoni-zaporizhzhja-zahinula-ljudina-je-poraneni.html"
+    }
+   ],
+   "d": "2026-12-20T02:35:00+00:00"
+  },
+  {
    "t": "Спікер парламенту Чехії хоче заборонити продаж житла українцям",
    "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -405,34 +430,20 @@
     }
    ],
    "d": "2026-12-19T10:34:09+00:00"
-  },
-  {
-   "t": "ЗМІ повідомили про відставку Залужного з посади посла в Британії",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252490/",
-   "i": "https://img.eurointegration.com.ua/images/doc/9/4/9436d88-69741824-605.jpg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252490/"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1467427-zaluznij-podav-zaavu-pro-zvilnenna-z-posadi-posla-ukraini-u-velikij-britanii/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/POLITICS/zaluzhnij-ide-z-posadi-posla-u-britaniji-zajavu-vzhe-napisano.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/op-prokomentuvali-zayavi-pro-vidstavku-zaluzhnogo_n3229128"
-    }
-   ],
-   "d": "2026-12-18T18:29:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Кремлівська матрьошка: нова стратегія війни",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/articles/2026/12/20/8068253/",
+   "x": "Росія змінює тактику війни, намагаючись фінансово задушити Україну. Політика ультраправих у Європі та ключові ризики для українського бюджету 2027 року.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/9/979595/e94d387a01d7c6aa33f7e84087b1bbff.jpeg",
+   "d": "2026-12-20T03:30:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
   {
    "t": "Росіяни вдарили по Харкову, постраждали двоє людей – мер",
    "s": "Інтерфакс-Україна",
@@ -515,7 +526,7 @@
    ]
   },
   {
-   "t": "Російьский бойовий дрон вдарив по Харкову: двоє постраждалих",
+   "t": "Російський бойовий дрон вдарив по Харкову: 7 постраждалих, зокрема троє дітей",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/20/8068555/",
    "x": "Вночі 20 грудня російський дрон атакував Основʼянський район Харкова – постраждали двоє людей, повідомив мер Ігор Терехов.",
@@ -552,20 +563,6 @@
    ]
   },
   {
-   "t": "Масована атака дронів на Харків: у місті було чути серію вибухів уночі 20 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1467741-masovana-ataka-droniv-na-harkiv-u-misti-bulo-cuti-seriu-vibuhiv-unoci-20-grudna/",
-   "x": "Уночі 20 грудня 2026 року російські війська атакували Харків ударними дронами типу «Шахед». З 04:20 до 04:24 у місті пролунали щонайменше сім вибухів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-20T02:39:29+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
    "t": "Антиурядовий протест в Албанії: демонстранти підпалили вхід до штаб-квартири правлячої партії",
    "s": "Суспільне",
    "u": "https://suspilne.media/1467740-antiuradovij-protest-v-albanii-demonstranti-pidpalili-vhid-do-stab-kvartiri-pravlacoi-partii/",
@@ -574,6 +571,21 @@
    "d": "2026-12-20T02:39:15+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Через російську атаку в Дніпровському районі Запоріжжя 1 людина загинула, 8 постраждали",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/20/8068556/",
+   "x": "Унаслідок обстрілу Дніпровського району Запоріжжя 19 грудня постраждали 8 осіб, одна людина загинула. Серед поранених шестеро жінок і двоє чоловіків.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/5/980835/a5e67ef2011cd86f263371daefc1a5d9.jpeg",
+   "d": "2026-12-20T02:35:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ],
+   "r": [
+    "zaporizhzhia"
    ]
   },
   {
@@ -697,6 +709,20 @@
    "d": "2026-12-20T00:49:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Масована атака дронів на Харків: у місті було чути серію вибухів уночі 20 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1467741-masovana-ataka-droniv-na-harkiv-u-misti-bulo-cuti-seriu-vibuhiv-unoci-20-grudna/",
+   "x": "Уночі 20 грудня 2026 року російські війська атакували Харків ударними дронами типу «Шахед». З 04:20 до 04:24 у місті пролунали щонайменше сім вибухів",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-20T00:39:29+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
    ]
   },
   {
@@ -865,7 +891,6 @@
    "t": "Франція готова надати Румунії додаткову підтримку після російських атак на судна",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/20/8068549/",
-   "i": "https://img.eurointegration.com.ua/images/doc/9/b/9b1e6b8-fwedas.jpg",
    "d": "2026-12-19T22:43:00+00:00",
    "c": [
     "holovne",
@@ -1002,7 +1027,6 @@
    "t": "У Німеччині у швидкісному потязі з 380 пасажирами спалахнула пожежа",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/19/8068547/",
-   "i": "https://img.eurointegration.com.ua/images/doc/e/f/ef58584---.jpg",
    "d": "2026-12-19T21:56:00+00:00",
    "c": [
     "holovne",
@@ -1138,7 +1162,6 @@
    "t": "Президентка Естонії затвердила обмеження купівлі нерухомості громадянами РФ і Білорусі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/19/8068546/",
-   "i": "https://img.eurointegration.com.ua/images/doc/5/6/563b895----.jpg",
    "d": "2026-12-19T21:16:00+00:00",
    "c": [
     "holovne",
@@ -1342,17 +1365,6 @@
    ]
   },
   {
-   "t": "«Готовий до таких поєдинків». Перші слова Олександра Хижняка після першого захисту чемпіонського титулу",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1467719-gotovij-do-takih-poedinkiv-persi-slova-oleksandra-hiznaka-pisla-persogo-zahistu-cempionskogo-titulu/",
-   "x": "Олександр Хижняк: український боксер, захист чемпіонського звання, вечір боксу Олександра Усика, коментар боксера після перемоги в бою",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T20:36:36+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Український боксер Хижняк впевнено провів перший захист титулу у Львові",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/SPORT/ukrajinskij-bokser-khizhnjak-vpevneno-proviv-pershij-zakhist-titulu-u-lvovi.html",
@@ -1485,20 +1497,6 @@
    "d": "2026-12-19T20:13:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "«Важко повертатися». Лапін прокоментував перемогу на вечорі боксу Усика і назвав кар'єрні плани",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1467715-vazko-povertatisa-lapin-prokomentuvav-peremogu-na-veceri-boksu-usika-i-nazvav-karerni-plani/",
-   "x": "Даніель Лапін: український боксер, вечір боксу Олександра Усика, перемога у Львові, ексклюзивний коментар боксера після перемоги в бою",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T20:12:40+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "lviv"
    ]
   },
   {
@@ -2052,7 +2050,6 @@
    "t": "У НАТО відреагували на заяву Румунії, що судна у Чорному морі атакувала Росія",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/19/8068538/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/0/4033259-----.jpg",
    "d": "2026-12-19T18:49:00+00:00",
    "c": [
     "holovne",
@@ -2109,6 +2106,21 @@
    "d": "2026-12-19T18:47:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Без дощу та снігу. Прогноз погоди на 20 грудня для Донецької та Луганської областей",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1467595-bez-dosu-ta-snigu-prognoz-pogodi-na-20-grudna-dla-doneckoi-ta-luganskoi-oblastej/",
+   "x": "У неділю, 20 грудня, у Донецькій та Луганській областях очікується переважно хмарна погода. Температура повітря коливатиметься поблизу нуля, вночі зберігатимуться морози. Місцями можливі невеликі опади, тумани та…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T18:46:35+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "luhansk"
    ]
   },
   {
@@ -2174,6 +2186,17 @@
    ],
    "r": [
     "dnipro"
+   ]
+  },
+  {
+   "t": "«Готовий до таких поєдинків». Перші слова Олександра Хижняка після першого захисту чемпіонського титулу",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1467719-gotovij-do-takih-poedinkiv-persi-slova-oleksandra-hiznaka-pisla-persogo-zahistu-cempionskogo-titulu/",
+   "x": "Олександр Хижняк: український боксер, захист чемпіонського звання, вечір боксу Олександра Усика, коментар боксера після перемоги в бою",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T18:36:36+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2499,6 +2522,20 @@
    ],
    "r": [
     "kharkiv"
+   ]
+  },
+  {
+   "t": "«Важко повертатися». Лапін прокоментував перемогу на вечорі боксу Усика і назвав кар'єрні плани",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1467715-vazko-povertatisa-lapin-prokomentuvav-peremogu-na-veceri-boksu-usika-i-nazvav-karerni-plani/",
+   "x": "Даніель Лапін: український боксер, вечір боксу Олександра Усика, перемога у Львові, ексклюзивний коментар боксера після перемоги в бою",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T18:12:40+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "lviv"
    ]
   },
   {
@@ -3384,21 +3421,6 @@
    ],
    "r": [
     "dnipro"
-   ]
-  },
-  {
-   "t": "Без дощу та снігу. Прогноз погоди на 20 грудня для Донецької та Луганської областей",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1467595-bez-dosu-ta-snigu-prognoz-pogodi-na-20-grudna-dla-doneckoi-ta-luganskoi-oblastej/",
-   "x": "У неділю, 20 грудня, у Донецькій та Луганській областях очікується переважно хмарна погода. Температура повітря коливатиметься поблизу нуля, вночі зберігатимуться морози. Місцями можливі невеликі опади, тумани та…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T16:46:35+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk",
-    "luhansk"
    ]
   },
   {
@@ -5330,20 +5352,20 @@
    "v": 1
   },
   {
-   "t": "Сонце заходить над Червоноградом: художник Юрій Болса і його світ",
+   "t": "Скасування НМТ: турбота про дітей чи повернення до корупції?",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/hto-takiy-yuriy-bolsa-mistectvo-chervonograd-i-suchasna-identichnist-319855/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/8/e/153618/8e83addd5a2fce7f0146f27cd76d12d7.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/columns/chomu-ne-mozhna-skasovuvati-nmt-pro-osvitu-ta-maybutnye-ukrajini-319882/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/b/5/153707/b5b4d1240d4289d18adf7472e392df2b.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-19T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Скасування НМТ: турбота про дітей чи повернення до корупції?",
+   "t": "Сонце заходить над Червоноградом: художник Юрій Болса і його світ",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/columns/chomu-ne-mozhna-skasovuvati-nmt-pro-osvitu-ta-maybutnye-ukrajini-319882/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/b/5/153707/b5b4d1240d4289d18adf7472e392df2b.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/hto-takiy-yuriy-bolsa-mistectvo-chervonograd-i-suchasna-identichnist-319855/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/8/e/153618/8e83addd5a2fce7f0146f27cd76d12d7.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-19T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15229,29 +15251,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Залужний подав у відставку з посади посла України у Великій Британії",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/op-prokomentuvali-zayavi-pro-vidstavku-zaluzhnogo_n3229128",
-   "x": "Валерій Залужний подав заяву про звільнення з посади посла України у Великій Британії. Про це стало відомо увечері 18 грудня.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229128.jpg?v=1797615627000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T17:35:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Залужний подав у відставку з посади посла України у Великій Британії",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/v-op-prokommentirovali-zajavlenija-ob-otstavke-zaluzhnogo_n3229130",
-   "x": "Валерій Залужний подав заяву про звільнення з посади посла України у Великій Британії. Про це стало відомо увечері 18 грудня.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229128.jpg?v=1797615627000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T17:35:00+00:00",
-   "c": [
-    "vazhlyve"
    ]
   }
  ]
