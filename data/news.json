@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:40:40+00:00",
+ "updated": "2026-12-20T07:50:39+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -411,28 +411,68 @@
    "d": "2026-12-20T07:35:47+00:00"
   },
   {
-   "t": "В Запоріжжі за добу загинули 4 людини, 65 поранені – ДСНС",
-   "u": "https://interfax.com.ua/news/general/1255179.html",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/lkhld/nCe1G14hMkHv.jpg",
+   "t": "Венса освистали на консервативній конференції",
+   "u": "https://www.pravda.com.ua/news/2026/12/20/8068575/",
+   "i": "https://img.eurointegration.com.ua/images/doc/c/d/cd6ca74-shutterstock-2186937103-scaled.jpg",
    "n": 3,
    "l": [
     {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1255179.html"
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/20/8068575/"
     },
     {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/20/8068556/"
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/20/7252530/"
     },
     {
      "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/rosijani-atakuvali-dva-rajoni-zaporizhzhja-zahinula-ljudina-je-poraneni.html"
+     "u": "https://zn.ua/ukr/usa/dzhej-di-vensa-osvistali-na-konferentsiji-prikhilnikiv-maga.html"
     }
    ],
-   "d": "2026-12-20T06:32:47+00:00"
+   "d": "2026-12-20T07:32:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "До лікарів звернулась 45-річна жінка після російського обстрілу Херсона",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1467777-do-likariv-zvernulas-45-ricna-zinka-pisla-rosijskogo-obstrilu-hersona/",
+   "x": "45-річна жителька Херсона звернулася до лікарні після російського обстрілу Дніпровського району 19 грудня. У неї вибухова травма, контузія і гостра реакція на стрес, лікуватиметься амбулаторно",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-20T07:43:08+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
+   "t": "Транспортні можливості для пересування незрячих по Черкасах: що надають на пільговій основі, а за що доводиться платити",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/cherkasy/1466734-transportni-mozlivosti-dla-peresuvanna-nezracih-po-cerkasah-so-nadaut-na-pilgovij-osnovi-a-za-so-dovoditsa-platiti/",
+   "x": "У Черкасах для незрячих людей та людей з порушеннями зору доступний безполтаний проїзд у громадському транспорті, а також у залізниці",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-20T07:42:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "cherkasy"
+   ]
+  },
+  {
+   "t": "Макрон уточнив, яким має бути святкове перемир'я між Україною та Росією",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/geopolitics/svyatkove-peremirya-mizh-ukrayinoyu-rosiyeyu-makron-utochniv_n3229611",
+   "x": "Макрон запропонував розширити святкове перемир'я між Україною та Росією. Французький президент наполягає, щоб припинення вогню діяло безперервно з 23 грудня до 8 січня та охоплювало Чорне море.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229611.jpg?v=1797751957000&w=1200&h=675&fit=cover",
+   "d": "2026-12-20T07:42:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
   {
    "t": "Графіки відключення світла у Житомирській області: черги на 20 грудня",
    "s": "Суспільне",
@@ -473,6 +513,15 @@
    ],
    "r": [
     "odesa"
+   ]
+  },
+  {
+   "t": "Венса освистали на консервативній конференції",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/20/8068575/",
+   "d": "2026-12-20T07:32:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -564,17 +613,6 @@
    ]
   },
   {
-   "t": "Зимові канікули: коли розпочнуться у школах",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/UKRAINE/zimovi-kanikuli-koli-rozpochnutsja-u-shkolakh.html",
-   "x": "У деяких регіонах школярі вже пішли на канікули.",
-   "i": "https://zn.ua/img/article/7116/35_main.webp",
-   "d": "2026-12-20T07:20:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
    "t": "На Львівщині 20 грудня буде до 12° тепла: прогноз погоди",
    "s": "Суспільне",
    "u": "https://suspilne.media/lviv/1467660-na-lvivsini-20-grudna-bude-do-12-tepla-prognoz-pogodi/",
@@ -586,6 +624,17 @@
    ],
    "r": [
     "lviv"
+   ]
+  },
+  {
+   "t": "Зимові канікули: коли розпочнуться у школах",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/zimovi-kanikuli-koli-rozpochnutsja-u-shkolakh.html",
+   "x": "У деяких регіонах школярі вже пішли на канікули.",
+   "i": "https://zn.ua/img/article/7116/35_main.webp",
+   "d": "2026-12-20T07:20:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -771,17 +820,6 @@
    ]
   },
   {
-   "t": "З Катериною Кузнецовою, KOLA та зірками \"Гаррі Поттера\": найцікавіші інтерв'ю 2026 року",
-   "s": "24 Канал",
-   "u": "https://kino.24tv.ua/katerinoyu-kuznetsovoyu-kola-zirkami-garri-pottera-naytsikavishi_n3229445",
-   "x": "2026 рік був багатим на кінопрем'єри, фестивалі та цікаві зустрічі. Упродовж року Кіно 24 спілкувалося з українськими та іноземними акторами, режисерами й іншими представниками кіноіндустрії.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229445.jpg?v=1797695122000&w=1200&h=675&fit=cover",
-   "d": "2026-12-20T07:01:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Додають фермент зі шлунка теляти й коптять на горищі: як готують сир на полонинах у Буковинських Карпатах",
    "s": "Суспільне",
    "u": "https://suspilne.media/chernivtsi/1442787-dodaut-ferment-zi-slunka-telati-j-koptat-na-gorisi-ak-gotuut-sir-na-poloninah-u-bukovinskih-karpatah/",
@@ -793,6 +831,17 @@
    ],
    "r": [
     "chernivtsi"
+   ]
+  },
+  {
+   "t": "З Катериною Кузнецовою, KOLA та зірками \"Гаррі Поттера\": найцікавіші інтерв'ю 2026 року",
+   "s": "24 Канал",
+   "u": "https://kino.24tv.ua/katerinoyu-kuznetsovoyu-kola-zirkami-garri-pottera-naytsikavishi_n3229445",
+   "x": "2026 рік був багатим на кінопрем'єри, фестивалі та цікаві зустрічі. Упродовж року Кіно 24 спілкувалося з українськими та іноземними акторами, режисерами й іншими представниками кіноіндустрії.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229445.jpg?v=1797695122000&w=1200&h=675&fit=cover",
+   "d": "2026-12-20T07:01:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -885,7 +934,6 @@
    "t": "У Німеччині різко критикують оборонну промисловість за затримки у поставках",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/20/8068573/",
-   "i": "https://img.eurointegration.com.ua/images/doc/e/c/ecd13a7-c4i7jrau.jpg",
    "d": "2026-12-20T06:52:00+00:00",
    "c": [
     "holovne",
@@ -2471,7 +2519,6 @@
    "t": "Франція готова надати Румунії додаткову підтримку після російських атак на судна",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/20/8068549/",
-   "i": "https://img.eurointegration.com.ua/images/doc/9/b/9b1e6b8-fwedas.jpg",
    "d": "2026-12-19T22:43:00+00:00",
    "c": [
     "holovne",
@@ -2549,8 +2596,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3229253.jpg?v=1797663214000&w=1200&h=675&fit=cover",
    "d": "2026-12-19T22:21:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "kherson"
@@ -15212,57 +15259,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Freedom Ship планує створити \"плавуче місто\" на 80 тисяч людей: що там облаштують",
-   "s": "24 Канал",
-   "u": "https://travel.24tv.ua/freedom-ship-yak-planuyut-stvoriti-plavuche-misto-80-tisyach_n3229164",
-   "x": "Уявіть місто, яке замість вулиць має океан, а замість постійної адреси – маршрут навколо світу. Тут планують облаштувати житлові квартали, лікарні, школи, магазини та розважальні заклади. Такий вигляд може мати…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229164.jpg?v=1797622960000&w=1200&h=675&fit=cover",
-   "d": "2026-12-18T19:50:46+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Португалія прискорює процедуру в’їзду кваліфікованих мігрантів на тлі дефіциту робочої сили",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/18/8068448/",
-   "i": "https://img.eurointegration.com.ua/images/doc/f/e/fe8fbe6-portugal-resize.png",
-   "d": "2026-12-18T19:50:00+00:00",
-   "c": [
-    "holovne",
-    "polityka"
-   ]
-  },
-  {
-   "t": "Ховався в столичному хостелі: у Києві затримали 17-річного підлітка, якого підозрюють у підриві авто в Одесі",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/UKRAINE/khovavsja-v-stolichnomu-khosteli-u-kijevi-zatrimali-17-richnoho-pidlitka-jakoho-pidozrjujut-u-pidrivi-avto-v-odesi.html",
-   "x": "Юнак шукав легких заробітків у Telegram.",
-   "i": "https://zn.ua/img/article/7114/63_main.webp",
-   "d": "2026-12-18T19:48:00+00:00",
-   "c": [
-    "statti"
-   ],
-   "r": [
-    "kyiv",
-    "odesa"
-   ]
-  },
-  {
-   "t": "Тролейбуси змінять маршрут: у Києві обмежуватимуть рух Деміївською площею",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1467414-trolejbusi-zminat-marsrut-u-kievi-obmezuvatimut-ruh-demiivskou-ploseu/",
-   "x": "У Києві протягом трьох днів — із 20 до 22 грудня через ремонти обмежуватимуть рух Деміївською площею. На цей час внесуть зміни в маршрут тролейбусів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-18T19:45:43+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
   }
  ]
 }
