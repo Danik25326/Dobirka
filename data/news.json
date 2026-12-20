@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:31:02+00:00",
+ "updated": "2026-12-20T04:40:54+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -340,6 +340,31 @@
    "d": "2026-12-20T02:35:00+00:00"
   },
   {
+   "t": "Спікер парламенту Чехії хоче заборонити продаж житла українцям",
+   "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/chehiyi-zaklikali-zaboroniti-prodazh-kvartir-ukrayintsyam-zayava_n3229507"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/19/8068534/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252523/"
+    }
+   ],
+   "d": "2026-12-19T22:22:50+00:00"
+  },
+  {
    "t": "Графіки відключень охоплять більшість областей України: де не буде світла 20 грудня",
    "u": "https://24tv.ua/avariyni-vidklyuchennya-svitla-v-ukrayini-grafiki-ta-perelik-mist_n2175821",
    "i": "https://24tv.ua/resources/photos/news/202210/2175821.jpg?v=1765370703000&w=1200&h=675&fit=cover",
@@ -363,31 +388,6 @@
     }
    ],
    "d": "2026-12-19T20:26:00+00:00"
-  },
-  {
-   "t": "Спікер парламенту Чехії хоче заборонити продаж житла українцям",
-   "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/chehiyi-zaklikali-zaboroniti-prodazh-kvartir-ukrayintsyam-zayava_n3229507"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/19/8068534/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252523/"
-    }
-   ],
-   "d": "2026-12-19T20:22:50+00:00"
   },
   {
    "t": "Підполковник СБУ спричинив смертельну ДТП у Волинській області: його звільнили з посади, ДБР повідомило про підозру",
@@ -441,6 +441,21 @@
   }
  ],
  "items": [
+  {
+   "t": "Зберігається дистанція: Рубіо відповів, чи готові Україна та Росія укласти мир",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/geopolitics/zavershennya-viyni-rubio-zayaviv-shho-ukrayina-rosiya-ne-gotovi_n3229583",
+   "x": "Держсекретар США Марко Рубіо заявив про збереження серйозних розбіжностей між Києвом та Москвою. За його словами, сторони поки не готові укласти угоду про завершення війни.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229583.jpg?v=1797740917000&w=1200&h=675&fit=cover",
+   "d": "2026-12-20T04:34:22+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
   {
    "t": "💥СРАЗУ ПОСЛЕ G20 разгорелся ДИКИЙ СКАНДАЛ! Заявления Трампа вызвали ВОЛНУ критики. ЛУЧШЕЕ",
    "s": "24 Канал · відео",
@@ -857,6 +872,17 @@
    ]
   },
   {
+   "t": "Сербія попросить міжнародної допомоги в розслідуванні вибухів на оборонному заводі",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467739-serbia-poprosit-miznarodnoi-dopomogi-v-rozsliduvanni-vibuhiv-na-oboronnomu-zavodi/",
+   "x": "Вибухи на заводі Prva Iskra забрали життя 16 людей. За словами прокурора, допомогу запропонували ФБР і Велика Британія. 21 грудня прибудуть експерти Євроюсту",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-20T01:13:38+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Джей Ді Венса освистали на конференції прихильників MAGA",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/usa/dzhej-di-vensa-osvistali-na-konferentsiji-prikhilnikiv-maga.html",
@@ -970,17 +996,6 @@
    ]
   },
   {
-   "t": "Сербія попросить міжнародної допомоги в розслідуванні вибухів на оборонному заводі",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467739-serbia-poprosit-miznarodnoi-dopomogi-v-rozsliduvanni-vibuhiv-na-oboronnomu-zavodi/",
-   "x": "Вибухи на заводі Prva Iskra забрали життя 16 людей. За словами прокурора, допомогу запропонували ФБР і Велика Британія. 21 грудня прибудуть експерти Євроюсту",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T23:13:38+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Франція готова розглянути будь-який запит Румунії на додаткову підтримку після ударів по суднах — Барро",
    "s": "Суспільне",
    "u": "https://suspilne.media/1467737-francia-gotova-rozglanuti-bud-akij-zapit-rumunii-na-dodatkovu-pidtrimku-pisla-udariv-po-sudnah-barro/",
@@ -1056,6 +1071,7 @@
    "t": "Франція готова надати Румунії додаткову підтримку після російських атак на судна",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/20/8068549/",
+   "i": "https://img.eurointegration.com.ua/images/doc/9/b/9b1e6b8-fwedas.jpg",
    "d": "2026-12-19T22:43:00+00:00",
    "c": [
     "holovne",
@@ -1101,6 +1117,17 @@
    "d": "2026-12-19T22:24:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Спікер парламенту Чехії хоче заборонити продаж житла українцям",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/",
+   "x": "Спікер нижньої палати парламенту Чехії, лідер популістської партії «Свобода і пряма демократія» Томіо Окамура виступив за введення заборони на продаж житла іноземцям з-за меж Європейського союзу, зокрема, українцям",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T22:22:50+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1167,9 +1194,21 @@
    ]
   },
   {
+   "t": "У Німеччині сталося загоряння в поїзді: постраждали семеро пасажирів, двох доправили до лікарні",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467728-u-nimeccini-stalosa-zagoranna-v-poizdi-postrazdali-semero-pasaziriv-dvoh-dopravili-do-likarni/",
+   "x": "Швидкісний поїзд до Берліна зупинився поблизу Білефельда, а двох пасажирів доправили до лікарні. Багато рейсів скасували або затримали",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T21:56:10+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "У Німеччині у швидкісному потязі з 380 пасажирами спалахнула пожежа",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/19/8068547/",
+   "i": "https://img.eurointegration.com.ua/images/doc/e/f/ef58584---.jpg",
    "d": "2026-12-19T21:56:00+00:00",
    "c": [
     "holovne",
@@ -1305,6 +1344,7 @@
    "t": "Президентка Естонії затвердила обмеження купівлі нерухомості громадянами РФ і Білорусі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/19/8068546/",
+   "i": "https://img.eurointegration.com.ua/images/doc/5/6/563b895----.jpg",
    "d": "2026-12-19T21:16:00+00:00",
    "c": [
     "holovne",
@@ -1414,6 +1454,20 @@
    "d": "2026-12-19T21:00:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "«Там пекло, просто пекло» — евакуйовані біцями «Цунамі» жителі Дружківки розповіли про ситуацію в місті",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1467713-tam-peklo-prosto-peklo-evakujovani-bicami-cunami-ziteli-druzkivki-rozpovili-pro-situaciu-v-misti/",
+   "x": "19 грудня Нацполіція повідомила про евакуацію чотирьох людей із Дружківки на Донеччині. Жителі розповіли про КАБи, касетні боєприпаси та постійні атаки дронів",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T20:58:58+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
    ]
   },
   {
@@ -1603,17 +1657,6 @@
    ]
   },
   {
-   "t": "Спікер парламенту Чехії хоче заборонити продаж житла українцям",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467726-spiker-parlamentu-cehii-hoce-zaboroniti-prodaz-zitla-ukraincam/",
-   "x": "Спікер нижньої палати парламенту Чехії, лідер популістської партії «Свобода і пряма демократія» Томіо Окамура виступив за введення заборони на продаж житла іноземцям з-за меж Європейського союзу, зокрема, українцям",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T20:22:50+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "💥СКАНДАЛЬНЫЙ ОПРОС в Петербурге! Россияне высказались о Путине и \"СВО\". Ответы ОШАРАШИЛИ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=bTKDcB_UV_0",
@@ -1624,20 +1667,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Втрати Волині: загинув 30-річний боєць Микола Власов",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1467540-vtrati-volini-zaginuv-30-ricnij-boec-mikola-vlasov/",
-   "x": "Молодший сержант з села Старий Мосир Микола Власов загинув за день до свого 31-го дня народження. В Голобській громаді оголосили жалобу",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T20:14:02+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
-   ]
   },
   {
    "t": "Сербія звернеться по міжнародну допомогу у розслідуванні вибуху на оборонному заводі",
@@ -1702,6 +1731,20 @@
    "v": 1
   },
   {
+   "t": "Врятувала немовля від «шахедів»: історія Анастасії Федченко з Південного на Харківщині (Відео)",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467703-vratuvala-nemovla-vid-sahediv-istoria-anastasii-fedcenko-z-pivdennogo-na-harkivsini-video/",
+   "x": "Пережила російську атаку й винесла дочку сусідки з будинку до того, як стався повторний удар — цим врятувала дитині життя. Це історія 16-річної Анастасії Федченко з Південного на Харківщині",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T20:05:55+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
    "t": "Лише 4 черги будуть без світла: як діятимуть графіки на Львівщині 20 грудня",
    "s": "24 Канал",
    "u": "https://24tv.ua/grafik-vidklyuchennya-svitla-lviv-grupa-de-yakoyi-godini-ne-bude_n2579848",
@@ -1753,17 +1796,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "У Німеччині сталося загоряння в поїзді: постраждали семеро пасажирів, двох доправили до лікарні",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467728-u-nimeccini-stalosa-zagoranna-v-poizdi-postrazdali-semero-pasaziriv-dvoh-dopravili-do-likarni/",
-   "x": "Швидкісний поїзд до Берліна зупинився поблизу Білефельда, а двох пасажирів доправили до лікарні. Багато рейсів скасували або затримали",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T19:56:10+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -2037,20 +2069,6 @@
    ]
   },
   {
-   "t": "Енергетики оприлюдинил графік відключення світла на Волині 20 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1467700-energetiki-opriludinil-grafik-vidklucenna-svitla-na-volini-20-grudna/",
-   "x": "Енергетики попередили волинян, що в неділю, 20 грудня для побутових споживачів різних черг вимикатимуть електроенергію за графіком",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T19:08:18+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
-   ]
-  },
-  {
    "t": "У Німеччині розширюють перевірки доходів та майна українців: що вимагають від пенсіонерів",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/europe/u-nimechchini-rozshirjujut-perevirki-dokhodiv-ta-majna-ukrajintsiv-shcho-vimahajut-vid-pensioneriv.html",
@@ -2122,6 +2140,18 @@
    ]
   },
   {
+   "t": "🔥ПОВНИЙ РОЗГРОМ!💥ЗСУ СТЕРЛИ пункт дронів, рембазу та РОЗНЕСЛИ штурмовиків у РФ|Час новин 19.12.2026",
+   "s": "5 канал · відео",
+   "u": "https://www.youtube.com/watch?v=FxZoMS0cUWo",
+   "x": "✅ Гра на випередження чи старт передвиборної кампанії. Валерій Залужний подав у відставку з посади посла України у Великій Британії. Президент свого рішення ще не оголосив. У медіа кажуть: заява колишнього Головкома…",
+   "i": "https://i3.ytimg.com/vi/FxZoMS0cUWo/hqdefault.jpg",
+   "d": "2026-12-19T19:00:09+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
    "t": "😱У Криму АПОКАЛІПСИС після УДАРУ по МОСТУ! РЕАКЦІЯ росіян РВЕ МЕРЕЖУ. Екстрений НАКАЗ Путіна",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=ivTM9FR1yMc",
@@ -2135,18 +2165,6 @@
    "r": [
     "crimea"
    ]
-  },
-  {
-   "t": "🔥ПОВНИЙ РОЗГРОМ!💥ЗСУ СТЕРЛИ пункт дронів, рембазу та РОЗНЕСЛИ штурмовиків у РФ|Час новин 19.12.2026",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=FxZoMS0cUWo",
-   "x": "✅ Гра на випередження чи старт передвиборної кампанії. Валерій Залужний подав у відставку з посади посла України у Великій Британії. Президент свого рішення ще не оголосив. У медіа кажуть: заява колишнього Головкома…",
-   "i": "https://i3.ytimg.com/vi/FxZoMS0cUWo/hqdefault.jpg",
-   "d": "2026-12-19T19:00:09+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
   },
   {
    "t": "⚡️Західні спецслужби РОЗКРИЛИ, чи готує Росія напад на Європу #shorts",
@@ -2169,20 +2187,6 @@
    "d": "2026-12-19T19:00:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "«Там пекло, просто пекло» — евакуйовані біцями «Цунамі» жителі Дружківки розповіли про ситуацію в місті",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1467713-tam-peklo-prosto-peklo-evakujovani-bicami-cunami-ziteli-druzkivki-rozpovili-pro-situaciu-v-misti/",
-   "x": "19 грудня Нацполіція повідомила про евакуацію чотирьох людей із Дружківки на Донеччині. Жителі розповіли про КАБи, касетні боєприпаси та постійні атаки дронів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T18:58:58+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
    ]
   },
   {
@@ -2226,6 +2230,7 @@
    "t": "У НАТО відреагували на заяву Румунії, що судна у Чорному морі атакувала Росія",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/19/8068538/",
+   "i": "https://img.eurointegration.com.ua/images/doc/4/0/4033259-----.jpg",
    "d": "2026-12-19T18:49:00+00:00",
    "c": [
     "holovne",
@@ -2240,8 +2245,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3229187.jpg?v=1797624969000&w=1200&h=675&fit=cover",
    "d": "2026-12-19T18:49:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "zaporizhzhia",
@@ -2690,6 +2695,20 @@
    ]
   },
   {
+   "t": "Втрати Волині: загинув 30-річний боєць Микола Власов",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1467540-vtrati-volini-zaginuv-30-ricnij-boec-mikola-vlasov/",
+   "x": "Молодший сержант з села Старий Мосир Микола Власов загинув за день до свого 31-го дня народження. В Голобській громаді оголосили жалобу",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T18:14:02+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
+   ]
+  },
+  {
    "t": "Демократи готують розслідування проти Трампа через війну з Іраном",
    "s": "24 Канал",
    "u": "https://24tv.ua/geopolitics/senati-ssha-rozsliduyut-rishennya-trampa-pochati-viynu-proti_n3229475",
@@ -2804,20 +2823,6 @@
    "c": [
     "holovne",
     "vazhlyve"
-   ]
-  },
-  {
-   "t": "Врятувала немовля від «шахедів»: історія Анастасії Федченко з Південного на Харківщині (Відео)",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1467703-vratuvala-nemovla-vid-sahediv-istoria-anastasii-fedcenko-z-pivdennogo-na-harkivsini-video/",
-   "x": "Пережила російську атаку й винесла дочку сусідки з будинку до того, як стався повторний удар — цим врятувала дитині життя. Це історія 16-річної Анастасії Федченко з Південного на Харківщині",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-19T18:05:55+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
    ]
   },
   {
@@ -3366,6 +3371,20 @@
    ],
    "r": [
     "ivanofrankivsk"
+   ]
+  },
+  {
+   "t": "Енергетики оприлюдинил графік відключення світла на Волині 20 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1467700-energetiki-opriludinil-grafik-vidklucenna-svitla-na-volini-20-grudna/",
+   "x": "Енергетики попередили волинян, що в неділю, 20 грудня для побутових споживачів різних черг вимикатимуть електроенергію за графіком",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-19T17:08:18+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
    ]
   },
   {
@@ -5518,20 +5537,20 @@
    "v": 1
   },
   {
-   "t": "Скасування НМТ: турбота про дітей чи повернення до корупції?",
+   "t": "Сонце заходить над Червоноградом: художник Юрій Болса і його світ",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/columns/chomu-ne-mozhna-skasovuvati-nmt-pro-osvitu-ta-maybutnye-ukrajini-319882/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/b/5/153707/b5b4d1240d4289d18adf7472e392df2b.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/hto-takiy-yuriy-bolsa-mistectvo-chervonograd-i-suchasna-identichnist-319855/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/8/e/153618/8e83addd5a2fce7f0146f27cd76d12d7.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-19T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Сонце заходить над Червоноградом: художник Юрій Болса і його світ",
+   "t": "Скасування НМТ: турбота про дітей чи повернення до корупції?",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/hto-takiy-yuriy-bolsa-mistectvo-chervonograd-i-suchasna-identichnist-319855/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/8/e/153618/8e83addd5a2fce7f0146f27cd76d12d7.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/columns/chomu-ne-mozhna-skasovuvati-nmt-pro-osvitu-ta-maybutnye-ukrajini-319882/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/b/5/153707/b5b4d1240d4289d18adf7472e392df2b.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-19T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15253,17 +15272,6 @@
    "u": "https://zn.ua/ukr/POLITICS/zaluzhnij-ide-z-posadi-posla-u-britaniji-zajavu-vzhe-napisano.html",
    "x": "Медіарадниця ексголовкома підтвердила рішення, але в офісі президента кажуть, що Зеленський документа ще не отримував.",
    "i": "https://zn.ua/img/article/7114/41_main.webp",
-   "d": "2026-12-18T17:45:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Маркарова, Кулеба чи військовий дипломат: Зеленський розкрив можливі кандидатури посла у США",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/POLITICS/markarova-kuleba-chi-vijskovij-diplomat-zelenskij-rozkriv-mozhlivi-kandidaturi-posla-u-ssha.html",
-   "x": "Президент розглядає кілька варіантів і не виключає призначення досвідченого військового зі знанням англійської мови.",
-   "i": "https://zn.ua/img/article/7114/39_main.webp",
    "d": "2026-12-18T17:45:00+00:00",
    "c": [
     "statti"
