@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:10:44+00:00",
+ "updated": "2026-12-21T23:20:40+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -224,6 +224,31 @@
    "d": "2026-12-21T09:53:00+00:00"
   },
   {
+   "t": "Російські обстріли Запоріжжя та області 22 грудня: є поранені",
+   "u": "https://suspilne.media/zaporizhzhia/1468447-rosijski-obstrili-zaporizza-ta-oblasti-22-grudna-e-poraneni/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/zaporizhzhia/1468447-rosijski-obstrili-zaporizza-ta-oblasti-22-grudna-e-poraneni/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1255905.html"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/rosijani-bezperervno-obstriljujut-zaporizhzhja-16-poranenikh-.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/21/8068733/"
+    }
+   ],
+   "d": "2026-12-21T23:14:10+00:00"
+  },
+  {
    "t": "Війська РФ вдарили по центру Жмеринки: загинув підліток, 18 людей постраждали",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068765/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/0/981679/b0154310422bb553bbc1b8b85da335fe.jpeg",
@@ -389,30 +414,45 @@
     }
    ],
    "d": "2026-12-21T20:54:35+00:00"
-  },
-  {
-   "t": "Вже 14 поранених через удар по гуртожитку і корпусу університету у Запоріжжі",
-   "u": "https://interfax.com.ua/news/general/1255905.html",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/6/981522/769905e90fe89a01aca4c759e8458083.jpeg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1255905.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/21/8068733/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/rf-udarila-po-tsentru-zaporizhzhja-zahinuv-cholovik-shche-dvoje-ljudej-poraneni.html"
-    }
-   ],
-   "d": "2026-12-21T18:56:59+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Російські обстріли Запоріжжя та області 22 грудня: є поранені",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1468447-rosijski-obstrili-zaporizza-ta-oblasti-22-grudna-e-poraneni/",
+   "x": "Головні новини Запоріжжя та області 22 грудня 2026 року: обстріли та події, що відбуваються сьогодні в регіоні та на фронті, в одному матеріалі від редакції Суспільного",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-21T23:14:10+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Чи можна Україні й надалі розраховувати на Маска: що розповів Федоров",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/chi-mozhna-ukrajini-j-nadali-rozrakhovuvati-na-maska-shcho-rozpoviv-fedorov.html",
+   "x": "Ексміністр закликає позбутися залежності від Starlink.",
+   "i": "https://zn.ua/img/article/7121/49_main.webp",
+   "d": "2026-12-21T23:13:28+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "The Atlantic підбив підсумки року Трампа: від тріумфу до «кульгавої качки»",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/usa/the-atlantic-pidbiv-pidsumki-roku-trampa-vid-triumfu-do-kulhavoji-kachki.html",
+   "x": "Після захоплення Мадуро він був на піку, але війна з Іраном перекреслила цей успіх.",
+   "i": "https://zn.ua/img/article/7121/55_main.webp",
+   "d": "2026-12-21T23:13:19+00:00",
+   "c": [
+    "statti"
+   ]
+  },
   {
    "t": "США розглянуть гарантії безпеки для України лише після безпекової угоди Європи з Росією — Кушнер",
    "s": "ZN.UA",
@@ -487,11 +527,12 @@
    "t": "Через удари РФ транспортний рух Запоріжжя може працювати в режимі двох окремих берегів – ОВА",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/22/8068814/",
-   "x": "У Запоріжжі влада розглядає сценарій, за яким місто буде працювати в режимі двох окремих берегів без повноцінного сполучення між ними через російські удари по критичній інфраструктурі та мостах.",
+   "x": "Через російські удари Запоріжжя може функціонувати в режимі двох окремих берегів.",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/0/4/981743/0417d6d8d882e39f74bf42663b8df16d.jpeg",
    "d": "2026-12-21T22:40:00+00:00",
    "c": [
-    "holovne"
+    "holovne",
+    "vazhlyve"
    ],
    "r": [
     "zaporizhzhia"
@@ -851,7 +892,6 @@
    "t": "Найбільший банк Португалії зазнав кібератаки",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068809/",
-   "i": "https://img.eurointegration.com.ua/images/doc/f/6/f688443-q3eaaejs.jpg",
    "d": "2026-12-21T21:30:00+00:00",
    "c": [
     "holovne",
@@ -1420,7 +1460,6 @@
    "t": "Жителів Європи закликають мати запас готівки через ризик кібератак",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068805/",
-   "i": "https://img.eurointegration.com.ua/images/doc/5/c/5c3c0c2-afp-20261202-dpa-pa-261202-99-457280-dpai-v1-midres-illustrationcash.jpg",
    "d": "2026-12-21T20:11:00+00:00",
    "c": [
     "holovne",
@@ -1946,7 +1985,6 @@
    "t": "В Латвії повідомили про затримання підозрюваних у підпалі на замовлення спецслужб РФ",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068803/",
-   "i": "https://img.eurointegration.com.ua/images/doc/2/4/249aea8-logo-vietnei-2.jpg",
    "d": "2026-12-21T19:30:00+00:00",
    "c": [
     "holovne",
@@ -2448,7 +2486,6 @@
    "t": "Замість Porsche для антиукраїнського спікера чеський мільярдер перерахував 10 млн крон Україні",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068798/",
-   "i": "https://img.eurointegration.com.ua/images/doc/d/e/de48e82-0-top-vyber-1-1-1-scaled-e1720431448314.jpg",
    "d": "2026-12-21T18:52:00+00:00",
    "c": [
     "holovne",
@@ -2988,7 +3025,6 @@
    "t": "Польща закликає держкомпанії більше витрачати на кібербезпеку після атаки на Orlen",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068795/",
-   "i": "https://img.eurointegration.com.ua/images/doc/d/0/d07611e-2566557-825821-1287x836.jpg",
    "d": "2026-12-21T18:12:00+00:00",
    "c": [
     "holovne",
@@ -6288,20 +6324,20 @@
    "v": 1
   },
   {
-   "t": "Криза Центру Курбаса: керівництво нове, а проблеми – ті самі",
+   "t": "Як з’явилася традиція прикрашати ялинку на Різдво і коли вона прийшла в Україну",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/konflikt-u-centri-kurbasa-yak-zmini-kerivnictva-vplivayut-na-instituciyu-319912/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/b/f/153851/bf2a14e1a42ab0cdb5aba85b16ca2945.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/society/yak-i-koli-z-yavilasya-tradiciya-prikrashati-yalinku-na-rizdvo-319879/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/a/2/153695/a24376c5121ab65c46215f9829d85f06.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-21T15:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Як з’явилася традиція прикрашати ялинку на Різдво і коли вона прийшла в Україну",
+   "t": "Криза Центру Курбаса: керівництво нове, а проблеми – ті самі",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/yak-i-koli-z-yavilasya-tradiciya-prikrashati-yalinku-na-rizdvo-319879/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/a/2/153695/a24376c5121ab65c46215f9829d85f06.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/konflikt-u-centri-kurbasa-yak-zmini-kerivnictva-vplivayut-na-instituciyu-319912/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/b/f/153851/bf2a14e1a42ab0cdb5aba85b16ca2945.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-21T15:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15238,45 +15274,6 @@
    "c": [
     "ekonomika",
     "holovne"
-   ]
-  },
-  {
-   "t": "Новий сезон \"Вівальді\": звільнено ще 100 квадратних кілометрів і ліквідовано 5 тисяч окупантів",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/tretiy-armiyskiy-korpus-zvilniv-shhe-100-km-znishhiv-ponad-5000_n3230022",
-   "x": "Третій армійський корпус провів додатковий етап наступальної операції \"Вівальді\", який назвали \"репризою\". За цей час українські військові повернули під контроль ще близько 100 квадратних кілометрів території.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230022.jpg?v=1797839125000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T07:47:00+00:00",
-   "c": [
-    "vazhlyve",
-    "viyna",
-    "holovne"
-   ]
-  },
-  {
-   "t": "🤯Что НЕСЕТСЯ! Не ПОВЕРИТЕ, что творится в Израиле СЕЙЧАС. Теперь ЯСНО, чего ЖДАТЬ ДАЛЬШЕ. ГАЛЛЯМОВ",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=KRelWIUZLu0",
-   "x": "Ведущая 24 Канала Альбина Пидгирняк вместе с политтехнологом Аббасом Галлямовым‪ @AbbasGallyamovPolitics обсудили последние новости. В частности, в Израиле продолжаются акции протеста против формирования правительства с…",
-   "i": "https://i4.ytimg.com/vi/KRelWIUZLu0/hqdefault.jpg",
-   "d": "2026-12-21T07:45:48+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "Стало відомо, в якому стані перебуває травмований у ДТП в Угринові на Франківщині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ivano-frankivsk/1468010-stalo-vidomo-v-akomu-stani-perebuvae-travmovanij-u-dtp-v-ugrinovi-na-frankivsini/",
-   "x": "Чоловік, який отримав травми внаслідок наїзду автомобіля Lada Priora в Угринові, перебуває у важкому стані. Його госпіталізували до Франківської обласної клінічної лікарні увечері 20 грудня",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-21T07:45:12+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ivanofrankivsk"
    ]
   }
  ]
