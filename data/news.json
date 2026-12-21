@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:50:44+00:00",
+ "updated": "2026-12-21T22:01:13+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -418,6 +418,56 @@
  ],
  "items": [
   {
+   "t": "Футболіст збірної України Судаков забив гол у переможному матчі за \"Бенфіку\"",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/SPORT/futbolist-zbirnoji-ukrajini-sudakov-zabiv-hol-u-peremozhnomu-matchi-za-benfiku.html",
+   "x": "Півзахисник встановив остаточний рахунок.",
+   "i": "https://zn.ua/img/article/7121/39_main.webp",
+   "d": "2026-12-21T22:00:55+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "РФ готує нові ракетні удари та багаторазово атакувала Запоріжжя. 1763 день війни",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468429-rf-gotue-novi-raketni-udari-ta-bagatorazovo-atakuvala-zaporizza-1763-den-vijni/",
+   "x": "Російські військові масовано атакували Запоріжжя, є поранені та загиблі, спостерігаються перебої зі зв'язком. РФ готує нові ракетні удари по Україні",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-21T22:00:06+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Після атак на судна в Чорному морі: НАТО розгортає в Румунії системи боротьби з дронами",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/geopolitics/nato-posilyuye-zahist-rumuniyi-vid-rosiyskih-droniv_n3230718",
+   "x": "Країни НАТО розгорнули в Румунії обладнання для боротьби з безпілотниками на тлі посилення російських атак на торговельні судна в Чорному морі. Засоби радіоелектронного глушіння та перехоплення дронів мають запрацювати…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3230718.jpg?v=1797889191000&w=1200&h=675&fit=cover",
+   "d": "2026-12-21T21:55:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Громадський транспорт окремо для кожного берега: у Запоріжжі готуються до сценарію роботи мостів лише для пішоходів",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/hromadskij-transport-okremo-dlja-kozhnoho-bereha-u-zaporizhzhi-hotujutsja-do-stsenariju-roboti-mostiv-lishe-dlja-pishokhodiv.html",
+   "x": "З минулого тижня більшість працівників перевели на дистанційний режим.",
+   "i": "https://zn.ua/img/article/7121/35_main.webp",
+   "d": "2026-12-21T21:52:34+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
    "t": "Доньки Блохіна живуть окремо від батька з мамою",
    "s": "24 Канал",
    "u": "https://sportnews.24tv.ua/oleg-blohin-donki-legendi-dinamo-zhivut-okremo-vid-batkiv_n3230723",
@@ -500,12 +550,12 @@
    ]
   },
   {
-   "t": "Найдовша ніч року вже позаду: що таке \"скік горобця\" і коли день почне помітно довшати",
+   "t": "Найдовша ніч року вже позаду: що таке \"скік горобця\" та коли день почне помітно довшати",
    "s": "24 Канал",
    "u": "https://24tv.ua/interesting24/zimove-sontsestoyannya-skik-gorobtsya-yak-pislya-naydovshoyi_n3230717",
    "x": "21 грудня – особлива точка в календарі, коли сонце ніби на мить завмирає, а ми проживаємо найдовшу ніч і найкоротший день у році.",
    "i": "https://24tv.ua/resources/photos/news/202612/3230717.jpg?v=1797888861000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T21:36:23+00:00",
+   "d": "2026-12-21T21:36:00+00:00",
    "c": [
     "holovne"
    ]
@@ -553,9 +603,11 @@
    "t": "Найбільший банк Португалії зазнав кібератаки",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068809/",
+   "i": "https://img.eurointegration.com.ua/images/doc/f/6/f688443-q3eaaejs.jpg",
    "d": "2026-12-21T21:30:00+00:00",
    "c": [
-    "holovne"
+    "holovne",
+    "polityka"
    ]
   },
   {
@@ -627,7 +679,7 @@
    "u": "https://24tv.ua/realestate24/strahuvannya-spilnogo-mayna-bagatokvartirnih-budinkiv-yaki-zmini_n3230711",
    "x": "Кабмін затвердив план житлової реформи, який передбачає обов'язкове страхування спільного майна багатоповерхівок. Через це витрати власників квартир на утримання житла можуть зрости.",
    "i": "https://24tv.ua/resources/photos/news/202612/3230711.jpg?v=1797887103000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T21:12:45+00:00",
+   "d": "2026-12-21T21:12:00+00:00",
    "c": [
     "holovne"
    ]
@@ -1120,6 +1172,7 @@
    "t": "Жителів Європи закликають мати запас готівки через ризик кібератак",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068805/",
+   "i": "https://img.eurointegration.com.ua/images/doc/5/c/5c3c0c2-afp-20261202-dpa-pa-261202-99-457280-dpai-v1-midres-illustrationcash.jpg",
    "d": "2026-12-21T20:11:00+00:00",
    "c": [
     "holovne",
@@ -1645,6 +1698,7 @@
    "t": "В Латвії повідомили про затримання підозрюваних у підпалі на замовлення спецслужб РФ",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068803/",
+   "i": "https://img.eurointegration.com.ua/images/doc/2/4/249aea8-logo-vietnei-2.jpg",
    "d": "2026-12-21T19:30:00+00:00",
    "c": [
     "holovne",
@@ -2172,6 +2226,7 @@
    "t": "Замість Porsche для антиукраїнського спікера чеський мільярдер перерахував 10 млн крон Україні",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068798/",
+   "i": "https://img.eurointegration.com.ua/images/doc/d/e/de48e82-0-top-vyber-1-1-1-scaled-e1720431448314.jpg",
    "d": "2026-12-21T18:52:00+00:00",
    "c": [
     "holovne",
@@ -2697,6 +2752,7 @@
    "t": "Польща закликає держкомпанії більше витрачати на кібербезпеку після атаки на Orlen",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068795/",
+   "i": "https://img.eurointegration.com.ua/images/doc/d/0/d07611e-2566557-825821-1287x836.jpg",
    "d": "2026-12-21T18:12:00+00:00",
    "c": [
     "holovne",
@@ -15224,52 +15280,6 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/4/981250/54974116da5c5626674258bb64bb8cab.jpeg",
    "d": "2026-12-21T07:25:00+00:00",
    "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Нафта відреагувала на посилення атак на танкери",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/energetika/nafta-dorozhchaye-cherez-ataki-na-tankeri-na-blizkomu-shodi-828907/",
-   "d": "2026-12-21T07:25:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "Рішення Залужного піти з посади посла назріло, зокрема через тиск — медіарадниця",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/POLITICS/rishennja-zaluzhnoho-piti-z-posadi-posla-nazrilo-zokrema-cherez-tisk-joho-mediaradnitsja.html",
-   "x": "Розмови про звільнення безпосередньо з президентом не було.",
-   "i": "https://zn.ua/img/article/7119/1_main.webp",
-   "d": "2026-12-21T07:22:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "У Знам'янці на Кіровоградщині переповнений єдиний притулок для тварин: нових брати нікуди",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kropyvnytskiy/1467718-u-znamanci-na-kirovogradsini-perepovnenij-edinij-pritulok-dla-tvarin-novih-brati-nikudi/",
-   "x": "Притулок «Дай лапу» у місті Знам'янка Кіровоградської області переповнений. Нині там живуть 264 тварини. З початку року прилаштували 360 безпритульних котів та собак, трьох з них відправили жити за кордон",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-21T07:21:08+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kirovohrad"
-   ]
-  },
-  {
-   "t": "Зірка \"Емілі в Парижі\" бойкотувала захід через Джей Ді Венса – що сталось",
-   "s": "24 Канал",
-   "u": "https://kino.24tv.ua/3-lili-kollinz-ne-zahotila-zustrichatisya-vitseprezidentom-ssha_n3229833",
-   "x": "Схоже, політика здатна зіпсувати навіть найгламурнішу вечірку. Зірка серіалу \"Емілі в Парижі\" Лілі Коллінз нібито відмовилася від участі у заході, присвяченому фінальному сезону популярного шоу Netflix. Причиною стала…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229833.jpg?v=1797786527000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T07:20:00+00:00",
-   "c": [
-    "kino",
     "holovne"
    ]
   }
