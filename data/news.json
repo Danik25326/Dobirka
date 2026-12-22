@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:10:42+00:00",
+ "updated": "2026-12-22T00:20:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -417,6 +417,40 @@
   }
  ],
  "items": [
+  {
+   "t": "Без звуку двигуна та свисту: як російські дрони можуть атакувати українські міста",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/bez-zvuku-dvihuna-ta-svistu-jak-rosijski-droni-mozhut-atakuvati-ukrajinski-mista.html",
+   "x": "Звук більше не попереджає про удар.",
+   "i": "https://zn.ua",
+   "d": "2026-12-22T00:14:34+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "ЄС направляє експертів до Сербії розслідувати вибухи на заводі Prva Iskra — The Guardian",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/europe/jes-napravljaje-ekspertiv-do-serbiji-rozsliduvati-vibukhi-na-zavodi-prva-iskra.html",
+   "x": "Трагедія в Баричі забрала життя щонайменше 16 людей, ще понад 1700 дістали поранення.",
+   "i": "https://zn.ua/img/article/7121/61_main.webp",
+   "d": "2026-12-22T00:14:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "США висунули ультиматум Європі задля гарантій безпеки Україні – ЗМІ",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/22/8068816/",
+   "x": "За даними Politico, США висунули ультиматум Європі з приводу гарантій для України.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/e/981751/4e5af5d852bf1c4bb443fee1c86a3166.jpeg",
+   "d": "2026-12-21T23:56:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ]
+  },
   {
    "t": "Мільйони дітей отримали по дві акції SpaceX: що відомо про ініціативу Маска",
    "s": "ZN.UA",
@@ -840,20 +874,6 @@
    "d": "2026-12-21T21:47:48+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Окупанти намагаються взяти під вогневий контроль усі дороги на Донеччині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1468438-okupanti-namagautsa-vzati-pid-vognevij-kontrol-usi-dorogi-na-doneccini/",
-   "x": "Ситуація на Донеччині погіршується, оскільки російські окупанти намагаються взяти під вогневий контроль усі логістичні маршрути, якими завозять гуманітарну допомогу та евакуюють цивільних",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-21T21:46:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
    ]
   },
   {
@@ -1532,20 +1552,6 @@
    ]
   },
   {
-   "t": "Зеленський вимагає від місцевої влади та служб більше й регулярнішої комунікації щодо ситуації у Запоріжжі",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1468428-zelenskij-vimagae-vid-miscevoi-vladi-ta-sluzb-bilse-j-regularnisoi-komunikacii-sodo-situacii-u-zaporizzi/",
-   "x": "Президент України Володимир Зеленський доручив запорізькій місцевій владі та службам посилити і зробити регулярнішою комунікацію щодо ситуації у місті. За його словами, у місті наразі перебуває секретар РНБО Ігор…",
-   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
-   "d": "2026-12-21T20:10:35+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
    "t": "⚡ОДРАЗУ ПІСЛЯ НАРАДИ з Драпатим! ЗЕЛЕНСЬКИЙ звернувся до українців. Послухайте, що СТАЛОСЯ СЬОГОДНІ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=V-gonAC1wNk",
@@ -1862,6 +1868,20 @@
    "d": "2026-12-21T19:47:00+00:00",
    "c": [
     "polityka"
+   ]
+  },
+  {
+   "t": "Окупанти намагаються взяти під вогневий контроль усі дороги на Донеччині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1468438-okupanti-namagautsa-vzati-pid-vognevij-kontrol-usi-dorogi-na-doneccini/",
+   "x": "Ситуація на Донеччині погіршується, оскільки російські окупанти намагаються взяти під вогневий контроль усі логістичні маршрути, якими завозять гуманітарну допомогу та евакуюють цивільних",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-21T19:46:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
    ]
   },
   {
@@ -3108,6 +3128,20 @@
    "c": [
     "holovne",
     "polityka"
+   ]
+  },
+  {
+   "t": "Зеленський вимагає від місцевої влади та служб більше й регулярнішої комунікації щодо ситуації у Запоріжжі",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1468428-zelenskij-vimagae-vid-miscevoi-vladi-ta-sluzb-bilse-j-regularnisoi-komunikacii-sodo-situacii-u-zaporizzi/",
+   "x": "Президент України Володимир Зеленський доручив запорізькій місцевій владі та службам посилити і зробити регулярнішою комунікацію щодо ситуації у місті. За його словами, у місті наразі перебуває секретар РНБО Ігор…",
+   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
+   "d": "2026-12-21T18:10:35+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
    ]
   },
   {
@@ -4935,8 +4969,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/a/981543/4a6d6334ec7e986b7ad3d4a9ecd9659a.jpeg",
    "d": "2026-12-21T16:22:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -13075,16 +13109,6 @@
    ]
   },
   {
-   "t": "Генштаб: У війську переходять на цифрове управління цілями через модуль DELTA",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/21/8068711/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/0/e/981329/0e87ebc6b201f7792096b3db05ac7fcc.jpeg",
-   "d": "2026-12-21T09:52:00+00:00",
-   "c": [
-    "vazhlyve"
-   ]
-  },
-  {
    "t": "Експорт газу з Австралії: чому скраплений газ обійде золото та що буде з цінами",
    "s": "24 Канал",
    "u": "https://24tv.ua/economy/eksport-gazu-avstraliyi-yak-viyna-blizkomu-shodi-zminit-svitovi_n3230144",
@@ -13094,6 +13118,16 @@
    "c": [
     "ekonomika",
     "holovne"
+   ]
+  },
+  {
+   "t": "Генштаб: У війську переходять на цифрове управління цілями через модуль DELTA",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/21/8068711/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/0/e/981329/0e87ebc6b201f7792096b3db05ac7fcc.jpeg",
+   "d": "2026-12-21T09:52:00+00:00",
+   "c": [
+    "vazhlyve"
    ]
   },
   {
@@ -15235,48 +15269,6 @@
    "d": "2026-12-21T07:59:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "У Тернополі через повітряну атаку РФ пошкоджено об'єкт енергетичної інфраструктури",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1468028-na-ternopilsini-cerez-povitranu-ataky-rf-poskozeno-obekt-energeticnoi-infrastrukturi/",
-   "x": "Через повітряну атаку РФ на Тернополі пошкоджено об'єкт енергетичної інфраструктури. Про це повідомив начальник Тернопільської ОВА Тарас Пастух",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-21T07:58:11+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
-   ]
-  },
-  {
-   "t": "У Тернополі через повітряну атаку РФ пошкоджено об'єкт енергетичної інфраструктури",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1468028-na-ternopilsini-cerez-povitranu-ataku-rf-poskozeno-obekt-energeticnoi-infrastrukturi/",
-   "x": "Через повітряну атаку РФ на Тернополі пошкоджено об'єкт енергетичної інфраструктури. Про це повідомив начальник Тернопільської ОВА Тарас Пастух",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-21T07:58:11+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
-   ]
-  },
-  {
-   "t": "На Тернопільщині через повітряну атаку РФ пошкоджено об'єкт енергетичної інфраструктури",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1468028-na-ternopilsini-cerez-povitranu-ataku-rf-poskodzeno-obekt-energeticnoi-infrastrukturi/",
-   "x": "Через повітряну атаку РФ на Тернопільщині пошкоджено об'єкт енергетичної інфраструктури. Про це повідомив начальник Тернопільської ОВА Тарас Пастух",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-21T07:58:11+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
    ]
   }
  ]
