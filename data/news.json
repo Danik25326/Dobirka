@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:31:03+00:00",
+ "updated": "2026-12-22T00:40:40+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -224,6 +224,35 @@
    "d": "2026-12-21T09:53:00+00:00"
   },
   {
+   "t": "Росіяни атакували Конотоп: пошкоджений об'єкт енергетики і будинки",
+   "u": "https://www.pravda.com.ua/news/2026/12/22/8068817/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 5,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/22/8068817/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/ternopil/1468346-unaslidok-ataki-rf-na-ternopilsinu-21-grudna-znovu-poskodzeno-obekt-infrastrukturi/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/ternopoli-chutno-vibuhi_n3230458"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/reaktivni-droni-vrantsi-atakuvali-ternopil-poshkodzheno-objekt-enerhetiki.html"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1255475.html"
+    }
+   ],
+   "d": "2026-12-22T00:34:00+00:00"
+  },
+  {
    "t": "Російські обстріли Запоріжжя та області 22 грудня: є поранені",
    "u": "https://suspilne.media/zaporizhzhia/1468447-rosijski-obstrili-zaporizza-ta-oblasti-22-grudna-e-poraneni/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -297,31 +326,6 @@
     }
    ],
    "d": "2026-12-21T19:21:38+00:00"
-  },
-  {
-   "t": "Унаслідок атаки РФ на Тернопільщину 21 грудня знову пошкоджено об’єкт інфраструктури",
-   "u": "https://suspilne.media/ternopil/1468346-unaslidok-ataki-rf-na-ternopilsinu-21-grudna-znovu-poskodzeno-obekt-infrastrukturi/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/ternopil/1468346-unaslidok-ataki-rf-na-ternopilsinu-21-grudna-znovu-poskodzeno-obekt-infrastrukturi/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/ternopoli-chutno-vibuhi_n3230458"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/reaktivni-droni-vrantsi-atakuvali-ternopil-poshkodzheno-objekt-enerhetiki.html"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1255475.html"
-    }
-   ],
-   "d": "2026-12-21T15:40:42+00:00"
   },
   {
    "t": "Зеленський звільнив послів України одразу в двох країнах Європи",
@@ -417,6 +421,30 @@
   }
  ],
  "items": [
+  {
+   "t": "Росіяни атакували Конотоп: пошкоджений об'єкт енергетики і будинки",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/22/8068817/",
+   "x": "Місто Конотоп на Сумщині зазнало чергової атаки російських окупаційних військ, внаслідок якої пошкоджений енергетичний об'єкт і будинки.",
+   "d": "2026-12-22T00:34:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
+   ]
+  },
+  {
+   "t": "Кремль намагається змусити британців повірити у крах власної армії: розслідування УЦБС",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/dopomoga-britaniyi-dlya-ukrayini-rosiya-manipulyuye-britantsyami_n3230552",
+   "x": "Російські пропагандисти маніпулюють темами боєготовності та витрат на оборону у Великій Британії. Кремль намагається переконати британців у військовій слабкості держави та примусити відмовитися від допомоги Україні.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3230552.jpg?v=1797868832000&w=1200&h=675&fit=cover",
+   "d": "2026-12-22T00:33:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "ЄС направляє експертів до Сербії розслідувати вибухи на заводі Prva Iskra — The Guardian",
    "s": "ZN.UA",
@@ -874,6 +902,20 @@
    "d": "2026-12-21T21:47:48+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Окупанти намагаються взяти під вогневий контроль усі дороги на Донеччині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1468438-okupanti-namagautsa-vzati-pid-vognevij-kontrol-usi-dorogi-na-doneccini/",
+   "x": "Ситуація на Донеччині погіршується, оскільки російські окупанти намагаються взяти під вогневий контроль усі логістичні маршрути, якими завозять гуманітарну допомогу та евакуюють цивільних",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-21T21:46:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
    ]
   },
   {
@@ -1882,20 +1924,6 @@
    "d": "2026-12-21T19:47:00+00:00",
    "c": [
     "polityka"
-   ]
-  },
-  {
-   "t": "Окупанти намагаються взяти під вогневий контроль усі дороги на Донеччині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1468438-okupanti-namagautsa-vzati-pid-vognevij-kontrol-usi-dorogi-na-doneccini/",
-   "x": "Ситуація на Донеччині погіршується, оскільки російські окупанти намагаються взяти під вогневий контроль усі логістичні маршрути, якими завозять гуманітарну допомогу та евакуюють цивільних",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-21T19:46:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
    ]
   },
   {
@@ -15247,27 +15275,6 @@
    "d": "2026-12-21T08:00:00+00:00",
    "c": [
     "kino",
-    "holovne"
-   ]
-  },
-  {
-   "t": "\"Я ж тобі вже казала\": 8 фраз, яких варто уникати в розмові з людьми з порушеннями пам’яті",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/health/yak-spilkuvatisya-z-lyudinoyu-yaka-maye-problemi-z-pam-yattyu-319739/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/1/4/153019/14c70e8fb530f61474e40be450c5cb09.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-21T08:00:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
-   "t": "Футболіст збірної України вирушить в екзотичний чемпіонат: відомі деталі контракту",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/futbolist-zbirnoyi-ukrayini-kudi-pereyde-oleksandr-andriyevskiy_n3230035",
-   "x": "Уже колишній півзахисник Полісся Олександр Андрієвський невдовзі, імовірно, вирушить у Казахстан. У цій країні повідомляють деталі його контракту.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230035.jpg?v=1797839755000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T07:59:00+00:00",
-   "c": [
     "holovne"
    ]
   }
