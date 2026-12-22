@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:31:01+00:00",
+ "updated": "2026-12-22T04:40:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -366,6 +366,27 @@
    "d": "2026-12-21T13:03:00+00:00"
   },
   {
+   "t": "Понад 60 конгресменів закликали Пентагон продати Україні сотню винищувачів F-16, – Politico",
+   "u": "https://24tv.ua/f-16-dlya-ukrayini-ponad-60-kongresmeniv-ssha-zaklikayut-prodati_n3230763",
+   "i": "https://24tv.ua/resources/photos/news/202612/3230763.jpg?v=1797914157000&w=1200&h=675&fit=cover",
+   "n": 3,
+   "l": [
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/f-16-dlya-ukrayini-ponad-60-kongresmeniv-ssha-zaklikayut-prodati_n3230763"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1255946.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/22/8068820/"
+    }
+   ],
+   "d": "2026-12-22T04:40:11+00:00"
+  },
+  {
    "t": "Кушнер пов'язав можливі гарантії безпеки США для України з домовленостями між Європою та Росією",
    "u": "https://suspilne.media/1468451-kusner-povazav-mozlivi-garantii-bezpeki-ssa-dla-ukraini-z-domovlenostami-miz-evropou-ta-rosieu/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -385,30 +406,46 @@
     }
    ],
    "d": "2026-12-22T02:27:35+00:00"
-  },
-  {
-   "t": "Через російські удари в Запоріжжі зросла кількість поранених",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068819/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/3/981766/a38f571cdeeab298e7eed7ce477a4306.jpeg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/22/8068819/"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/vinnytsia/1468430-rosijskij-udar-dronami-po-zmerinci-kilkist-poranenih-zrosla-do-18/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1255809.html"
-    }
-   ],
-   "d": "2026-12-22T01:42:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Понад 60 конгресменів закликали Пентагон продати Україні сотню винищувачів F-16, – Politico",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/f-16-dlya-ukrayini-ponad-60-kongresmeniv-ssha-zaklikayut-prodati_n3230763",
+   "x": "Понад 60 представників обох партій у Палаті представників і Сенаті закликали владу США продати Україні винищувачі F-16. Конгресмени наполягають на постачанні щонайменше 100 бортів для захисту від ракет і дронів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3230763.jpg?v=1797914157000&w=1200&h=675&fit=cover",
+   "d": "2026-12-22T04:40:11+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Понад 60 законодавців США закликали адміністрацію Трампа продати Україні щонайменше 100 додаткових винищувачів F-16 – Politico",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1255946.html",
+   "x": "Двопартійна група із понад 60 членів Конгресу США на чолі з членкинею Палати представників Марсі Каптур (Демократична партія, штат Огайо) та конгресменом Джо Вілсоном (Республіканська партія, штат Південна Кароліна)…",
+   "d": "2026-12-22T04:32:17+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "🤯ЗАГОРОДНІЙ: Аксьонов СПАЛИВ ВСЕ про КРИМСЬКИЙ МІСТ! Ось, що там НАСПРАВДІ. БАЛІСТИКА на МОСКВУ",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=uLWqv2Bzj08",
+   "x": "Ведучий 24 Каналу Ігор Гаврищак ‪@IhorHavryshchak та політтехнолог Тарас Загородній ‪@ZahorodniyT обговорюють важливі новини. Після атаки на Кримський міст окупаційний голова Криму Сергій Аксьонов визнав: потяги мостом…",
+   "i": "https://i2.ytimg.com/vi/uLWqv2Bzj08/hqdefault.jpg",
+   "d": "2026-12-22T04:30:14+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1,
+   "r": [
+    "crimea"
+   ]
+  },
   {
    "t": "Українські знаменитості, яких не стало у 2026 році: кого ми втратили",
    "s": "24 Канал",
@@ -2064,8 +2101,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3230599.jpg?v=1797875017000&w=1200&h=675&fit=cover",
    "d": "2026-12-21T20:07:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "kyivska"
@@ -6896,20 +6933,20 @@
    "v": 1
   },
   {
-   "t": "Як з’явилася традиція прикрашати ялинку на Різдво і коли вона прийшла в Україну",
+   "t": "Криза Центру Курбаса: керівництво нове, а проблеми – ті самі",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/yak-i-koli-z-yavilasya-tradiciya-prikrashati-yalinku-na-rizdvo-319879/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/a/2/153695/a24376c5121ab65c46215f9829d85f06.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/konflikt-u-centri-kurbasa-yak-zmini-kerivnictva-vplivayut-na-instituciyu-319912/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/b/f/153851/bf2a14e1a42ab0cdb5aba85b16ca2945.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-21T15:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Криза Центру Курбаса: керівництво нове, а проблеми – ті самі",
+   "t": "Як з’явилася традиція прикрашати ялинку на Різдво і коли вона прийшла в Україну",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/konflikt-u-centri-kurbasa-yak-zmini-kerivnictva-vplivayut-na-instituciyu-319912/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/b/f/153851/bf2a14e1a42ab0cdb5aba85b16ca2945.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/society/yak-i-koli-z-yavilasya-tradiciya-prikrashati-yalinku-na-rizdvo-319879/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/a/2/153695/a24376c5121ab65c46215f9829d85f06.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-21T15:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15182,46 +15219,6 @@
    "d": "2026-12-21T08:36:30+00:00",
    "c": [
     "statti"
-   ],
-   "r": [
-    "ternopil"
-   ]
-  },
-  {
-   "t": "У Тернополі пролунали вибухи: пошкоджено об'єкт енергетичної інфраструктури",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ternopoli-lunayut-vibuhi_n3229995",
-   "x": "Росія атакує Україну реактивними дронами. Під ударом опинилася Тернопільщина.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229995.jpg?v=1797836431000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T08:34:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
-   ]
-  },
-  {
-   "t": "Від траншеї смерті до золотої жили: як будували Панамський канал, що змінив світову економіку",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/history/panamskiy-kanal-yak-buduvali-tsyu-zolotu-zhilu-suchasni-vikliki_n3229933",
-   "x": "Ця вузька смужка води, що розрізала навпіл Американський континент, докорінно змінила глобальну географію та світову торгівлю. Та ціна цього інженерного прориву виявилася дуже високою – шлях між океанами прокладали…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3229933.jpg?v=1797813261000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T08:34:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "На Тернопільщині в центрі культури експонують вишитий «Кобзар»",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1468013-na-ternopilsini-v-centri-kulturi-eksponuut-visitij-kobzar/",
-   "x": "У «Центрі культури і дозвілля» Козівської селищної ради, що на Тернопільщині, експонують вишитий «Кобзар», в якому відтворені фрагменти поетичних творів Тараса Шевченка",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-21T08:32:42+00:00",
-   "c": [
-    "holovne"
    ],
    "r": [
     "ternopil"
