@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:10:42+00:00",
+ "updated": "2026-12-22T21:20:44+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -295,31 +295,6 @@
    "d": "2026-12-22T14:28:55+00:00"
   },
   {
-   "t": "У Калінінградській області РФ на кордоні з Литвою з'явився прапор СРСР: у відповідь литовці підняли прапори України",
-   "u": "https://suspilne.media/1468719-u-kaliningradskij-oblasti-rf-na-kordoni-z-litvou-zavivsa-prapor-srsr-u-vidpovid-litovci-pidnali-prapori-ukraini/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1468719-u-kaliningradskij-oblasti-rf-na-kordoni-z-litvou-zavivsa-prapor-srsr-u-vidpovid-litovci-pidnali-prapori-ukraini/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/WORLD/na-kordoni-z-litvoju-rosijani-pidnjali-prapor-srsr-mistsevi-zhiteli-vidpovili-ukrajinskimi-lrt.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/22/8068846/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/22/7252636/"
-    }
-   ],
-   "d": "2026-12-22T13:46:45+00:00"
-  },
-  {
    "t": "Нового міністра у справах ветеранів призначать у січні: Корецький назвав терміни",
    "u": "https://24tv.ua/novogo-ministra-spravah-veteraniv-priznachat-sichni-koretskiy_n3231069",
    "i": "https://24tv.ua/resources/photos/news/202612/3231069.jpg?v=1797942957000&w=1200&h=675&fit=cover",
@@ -414,9 +389,82 @@
     }
    ],
    "d": "2026-12-22T20:17:00+00:00"
+  },
+  {
+   "t": "Смерть Дієго Марадони: особистого лікаря легендарного футболіста засудили до 10 років ув'язнення",
+   "u": "https://zn.ua/ukr/WORLD/smert-dijeho-maradoni-osobistoho-likarja-lehendarnoho-futbolista-zasudili-do-10-rokiv-uvjaznennja.html",
+   "i": "https://zn.ua/img/article/7124/27_main.webp",
+   "n": 3,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/WORLD/smert-dijeho-maradoni-osobistoho-likarja-lehendarnoho-futbolista-zasudili-do-10-rokiv-uvjaznennja.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/sporttopnews/diyego-maradona-likariv-legendi-argentini-viznali-vinnimi-smerti_n3231374"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/sport/1468889-sistoh-likariv-diego-maradoni-zasudili-do-uvaznenna-cerez-smert-legendarnogo-futbolista/"
+    }
+   ],
+   "d": "2026-12-22T20:03:50+00:00"
   }
  ],
  "items": [
+  {
+   "t": "«Найслухняніша собачка»: як сапер Дмитро та його напарниця Вуді розміновують Херсонщину (Відео)",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468926-najsluhnanisa-sobacka-ak-saper-dmitro-ta-jogo-naparnica-vudi-rozminovuut-hersonsinu-video/",
+   "x": "Військовослужбовець Дмитро служить у 808-й Дніпровській окремій бригаді підтримки, де працює сапером і кінологом. Його напарниця — собака Вуді, яку він навчив шукати вибухонебезпечні предмети",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T21:15:36+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
+   "t": "ЧАЛИЙ про призначення нових послів | «Протиречіть конвенції про дипломатичні відносини»",
+   "s": "Суспільне Новини · відео",
+   "u": "https://www.youtube.com/watch?v=vgaCikjxJTM",
+   "x": "Валерій Чалий, надзвичайний і повноважний посол України в США (2015-2019), прокоментував призначення нових послів у низці країн, зокрема США та Великій Британії. Послом у США може стати нинішній глава дипломатичного…",
+   "i": "https://i3.ytimg.com/vi/vgaCikjxJTM/hqdefault.jpg",
+   "d": "2026-12-22T21:10:22+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
+   "t": "💥ТИЗЕНГАУЗЕН ЖЁСТКО ПОПУСТИЛ Путина! Ответ на ДИКОЕ обращение диктатора по Украине. Послушайте",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=VYZJ3SPC54k",
+   "x": "Диктатор Владимир Путин регулярно прибегает к пропагандистскому нарративу о \"государственном перевороте\" 2014 года, пытаясь тем самым оправдать российскую агрессию против Украины и возложить вину за развязывание войны…",
+   "i": "https://i3.ytimg.com/vi/VYZJ3SPC54k/hqdefault.jpg",
+   "d": "2026-12-22T21:10:17+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
+   "t": "Київ під ударом балістики: у низці районів зникло світло",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/kijiv-pid-udarom-balistiki-u-niztsi-rajoniv-zniklo-svitlo.html",
+   "x": "У Деснянському районі горить об'єкт інфраструктури, мешканців закликають не виходити з укриттів.",
+   "i": "https://zn.ua/img/article/7124/49_main.webp",
+   "d": "2026-12-22T21:10:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
   {
    "t": "АМКУ оштрафував приватне підприємство та ФОП за змову при участі в тендері на ремонт київської лікарні №12",
    "s": "Інтерфакс-Україна",
@@ -466,6 +514,17 @@
    ],
    "r": [
     "lviv"
+   ]
+  },
+  {
+   "t": "Клуб українців підпише форварда збірної Бразилії з АПЛ: що відомо",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1468733-klub-ukrainciv-pidpise-forvarda-zbirnoi-brazilii-z-apl-so-vidomo/",
+   "x": "«Трабзонспор»: турецька футбольна команда, представники України в клубі, перехід до команди нападника з АПЛ, що відомо про майбутню угоду",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T21:00:58+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -519,14 +578,15 @@
    ]
   },
   {
-   "t": "Росіяни атакують Київ балістикою",
+   "t": "Росіяни атакують Київ балістикою, горить об'єкт інфраструктури",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/22/8068998/",
    "x": "У Києві увечері 22 грудня пролунали вибухи через російську атаку балістичними ракетами, у Деснянському районі горить об'єкт інфраструктури.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/b/982634/dba4bc037b1223ce170eb25a2028a754.jpeg",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/a/982635/8a28c5b85ce4eb1fce5d2f8d456587bc.jpeg",
    "d": "2026-12-22T21:00:00+00:00",
    "c": [
-    "holovne"
+    "holovne",
+    "vazhlyve"
    ],
    "r": [
     "kyiv"
@@ -555,7 +615,7 @@
    ]
   },
   {
-   "t": "Після реактивних дронів на столицю полетіла балістика: у Києві та області лунають вибухи",
+   "t": "Росія випустила 14 – 16 ракет по Києву: що відомо про наслідки",
    "s": "24 Канал",
    "u": "https://24tv.ua/vibuhi-kiyevi-22-grudnya-pislya-ataki-reaktivnih-droniv-rosiya_n3231413",
    "x": "Увечері 22 грудня російські війська атакували Київ та область. Спочатку на столицю і Київщину прямували реактивні безпілотники, а згодом з'явилася загроза застосування балістичного озброєння.",
@@ -587,6 +647,17 @@
    "x": "Місячний календар на січень 2027 року показує нерівномірний перебіг місяця: деякі фази вирізняються більш напруженим фоном, а ось інші дні обіцяють спокій та успіх.",
    "i": "https://24tv.ua/resources/photos/news/202612/3231104.jpg?v=1797948251000&w=1200&h=675&fit=cover",
    "d": "2026-12-22T20:54:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Рада директорів МВФ схвалили два перегляди програми EFF: Україна отримає майже $1,6 млрд",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468924-rada-direktoriv-mvf-shvalili-dva-peregladi-programi-eff-ukraina-otrimae-majze-16-mlrd/",
+   "x": "Рада виконавчих директорів Міжнародного валютного фонду завершила другий та третій перегляди програми розширеного фінансування (EFF), відкривши Україні доступ до майже 1,6 млрд дол.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T20:51:24+00:00",
    "c": [
     "holovne"
    ]
@@ -928,20 +999,6 @@
    ]
   },
   {
-   "t": "Як живе і працює Запоріжжя під постійними обстрілами армії РФ (Відео)",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468914-ak-zive-i-pracue-zaporizza-pid-postijnimi-obstrilami-armii-rf-video/",
-   "x": "Чому Росія посилила обстріли Запоріжжя, як це змінює повсякденне життя містян, як встановлюють антидронові сітки й працюють підземні школи та дитсадки — дивіться в новому епізоді «Несеться»",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T20:07:41+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
    "t": "Росія запустила ударні БпЛА по Україні: у повітрі 6 Ту-22м3",
    "s": "24 Канал",
    "u": "https://24tv.ua/ataka-dronami-23-grudnya-kudi-letili-shahedi-karta-trivog-novini_n3231403",
@@ -1057,6 +1114,20 @@
    ]
   },
   {
+   "t": "Втрати Волині: підтвердили загибель на фронті ще вісьмох оборонців",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1468782-vtrati-volini-pidtverdili-zagibel-na-fronti-se-vismoh-oboronciv/",
+   "x": "На війні полягли ще восьмеро воїнів з Волині — Віктор Кухта, Валерій Киричук, Руслан Линінський, Михайло Жомер, Володимир Веремчук",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T20:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
+   ]
+  },
+  {
    "t": "Легенди музики, моди та мистецтва: кого зі світових зірок не стало у 2026 році",
    "s": "24 Канал",
    "u": "https://24tv.ua/show24/svitovi-zirki-yaki-pomerli-2026-rotsi-muzikanti-dizayneri-mittsi_n3231391",
@@ -1076,20 +1147,6 @@
    "d": "2026-12-22T20:00:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Втрати Волині: підтвердили загибель на фронті ще вісьмох оборонців",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1468782-vtrati-volini-pidtverdili-zagibel-na-fronti-se-vismoh-oboronciv/",
-   "x": "На війні полягли ще восьмеро воїнів з Волині — Віктор Кухта, Валерій Киричук, Руслан Линінський, Михайло Жомер, Володимир Веремчук",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T20:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
    ]
   },
   {
@@ -1838,6 +1895,20 @@
    ]
   },
   {
+   "t": "«Найслухняніша собачка»: як сапер Дмитро та його напарниця Вуді розміновують Херсонщину",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/odesa/1468822-najsluhnanisa-sobacka-ak-saper-dmitro-ta-jogo-naparnica-vudi-rozminovuut-hersonsinu/",
+   "x": "Військовий кінолог 808-ї бригади підтримки Дмитро разом із собакою Вуді з Одеси допомагає розміновувати Херсонщину. Він розповів про підготовку собаки, пошук мін та плани створити кінологічний центр",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T18:52:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
    "t": "Атака на Київ: пошкоджено багатоповерхівки, магазин та бізнес-центр, є постраждалі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/22/8068962/",
@@ -1866,37 +1937,12 @@
    ]
   },
   {
-   "t": "«Найслухняніша собачка»: як сапер Дмитро та його напарниця Вуді розміновують Херсонщину",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1468822-najsluhnanisa-sobacka-ak-saper-dmitro-ta-jogo-naparnica-vudi-rozminovuut-hersonsinu/",
-   "x": "Військовий кінолог 808-ї бригади підтримки Дмитро разом із собакою Вуді з Одеси допомагає розміновувати Херсонщину. Він розповів про підготовку собаки, пошук мін та плани створити кінологічний центр",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T18:52:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kherson"
-   ]
-  },
-  {
    "t": "Україна не отримала 250 млн євро допомоги від ЄС через невиконані реформи — джерело",
    "s": "Суспільне",
    "u": "https://suspilne.media/1468881-ukraina-ne-otrimala-250-mln-evro-dopomogi-vid-es-cerez-nevikonani-reformi-dzerelo/",
    "x": "Європейська комісія 22 грудня виділила ще 9,85 млрд євро бюджетної та оборонної допомоги. Таким чином, загальний розмір сягнув майже 45 млрд євро за поточний рік. Однак невиплаченими з них ще лишилися 250 млн",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2026-12-22T18:51:41+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Рада директорів МВФ схвалили два перегляди програми EFF: Україна отримає майже $1,6 млрд",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468924-rada-direktoriv-mvf-shvalili-dva-peregladi-programi-eff-ukraina-otrimae-majze-16-mlrd/",
-   "x": "Рада виконавчих директорів Міжнародного валютного фонду завершила другий та третій перегляди програми розширеного фінансування (EFF), відкривши Україні доступ до майже 1,6 млрд дол.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T18:51:24+00:00",
    "c": [
     "holovne"
    ]
@@ -2484,6 +2530,20 @@
    ],
    "r": [
     "zhytomyr"
+   ]
+  },
+  {
+   "t": "Як живе і працює Запоріжжя під постійними обстрілами армії РФ (Відео)",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468914-ak-zive-i-pracue-zaporizza-pid-postijnimi-obstrilami-armii-rf-video/",
+   "x": "Чому Росія посилила обстріли Запоріжжя, як це змінює повсякденне життя містян, як встановлюють антидронові сітки й працюють підземні школи та дитсадки — дивіться в новому епізоді «Несеться»",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T18:07:41+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
    ]
   },
   {
@@ -15074,69 +15134,6 @@
    ],
    "r": [
     "donetsk"
-   ]
-  },
-  {
-   "t": "У Запоріжжі повністю відновили роботу мобільного звʼязку",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/infrastruktura/u-zaporizhzhi-povnistyu-vidnovili-zv-yazok-828955/",
-   "x": "Зранку Роботу мереж усіх мобільних операторів у Запоріжжі відновлено.",
-   "d": "2026-12-22T07:43:00+00:00",
-   "c": [
-    "ekonomika"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Росія та Китай провели спільну операцію, щоб шпигувати за депутатами Великої Британії — The Telegraph",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468456-rosia-ta-kitaj-proveli-spilnu-operaciu-sob-spiguvati-za-deputatami-velikoi-britanii-the-telegraph/",
-   "x": "За інформацією The Telegraph, цей інцидент був частиною ширшої операції Китаю, мета якої полягала у втручанні в справи західних країн шляхом дискредитації та переслідувань тих, хто виступав проти комуністичного режиму",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T07:41:32+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Росіяни підняли прапор СРСР на кордоні з Литвою у Калінінградській області",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/22/7252636/",
-   "x": "На кордоні з Литвою у місті Віштитіс помітили радянський прапор, його почепили по російський бік кордону у Калінінградській області.",
-   "i": "https://img.eurointegration.com.ua/images/doc/b/e/be6b39b-2568052-706030-1287x836.jpg",
-   "d": "2026-12-22T07:40:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "На Полтавщині попрощаються з двома воїнами: Андрій Смітанік та Андрій Михайлюта загинули у вересні 2024-го",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/poltava/1468361-na-poltavsini-poprosautsa-z-dvoma-voinami-andrij-smitanik-ta-andrij-mihajluta-zaginuli-u-veresni-2024-go/",
-   "x": "Андрій Смітанік та Андрій Михайлюта з Полтавщині загинули під час виконання бойових завдань на Донеччині у вересні 2024 року. Церемонії прощання відбудуться у Миргородському районі та Кременчуці",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T07:37:12+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "poltava"
-   ]
-  },
-  {
-   "t": "Війська РФ не досягли просування на півночі Сумщини, а ЗСУ контратакували біля Миропілля: звіт ISW",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1468488-vijska-rf-ne-dosagli-prosuvanna-na-pivnoci-sumsini-a-zsu-kontratakuvali-bila-miropilla-zvit-isw/",
-   "x": "Попри заяви російських джерел, геолоковані кадри підтверджують присутність ЗСУ в центрі Миропілля на Сумщині. Що ще відомо зі звіту ISW за 19–20 грудня",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T07:35:13+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
    ]
   }
  ]
