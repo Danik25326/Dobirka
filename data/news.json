@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:20:42+00:00",
+ "updated": "2026-12-22T00:31:03+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -418,22 +418,22 @@
  ],
  "items": [
   {
-   "t": "Без звуку двигуна та свисту: як російські дрони можуть атакувати українські міста",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/war/bez-zvuku-dvihuna-ta-svistu-jak-rosijski-droni-mozhut-atakuvati-ukrajinski-mista.html",
-   "x": "Звук більше не попереджає про удар.",
-   "i": "https://zn.ua",
-   "d": "2026-12-22T00:14:34+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
    "t": "ЄС направляє експертів до Сербії розслідувати вибухи на заводі Prva Iskra — The Guardian",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/europe/jes-napravljaje-ekspertiv-do-serbiji-rozsliduvati-vibukhi-na-zavodi-prva-iskra.html",
    "x": "Трагедія в Баричі забрала життя щонайменше 16 людей, ще понад 1700 дістали поранення.",
    "i": "https://zn.ua/img/article/7121/61_main.webp",
+   "d": "2026-12-22T00:14:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Без звуку двигуна та свисту: як російські дрони можуть атакувати українські міста",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/bez-zvuku-dvihuna-ta-svistu-jak-rosijski-droni-mozhut-atakuvati-ukrajinski-mista.html",
+   "x": "Звук більше не попереджає про удар.",
+   "i": "https://zn.ua/img/article/7121/59_main.webp",
    "d": "2026-12-22T00:14:00+00:00",
    "c": [
     "statti"
@@ -1062,7 +1062,7 @@
    "u": "https://24tv.ua/economy/proyizd-zaliznitseyu-dlya-pensioneriv-1-sichnya-2027-budut-znizhki_n3230693",
    "x": "Питання пільг на проїзд у громадському транспорті щороку викликає питання серед українців. Проте для літніх людей діють чіткі законодавчі норми.",
    "i": "https://24tv.ua/resources/photos/news/202612/3230693.jpg?v=1797886314000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T21:11:23+00:00",
+   "d": "2026-12-21T21:11:00+00:00",
    "c": [
     "holovne",
     "ekonomika"
@@ -1549,6 +1549,20 @@
    "c": [
     "holovne",
     "polityka"
+   ]
+  },
+  {
+   "t": "Зеленський вимагає від місцевої влади та служб більше й регулярнішої комунікації щодо ситуації у Запоріжжі",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1468428-zelenskij-vimagae-vid-miscevoi-vladi-ta-sluzb-bilse-j-regularnisoi-komunikacii-sodo-situacii-u-zaporizzi/",
+   "x": "Президент України Володимир Зеленський доручив запорізькій місцевій владі та службам посилити і зробити регулярнішою комунікацію щодо ситуації у місті. За його словами, у місті наразі перебуває секретар РНБО Ігор…",
+   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
+   "d": "2026-12-21T20:10:35+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
    ]
   },
   {
@@ -3128,20 +3142,6 @@
    "c": [
     "holovne",
     "polityka"
-   ]
-  },
-  {
-   "t": "Зеленський вимагає від місцевої влади та служб більше й регулярнішої комунікації щодо ситуації у Запоріжжі",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1468428-zelenskij-vimagae-vid-miscevoi-vladi-ta-sluzb-bilse-j-regularnisoi-komunikacii-sodo-situacii-u-zaporizzi/",
-   "x": "Президент України Володимир Зеленський доручив запорізькій місцевій владі та службам посилити і зробити регулярнішою комунікацію щодо ситуації у місті. За його словами, у місті наразі перебуває секретар РНБО Ігор…",
-   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
-   "d": "2026-12-21T18:10:35+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
    ]
   },
   {
