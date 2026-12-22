@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:50:40+00:00",
+ "updated": "2026-12-22T01:01:17+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -421,6 +421,28 @@
   }
  ],
  "items": [
+  {
+   "t": "Польща зміцнює кордон НАТО з Калінінградською областю Росії — Reuters",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/europe/polshcha-zmitsnjuje-kordon-nato-z-kalininhradskoju-oblastju-rosiji-reuters.html",
+   "x": "Програма передбачає протиповітряну оборону, засоби протидії дронам і раннє попередження.",
+   "i": "https://zn.ua/img/article/7121/65_main.webp",
+   "d": "2026-12-22T00:52:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Венесуельське золото та бізнес родини Трампа: у Білому домі спалахнув конфлікт через родовище",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/usa/venesuelske-zoloto-ta-biznes-rodini-trampa-u-bilomu-domi-spalakhnuv-konflikt-cherez-rodovishche.html",
+   "x": "У Вашингтоні побоюються скандалу через бізнесові інтереси родини Трампа.",
+   "i": "https://zn.ua/img/article/7121/63_main.webp",
+   "d": "2026-12-22T00:50:54+00:00",
+   "c": [
+    "statti"
+   ]
+  },
   {
    "t": "Росіяни атакували Конотоп: пошкоджений об'єкт енергетики і будинки",
    "s": "Українська правда",
@@ -903,6 +925,17 @@
    ]
   },
   {
+   "t": "Американська Critical Metals планує купити й перепродати українського виробника титану «Велта»",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/ECONOMICS/amerikanska-critical-metals-planuje-kupiti-j-pereprodati-ukrajinskoho-virobnika-titanu-velta.html",
+   "x": "До завершення першої угоди український виробник має отримати позику на 13 млн доларів.",
+   "i": "https://zn.ua/img/article/7121/37_main.webp",
+   "d": "2026-12-21T21:46:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Окупанти намагаються взяти під вогневий контроль усі дороги на Донеччині",
    "s": "Суспільне",
    "u": "https://suspilne.media/donbas/1468438-okupanti-namagautsa-vzati-pid-vognevij-kontrol-usi-dorogi-na-doneccini/",
@@ -914,17 +947,6 @@
    ],
    "r": [
     "donetsk"
-   ]
-  },
-  {
-   "t": "Американська Critical Metals планує купити й перепродати українського виробника титану «Велта»",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/ECONOMICS/amerikanska-critical-metals-planuje-kupiti-j-pereprodati-ukrajinskoho-virobnika-titanu-velta.html",
-   "x": "До завершення першої угоди український виробник має отримати позику на 13 млн доларів.",
-   "i": "https://zn.ua/img/article/7121/37_main.webp",
-   "d": "2026-12-21T21:46:00+00:00",
-   "c": [
-    "statti"
    ]
   },
   {
@@ -1171,20 +1193,6 @@
    ]
   },
   {
-   "t": "У Пісочинській громаді запустили безоплатні автобуси до Харкова: перелік маршрутів",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1468424-u-pisocinskij-gromadi-zapustili-bezoplatni-avtobusi-do-harkova-perelik-marsrutiv/",
-   "x": "У Пісочинській громаді 21 грудня запустили безоплатні автобуси за п'ятьма маршрутами до Харкова та у зворотному напрямку. Перелік маршрутів і графік руху",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-21T21:03:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
    "t": "Графіки відключень охоплять більшість областей України: де не буде світла 22 грудня",
    "s": "24 Канал",
    "u": "https://24tv.ua/avariyni-vidklyuchennya-svitla-v-ukrayini-grafiki-ta-perelik-mist_n2175821",
@@ -1204,6 +1212,20 @@
    "d": "2026-12-21T21:03:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "У Пісочинській громаді запустили безоплатні автобуси до Харкова: перелік маршрутів",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1468424-u-pisocinskij-gromadi-zapustili-bezoplatni-avtobusi-do-harkova-perelik-marsrutiv/",
+   "x": "У Пісочинській громаді 21 грудня запустили безоплатні автобуси за п'ятьма маршрутами до Харкова та у зворотному напрямку. Перелік маршрутів і графік руху",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-21T21:03:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
    ]
   },
   {
@@ -15245,30 +15267,6 @@
    ],
    "r": [
     "cherkasy"
-   ]
-  },
-  {
-   "t": "⚡️Почалося! БАЛІСТИКА вже ЖАХНУЛА по МОСКВІ? Не ПОВІРИТЕ, яка ПАНІКА в РФ після АТАКИ ЗСУ. Слухайте",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=pGEmhbcHuIQ",
-   "x": "У Росії заявили про нібито першу атаку української балістики по Москві. Окупанти стверджують, що ППО перехопила модифіковані ракети С-200, які летіли зі швидкістю 4–5 Махів. Підтвердити це неможливо, адже дальність…",
-   "i": "https://i1.ytimg.com/vi/pGEmhbcHuIQ/hqdefault.jpg",
-   "d": "2026-12-21T08:00:03+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "Не стало зірки фільмів \"Чужий\" і \"Термінатор\" Ланса Генріксена: йому було 86 років",
-   "s": "24 Канал",
-   "u": "https://kino.24tv.ua/pomer-lans-genriksen-shho-zigrav-filmah-chuzhiy-terminator_n3230025",
-   "x": "У віці 86 років помер американський актор Ланс Генріксен, який за свою кар'єру встиг побувати андроїдом, мисливцем на злочинців і героєм десятків культових фантастичних фільмів. Найбільше глядачам він запам'ятався роллю…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230025.jpg?v=1797839415000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T08:00:00+00:00",
-   "c": [
-    "kino",
-    "holovne"
    ]
   }
  ]
