@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:31:00+00:00",
+ "updated": "2026-12-22T06:40:52+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -157,6 +157,31 @@
   }
  ],
  "top": [
+  {
+   "t": "Росія теж хоче розслідувати вибухи на заводі зі свого \"списку цілей\" у Сербії, – Bloomberg",
+   "u": "https://24tv.ua/vibuhi-serbiyi-rosiya-hoche-doluchitisya-do-rozsliduvannya-detonatsiyi_n3230785",
+   "i": "https://24tv.ua/resources/photos/news/202612/3230785.jpg?v=1797920860000&w=1200&h=675&fit=cover",
+   "n": 4,
+   "l": [
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/vibuhi-serbiyi-rosiya-hoche-doluchitisya-do-rozsliduvannya-detonatsiyi_n3230785"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1468425-do-serbii-pribula-delegacia-evroustu-sob-obgovoriti-rozsliduvanna-vibuhu-na-oboronnomu-zavodi/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/21/8068788/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/21/7252616/"
+    }
+   ],
+   "d": "2026-12-22T06:32:57+00:00"
+  },
   {
    "t": "ЗМІ: союзники по НАТО посилили протидію дронам у Румунії на тлі атак у Чорному морі",
    "u": "https://www.eurointegration.com.ua/news/2026/12/22/7252631/",
@@ -373,30 +398,68 @@
     }
    ],
    "d": "2026-12-22T02:27:35+00:00"
-  },
-  {
-   "t": "Через російські удари в Запоріжжі зросла кількість поранених",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068819/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/3/981766/a38f571cdeeab298e7eed7ce477a4306.jpeg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/22/8068819/"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/vinnytsia/1468430-rosijskij-udar-dronami-po-zmerinci-kilkist-poranenih-zrosla-do-18/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1255809.html"
-    }
-   ],
-   "d": "2026-12-22T01:42:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Вайб лідерства Vs загравання з суспільством? Що означають останні перестановки Драпатого",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/22/8068813/",
+   "d": "2026-12-22T06:38:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "На Полтавщині на ремонт санаторної школи-інтернату планують витратити понад 123 мільйони гривень",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/poltava/1468466-na-poltavsini-na-remont-sanatornoi-skoli-internatu-planuut-vitratiti-ponad-123-miljoni-griven/",
+   "x": "У селі Андріївка на Полтавщині планують капітально відремонтувати санаторну школу-інтернат за понад 123 млн грн. Проєкт передбачає оновлення навчальних і спальних корпусів, інженерних мереж та благоустрій території",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T06:37:43+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "poltava"
+   ]
+  },
+  {
+   "t": "Від кантонського борделю до жаху імперій: як жінка очолила найбільший піратський флот в історії",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/history/istoriya-chen-sao-yak-zhinka-stala-nayuspishnishoyu-piratkoyu_n3229945",
+   "x": "Золота доба піратства зазвичай асоціюється з Карибським морем та бородатими європейцями, проте справжня володарка океанів народилася на іншому кінці світу. На початку ХІХ століття тендітна китаянка Чен І Сао змусила…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229945.jpg?v=1797827760000&w=1200&h=675&fit=cover",
+   "d": "2026-12-22T06:36:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Росія теж хоче розслідувати вибухи на заводі зі свого \"списку цілей\" у Сербії, – Bloomberg",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/vibuhi-serbiyi-rosiya-hoche-doluchitisya-do-rozsliduvannya-detonatsiyi_n3230785",
+   "x": "Росія хоче взяти участь у розслідуванні вибухів на сербському оборонному заводі Prva Iskra, що забрали життя щонайменше 16 людей. Водночас Москва відкидає будь-які звинувачення у причетності до цієї трагедії.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3230785.jpg?v=1797920860000&w=1200&h=675&fit=cover",
+   "d": "2026-12-22T06:32:57+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Через влучання БпЛА пошкоджень зазнали будинки, автомобілі, підприємство й техніка у трьох районах Чернігівщини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernihiv/1468465-cerez-vlucanna-bpla-poskodzen-zaznali-budinki-avtomobili-pidpriemstvo-j-tehnika-u-troh-rajonah-cernigivsini/",
+   "x": "Протягом доби 21 грудня у трьох районах Чернігівщини зафіксували влучання безпілотників. Внаслідок цього пошкоджень зазнали будинки, автомобілі, підприємство та техніка.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T06:32:22+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "chernihiv"
+   ]
+  },
   {
    "t": "😱ОГО! Зеленський ПОГОДИВСЯ ЗАЛИШИТИ ПОСАДУ. Торгується ЗА МАЙБУТНЄ. ⚡Залужний ЙДЕ НА БАНКОВУ?",
    "s": "5 канал · відео",
@@ -408,6 +471,16 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Кіловати нерівності: як блекаути перекроюють українське суспільство",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/energetics/kilovati-nerivnosti-jak-blekauti-perekrojujut-ukrajinske-suspilstvo.html",
+   "i": "https://zn.ua/img/article/7121/85_main.webp",
+   "d": "2026-12-22T06:30:00+00:00",
+   "c": [
+    "statti"
+   ]
   },
   {
    "t": "Палата представників США схвалила обмеження експорту чипів до Китаю та РФ: 331 «за»",
@@ -424,11 +497,24 @@
    "t": "Німецькі колядники не співатимуть для нового ультраправого прем’єра",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/22/8068834/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/b/4bd7eec-csm-sternsinger-h-epd-00408209-6642e2914c.png",
    "d": "2026-12-22T06:27:00+00:00",
    "c": [
     "holovne",
     "polityka"
+   ]
+  },
+  {
+   "t": "Шпажистка Марія Середа з Дніпра у складі збірної України виборола «золото» на юніорському Кубку світу",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1468463-spazistka-maria-sereda-z-dnipra-u-skladi-zbirnoi-ukraini-viborola-zoloto-na-uniorskomu-kubku-svitu/",
+   "x": "У фінальному протистоянні українська четвірка у складі Аліни Дмитрук, Марії Середи, Маргарити Ангарської та Валерії Білоус-Гріджак здолала команду угорських спортсменок з рахунком 45:41",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T06:24:07+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
    ]
   },
   {
@@ -536,18 +622,6 @@
    ]
   },
   {
-   "t": "Росія продовжує атакувати Україну \"Шахедами\": скільки цілей збила ППО",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ataka-dronami-22-grudnya-kudi-letyat-shahedi-karta-trivog-novini_n3230653",
-   "x": "Росіяни запустили нові групи ударних та реактивних безпілотників у напрямку України. У зв'язку з цим у частині областей оголосили повітряну тривогу.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230653.jpg?v=1797878882000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T06:06:00+00:00",
-   "c": [
-    "holovne",
-    "viyna"
-   ]
-  },
-  {
    "t": "Запоріжжя готується до режиму двох окремих берегів, ООН уперше може тимчасово очолити жінка: новини ранку 22 грудня",
    "s": "Суспільне",
    "u": "https://suspilne.media/1468454-zaporizza-gotuetsa-do-rezimu-dvoh-okremih-beregiv-oon-uperse-moze-timcasovo-ocoliti-zinka-novini-ranku-22-grudna/",
@@ -559,6 +633,18 @@
    ],
    "r": [
     "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Росія продовжує атакувати Україну \"Шахедами\": скільки цілей збила ППО",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ataka-dronami-22-grudnya-kudi-letyat-shahedi-karta-trivog-novini_n3230653",
+   "x": "Росіяни запустили нові групи ударних та реактивних безпілотників у напрямку України. У зв'язку з цим у частині областей оголосили повітряну тривогу.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3230653.jpg?v=1797878882000&w=1200&h=675&fit=cover",
+   "d": "2026-12-22T06:06:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
    ]
   },
   {
@@ -599,6 +685,31 @@
    "v": 1
   },
   {
+   "t": "На Житомирщині потеплішає до +10°: якою буде погода перед Різдвом",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zhytomyr/1468278-na-zitomirsini-poteplisae-do-10-akou-bude-pogoda-pered-rizdvom/",
+   "x": "22-25 грудня на Житомирщині очікується відносно тепла та волога погода. Температура повітря підвищиться до +10°, часом дощитиме, а вночі та вранці місцями утворюватиметься туман",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T06:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zhytomyr"
+   ]
+  },
+  {
+   "t": "Віктор Нікіфоров (Gorim!): «Написати пісню — це десь 15-20 % від того, що нам треба зробити, щоб цю пісню почули»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/culture/1466749-viktor-nikiforov-gorim-napisati-pisnu-ce-des-15-20-vid-togo-so-nam-treba-zrobiti-sob-cu-pisnu-poculi/",
+   "x": "Як Gorim! та Krylata створювали альбом Мед, про що пісні, які увійшли до альбому Мед, чи складно було артистам знайти спільну мову при роботі над альбомом",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T06:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Грудень дивує теплом: де в Україні дощитиме найближчими днями",
    "s": "24 Канал",
    "u": "https://24tv.ua/prognoz-pogodi-ukrayini-22-24-grudnya-pivdni-potepliye-zahid_n3230644",
@@ -631,31 +742,6 @@
    "c": [
     "holovne",
     "vazhlyve"
-   ]
-  },
-  {
-   "t": "На Житомирщині потеплішає до +10°: якою буде погода перед Різдвом",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zhytomyr/1468278-na-zitomirsini-poteplisae-do-10-akou-bude-pogoda-pered-rizdvom/",
-   "x": "22-25 грудня на Житомирщині очікується відносно тепла та волога погода. Температура повітря підвищиться до +10°, часом дощитиме, а вночі та вранці місцями утворюватиметься туман",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T06:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zhytomyr"
-   ]
-  },
-  {
-   "t": "Віктор Нікіфоров (Gorim!): «Написати пісню — це десь 15-20 % від того, що нам треба зробити, щоб цю пісню почули»",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1466749-viktor-nikiforov-gorim-napisati-pisnu-ce-des-15-20-vid-togo-so-nam-treba-zrobiti-sob-cu-pisnu-poculi/",
-   "x": "Як Gorim! та Krylata створювали альбом Мед, про що пісні, які увійшли до альбому Мед, чи складно було артистам знайти спільну мову при роботі над альбомом",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T06:00:00+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -725,7 +811,6 @@
    "t": "Посольство РФ надіслало Мерцу нібито \"докази неонацизму в Україні\"",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/22/8068832/",
-   "i": "https://img.eurointegration.com.ua/images/doc/5/8/58036a5-screenshot-2026-12-22-073506.png",
    "d": "2026-12-22T05:48:00+00:00",
    "c": [
     "holovne",
@@ -889,7 +974,6 @@
    "t": "Зеленський скоординував з Рютте комунікацію з США і поговорив про потреби в ППО",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/22/8068829/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/e/4e8a9d9-uid-deb86d3c9e01433a8391f4878cbc22ec-width-1200-play-0-pos-0-gs-0-height-675.jpeg",
    "d": "2026-12-22T05:12:00+00:00",
    "c": [
     "holovne",
@@ -977,19 +1061,6 @@
    "v": 1
   },
   {
-   "t": "Ціна на електроенергію з 1 січня 2027 року: як зміняться платіжки українців",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/elektroenergiya-tarif-yak-vin-zroste-1-sichnya-2027-roku_n3230464",
-   "x": "Вартість електроенергії для побутових споживачів не змінюється протягом останніх років. Вона залишається на рівні 4,32 гривні за кіловат-годину. Що буде з цим тарифом з 1 січня, розповідаємо далі.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230464.jpg?v=1797866279000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T05:00:00+00:00",
-   "c": [
-    "holovne",
-    "ekonomika",
-    "vazhlyve"
-   ]
-  },
-  {
    "t": "До +12°C і пориви вітру: якою буде погода на Миколаївщині 22 грудня",
    "s": "Суспільне",
    "u": "https://suspilne.media/mykolaiv/1467459-do-12c-i-porivi-vitru-akou-bude-pogoda-na-mikolaivsini-22-grudna/",
@@ -1015,6 +1086,19 @@
    ],
    "r": [
     "vinnytsia"
+   ]
+  },
+  {
+   "t": "Ціна на електроенергію з 1 січня 2027 року: як зміняться платіжки українців",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/economy/elektroenergiya-tarif-yak-vin-zroste-1-sichnya-2027-roku_n3230464",
+   "x": "Вартість електроенергії для побутових споживачів не змінюється протягом останніх років. Вона залишається на рівні 4,32 гривні за кіловат-годину. Що буде з цим тарифом з 1 січня, розповідаємо далі.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3230464.jpg?v=1797866279000&w=1200&h=675&fit=cover",
+   "d": "2026-12-22T05:00:00+00:00",
+   "c": [
+    "holovne",
+    "ekonomika",
+    "vazhlyve"
    ]
   },
   {
@@ -1075,20 +1159,6 @@
    ]
   },
   {
-   "t": "Екстрені відключення електроенергії у Херсоні: графіки й оновлення ситуації на 22 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1468444-ekstreni-vidklucenna-elektroenergii-u-hersoni-grafiki-j-onovlenna-situacii-na-22-grudna/",
-   "x": "22 грудня у Херсоні продовжують застосовувати екстрені відключення електроенергії для унеможливлення розвитку аварійної ситуації. Що відомо про графіки знеструмлення",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T04:44:07+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kherson"
-   ]
-  },
-  {
    "t": "«Доки Starlink працює в Україні, а не в Росії, він залишається союзником»: ексміністр Михайло Федоров — про Маска",
    "s": "Суспільне",
    "u": "https://suspilne.media/1468453-doki-starlink-pracue-v-ukraini-a-ne-v-rosii-vin-zalisaetsa-souznikom-eksministr-mihajlo-fedorov-pro-maska/",
@@ -1110,6 +1180,20 @@
     "holovne",
     "vazhlyve",
     "viyna"
+   ]
+  },
+  {
+   "t": "Армія РФ атакувала безпілотниками Миколаїв та область: є пошкодження",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1468469-armia-rf-atakuvala-bezpilotnikami-mikolaiv-ta-oblast-e-poskodzenna/",
+   "x": "Російські війська 21 грудня атакували об'єкт критичної інфраструктури у Миколаєві, повідомили в Миколаївській ОВА. Також під атакою перебувала Куцурубська громада. У селі Дмитрівка пошкоджено три приватні будинки",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T04:34:13+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "mykolaiv"
    ]
   },
   {
@@ -1168,20 +1252,6 @@
    "d": "2026-12-22T04:30:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Коники, пироги з буряками та яскрава звізда: які були особливості святкування Різдва на Слобожанщині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1459428-koniki-pirogi-z-burakami-ta-askrava-zvizda-aki-buli-osoblivosti-svatkuvanna-rizdva-na-slobozansini/",
-   "x": "Етнологиня Наталія Олійник розповіла Суспільне Харків про традиції Різдва на Слобожанщині: які страви готували на Святвечір, як робили звізду та колядували",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T04:30:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
    ]
   },
   {
@@ -1383,14 +1453,17 @@
    ]
   },
   {
-   "t": "Корецький очікує, що МВФ схвалить транш майже на 1,6 мільярда доларів: засіданню посприяли рішення Канади та Японії",
+   "t": "Екстрені відключення електроенергії у Херсоні: графіки й оновлення ситуації на 22 грудня",
    "s": "Суспільне",
-   "u": "https://suspilne.media/1468452-koreckij-ocikue-so-mvf-shvalit-trans-majze-na-16-milarda-dolariv-zasidannu-pospriali-risenna-kanadi-ta-aponii/",
-   "x": "МВФ розгляне виділення майже 1,6 мільярда доларів. За словами Корецького, Канада надає Україні на 2027 рік понад 3,1 мільярда доларів, а Японія — 3,5 мільярда",
+   "u": "https://suspilne.media/kherson/1468444-ekstreni-vidklucenna-elektroenergii-u-hersoni-grafiki-j-onovlenna-situacii-na-22-grudna/",
+   "x": "22 грудня у Херсоні продовжують застосовувати екстрені відключення електроенергії для унеможливлення розвитку аварійної ситуації. Що відомо про графіки знеструмлення",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T02:48:58+00:00",
+   "d": "2026-12-22T02:44:07+00:00",
    "c": [
     "holovne"
+   ],
+   "r": [
+    "kherson"
    ]
   },
   {
@@ -1418,6 +1491,20 @@
    ],
    "r": [
     "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Коники, пироги з буряками та яскрава звізда: які були особливості святкування Різдва на Слобожанщині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1459428-koniki-pirogi-z-burakami-ta-askrava-zvizda-aki-buli-osoblivosti-svatkuvanna-rizdva-na-slobozansini/",
+   "x": "Етнологиня Наталія Олійник розповіла Суспільне Харків про традиції Різдва на Слобожанщині: які страви готували на Святвечір, як робили звізду та колядували",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T02:30:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
    ]
   },
   {
@@ -1556,6 +1643,17 @@
    "d": "2026-12-22T00:50:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Корецький очікує, що МВФ схвалить транш майже на 1,6 мільярда доларів: засіданню посприяли рішення Канади та Японії",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468452-koreckij-ocikue-so-mvf-shvalit-trans-majze-na-16-milarda-dolariv-zasidannu-pospriali-risenna-kanadi-ta-aponii/",
+   "x": "МВФ розгляне виділення майже 1,6 мільярда доларів. За словами Корецького, Канада надає Україні на 2027 рік понад 3,1 мільярда доларів, а Японія — 3,5 мільярда",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T00:48:58+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2126,7 +2224,6 @@
    "t": "Найбільший банк Португалії зазнав кібератаки",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068809/",
-   "i": "https://img.eurointegration.com.ua/images/doc/f/6/f688443-q3eaaejs.jpg",
    "d": "2026-12-21T21:30:00+00:00",
    "c": [
     "holovne",
@@ -2152,8 +2249,8 @@
    "i": "https://24tv.ua/resources/photos/news/202406/2579848.jpg?v=1792221771000&w=1200&h=675&fit=cover",
    "d": "2026-12-21T21:25:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "lviv"
@@ -2695,7 +2792,6 @@
    "t": "Жителів Європи закликають мати запас готівки через ризик кібератак",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/21/8068805/",
-   "i": "https://img.eurointegration.com.ua/images/doc/5/c/5c3c0c2-afp-20261202-dpa-pa-261202-99-457280-dpai-v1-midres-illustrationcash.jpg",
    "d": "2026-12-21T20:11:00+00:00",
    "c": [
     "holovne",
@@ -3185,8 +3281,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/b/981678/6bcd6981edeb85c8fe31cd46b950b1b1.jpeg",
    "d": "2026-12-21T19:31:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -3588,6 +3684,16 @@
    ]
   },
   {
+   "t": "Новини 21 грудня: хто керуватиме НБУ після Пишного, велике інтерв'ю Жеваго",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/novini-21-grudnya-hto-keruvatime-nbu-pislya-pishnogo-velike-interv-yu-zhevago-828948/",
+   "x": "Про що всі говорили сьогодні?",
+   "d": "2026-12-21T19:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Нова коаліція в Іспанії, арешт експремʼєра Сербії, кандидати на посла у Польщі: новини дня",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/21/7252622/",
@@ -3596,16 +3702,6 @@
    "d": "2026-12-21T19:00:00+00:00",
    "c": [
     "polityka"
-   ]
-  },
-  {
-   "t": "Новини 21 грудня: хто керуватиме НБУ після Пишного, велике інтерв'ю Жеваго",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/novini-21-grudnya-hto-keruvatime-nbu-pislya-pishnogo-velike-interv-yu-zhevago-828948/",
-   "x": "Про що всі говорили сьогодні?",
-   "d": "2026-12-21T19:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -6223,6 +6319,15 @@
    "v": 1
   },
   {
+   "t": "У Дубаї подорожчав квадратний метр житла, а медіанна сума покупки знизилася",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/u-dubaji-podorozhchav-kvadratniy-metr-zhitla-a-medianna-suma-pokupki-znizilasya-828921/",
+   "d": "2026-12-21T16:15:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Майже 5000 вакансій: у МОН назвали області, де найбільше бракує вчителів",
    "s": "24 Канал",
    "u": "https://24tv.ua/education/de-naybilshe-brakuye-vchiteliv-ukrayini-yakih-spetsialnostey_n3230311",
@@ -6236,15 +6341,6 @@
    "r": [
     "dnipro",
     "odesa"
-   ]
-  },
-  {
-   "t": "У Дубаї подорожчав квадратний метр житла, а медіанна сума покупки знизилася",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/u-dubaji-podorozhchav-kvadratniy-metr-zhitla-a-medianna-suma-pokupki-znizilasya-828921/",
-   "d": "2026-12-21T16:15:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -7663,20 +7759,20 @@
    "v": 1
   },
   {
-   "t": "Як з’явилася традиція прикрашати ялинку на Різдво і коли вона прийшла в Україну",
+   "t": "Криза Центру Курбаса: керівництво нове, а проблеми – ті самі",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/yak-i-koli-z-yavilasya-tradiciya-prikrashati-yalinku-na-rizdvo-319879/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/a/2/153695/a24376c5121ab65c46215f9829d85f06.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/konflikt-u-centri-kurbasa-yak-zmini-kerivnictva-vplivayut-na-instituciyu-319912/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/b/f/153851/bf2a14e1a42ab0cdb5aba85b16ca2945.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-21T15:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Криза Центру Курбаса: керівництво нове, а проблеми – ті самі",
+   "t": "Як з’явилася традиція прикрашати ялинку на Різдво і коли вона прийшла в Україну",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/konflikt-u-centri-kurbasa-yak-zmini-kerivnictva-vplivayut-na-instituciyu-319912/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/b/f/153851/bf2a14e1a42ab0cdb5aba85b16ca2945.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/society/yak-i-koli-z-yavilasya-tradiciya-prikrashati-yalinku-na-rizdvo-319879/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/a/2/153695/a24376c5121ab65c46215f9829d85f06.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-21T15:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15131,93 +15227,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Після хвороб і травм помер блогер, політолог і військовий Кирило Сазонов",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/pislya-hvorob-i-poranen-pomer-bloger-i-vojin-kirilo-sazonov-319899/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/a/e/153805/aeff824bdce5247e64778ae572a372cc.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-21T09:13:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
-   "t": "Капітан Епіцентра відмовлявся виходити на поле з прапором України: відома причина",
-   "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/andriy-bezhenar-chomu-kolishniy-futbolist-epitsentra-ne-vihodiv_n3230103",
-   "x": "Український футболіст Олександр Чепелюк розповів про взаємодію з тодішнім капітаном Епіцентра Андрієм Беженарем. Спортсмен розповів, чому гравець команди не виходив на поле з прапором України.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230103.jpg?v=1797844046000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T09:12:00+00:00",
-   "c": [
-    "sport",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Капітан Епіцентра відмовлявся виходити на поле з прапором України: відома причина",
-   "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/ru/andrej-bezhenar-pochemu-byvshij-futbolist-jepicentra-ne-vyhodil_n3230111",
-   "x": "Український футболіст Олександр Чепелюк розповів про взаємодію з тодішнім капітаном Епіцентра Андрієм Беженарем. Спортсмен розповів, чому гравець команди не виходив на поле з прапором України.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230103.jpg?v=1797844046000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T09:12:00+00:00",
-   "c": [
-    "sport"
-   ]
-  },
-  {
-   "t": "Схожа на «Бандероль» і з іноземними деталями: ГУР розкрило будову нової ракети РФ «Дань-Т»",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/war/skhozha-na-banderol-i-z-inozemnimi-detaljami-hur-rozkrilo-budovu-novoji-raketi-rf-dan-t.html",
-   "x": "Загалом у ГУР назвали понад 40 російських підприємств, залучених до виробництва цієї ракети.",
-   "i": "https://zn.ua/img/article/7119/27_main.webp",
-   "d": "2026-12-21T09:12:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Сибіга підтвердив отримання заяви Залужного про звільнення з посади посла",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468058-sibiga-pidtverdiv-otrimanna-zaavi-zaluznogo-pro-zvilnenna-z-posadi-posla/",
-   "x": "Міністр закордонних справ Андрій Сибіга підтвердив отримання заяви Валерія Залужного про звільнення з посади посла у Великій Британії та розповів про подальші кроки",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-21T09:10:04+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "\"Радіо Культура\" не транслюватиме Новорічний концерт Віденської філармонії 1 січня через проросійські зв'язки диригента",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/culture/1255526.html",
-   "x": "\"Радіо Культура\" не транслюватиме Новорічний концерт Віденської філармонії 1 січня через проросійські зв'язки диригента Тугана Сохієва, повідомляє Суспільний мовник.",
-   "d": "2026-12-21T09:10:02+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Гарні комунікативні здібності, але мало вдячності: що Байден написав про Зеленського в мемуарах",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/usa/harni-komunikativni-zdibnosti-ale-malo-vdjachnosti-shcho-bajden-napisav-pro-zelenskoho-v-memuarakh.html",
-   "x": "Джо Байден описав стійкість українців, але зазначив, що спілкуватися з президентом України нелегко.",
-   "i": "https://zn.ua/img/article/7119/33_main.webp",
-   "d": "2026-12-21T09:10:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "З 21 грудня на кордоні з Румунією діятимуть обмеження: цей пункт не пропускатиме авто",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/zakordon24/obmezhennya-punkti-propusku-rumuniyeyu-koli-ne-pratsyuvatime_n3230067",
-   "x": "З 21 по 24 грудня 2026 року на мосту через річку Тиса будуть проводити ремонтні роботи з натягування тяжів. Через це один українсько-румунський пункт пропуску не працюватиме для автомобілів.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230067.jpg?v=1797843967000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T09:10:00+00:00",
-   "c": [
-    "holovne"
-   ]
   }
  ]
 }
