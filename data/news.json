@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:40:42+00:00",
+ "updated": "2026-12-22T04:50:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -161,7 +161,7 @@
    "t": "У МЗС підтвердили, що отримали заяву Залужного про звільнення з посади посла у Британії",
    "u": "https://zn.ua/ukr/POLITICS/u-mzs-pidtverdili-shcho-otrimali-zajavu-zaluzhnoho-z-posadi-posla-u-britaniji.html",
    "i": "https://zn.ua/img/article/7119/51_main.webp",
-   "n": 6,
+   "n": 5,
    "l": [
     {
      "s": "ZN.UA",
@@ -182,38 +182,9 @@
     {
      "s": "24 Канал",
      "u": "https://24tv.ua/zvilnennya-zaluzhnogo-sibiga-pidtverdiv-shho-otrimav-zayavu_n3230074"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/21/8068696/"
     }
    ],
    "d": "2026-12-21T09:53:00+00:00"
-  },
-  {
-   "t": "Росіяни атакували Конотоп: пошкоджений об'єкт енергетики і будинки",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068817/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/5/981758/d56271d6a73c6c132bbe7d73e93b7532.jpeg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/22/8068817/"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/ternopil/1468346-unaslidok-ataki-rf-na-ternopilsinu-21-grudna-znovu-poskodzeno-obekt-infrastrukturi/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/ternopoli-chutno-vibuhi_n3230458"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/reaktivni-droni-vrantsi-atakuvali-ternopil-poshkodzheno-objekt-enerhetiki.html"
-    }
-   ],
-   "d": "2026-12-22T00:34:00+00:00"
   },
   {
    "t": "Російські обстріли Запоріжжя та області 22 грудня: є поранені",
@@ -384,7 +355,7 @@
      "u": "https://www.pravda.com.ua/news/2026/12/22/8068820/"
     }
    ],
-   "d": "2026-12-22T04:40:11+00:00"
+   "d": "2026-12-22T04:40:00+00:00"
   },
   {
    "t": "Кушнер пов'язав можливі гарантії безпеки США для України з домовленостями між Європою та Росією",
@@ -406,18 +377,111 @@
     }
    ],
    "d": "2026-12-22T02:27:35+00:00"
+  },
+  {
+   "t": "Через російські удари в Запоріжжі зросла кількість поранених",
+   "u": "https://www.pravda.com.ua/news/2026/12/22/8068819/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/3/981766/a38f571cdeeab298e7eed7ce477a4306.jpeg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/22/8068819/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/vinnytsia/1468430-rosijskij-udar-dronami-po-zmerinci-kilkist-poranenih-zrosla-do-18/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1255809.html"
+    }
+   ],
+   "d": "2026-12-22T01:42:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Хотіли посіяти страх, та розбудили лють: як українці остаточно вирвали країну з лап Януковича",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/history/revolyutsiya-gidnosti-yak-ukrayintsi-ostatochno-povalili-yanukovicha_n3229941",
+   "x": "Зима 2013 – 2014 років назавжди вкарбувалася у світову історію як час безпрецедентної мужності, коли мільйони українців вийшли на вулиці заради цивілізаційного вибору. І коли мирний протест студентів, жорстоко…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229941.jpg?v=1797825036000&w=1200&h=675&fit=cover",
+   "d": "2026-12-22T04:50:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Бізнес-імперія Володимира Кличка: яким майном володіє легендарний боксер",
+   "s": "24 Канал",
+   "u": "https://sportnews.24tv.ua/volodimir-klichko-yakimi-aktivami-volodiye-mayno-boksera-kompaniyi_n2881066",
+   "x": "Володимир Кличко не тільки легенда світового боксу, але й доволі успішний бізнесмен. Після завершення спортивної кар'єри він не розтринькав свої зароблені гроші, а вклав у різні проєкти.",
+   "i": "https://24tv.ua/resources/photos/news/202507/2881066.jpg?v=1753731102000&w=1200&h=675&fit=cover",
+   "d": "2026-12-22T04:50:00+00:00",
+   "c": [
+    "holovne",
+    "sport"
+   ]
+  },
+  {
+   "t": "Кількість знищених окупантів перевалила за 1,7 мільйона: які втрати Росії на 22 грудня",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/vtrati-rosiyi-22-grudnya-2026-skilki-tehniki-soldativ-likviduvali_n3230762",
+   "x": "Російські війська продовжують штурми на фронті попри те, що Сили оборони завдають їм щоденних втрат. Лише упродовж минулої доби російська армія зменшилась на майже 1900 окупантів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3230762.jpg?v=1797911994000&w=1200&h=675&fit=cover",
+   "d": "2026-12-22T04:48:02+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Генштаб про втрати ворога: мінус ще 1 899 російських окупантів",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/22/8068828/",
+   "x": "За даними Генштабу ЗСУ, Сили оборони знешкодили за минулу добу 1 899 російських окупантів і 8 танків росіян.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/c/7/981795/c7e5c85bb46a200b870b0f5356bcd0b3.jpeg",
+   "d": "2026-12-22T04:46:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Екстрені відключення електроенергії у Херсоні: графіки й оновлення ситуації на 22 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1468444-ekstreni-vidklucenna-elektroenergii-u-hersoni-grafiki-j-onovlenna-situacii-na-22-grudna/",
+   "x": "22 грудня у Херсоні продовжують застосовувати екстрені відключення електроенергії для унеможливлення розвитку аварійної ситуації. Що відомо про графіки знеструмлення",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T04:44:07+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
+   "t": "«Доки Starlink працює в Україні, а не в Росії, він залишається союзником»: ексміністр Михайло Федоров — про Маска",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468453-doki-starlink-pracue-v-ukraini-a-ne-v-rosii-vin-zalisaetsa-souznikom-eksministr-mihajlo-fedorov-pro-maska/",
+   "x": "Ексміністр оборони заявив, що Росія глушить 60–70% терміналів Starlink на півдні України. Він закликав Google та Amazon інвестувати в супутниковий інтернет",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T04:40:19+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Понад 60 конгресменів закликали Пентагон продати Україні сотню винищувачів F-16, – Politico",
    "s": "24 Канал",
    "u": "https://24tv.ua/f-16-dlya-ukrayini-ponad-60-kongresmeniv-ssha-zaklikayut-prodati_n3230763",
    "x": "Понад 60 представників обох партій у Палаті представників і Сенаті закликали владу США продати Україні винищувачі F-16. Конгресмени наполягають на постачанні щонайменше 100 бортів для захисту від ракет і дронів.",
    "i": "https://24tv.ua/resources/photos/news/202612/3230763.jpg?v=1797914157000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T04:40:11+00:00",
+   "d": "2026-12-22T04:40:00+00:00",
    "c": [
     "holovne",
+    "vazhlyve",
     "viyna"
    ]
   },
@@ -444,6 +508,20 @@
    "v": 1,
    "r": [
     "crimea"
+   ]
+  },
+  {
+   "t": "Коники, пироги з буряками та яскрава звізда: які були особливості святкування Різдва на Слобожанщині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1459428-koniki-pirogi-z-burakami-ta-askrava-zvizda-aki-buli-osoblivosti-svatkuvanna-rizdva-na-slobozansini/",
+   "x": "Етнологиня Наталя Олійник розповіла Суспільне Харків про традиції Різдва на Слобожанщині: які страви готували на Святвечір, як робили звізду та колядували",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T04:30:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
    ]
   },
   {
@@ -480,6 +558,20 @@
    ]
   },
   {
+   "t": "На Кіровоградщині змінили графік відключення електрики на 22 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kropyvnytskiy/1468188-na-kirovogradsini-zminili-grafik-vidklucenna-elektriki-na-22-grudna/",
+   "x": "За розпорядженням Укренерго у Кіровоградській області змінили графік погодинних відключень електрики на 22 грудня. Про це повідомили на офіційному сайті Кіровоградобленерго",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T04:26:41+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kirovohrad"
+   ]
+  },
+  {
    "t": "Майбутня свекруха Магучіх: що відомо про тренерку олімпійської чемпіонки Степанову",
    "s": "24 Канал",
    "u": "https://24tv.ua/sporttopnews/tetyana-stepanova-shho-vidomo-pro-trenerku-maguchih-yaka-mozhe_n3158475",
@@ -501,6 +593,21 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Головні новини Донецької та Луганської областей 22 грудня 2026 року",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1468366-golovni-novini-doneckoi-ta-luganskoi-oblastej-22-grudna-2026-roku/",
+   "x": "Новини Донбасу: події в Донецькій області 22 грудня 2026 року, ситуація в Луганській області. Обстріли, загиблі, інформація з окупації. Краматорськ, Слов'янськ, Костянтинівка, Дружківка, Добропілля 22.12.2026 — відео…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T04:12:35+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "luhansk"
+   ]
   },
   {
    "t": "Окупанти заявили про атаку на міст у Генічеську",
@@ -1306,17 +1413,6 @@
    ]
   },
   {
-   "t": "Американська Critical Metals планує купити й перепродати українського виробника титану «Велта»",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/ECONOMICS/amerikanska-critical-metals-planuje-kupiti-j-pereprodati-ukrajinskoho-virobnika-titanu-velta.html",
-   "x": "До завершення першої угоди український виробник має отримати позику на 13 млн доларів.",
-   "i": "https://zn.ua/img/article/7121/37_main.webp",
-   "d": "2026-12-21T21:46:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
    "t": "Окупанти намагаються взяти під вогневий контроль усі дороги на Донеччині",
    "s": "Суспільне",
    "u": "https://suspilne.media/donbas/1468438-okupanti-namagautsa-vzati-pid-vognevij-kontrol-usi-dorogi-na-doneccini/",
@@ -1328,6 +1424,17 @@
    ],
    "r": [
     "donetsk"
+   ]
+  },
+  {
+   "t": "Американська Critical Metals планує купити й перепродати українського виробника титану «Велта»",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/ECONOMICS/amerikanska-critical-metals-planuje-kupiti-j-pereprodati-ukrajinskoho-virobnika-titanu-velta.html",
+   "x": "До завершення першої угоди український виробник має отримати позику на 13 млн доларів.",
+   "i": "https://zn.ua/img/article/7121/37_main.webp",
+   "d": "2026-12-21T21:46:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -1575,17 +1682,6 @@
    ]
   },
   {
-   "t": "Графіки відключень охоплять більшість областей України: де не буде світла 22 грудня",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/avariyni-vidklyuchennya-svitla-v-ukrayini-grafiki-ta-perelik-mist_n2175821",
-   "x": "22 грудня в низці регіонів України знову вимикають світло. Обмеження вводяться для стабілізації ситуації в енергосистемі після російських атак.",
-   "i": "https://24tv.ua/resources/photos/news/202210/2175821.jpg?v=1765370703000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T21:03:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "У Пісочинській громаді запустили безоплатні автобуси до Харкова: перелік маршрутів",
    "s": "Суспільне",
    "u": "https://suspilne.media/kharkiv/1468424-u-pisocinskij-gromadi-zapustili-bezoplatni-avtobusi-do-harkova-perelik-marsrutiv/",
@@ -1597,6 +1693,17 @@
    ],
    "r": [
     "kharkiv"
+   ]
+  },
+  {
+   "t": "Графіки відключень охоплять більшість областей України: де не буде світла 22 грудня",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/avariyni-vidklyuchennya-svitla-v-ukrayini-grafiki-ta-perelik-mist_n2175821",
+   "x": "22 грудня в низці регіонів України знову вимикають світло. Обмеження вводяться для стабілізації ситуації в енергосистемі після російських атак.",
+   "i": "https://24tv.ua/resources/photos/news/202210/2175821.jpg?v=1765370703000&w=1200&h=675&fit=cover",
+   "d": "2026-12-21T21:03:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1962,8 +2069,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3230683.jpg?v=1797882988000&w=1200&h=675&fit=cover",
    "d": "2026-12-21T20:16:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ],
    "r": [
     "crimea"
@@ -2042,9 +2149,9 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3230689.jpg?v=1797883411000&w=1200&h=675&fit=cover",
    "d": "2026-12-21T20:10:00+00:00",
    "c": [
-    "holovne",
     "mobilizatsiya",
-    "sport"
+    "sport",
+    "holovne"
    ],
    "r": [
     "odesa"
@@ -3924,6 +4031,17 @@
    ]
   },
   {
+   "t": "Польща закликає держкомпанії більше витрачати на кібербезпеку після атаки на Orlen",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/21/7252618/",
+   "x": "Уряд Польщі закликав державні компанії посилити кібербезпеку після масштабної атаки, здійсненої минулого тижня на нафтопереробну компанію Orlen.",
+   "i": "https://img.eurointegration.com.ua/images/doc/d/0/d07611e-2566557-825821-1287x836.jpg",
+   "d": "2026-12-21T17:54:00+00:00",
+   "c": [
+    "polityka"
+   ]
+  },
+  {
    "t": "Без світла, води й тролейбусів: Тернопіль оговтується після удару",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/energetics/bez-svitla-vodi-j-trolejbusiv-ternopil-ohovtujetsja-pislja-udaru.html",
@@ -3935,17 +4053,6 @@
    ],
    "r": [
     "ternopil"
-   ]
-  },
-  {
-   "t": "Польща закликає держкомпанії більше витрачати на кібербезпеку після атаки на Orlen",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/21/7252618/",
-   "x": "Уряд Польщі закликав державні компанії посилити кібербезпеку після масштабної атаки, здійсненої минулого тижня на нафтопереробну компанію Orlen.",
-   "i": "https://img.eurointegration.com.ua/images/doc/d/0/d07611e-2566557-825821-1287x836.jpg",
-   "d": "2026-12-21T17:54:00+00:00",
-   "c": [
-    "polityka"
    ]
   },
   {
@@ -15116,112 +15223,6 @@
    "v": 1,
    "r": [
     "crimea"
-   ]
-  },
-  {
-   "t": "МЗС отримало заяву Залужного на звільнення – Сибіга",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/21/8068696/",
-   "x": "Андрій Сибіга повідомив про отримання заяви посла Валерія Залужного на звільнення. МЗС розгляне документи згідно з процедурою.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/d/981299/7d251dc65c99643b8dea706bdb269d51.jpeg",
-   "d": "2026-12-21T08:40:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Українська \"П'яна Вишня\" підкорює Німеччину: де відкрили перший бар",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/business/pyana-vishnya-vidkrilasya-nimechchini-yaku-nastoyanku-tam-mozhna_n3230072",
-   "x": "Українська мережа барів \"П'яна Вишня\" продовжує міжнародну експансію та відкрила перший постійний заклад у Німеччині. Бар запрацював у центрі Берліна, де гостям пропонують фірмову українську вишневу настоянку в різних…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230072.jpg?v=1797842155000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T08:40:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Подіумний макіяж на Новий рік 2027: 4 дуже гарні варіації стрілок з показу Chanel",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/lady24/makiyazh-noviy-rik-vihazhisti-chanel-zaproponuvali-rozkishni_n3230054",
-   "x": "Модний дім Chanel запропонував чотири свіжі ідеї макіяжу на зимові свята, натхненні драматичною графікою італійського кінематографа 1960-х років. Головним акцентом новорічного образу стають різноманітні чорні стрілки в…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230054.jpg?v=1797840863000&w=1200&h=675&fit=cover",
-   "d": "2026-12-21T08:40:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Дмитра Олійника призначили першим заступником голови НБУ",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/kadrovi-rishennya-nbu-dmitro-oliynik-priznacheniy-pershim-zastupnikom-golovi-828914/",
-   "d": "2026-12-21T08:40:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "Російські війська під прикриттям туманів намагаються просочуватися малими групами на Куп'янському напрямку — 116 ОМБр",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1468053-kupianskyi-napriamok-rf-prosochuietsia-pid-tumanom/",
-   "x": "Російські війська під прикриттям туманів намагаються просочуватися малими групами на Куп'янському напрямку. Військові Сил оброни відстежують і ліквідовують окупантів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-21T08:39:22+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
-   "t": "Компанія заявила, що по Кримському мосту почали їздити поїзди, але в уряді РФ потім заперечили",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/21/8068695/",
-   "x": "Південна приміська пасажирська компанія повідомила про відновлення руху поїздів по Керченському мосту. Можливі затримки через технічні причини.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/0/981294/d026b7f60ab4512a7369bf4f3d23d786.jpeg",
-   "d": "2026-12-21T08:39:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "crimea"
-   ]
-  },
-  {
-   "t": "Кос: Для деяких українських політиків реформи ЄС — це ризик опинитися за ґратами, але хіба членства недостатньо для мотивації?",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/POLITICS/kos-dlja-dejakikh-ukrajinskikh-politikiv-reformi-jes-tse-rizik-opinitisja-za-gratami-ale-khiba-chlenstva-nedostatno-dlja-motivatsiji.html",
-   "x": "Вона наголосила, що реалізація відповідних реформ — вимога, яка існує для всіх країн. Держави-члени вирішили зберегти цю методологію.",
-   "i": "https://zn.ua/img/article/7119/3_main.webp",
-   "d": "2026-12-21T08:37:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Курс валют на 21 грудня: скільки коштують долар та євро після вихідних",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/valyutniy-rinok-gotivkoviy-dolar-dorozhchaye-yevro-deshevshaye-v-bankah-828913/",
-   "x": "У понеділок, 21 грудня, готівковий долар в банках подорожчав попри зниження офіційного курсу НБУ, євро дешевшає.",
-   "d": "2026-12-21T08:37:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "Реактивні дрони вранці атакували Тернопіль: пошкоджено об’єкт енергетики",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/war/reaktivni-droni-vrantsi-atakuvali-ternopil-poshkodzheno-objekt-enerhetiki.html",
-   "x": "Окупанти на світанку спрямували дрони в напрямку західних областей України.",
-   "i": "https://zn.ua/img/article/7119/17_main.webp",
-   "d": "2026-12-21T08:36:30+00:00",
-   "c": [
-    "statti"
-   ],
-   "r": [
-    "ternopil"
    ]
   }
  ]
