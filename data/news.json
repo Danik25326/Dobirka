@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:01:14+00:00",
+ "updated": "2026-12-23T06:10:45+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -220,6 +220,31 @@
    "d": "2026-12-22T18:05:00+00:00"
   },
   {
+   "t": "Окупанти атакували Дніпропетровщину: є загибла й поранений, пошкоджено будинки та авто",
+   "u": "https://zn.ua/ukr/war/okupanti-atakuvali-dnipropetrovshchinu-je-zahibla-j-poranenij-poshkodzheno-budinki-ta-avto.html",
+   "i": "https://zn.ua/img/article/7125/13_main.webp",
+   "n": 4,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/okupanti-atakuvali-dnipropetrovshchinu-je-zahibla-j-poranenij-poshkodzheno-budinki-ta-avto.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/22/8068995/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1256526.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/dnipro/1468869-atakuvali-avto-z-civilnimi-j-transportu-infrastrukturu-na-dnipropetrovsini-dvoe-zagiblih-ta-troe-poranenih/"
+    }
+   ],
+   "d": "2026-12-23T06:05:00+00:00"
+  },
+  {
    "t": "Міноборони Італії спростувало інформацію медіа про передачу Україні винищувачів Eurofighter: «Документи засекречені»",
    "u": "https://suspilne.media/1468880-minoboroni-italii-sprostuvalo-informaciu-zmi-pro-peredacu-ukraini-vinisuvaciv-eurofighter-dokumenti-zasekreceni/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -345,6 +370,27 @@
    "d": "2026-12-22T11:24:05+00:00"
   },
   {
+   "t": "У Вінницькій громаді внаслідок атаки РФ є пошкодження цивільної інфраструктури",
+   "u": "https://suspilne.media/vinnytsia/1468948-u-vinnickij-gromadi-vnaslidok-ataki-rf-e-poskodzenna-civilnoi-infrastrukturi/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/vinnytsia/1468948-u-vinnickij-gromadi-vnaslidok-ataki-rf-e-poskodzenna-civilnoi-infrastrukturi/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1256640.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/vibuhi-vinnitsi-23-grudnya-ye-poshkodzhennya-tsivilnoyi-infrastrukturi_n3231439"
+    }
+   ],
+   "d": "2026-12-23T05:53:26+00:00"
+  },
+  {
    "t": "Трамп після зустрічі з новим прем’єром Ізраїлю висловився про Сирію та Іран",
    "u": "https://www.eurointegration.com.ua/news/2026/12/23/7252710/",
    "i": "https://img.eurointegration.com.ua/images/doc/1/6/16b0adc---------------.jpg",
@@ -364,51 +410,87 @@
     }
    ],
    "d": "2026-12-23T05:40:00+00:00"
-  },
-  {
-   "t": "У Києві та двох районах області запровадили екстрені відключення світла",
-   "u": "https://24tv.ua/ekstreni-vidklyuchennya-kiyevi-22-grudnya-yaki-rayoni-kiyivshhini_n3231420",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231420.jpg?v=1797975849000&w=1200&h=675&fit=cover",
-   "n": 3,
-   "l": [
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/ekstreni-vidklyuchennya-kiyevi-22-grudnya-yaki-rayoni-kiyivshhini_n3231420"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/22/8068999/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1256617.html"
-    }
-   ],
-   "d": "2026-12-22T21:56:00+00:00"
-  },
-  {
-   "t": "На Донеччині через російські атаки загинули двоє цивільних, іще 8 поранені",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068995/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/9/982614/8909d728a6e7111640dfe7695eefd51e.jpeg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/22/8068995/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1256526.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/dnipro/1468869-atakuvali-avto-z-civilnimi-j-transportu-infrastrukturu-na-dnipropetrovsini-dvoe-zagiblih-ta-troe-poranenih/"
-    }
-   ],
-   "d": "2026-12-22T20:17:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Польща закликає громадян запасатися готівкою та пальним на свята через загрозу кібератак",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/23/8069028/",
+   "d": "2026-12-23T06:05:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Окупанти атакували Дніпропетровщину: є загибла й поранений, пошкоджено будинки та авто",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/okupanti-atakuvali-dnipropetrovshchinu-je-zahibla-j-poranenij-poshkodzheno-budinki-ta-avto.html",
+   "x": "Стан пораненого медики оцінюють як середньої тяжкості.",
+   "i": "https://zn.ua/img/article/7125/13_main.webp",
+   "d": "2026-12-23T06:05:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
+   "t": "В небі Ту-95МС та Ту-160: Росія підняла стратегічну авіацію для пусків ракет Х-101",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/nebi-tu-95ms-tu-160-rosiya-pidnyala-strategichnu-aviatsiyu-dlya_n3231456",
+   "x": "Країна-агресорка зранку 23 грудня підняла в повітря стратегічні бомбардувальники Ту-95МС та Ту-160. Ворожі літаки прямують до зон пуску крилатих ракет Х-101.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3231456.jpg?v=1798005403000&w=1200&h=675&fit=cover",
+   "d": "2026-12-23T06:03:45+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Пошкоджені будинки, троє поранених: російські військові обстріляли 37 населених пунктів Херсонщини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1468920-poskodzeni-budinki-troe-poranenih-rosijski-vijskovi-obstrilali-37-naselenih-punktiv-hersonsini/",
+   "x": "Армія РФ атакувала 37 населених пунктів Херсонщини. Поранені троє людей. Внаслідок ударів пошкоджені багатоповерхові та приватні будинки",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T06:03:21+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
+   "t": "Якою буде погода на Закарпатті 23 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1468931-akou-bude-pogoda-na-zakarpatti-23-grudna-2/",
+   "x": "Хмарність, місцями з дощем прогнозують синоптики на Закарпатті 23 грудня. Про це повідомили у Закарпатському обласному центрі з гідрометеорології.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T06:01:50+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zakarpattia"
+   ]
+  },
+  {
+   "t": "Яку погоду очікувати 23 грудня на Рівненщині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/rivne/1468947-aku-pogodu-ocikuvati-23-grudna-na-rivnensini/",
+   "x": "Хмарну погоду з дощем прогнозують синоптики 23 грудня на Рівненщині. Температура повітря може підвищитись до 9° тепла. Про це повідомили у Рівненському обласному гідрометцентрі",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T06:00:22+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "rivne"
+   ]
+  },
   {
    "t": "Зимове тепло до +13 та мокрий сніг: як зміниться погода найближчими днями",
    "s": "24 Канал",
@@ -418,6 +500,20 @@
    "d": "2026-12-23T06:00:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "РФ атакувала Київ ракетами: двоє загиблих, 20 — поранених, рух наземного транспорту зупинили",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kyiv/1468945-rf-atakuvala-kiiv-raketami-dvoe-zagiblih-20-poranenih-ruh-nazemnogo-transportu-zupinili/",
+   "x": "Внаслідок російського обстрілу Києва загинули двоє чоловіків віком 30 та 71 рік, ще 20 людей отримали поранення, серед них - 8-річна дівчинка",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T05:59:51+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
    ]
   },
   {
@@ -435,12 +531,40 @@
    "t": "В Запоріжжі збільшилась кількість жертв через удари РФ",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/23/8068996/",
-   "x": "У результаті вечірньої атаки РФ у Запоріжжі загинули 6 людей, 9 травмовані. Постраждали житлові будинки, Червоний Хрест, автівки, магазин.",
+   "x": "У результаті вечірньої атаки РФ у Запоріжжі загинули 7 людей, 9 травмовані. Постраждали житлові будинки, Червоний Хрест, автівки, магазин.",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/f/982615/7fe0e7862b8a6cdc7279d9731dc1e705.jpeg",
    "d": "2026-12-23T05:54:00+00:00",
    "c": [
     "holovne",
     "vazhlyve"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "У Вінницькій громаді внаслідок атаки РФ є пошкодження цивільної інфраструктури",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/vinnytsia/1468948-u-vinnickij-gromadi-vnaslidok-ataki-rf-e-poskodzenna-civilnoi-infrastrukturi/",
+   "x": "Внаслідок російської атаки в одному з мікрорайонів Вінницької громади вранці 23 грудня є пошкодження цивільної інфраструктури, повідомив міський голова Сергій Моргунов",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T05:53:26+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "vinnytsia"
+   ]
+  },
+  {
+   "t": "Російські обстріли Запоріжжя та області 23 грудня: є поранена",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1468941-rosijski-obstrili-zaporizza-ta-oblasti-23-grudna-e-poranena/",
+   "x": "Головні новини Запоріжжя та області 23 грудня 2026 року: обстріли та події, що відбуваються сьогодні в регіоні та на фронті, в одному матеріалі від редакції Суспільного",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T05:52:46+00:00",
+   "c": [
+    "holovne"
    ],
    "r": [
     "zaporizhzhia"
@@ -608,6 +732,20 @@
    ]
   },
   {
+   "t": "Дощ прогнозують на Вінниччині 23 грудня: якою буде погода",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/vinnytsia/1468774-dos-prognozuut-na-vinniccini-23-grudna-akou-bude-pogoda/",
+   "x": "На Вінниччині 23 грудня прогнозують хмарну погоду та дощ. Удень температура повітря в області становитиме 5–10° тепла, у Вінниці — 6–8°. Вітер буде південно-східним, швидкістю 7–12 метрів за секунду",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T05:30:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "vinnytsia"
+   ]
+  },
+  {
    "t": "Скільки вільних місць у дитсадках Івано-Франківської громади",
    "s": "Суспільне",
    "u": "https://suspilne.media/ivano-frankivsk/1468403-skilki-vilnih-misc-u-ditsadkah-ivano-frankivskoi-gromadi/",
@@ -657,6 +795,20 @@
    "c": [
     "holovne",
     "ekonomika"
+   ]
+  },
+  {
+   "t": "Графіки погодинних вимкнень світла на Дніпропетровщині 23 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1468915-grafiki-pogodinnih-vimknen-svitla-na-dnipropetrovsini-23-grudna/",
+   "x": "На Дніпропетровщині та у частині регіонів України 23 грудня діятимуть обмеження споживання електроенергії. Графіки для всіх категорій споживачів застосовують протягом доби",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T05:19:27+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
    ]
   },
   {
@@ -786,6 +938,20 @@
    "v": 1
   },
   {
+   "t": "Невеликий дощ і до +11°C: прогноз погоди в Миколаївській області 23 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1468829-nevelikij-dos-i-do-11c-prognoz-pogodi-v-mikolaivskij-oblasti-23-grudna/",
+   "x": "Якою буде погода у Миколаївській області 23 грудня: синоптики прогнозують мінливу хмарність, місцями невеликий дощ, південно-східний вітер 9–14 м/с та вдень до +11°C.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T05:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "mykolaiv"
+   ]
+  },
+  {
    "t": "Квартири дорожчають не всюди: як війна змінила ціни на житло в Україні у 2026 році",
    "s": "24 Канал",
    "u": "https://24tv.ua/realestate24/rinok-neruhomosti-ukrayini-shho-bude-tsinami-kvartiri-2027-rotsi_n3231135",
@@ -809,20 +975,6 @@
    "d": "2026-12-23T05:00:00+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "Невеликий дощ і до +11°C: прогноз погоди в Миколаївській області 23 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1468829-nevelikij-dos-i-do-11c-prognoz-pogodi-v-mikolaivskij-oblasti-23-grudna/",
-   "x": "Якою буде погода у Миколаївській області 23 грудня: синоптики прогнозують мінливу хмарність, місцями невеликий дощ, південно-східний вітер 9–14 м/с та вдень до +11°C.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T05:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "mykolaiv"
    ]
   },
   {
@@ -940,6 +1092,17 @@
    ]
   },
   {
+   "t": "Айзенкот заявив, що подарує Трампу скульптуру з уламків ракет ХАМАС",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468937-ajzenkot-zaaviv-so-podarue-trampu-skulpturu-z-ulamkiv-raket-hamas/",
+   "x": "Айзенкот заявив, що подарує Дональду Трампу скульптуру, основу якої виготовлено з каменю з Джабалії в секторі Гази. Саме в цьому місті загинув його син, сержант-майор Галь Меїр Айзенкот, під час бойових дій",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T04:30:25+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "💥ПОЧАЛОСЯ! КРИМСЬКИЙ міст майже все! СОЛОВЙОВ терміново звернувся до росіян",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=XSpAtVxX4uI",
@@ -952,6 +1115,20 @@
    "v": 1,
    "r": [
     "crimea"
+   ]
+  },
+  {
+   "t": "«З лікарняної атмосфери — у казкову». У Харкові проєкт «Файні носи» допомагає дітям подолати страх перед лікарнею",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1460348-z-likarnanoi-atmosferi-u-kazkovu-u-harkovi-proekt-fajni-nosi-dopomagae-ditam-podolati-strah-pered-likarneu/",
+   "x": "Протягом 13 років у Харкові існує проєкт «Файні носи» — лікарняні клоуни відвідують у лікарнях дітей, допомагають їм подолати страх, відновитися після травм та знайти нових друзів, розповіла психологиня Тетяна Грида",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T04:30:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
    ]
   },
   {
@@ -997,20 +1174,6 @@
    "d": "2026-12-23T04:30:00+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "«З лікарняної атмосфери — у казкову». У Харкові проєкт «Файні носи» допомагає дітям подолати страх перед лікарнею",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1460348-z-likarnanoi-atmosferi-u-kazkovu-u-harkovi-proekt-fajni-nosi-dopomagae-ditam-podolati-strah-pered-likarneu/",
-   "x": "Протягом 13 років у Харкові існує проєкт «Файні носи» — лікарняні клоуни відвідують у лікарнях дітей, допомагають їм подолати страх, відновитися після травм та знайти нових друзів, розповіла психологиня Тетяна Грида",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T04:30:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
    ]
   },
   {
@@ -1093,6 +1256,17 @@
    "d": "2026-12-23T04:05:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "США та Бразилія домовилися відновити дипломатичні відносини на рівні послів",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468944-ssa-ta-brazilia-domovilisa-vidnoviti-diplomaticni-vidnosini-na-rivni-posliv/",
+   "x": "США та Бразилія домовилися відновити дипломатичні відносини на рівні послів. Також країни погодилися поглиблювати торговельну співпрацю та спільно боротися з транснаціональною злочинністю",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T04:02:03+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1192,34 +1366,6 @@
    ]
   },
   {
-   "t": "Дощ прогнозують на Вінниччині 23 грудня: якою буде погода",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/vinnytsia/1468774-dos-prognozuut-na-vinniccini-23-grudna-akou-bude-pogoda/",
-   "x": "На Вінниччині 23 грудня прогнозують хмарну погоду та дощ. Удень температура повітря в області становитиме 5–10° тепла, у Вінниці — 6–8°. Вітер буде південно-східним, швидкістю 7–12 метрів за секунду",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T03:30:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "vinnytsia"
-   ]
-  },
-  {
-   "t": "Графіки погодинних вимкнень світла на Дніпропетровщині 23 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1468915-grafiki-pogodinnih-vimknen-svitla-na-dnipropetrovsini-23-grudna/",
-   "x": "На Дніпропетровщині та у частині регіонів України 23 грудня діятимуть обмеження споживання електроенергії. Графіки для всіх категорій споживачів застосовують протягом доби",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T03:19:27+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
-   ]
-  },
-  {
    "t": "Український кокус у Палаті представників США змінив співголову від республіканців",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/23/8069011/",
@@ -1252,17 +1398,6 @@
    "c": [
     "holovne",
     "ekonomika"
-   ]
-  },
-  {
-   "t": "Айзенкот заявив, що подарує Трампу скульптуру з уламків ракет ХАМАС",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468937-ajzenkot-zaaviv-so-podarue-trampu-skulpturu-z-ulamkiv-raket-hamas/",
-   "x": "Айзенкот заявив, що подарує Дональду Трампу скульптуру, основу якої виготовлено з каменю з Джабалії в секторі Гази. Саме в цьому місті загинув його син, сержант-майор Галь Меїр Айзенкот, під час бойових дій",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T02:30:25+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -1362,6 +1497,17 @@
    "x": "Трамп каже, що \"невідкладної ситуації\", яка б вимагала військових дій на Кубі, але хоче перевірити, чи виробляє Куба зброю.",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/1/982661/9161221c2e4e6a8eef54a591293c8154.jpeg",
    "d": "2026-12-23T01:44:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Ліван засудив понад 50 посадовців за вибух, під час якого загинуло 220 людей",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468934-livan-zasudiv-ponad-50-posadovciv-za-vibuh-pid-cas-akogo-zaginulo-220-ludej/",
+   "x": "Ліванський суд засудив понад 50 експосадовців у справі про вибух у порту Бейрута в 2020 році. Серед них — тодішній прем'єр-міністр Хассан Діаб і колишній начальник Генерального штабу збройних сил",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T01:34:04+00:00",
    "c": [
     "holovne"
    ]
@@ -1553,17 +1699,6 @@
    ]
   },
   {
-   "t": "Ліван засудив понад 50 посадовців за вибух, під час якого загинуло 220 людей",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468934-livan-zasudiv-ponad-50-posadovciv-za-vibuh-pid-cas-akogo-zaginulo-220-ludej/",
-   "x": "Ліванський суд засудив понад 50 експосадовців у справі про вибух у порту Бейрута в 2020 році. Серед них — тодішній прем'єр-міністр Хассан Діаб і колишній начальник Генерального штабу збройних сил",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T23:34:04+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Експрем’єр Італії Конте зробив спротив постачанню зброї Україні темою кампанії повернення до влади — Reuters",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/europe/ekspremjer-italiji-konte-zrobiv-sprotiv-postachannju-zbroji-ukrajini-temoju-kampaniji-povernennja-do-vladi-reuters.html",
@@ -1666,7 +1801,6 @@
    "t": "Уряд Франції просить регіони посилити заходи безпеки на свята через терористичну загрозу",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/23/8069004/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/c/3c4e22f-le-ministre-de-l-interieur-laurent-nunez-a-bordeaux-le-18-septembre-2026-2350955.jpg",
    "d": "2026-12-22T22:52:00+00:00",
    "c": [
     "holovne",
@@ -2293,7 +2427,6 @@
    "t": "Трамп хоче перетворити історичну будівлю Червоного Хреста на частину комплексу Білого дому",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/22/8068997/",
-   "i": "https://img.eurointegration.com.ua/images/doc/8/e/8ec6965-gettyimages-2310385174.png",
    "d": "2026-12-22T20:39:00+00:00",
    "c": [
     "holovne",
@@ -15045,123 +15178,6 @@
    "d": "2026-12-22T09:07:39+00:00",
    "c": [
     "viyna",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Україна вперше застосувала власну балістичну ракету FP-7 для ураження військової цілі РФ — Зеленський",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468553-zelenskij-ukraina-vperse-zastosuvala-vlasnu-balisticnu-raketu-fp-7-dla-urazenna-vijskovoi-cili-rf/",
-   "x": "Україна вперше успішно уразила російську військову ціль власною балістичною ракетою FP-7, повідомив президент Зеленський 22 грудня. Проте, що саме стало стало ціллю ракети, він не уточнив",
-   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
-   "d": "2026-12-22T09:07:28+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Без Європи та лише в Москві: в ISW пояснили нові ультиматуми Кремля щодо переговорів",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/mirni-peregovori-isw-rozkrili-novi-ultimatumi-kremlya_n3230885",
-   "x": "Країна-терористка висунула нові умови, які фактично унеможливлюють досягнення мирної угоди з Україною. Москва вимагає відмовитися від участі Європи у перемовинах і проводити зустрічі винятково у російській столиці.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230885.jpg?v=1797930412000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T09:07:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ]
-  },
-  {
-   "t": "ЗМІ: Адміністрація Трампа надіслала ЄС \"незвичний\" лист щодо міграції",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068859/",
-   "d": "2026-12-22T09:07:00+00:00",
-   "c": [
-    "holovne",
-    "polityka"
-   ]
-  },
-  {
-   "t": "Українська балістична ракета FP-7 уперше на 100% результативно уразила російську військову ціль – Зеленський",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1256091.html",
-   "x": "Президент України Володимир Зеленський заявив про перше успішне та стовідсотково результативне застосування української балістичної ракети FP-7 по російському військовому об'єкту у вівторок.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/rcliy/vf_Cb-lNcPKh.jpg",
-   "d": "2026-12-22T09:06:51+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У Полтаві три лікарні продовжать роботу ВЛК 2027 року: де проходитимуть медогляд",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/poltava/1468552-u-poltavi-tri-likarni-prodovzat-robotu-vlk-2027-roku-de-prohoditimut-medoglad/",
-   "x": "З 1 січня 2027 року військово-лікарські комісії працюватимуть у трьох лікарнях Полтави. Де військовозобов'язані зможуть пройти медогляд та визначити придатність до служби",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T09:05:47+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "poltava"
-   ]
-  },
-  {
-   "t": "На найближчі два роки правильне запитання не «Коли закінчиться війна в Україні?», а «Коли почнеться війна в Європі?» — Кулеба",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/war/na-najblizhchi-dva-roki-pravilne-zapitannja-ne-koli-zakinchitsja-vijna-v-ukrajini-a-koli-pochnetsja-vijna-v-jevropi-kuleba.html",
-   "x": "За його словами, аби в Європі почалася війна, потрібно три речі.",
-   "i": "https://zn.ua/img/article/7122/33_main.webp",
-   "d": "2026-12-22T09:05:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "У Корюківці водій сів за кермо з рівнем алкоголю в крові у 13 разів вище норми",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1468547-u-korukivci-vodij-siv-za-kermo-z-rivnem-alkogolu-v-krovi-u-13-raziv-vise-normi/",
-   "x": "У Корюківці поліцейські відсторонили від керування водія автомобіля «ВАЗ», який керував транспортом у стані алкогольного сп'яніння",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T09:04:49+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "⚡️Удари ЩОГОДИНИ! Екстрені НОВИНИ із Запоріжжя. РФ ПІДРИВАЄ МОСТИ. Нові правила для міста @24онлайн",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=9Ty6cBrS-L8",
-   "x": "Ведуча 24 Каналу Софія Трощук у прямому ефірі розповість про найважливіші новини станом на 10:00 за 22 грудня 2026 року. Зокрема, через посилення російських атак на Запоріжжя та загрозу порушення транспортного…",
-   "i": "https://i2.ytimg.com/vi/9Ty6cBrS-L8/hqdefault.jpg",
-   "d": "2026-12-22T09:04:31+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1,
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Як помити вікно, яке не відчиняється: є геніально просте рішення",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/chisti-vikna-bez-rozvodiv-yak-pomiti-vikno-yake-ne-vidkrivayetsya_n3230799",
-   "x": "Миття глухих вікон із зовнішнього боку часто перетворюється на небезпечний квест. Впоратися з брудом без ризику для життя допоможе спеціальний пристрій і правильний догляд.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230799.jpg?v=1797923377000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T09:04:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Як помити вікно, яке не відчиняється: є геніально просте рішення",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/ru/chistye-okna-bez-razvodov-kak-pomyt-okno-kotoroe-ne-otkryvaetsja_n3230803",
-   "x": "Миття глухих вікон із зовнішнього боку часто перетворюється на небезпечний квест. Впоратися з брудом без ризику для життя допоможе спеціальний пристрій і правильний догляд.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230799.jpg?v=1797923377000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T09:04:00+00:00",
-   "c": [
     "holovne"
    ]
   }
