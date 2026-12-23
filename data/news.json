@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:31:00+00:00",
+ "updated": "2026-12-23T04:40:41+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -410,6 +410,31 @@
  ],
  "items": [
   {
+   "t": "Айзенкот заявив, що подарує Трампу скульптуру з уламків ракет ХАМАС",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468937-ajzenkot-zaaviv-so-podarue-trampu-skulpturu-z-ulamkiv-raket-hamas/",
+   "x": "Айзенкот заявив, що подарує Дональду Трампу скульптуру, основу якої виготовлено з каменю з Джабалії в секторі Гази. Саме в цьому місті загинув його син, сержант-майор Галь Меїр Айзенкот, під час бойових дій",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T04:30:25+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "«З лікарняної атмосфери — у казкову». У Харкові проєкт «Файні носи» допомагає дітям подолати страх перед лікарнею",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1460348-z-likarnanoi-atmosferi-u-kazkovu-u-harkovi-proekt-fajni-nosi-dopomagae-ditam-podolati-strah-pered-likarneu/",
+   "x": "Протягом 13 років у Харкові існує проєкт «Файні носи» — лікарняні клоуни відвідують у лікарнях дітей, допомагають їм подолати страх, відновитися після травм та знайти нових друзів, розповіла психологиня Тетяна Грида",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T04:30:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
    "t": "Один невдалий день змінює все: 5 фільмів про фатальні випадковості",
    "s": "24 Канал",
    "u": "https://kino.24tv.ua/filmi-pro-fatalni-vipadkovosti-shho-podivitisya-shanuvalnikam_n3231435",
@@ -441,6 +466,17 @@
    "d": "2026-12-23T04:30:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Святвечір: традиції свята",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/svjatvechir-traditsiji-svjata.html",
+   "x": "Його заведено відзначати разом з рідними.",
+   "i": "https://zn.ua/img/article/7103/67_main.webp",
+   "d": "2026-12-23T04:30:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -748,6 +784,17 @@
    ]
   },
   {
+   "t": "Ліван засудив понад 50 посадовців за вибух, під час якого загинуло 220 людей",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468934-livan-zasudiv-ponad-50-posadovciv-za-vibuh-pid-cas-akogo-zaginulo-220-ludej/",
+   "x": "Ліванський суд засудив понад 50 експосадовців у справі про вибух у порту Бейрута в 2020 році. Серед них — тодішній прем'єр-міністр Хассан Діаб і колишній начальник Генерального штабу збройних сил",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T01:34:04+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Польські мережі LPP та Modivo посилили позиції на ринку в Україні під час повномасштабної війни",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/macroeconomics/polski-merezhi-lpp-ta-modivo-posilili-pozitsiji-na-rinku-v-ukrajini-pid-chas-povnomasshtabnoji-vijni.html",
@@ -934,17 +981,6 @@
    ]
   },
   {
-   "t": "Ліван засудив понад 50 посадовців за вибух, під час якого загинуло 220 людей",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468934-livan-zasudiv-ponad-50-posadovciv-za-vibuh-pid-cas-akogo-zaginulo-220-ludej/",
-   "x": "Ліванський суд засудив понад 50 експосадовців у справі про вибух у порту Бейрута в 2020 році. Серед них — тодішній прем'єр-міністр Хассан Діаб і колишній начальник Генерального штабу збройних сил",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T23:34:04+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Експрем’єр Італії Конте зробив спротив постачанню зброї Україні темою кампанії повернення до влади — Reuters",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/europe/ekspremjer-italiji-konte-zrobiv-sprotiv-postachannju-zbroji-ukrajini-temoju-kampaniji-povernennja-do-vladi-reuters.html",
@@ -1047,7 +1083,6 @@
    "t": "Уряд Франції просить регіони посилити заходи безпеки на свята через терористичну загрозу",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/23/8069004/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/c/3c4e22f-le-ministre-de-l-interieur-laurent-nunez-a-bordeaux-le-18-septembre-2026-2350955.jpg",
    "d": "2026-12-22T22:52:00+00:00",
    "c": [
     "holovne",
@@ -1321,6 +1356,17 @@
    "x": "У сербському селищі Барич унаслідок серії вибухів на заводі боєприпасів Prva Iskra загинули щонайменше 11 людей. Кількість постраждалих перевищила 1600 осіб, влада не виключає диверсію.",
    "i": "https://24tv.ua/resources/photos/news/202612/3225144.jpg?v=1797082870000&w=1200&h=675&fit=cover",
    "d": "2026-12-22T21:40:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "«Не бачу жодних підстав для масштабних кадрових змін» — в.о голови НБУ Олійник",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468910-ne-bacu-zodnih-pidstav-dla-masstabnih-kadrovih-zmin-vo-golovi-nbu-olijnik/",
+   "x": "Дмитро Олійник почав виконувати обов'язки голови Національного банку та заявив, що не бачить підстав для масштабних кадрових змін у регуляторі",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T21:33:31+00:00",
    "c": [
     "holovne"
    ]
@@ -1677,7 +1723,6 @@
    "t": "Трамп хоче перетворити історичну будівлю Червоного Хреста на частину комплексу Білого дому",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/22/8068997/",
-   "i": "https://img.eurointegration.com.ua/images/doc/8/e/8ec6965-gettyimages-2310385174.png",
    "d": "2026-12-22T20:39:00+00:00",
    "c": [
     "holovne",
@@ -2046,6 +2091,20 @@
    ]
   },
   {
+   "t": "Втрати Волині: підтвердили загибель на фронті ще вісьмох оборонців",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1468782-vtrati-volini-pidtverdili-zagibel-na-fronti-se-vismoh-oboronciv/",
+   "x": "На війні полягли ще восьмеро воїнів з Волині — Віктор Кухта, Валерій Киричук, Руслан Линінський, Михайло Жомер, Володимир Веремчук",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T20:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
+   ]
+  },
+  {
    "t": "Легенди музики, моди та мистецтва: кого зі світових зірок не стало у 2026 році",
    "s": "24 Канал",
    "u": "https://24tv.ua/show24/svitovi-zirki-yaki-pomerli-2026-rotsi-muzikanti-dizayneri-mittsi_n3231391",
@@ -2065,20 +2124,6 @@
    "d": "2026-12-22T20:00:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Втрати Волині: підтвердили загибель на фронті ще вісьмох оборонців",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1468782-vtrati-volini-pidtverdili-zagibel-na-fronti-se-vismoh-oboronciv/",
-   "x": "На війні полягли ще восьмеро воїнів з Волині — Віктор Кухта, Валерій Киричук, Руслан Линінський, Михайло Жомер, Володимир Веремчук",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T20:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
    ]
   },
   {
@@ -2127,6 +2172,20 @@
    "c": [
     "holovne",
     "ekonomika"
+   ]
+  },
+  {
+   "t": "«Люди думали, я дійсно шпигунка». Наталя Шило з Горлівки: полон, несвобода та боротьба за статус (відео)",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1468790-ludi-dumali-a-dijsno-spigunka-natala-silo-z-gorlivki-polon-nesvoboda-ta-borotba-za-status-video/",
+   "x": "Після звільнення з в'язниці окупантів Наталя Шило ще п'ять місяців залишалася під домашнім арештом окупантів на окупованій Донеччині. Не могла вільно пересуватися, виїхати на підконтрольну Україні територію. Вирвалася…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T19:50:29+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
    ]
   },
   {
@@ -2238,17 +2297,6 @@
    "d": "2026-12-22T19:35:00+00:00",
    "c": [
     "ekonomika"
-   ]
-  },
-  {
-   "t": "«Не бачу жодних підстав для масштабних кадрових змін» — в.о голови НБУ Олійник",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468910-ne-bacu-zodnih-pidstav-dla-masstabnih-kadrovih-zmin-vo-golovi-nbu-olijnik/",
-   "x": "Дмитро Олійник почав виконувати обов'язки голови Національного банку та заявив, що не бачить підстав для масштабних кадрових змін у регуляторі",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T19:33:31+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -3765,20 +3813,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "«Люди думали, я дійсно шпигунка». Наталя Шило з Горлівки: полон, несвобода та боротьба за статус (відео)",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1468790-ludi-dumali-a-dijsno-spigunka-natala-silo-z-gorlivki-polon-nesvoboda-ta-borotba-za-status-video/",
-   "x": "Після звільнення з в'язниці окупантів Наталя Шило ще п'ять місяців залишалася під домашнім арештом окупантів на окупованій Донеччині. Не могла вільно пересуватися, виїхати на підконтрольну Україні територію. Вирвалася…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T17:50:29+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
-   ]
   },
   {
    "t": "Хакери атакували сервери Міноборони та збройних сил Литви",
@@ -15108,42 +15142,6 @@
    ],
    "r": [
     "sumy"
-   ]
-  },
-  {
-   "t": "Був у СЗЧ майже чотири роки : у Полтаві судили військового",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/poltava/1468516-buv-u-szc-majze-cotiri-roki-u-poltavi-sudili-vijskovogo/",
-   "x": "Військовий залишив місце служби у грудні 2022 року та повернувся у вересні 2026-го. Суд у Полтаві закрив кримінальне провадження, щоб чоловік міг продовжити службу в іншій військовій частині",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T08:34:24+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "poltava"
-   ]
-  },
-  {
-   "t": "Ле Пен різко змінила позицію щодо допомоги Україні: у The Telegraph пояснюють причини",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/WORLD/le-pen-rizko-zminila-pozitsiju-shchodo-dopomohi-ukrajini-u-the-telegraph-pojasnjujut-prichini.html",
-   "x": "Водночас Ле Пен досі хоче скасувати європейські санкції проти Росії та не допустити вступу України до ЄС",
-   "i": "https://zn.ua/img/article/7122/7_main.webp",
-   "d": "2026-12-22T08:33:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "У США на рахунки дітей надійшли по дві акції від SpaceX та Ілона Маска",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468507-u-ssa-na-rahunki-ditej-nadijsli-po-dvi-akcii-vid-spacex-ta-ilona-maska/",
-   "x": "Гроші надійдуть у межах програми Trump Accounts, яка дозволяє батькам відкривати спеціальні інвестиційні рахунки для дітей, яким не виповнилося 18 років до кінця календарного року, в якому відкрився рахунок",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T08:32:36+00:00",
-   "c": [
-    "holovne"
    ]
   }
  ]
