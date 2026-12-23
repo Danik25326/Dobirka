@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:31:02+00:00",
+ "updated": "2026-12-23T07:41:02+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -249,6 +249,31 @@
    "d": "2026-12-22T18:05:00+00:00"
   },
   {
+   "t": "Росіяни вночі атакували Одесу та Вінницю: пошкоджено інфраструктуру",
+   "u": "https://epravda.com.ua/power/infrastruktura-vinnici-ta-odesi-poshkodzhena-vnaslidok-nichnoji-ataki-829003/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/power/infrastruktura-vinnici-ta-odesi-poshkodzhena-vnaslidok-nichnoji-ataki-829003/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/vinnytsia/1468948-u-vinnickij-gromadi-vnaslidok-ataki-rf-e-poskodzenna-civilnoi-infrastrukturi/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1256640.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/vibuhi-vinnitsi-23-grudnya-ye-poshkodzhennya-tsivilnoyi-infrastrukturi_n3231439"
+    }
+   ],
+   "d": "2026-12-23T07:00:00+00:00"
+  },
+  {
    "t": "\"Жодних планів на найближчий час\": Трамп висловився про першу зустріч з новим прем'єром Ізраїлю",
    "u": "https://24tv.ua/geopolitics/zhodnih-planiv-nayblizhchiy-chas-tramp-vislovivsya-pro-iran-pislya_n3231462",
    "i": "https://24tv.ua/resources/photos/news/202612/3231462.jpg?v=1798007029000&w=1200&h=675&fit=cover",
@@ -397,34 +422,87 @@
     }
    ],
    "d": "2026-12-22T12:28:00+00:00"
-  },
-  {
-   "t": "«Я не отримував повідомлень від Залужного про його намір звільнитися» — Зеленський",
-   "u": "https://suspilne.media/1468654-a-ne-otrimuvav-povidomlen-vid-zaluznogo-pro-jogo-namir-zvilnitisa-zelenskij/",
-   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1468654-a-ne-otrimuvav-povidomlen-vid-zaluznogo-pro-jogo-namir-zvilnitisa-zelenskij/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1256218.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/ni-dzvinka-ni-povidomlennya-zelenskiy-upershe-prokomentuvav-vidstavku_n3230997"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/22/7252662/"
-    }
-   ],
-   "d": "2026-12-22T11:24:05+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Рух усіма мостами в Києві перекритий на час тривоги – МВС",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1256731.html",
+   "x": "Міністр внутрішніх справ України Іван Вигівський повідомив про перекриття руху всіма мостами в Києві в середу вранці на час повітряної тривоги.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/11/myosf/JGEKfS677dxQ.png",
+   "d": "2026-12-23T07:39:17+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "\"Рух усіма мостами буде перекрито\": у МВС попередили про нову загрозу обстрілу Києва",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ruh-usima-mostami-kiyevi-bude-perekrito-period-trivogi_n3231494",
+   "x": "У Києві 23 грудня знову оголосили повітряну тривогу через небезпеку нових ударів окупантів. На період цієї загрози патрульна поліція перекриватиме рух усіма мостами столиці.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3231494.jpg?v=1798011329000&w=1200&h=675&fit=cover",
+   "d": "2026-12-23T07:36:10+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "ЗМІ: у Сербії обрали кандидата на посаду прем’єра",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/23/8069037/",
+   "d": "2026-12-23T07:33:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У Києві війська РФ цілилися балістикою у Північний міст: рух усіма мостами перекрито. Атака триває, є поранені",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kyiv/1468967-u-kievi-vijska-rf-cililisa-balistikou-u-pivnicnij-mist-ruh-usima-mostami-perekrito-ataka-trivae/",
+   "x": "З 09:30 рух усіма мостами Києва тимчасово перекрито у зв'язку з повітряною тривогою червоного рівня небезпеки. Зранку росіяни цілилися білістикою у Північний міст, повідомив Кличко",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T07:31:54+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Обстріли забрали життя 7 жителів Запоріжжя за добу",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1256726.html",
+   "x": "Семеро мирних жителів Запоріжжя загинули, ще 17 дістали поранення за минулу добу внаслідок російських атак, повідомив очільник Запорізької обласної військової адміністрації (ОВА) Михайло Семікін.",
+   "d": "2026-12-23T07:31:46+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Росіян найбільше: скільки іноземців проживало на території Хмельниччини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/khmelnytskiy/1468754-rosian-najbilse-skilki-inozemciv-prozivalo-na-teritorii-hmelniccini-2/",
+   "x": "Станом на грудень 2026 року на території Хмельницької області проживали 7 тисяч 480 іноземців та осіб без громадянства. Серед них — представники 78 країн світу. Найбільше поміж іноземців було росіян — 4 тисячі 714 людей",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T07:31:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "khmelnytskyi"
+   ]
+  },
   {
    "t": "\"Пів дня мучить совість\": Христина Решетнік посварилася з 9-річним сином",
    "s": "24 Канал",
@@ -448,6 +526,15 @@
    ]
   },
   {
+   "t": "Ціни на нафту розвернулися після слів Трампа про Іран",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/energetika/nafta-deshevshaye-pislya-zayavi-trampa-pro-iran-829005/",
+   "d": "2026-12-23T07:29:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Робота з бронюванням коштує працівникам частини зарплати: що відбувається на ринку праці України",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/ECONOMICS/robota-z-bronjuvannjam-koshtuje-pratsivnikam-chastini-zarplati-shcho-vidbuvajetsja-na-rinku-pratsi-ukrajini.html",
@@ -456,6 +543,17 @@
    "d": "2026-12-23T07:29:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Буданов назвав удари РФ напередодні різдвяного перемир'я \"рідкісним збоченням\"",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/23/8069035/",
+   "x": "Керівник Офісу президента Кирило Буданов назвав \"рідкісним збоченням\" удари Москви по Україні напередодні так званого \"перемир'я\".",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/f/982783/3fcbf013684867590b8cb140fd7280b8.jpeg",
+   "d": "2026-12-23T07:28:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -542,7 +640,7 @@
    "u": "https://kino.24tv.ua/klint-istvud-biografiya-tsikavi-fakti-pro-zhittya-aktora-shho_n3231468",
    "x": "Клінт Іствуд міг стати джазовим музикантом, водієм вантажівки або професійним рятувальником. Але доля вирішила, що чоловік із таким суворим поглядом просто зобов'язаний підкорити Голлівуд. За свою кар'єру він встиг…",
    "i": "https://24tv.ua/resources/photos/news/202612/3231468.jpg?v=1798009999000&w=1200&h=675&fit=cover",
-   "d": "2026-12-23T07:23:38+00:00",
+   "d": "2026-12-23T07:23:00+00:00",
    "c": [
     "holovne",
     "kino"
@@ -573,6 +671,16 @@
    ],
    "r": [
     "lviv"
+   ]
+  },
+  {
+   "t": "Після війни інвестори прийдуть не до всіх",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/investiciji-v-ukrajinu-perspektivi-obsyagi-ta-pidgotovka-biznesu-829001/",
+   "x": "Після війни Україні знадобляться сотні мільярдів доларів, але міжнародний капітал не прийде в українські компанії автоматично. Інвестори порівнюватимуть нас із Польщею, Румунією та Туреччиною і обиратимуть тих, хто…",
+   "d": "2026-12-23T07:20:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -625,6 +733,17 @@
    "r": [
     "donetsk",
     "luhansk"
+   ]
+  },
+  {
+   "t": "У РФ заявили про атаку дронів на Москву, Тульську та Калузьку області",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468949-u-rf-zaavili-pro-ataku-droniv-na-moskvu-tulsku-ta-kaluzku-oblasti/",
+   "x": "Вночі безпілотники атакували Москву, Тульську та Калузьку області РФ. Місцева влада заявила про збиття 146 дронів. Також через атаки в низці аеропортів запроваджували обмеження на польоти",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T07:11:38+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -685,6 +804,7 @@
    "t": "Росія вранці почала нову хвилю масованої атаки на Київ, в місті перекрили всі мости",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/war/rosija-vrantsi-pochala-novu-khvilju-masovanoji-ataki-na-kijiv.html",
+   "x": "Під атакою були саме мости, уже відомо про постраждалих.",
    "i": "https://zn.ua/img/article/7125/33_main.webp",
    "d": "2026-12-23T07:09:00+00:00",
    "c": [
@@ -692,6 +812,20 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "Головні новини Сум та Сумської області за 23 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1468961-golovni-novini-sum-ta-sumskoi-oblasti-za-23-grudna/",
+   "x": "Суспільне збирає оперативну інформацію про події у Сумах та Сумській області в текстовому онлайні за 23 грудня 2026 року. Більше - на сайті",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T07:05:56+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
    ]
   },
   {
@@ -811,6 +945,20 @@
    ]
   },
   {
+   "t": "Росіяни вночі атакували Одесу та Вінницю: пошкоджено інфраструктуру",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/power/infrastruktura-vinnici-ta-odesi-poshkodzhena-vnaslidok-nichnoji-ataki-829003/",
+   "x": "Ворожа атака в ніч на 23 грудня пошкодила цивільну інфраструктуру у Вінниці.",
+   "d": "2026-12-23T07:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ],
+   "r": [
+    "odesa",
+    "vinnytsia"
+   ]
+  },
+  {
    "t": "Готовий до морозів: на UPG зʼявився зимовий дизель, який витримує до −30°C",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/gotoviy-do-moroziv-na-upg-z-yavivsya-zimoviy-dizel-yakiy-vitrimuye-do-300c-319918/",
@@ -832,7 +980,7 @@
    ]
   },
   {
-   "t": "По Києву б'ють балістикою: місто здригається від вибухів, є влучання по Північному мосту",
+   "t": "По Києву б'ють балістикою: є влучання по Північному мосту та постраждалі",
    "s": "24 Канал",
    "u": "https://24tv.ua/po-kiyevu-byut-balistikoyu-misto-zdrigayetsya-vid-vibuhiv_n3231477",
    "x": "Російські війська 23 грудня атакують Київ балістичними ракетами. У столиці прогриміли вибухи.",
@@ -1002,6 +1150,20 @@
    ]
   },
   {
+   "t": "На фронті за минулу добу відбулося 105 бойових зіткнень, РФ втратила 1538 військових — Генштаб",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468957-na-fronti-za-minulu-dobu-vidbulosa-105-bojovih-zitknen-rf-vtratila-1538-vijskovih-genstab/",
+   "x": "Минулої доби на фронті зафіксовано 105 бойових зіткнень. Армія РФ активно наступала на Костянтинівському та Покровському напрямках. Під час цих бої росіяни втратили 1538 військових",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T06:47:05+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
+   ]
+  },
+  {
    "t": "\"Рідкісне збочення\": Буданов відреагував на удар Росії напередодні Різдва",
    "s": "24 Канал",
    "u": "https://24tv.ua/budanov-nazvav-ridkisnim-zbochennyam-udar-rosiyi-po-ukrayini_n3231467",
@@ -1096,6 +1258,20 @@
    ],
    "r": [
     "donetsk"
+   ]
+  },
+  {
+   "t": "За добу армія РФ обстріляла 12 громад Сумської області: які пошкодження та руйнування",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1468954-za-dobu-armia-rf-obstrilala-12-gromad-sumskoi-oblasti-aki-poskodzenna-ta-rujnuvanna/",
+   "x": "Протягом доби з ранку 22 грудня до ранку 23 грудня, російські війська здійснили понад 20 обстрілів по 17 населених пунктах у 12 територіальних громадах Сумщини",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T06:34:49+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
    ]
   },
   {
@@ -1283,10 +1459,10 @@
    "t": "Польща закликає громадян запасатися готівкою та пальним на свята через загрозу кібератак",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/23/8069028/",
-   "i": "https://img.eurointegration.com.ua/images/doc/2/2/22990a4-----------------.jpg",
    "d": "2026-12-23T06:05:00+00:00",
    "c": [
     "holovne",
+    "ekonomika",
     "polityka"
    ]
   },
@@ -1775,17 +1951,6 @@
    ]
   },
   {
-   "t": "У РФ заявили про атаку дронів на Москву, Тульську та Калузьку області",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468949-u-rf-zaavili-pro-ataku-droniv-na-moskvu-tulsku-ta-kaluzku-oblasti/",
-   "x": "Вночі безпілотники атакували Москву, Тульську та Калузьку області РФ. Місцева влада заявила про збиття 146 дронів. Також через атаки в низці аеропортів запроваджували обмеження на польоти",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T05:11:38+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "В Одесі через атаки РФ пошкоджені житловий будинок та інфраструктура",
    "s": "Суспільне",
    "u": "https://suspilne.media/odesa/1468943-v-odesi-cerez-ataku-rf-poskodzeni-zitlovij-budinok-ta-infrastruktura/",
@@ -1809,20 +1974,6 @@
    "c": [
     "holovne",
     "viyna"
-   ]
-  },
-  {
-   "t": "Головні новини Сум та Сумської області за 23 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1468961-golovni-novini-sum-ta-sumskoi-oblasti-za-23-grudna/",
-   "x": "Суспільне збирає оперативну інформацію про події у Сумах та Сумській області в текстовому онлайні за 23 грудня 2026 року. Більше - на сайті",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T05:05:56+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
    ]
   },
   {
@@ -1965,20 +2116,6 @@
    ]
   },
   {
-   "t": "На фронті за минулу добу відбулося 105 бойових зіткнень, РФ втратила 1538 військових — Генштаб",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468957-na-fronti-za-minulu-dobu-vidbulosa-105-bojovih-zitknen-rf-vtratila-1538-vijskovih-genstab/",
-   "x": "Минулої доби на фронті зафіксовано 105 бойових зіткнень. Армія РФ активно наступала на Костянтинівському та Покровському напрямках. Під час цих бої росіяни втратили 1538 військових",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T04:47:05+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
-   ]
-  },
-  {
    "t": "⚡️ОДРАЗУ ПІСЛЯ ДЗВІНКА Трампа і Зеленського! Сенсаційна ЗАЯВА по МИРУ. Таких НОВИН не чекав НІХТО",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=jFoKoGOCFqs",
@@ -2015,20 +2152,6 @@
     "holovne",
     "vazhlyve",
     "viyna"
-   ]
-  },
-  {
-   "t": "За добу армія РФ обстріляла 12 громад Сумської області: які пошкодження та руйнування",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1468954-za-dobu-armia-rf-obstrilala-12-gromad-sumskoi-oblasti-aki-poskodzenna-ta-rujnuvanna/",
-   "x": "Протягом доби з ранку 22 грудня до ранку 23 грудня, російські війська здійснили понад 20 обстрілів по 17 населених пунктах у 12 територіальних громадах Сумщини",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T04:34:49+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
    ]
   },
   {
@@ -2223,16 +2346,6 @@
    "v": 1
   },
   {
-   "t": "\"Не падайте духом, діти з гаража\". Пам’яті оператора та військовослужбовця Олександра Урванцева на позивний \"Розбійник\"",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/projects/recviyem/pam-yati-operatora-ta-viyskovogo-oleksandra-urvanceva-319942/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/6/f/154054/6f860394063f59a76cd5808e793b4b85.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-23T04:00:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "Обережно, двері відчиняються. Як зміна вартості проїзду впливає на пасажиропотік",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/weeklycharts/tarifi-kompensaciji-ta-pasazhiropotik-analiz-bezplatnogo-transportu-u-kiyevi-829000/",
@@ -2243,6 +2356,16 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "\"Не падайте духом, діти з гаража\". Пам’яті оператора та військовослужбовця Олександра Урванцева на позивний \"Розбійник\"",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/projects/recviyem/pam-yati-operatora-ta-viyskovogo-oleksandra-urvanceva-319942/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/6/f/154054/6f860394063f59a76cd5808e793b4b85.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-23T04:00:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
@@ -2299,7 +2422,6 @@
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1256634.html",
    "x": "Президент США Дональд Трамп заявив, що фонд його бібліотеки купує історичну будівлю штаб-квартири Американського Червоного Хреста, щоб вона слугувала простором для розширення комплексу Білого дому.",
-   "i": "https://img.eurointegration.com.ua/images/doc/8/e/8ec6965-gettyimages-2310385174.png",
    "d": "2026-12-23T02:51:46+00:00",
    "c": [
     "holovne",
@@ -2337,8 +2459,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3230750.jpg?v=1797899980000&w=1200&h=675&fit=cover",
    "d": "2026-12-23T02:39:00+00:00",
    "c": [
-    "holovne",
-    "ekonomika"
+    "ekonomika",
+    "holovne"
    ]
   },
   {
@@ -2742,7 +2864,6 @@
    "t": "Уряд Франції просить регіони посилити заходи безпеки на свята через терористичну загрозу",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/23/8069004/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/c/3c4e22f-le-ministre-de-l-interieur-laurent-nunez-a-bordeaux-le-18-septembre-2026-2350955.jpg",
    "d": "2026-12-22T22:52:00+00:00",
    "c": [
     "holovne",
@@ -3009,8 +3130,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/a/982635/8a28c5b85ce4eb1fce5d2f8d456587bc.jpeg",
    "d": "2026-12-22T21:31:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ],
    "r": [
     "kyiv"
@@ -5760,6 +5881,15 @@
    "v": 1
   },
   {
+   "t": "ЦПК пов'язав трильйонний оборонний контракт із бізнесом режисера \"Слуги народу\"",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/cpk-pov-yazav-kontrakt-glefi-na-1-21-trln-iz-biznesom-rezhisera-slugi-narodu-828994/",
+   "d": "2026-12-22T17:30:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Як підозри про слід РФ у вибухах можуть змінити Сербію",
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/22/7252699/",
@@ -5768,15 +5898,6 @@
    "d": "2026-12-22T17:30:00+00:00",
    "c": [
     "polityka"
-   ]
-  },
-  {
-   "t": "ЦПК пов'язав трильйонний оборонний контракт із бізнесом режисера \"Слуги народу\"",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/cpk-pov-yazav-kontrakt-glefi-na-1-21-trln-iz-biznesom-rezhisera-slugi-narodu-828994/",
-   "d": "2026-12-22T17:30:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -15123,121 +15244,6 @@
    "d": "2026-12-22T09:55:00+00:00",
    "c": [
     "ekonomika"
-   ]
-  },
-  {
-   "t": "Понад 35 тисяч біржових угод: підсумки діяльності УЕБ у 2026 році",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/promo/1256134.html",
-   "x": "2026 рік для Української енергетичної біржі пройшов під знаком активної діяльності, послідовного розвитку та посилення ролі організованих товарних ринків в Україні.",
-   "d": "2026-12-22T09:54:18+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "«Нова пошта» та «Укрпошта» змінюють графіки роботи: коли не працюватимуть відділення",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/ECONOMICS/nova-poshta-ta-ukrposhta-zminjujut-hrafiki-roboti-koli-ne-pratsjuvatimut-viddilennja.html",
-   "x": "«Нова пошта» працюватиме довше за «Укрпошту».",
-   "i": "https://zn.ua/img/article/7122/49_main.webp",
-   "d": "2026-12-22T09:53:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Біатлоністку збірної України відсторонили за порушення антидопінгових правил",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/SPORT/biatlonistku-zbirnoji-ukrajini-vidstoronili-za-porushennja-antidopinhovikh-pravil.html",
-   "x": "Анна Кривонос востаннє виходила на старт ще навесні.",
-   "i": "https://zn.ua/img/article/7122/53_main.webp",
-   "d": "2026-12-22T09:51:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Санду відповіла на погрози РФ про Молдову як \"наступну в черзі\" після України",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068872/",
-   "x": "Президентка Молдови Мая Санду відреагувала на погрозами голови Служби зовнішньої розвідки Росії Сергія Наришкіна, який заявив, що країна нібито стане \"наступною в черзі\" після України.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/c/982016/9c2fc9b3d6dfc8131ba8c1d62caa7380.jpeg",
-   "d": "2026-12-22T09:50:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Через нові правила бронювання працюють над оновленням регіональних критеріїв на Рівненщині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/rivne/1468549-cerez-novi-pravila-bronuvanna-pracuut-nad-onovlennam-regionalnih-kriteriiv-cerez-na-rivnensini/",
-   "x": "Рівненська ОДА напрацьовує зміни до регіональних критеріїв визначення підприємств критично важливими через нові правила бронювання",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T09:48:58+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "rivne"
-   ]
-  },
-  {
-   "t": "У Тернополі виникла пожежа в дитячій поліклініці",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1468576-u-ternopoli-vinikla-pozeza-v-ditacij-poliklinici/",
-   "x": "Ввечері 21 грудня в дитячій поліклініці на вулиці Федьковича у Тернополі виникла пожежа. Під час гасіння з будівлі вивели пʼятьох людей",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T09:48:57+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
-   ]
-  },
-  {
-   "t": "Уряд виділив громадам ще понад 2,3 мільярда: хто отримає найбільше грошей",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/viplati-gromadam-kabmin-vidiliv-23-milyarda-griven-sho-pidut_n3230896",
-   "x": "Понад двісті місцевих бюджетів отримають додаткові ресурси на покриття найнеобхідніших витрат. Насамперед йдеться про території, де через російські обстріли скоротилися власні надходження і місцевій владі складніше…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230896.jpg?v=1797930133000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T09:47:00+00:00",
-   "c": [
-    "ekonomika",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Правительство выделило общинам еще более 2,3 миллиарда: кто получит больше всего денег",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/vyplaty-obshhinam-kabmin-vydelil-23-milliarda-griven-na-chto-pojdut-jeti-sredstva_n3230929",
-   "x": "Более двухсот местных бюджетов получат дополнительные средства на покрытие самых необходимых расходов. Речь идет, прежде всего, о территориях, где из-за российских обстрелов сократились собственные поступления и местным…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230929.jpg?v=1797930133000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T09:47:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "У Британії дали довічне чоловіку, який 13 років організовував зґвалтування дружини незнайомцями",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/u-britaniji-sudili-cholovika-yakiy-13-rokiv-gvaltuvav-druzhinu-319934/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/d/c/153988/dcaf449f9d8555db278abd09695d4718.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-22T09:47:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
-   "t": "Кіпр оголосив про плани модернізації авіабаз у співпраці з США",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/22/7252650/",
-   "x": "У 2027 році Кіпр розпочне модернізацію авіабази імені Андреаса Папандреу в Пафосі у співпраці зі Сполученими Штатами; вартість проєкту, за оцінками, перевищить 145 мільйонів євро.",
-   "i": "https://img.eurointegration.com.ua/images/doc/6/1/6195e95-ap-cyprus-us-defense-paphos-air-base.jpg",
-   "d": "2026-12-22T09:47:00+00:00",
-   "c": [
-    "polityka"
    ]
   }
  ]
