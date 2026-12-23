@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:20:58+00:00",
+ "updated": "2026-12-23T04:31:00+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -410,13 +410,48 @@
  ],
  "items": [
   {
+   "t": "Один невдалий день змінює все: 5 фільмів про фатальні випадковості",
+   "s": "24 Канал",
+   "u": "https://kino.24tv.ua/filmi-pro-fatalni-vipadkovosti-shho-podivitisya-shanuvalnikam_n3231435",
+   "x": "Випадкова зустріч, необдумане рішення або звичайна помилка можуть перевернути життя за лічені хвилини. П'ять фільмів про збіги обставин, після яких уже нічого не буде як раніше.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3231435.jpg?v=1797985751000&w=1200&h=675&fit=cover",
+   "d": "2026-12-23T04:30:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Замінили сцену на військову форму: хто зі знаменитостей долучився до ЗСУ у 2026 році",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/show24/hto-vidomih-ukrayintsiv-mobilizuvavsya-do-zsu-2026-rotsi-aktori_n3231431",
+   "x": "Актори, співаки, музиканти, коміки та представники інших творчих професій, які у 2026 році долучилися до українського війська. Серед них – Сергій Стрельніков, Марко Квітка, Олександр Порядинський та інші.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3231431.jpg?v=1797983314000&w=1200&h=675&fit=cover",
+   "d": "2026-12-23T04:30:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "23 грудня – яке церковне свято: хто сьогодні має іменини",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/traditions24/svyato-23-grudnya-yake-sogodni-tserkovne-svyato-kogo-den-angela_n3229606",
+   "x": "У цей день наші предки не влаштовували гучних гулянь. Втім, пращури святкували кілька Днів ангела.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3229606.jpg?v=1797751469000&w=1200&h=675&fit=cover",
+   "d": "2026-12-23T04:30:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Пенсія померлого чоловіка: хто з українок має право на ці виплати з 1 січня",
    "s": "24 Канал",
    "u": "https://24tv.ua/economy/pensiya-pomerlogo-cholovika-yak-druzhini-otrimati-viplati-1-sichnya_n3230735",
    "x": "Українське законодавство передбачає спеціальний механізм грошової підтримки для тих, хто опинився в скрутному становищі. Після смерті законного чоловіка або дружини непрацездатні члени сім'ї мають законне право перейти…",
    "i": "https://24tv.ua/resources/photos/news/202612/3230735.jpg?v=1797892705000&w=1200&h=675&fit=cover",
-   "d": "2026-12-23T04:20:58+00:00",
+   "d": "2026-12-23T04:21:00+00:00",
    "c": [
+    "holovne",
     "ekonomika"
    ]
   },
@@ -491,6 +526,16 @@
    "v": 1
   },
   {
+   "t": "\"Не падайте духом, діти з гаража\". Пам’яті оператора та військовослужбовця Олександра Урванцева на позивний \"Розбійник\"",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/projects/recviyem/pam-yati-operatora-ta-viyskovogo-oleksandra-urvanceva-319942/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/6/f/154054/6f860394063f59a76cd5808e793b4b85.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-23T04:00:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
    "t": "Обережно, двері відчиняються. Як зміна вартості проїзду впливає на пасажиропотік",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/weeklycharts/tarifi-kompensaciji-ta-pasazhiropotik-analiz-bezplatnogo-transportu-u-kiyevi-829000/",
@@ -501,16 +546,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "\"Не падайте духом, діти з гаража\". Пам’яті оператора та військовослужбовця Олександра Урванцева на позивний \"Розбійник\"",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/projects/recviyem/pam-yati-operatora-ta-viyskovogo-oleksandra-urvanceva-319942/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/6/f/154054/6f860394063f59a76cd5808e793b4b85.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-23T04:00:00+00:00",
-   "c": [
-    "zhyttia"
    ]
   },
   {
@@ -2011,20 +2046,6 @@
    ]
   },
   {
-   "t": "Втрати Волині: підтвердили загибель на фронті ще вісьмох оборонців",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1468782-vtrati-volini-pidtverdili-zagibel-na-fronti-se-vismoh-oboronciv/",
-   "x": "На війні полягли ще восьмеро воїнів з Волині — Віктор Кухта, Валерій Киричук, Руслан Линінський, Михайло Жомер, Володимир Веремчук",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T20:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
-   ]
-  },
-  {
    "t": "Легенди музики, моди та мистецтва: кого зі світових зірок не стало у 2026 році",
    "s": "24 Канал",
    "u": "https://24tv.ua/show24/svitovi-zirki-yaki-pomerli-2026-rotsi-muzikanti-dizayneri-mittsi_n3231391",
@@ -2044,6 +2065,20 @@
    "d": "2026-12-22T20:00:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Втрати Волині: підтвердили загибель на фронті ще вісьмох оборонців",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1468782-vtrati-volini-pidtverdili-zagibel-na-fronti-se-vismoh-oboronciv/",
+   "x": "На війні полягли ще восьмеро воїнів з Волині — Віктор Кухта, Валерій Киричук, Руслан Линінський, Михайло Жомер, Володимир Веремчук",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T20:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
    ]
   },
   {
@@ -2238,8 +2273,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3231389.jpg?v=1797969381000&w=1200&h=675&fit=cover",
    "d": "2026-12-22T19:31:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -15109,48 +15144,6 @@
    "d": "2026-12-22T08:32:36+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "У Сокалі на Львівщині зіткнулися автомобіль та мотоцикл: травмувалися двоє неповнолітніх",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lviv/1468524-u-sokali-na-lvivsini-zitknulisa-avtomobil-ta-motocikl-travmuvalisa-dvoe-nepovnolitnih/",
-   "x": "У Сокалі 21 грудня зіткнулися Hyundai Elantra та мотоцикл Forte. Внаслідок аварії травмувалися 17-річний водій мотоцикла та його 16-річний пасажир. Поліція розслідує ДТП.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T08:31:55+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "lviv"
-   ]
-  },
-  {
-   "t": "1700 доларів за незаконний виїзд з України: на Житомирщині повідомили про підозру організатору",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zhytomyr/1468527-1700-dolariv-za-nezakonnij-viizd-z-ukraini-na-zitomirsini-povidomili-pro-pidozru-organizatoru/",
-   "x": "На Житомирщині затримали автомобіль із двома чоловіками, яких везли до кордону в об'їзд блокпостів. За поїздку кожен заплатив по 1700 доларів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T08:31:54+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zhytomyr"
-   ]
-  },
-  {
-   "t": "«Краще зі своїми боронити державу». Чому прикарпатець Мар'ян підписав контракт із 102 бригадою ТрО",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ivano-frankivsk/1468499-krase-zi-svoimi-boroniti-derzavu-comu-prikarpatec-maran-pidpisav-kontrakt-iz-102-brigadou-tro/",
-   "x": "Боєць Мар'ян на псевдо «Марк» опановує спеціальність оператора наземних дронів. Чоловік свідомо підписав контракт із 102 окремою бригадою ТрО ЗСУ",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T08:31:35+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ivanofrankivsk"
    ]
   }
  ]
