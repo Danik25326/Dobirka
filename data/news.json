@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:01:16+00:00",
+ "updated": "2026-12-23T10:10:51+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -187,6 +187,56 @@
    "d": "2026-12-23T07:05:00+00:00"
   },
   {
+   "t": "Уряд Польщі закликав громадян запастися готівкою та пальним перед святами через загрозу кібератак",
+   "u": "https://suspilne.media/1468970-urad-polsi-zaklikav-gromadan-zapastisa-gotivkou-ta-palnim-pered-svatami-cerez-zagrozu-kiberatak/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1468970-urad-polsi-zaklikav-gromadan-zapastisa-gotivkou-ta-palnim-pered-svatami-cerez-zagrozu-kiberatak/"
+    },
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/svit/kiberataki-v-polshchi-uryad-radit-zapastisya-gotivkoyu-ta-palivom-829004/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/europe/vlada-polshchi-zaklikala-hromadjan-zapasatisja-hotivkoju-ta-palnim-cherez-zahrozu-novikh-kiberatak.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/23/8069028/"
+    }
+   ],
+   "d": "2026-12-23T09:55:42+00:00"
+  },
+  {
+   "t": "У Києві зупинили весь електротранспорт, крім метро",
+   "u": "https://zn.ua/ukr/UKRAINE/u-kijevi-zupinili-ves-elektrotransport-krim-metro.html",
+   "i": "https://zn.ua/img/article/7125/65_main.webp",
+   "n": 4,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/UKRAINE/u-kijevi-zupinili-ves-elektrotransport-krim-metro.html"
+    },
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/infrastruktura/transport-kiyeva-timchasove-prizupinennya-elektrotransportu-cherez-energosistemu-829006/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/kiyevi-zupinili-troleybusi-tramvayi-yaki-avtobusi-yih-zaminyuyut_n3231458"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1256642.html"
+    }
+   ],
+   "d": "2026-12-23T08:42:09+00:00"
+  },
+  {
    "t": "Росіяни вночі атакували Одесу та Вінницю: пошкоджено інфраструктуру",
    "u": "https://epravda.com.ua/power/infrastruktura-vinnici-ta-odesi-poshkodzhena-vnaslidok-nichnoji-ataki-829003/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -312,25 +362,25 @@
    "d": "2026-12-22T15:06:00+00:00"
   },
   {
-   "t": "НАБУ та САП проводять операцію з викриття корупції під час будівництва захисту енергооб'єктів Київщини",
-   "u": "https://interfax.com.ua/news/general/1256836.html",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2020/06/_ifDawJHfFho.jpg",
+   "t": "НАБУ проводить обшуки через можливе розкрадання на захисті підстанцій Київщини",
+   "u": "https://www.pravda.com.ua/news/2026/12/23/8069067/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/f/982936/ff012137f0525b2dab0a6f27aa1a7004.jpeg",
    "n": 3,
    "l": [
     {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1256836.html"
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/23/8069067/"
     },
     {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/kyiv/1469052-u-budivli-kiivskoi-ova-provodat-obsuki/"
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1256836.html"
     },
     {
      "s": "ZN.UA",
      "u": "https://zn.ua/ukr/anticorruption/nabu-provodit-obshuki-v-kijivskij-ova-u-spravi-pro-koruptsiju-na-budivnitstvi-zakhistu-enerhetiki-zheleznjak.html"
     }
    ],
-   "d": "2026-12-23T09:55:00+00:00"
+   "d": "2026-12-23T10:05:00+00:00"
   },
   {
    "t": "Хакери зламали сервери Міноборони та армії Литви",
@@ -352,51 +402,259 @@
     }
    ],
    "d": "2026-12-23T09:37:00+00:00"
-  },
-  {
-   "t": "Не Магучіх чи Світоліна: назвали найкращу спортсменку України у 2026 році",
-   "u": "https://sportnews.24tv.ua/naykrashha-sportsmenka-ukrayini-nok-postaviv-anastasiyu-alpyeyevu_n3231554",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231554.jpg?v=1798015227000&w=1200&h=675&fit=cover",
-   "n": 3,
-   "l": [
-    {
-     "s": "24 Канал",
-     "u": "https://sportnews.24tv.ua/naykrashha-sportsmenka-ukrayini-nok-postaviv-anastasiyu-alpyeyevu_n3231554"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/sport/1468858-nok-ukraini-nazvav-najkrasih-sportsmeniv-2026-roku-hto-otrimav-nagorodi/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/SPORT/nok-nazvav-najkrashchikh-sportsmeniv-ukrajini-za-pidsumkami-2026-roku.html"
-    }
-   ],
-   "d": "2026-12-23T09:00:00+00:00"
-  },
-  {
-   "t": "Росіяни атакували дроном АЗС у Запоріжжі: є загиблий і поранені",
-   "u": "https://www.pravda.com.ua/news/2026/12/23/8069044/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/4/982828/940606ab080e7da1c3ad5699028b1d9c.jpeg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/23/8069044/"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/zaporizhzhia/1468925-u-zaporizzi-bils-niz-utrici-zrosla-kilkist-zagiblih-i-poranenih-vnaslidok-atak-rf-oon/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1256372.html"
-    }
-   ],
-   "d": "2026-12-23T08:22:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Вихідний або ні: чи зможуть українці відпочити на Різдво 25 грудня",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/traditions24/bude-vihidniy-25-grudnya-2026-roku-rizdvo-yake-rishennya-diye_n3221468",
+   "x": "Наприкінці року українцям особливо хочеться бодай трохи перепочити, відкласти робочі справи й провести різдвяні дні з близькими. Та чи можна буде не виходити на роботу 25 грудня 2026 року і чи матимуть українці…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3221468.jpg?v=1796639885000&w=1200&h=675&fit=cover",
+   "d": "2026-12-23T10:10:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Держбюджет-2027 виділяє на житлову політику 86,1 млрд грн",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/economic/1256843.html",
+   "x": "Бюджетом-2027 на житлову політику передбачено 86,1 млрд грн, що на 39,5 млрд грн більше порівняно з планом на 2026 рік зі змінами, повідомила пресслужба Міністерства фінансів України.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2021/11/IZQUciWeXDI4.jpg",
+   "d": "2026-12-23T10:09:07+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "ЮНІСЕФ обрав фото року – це портрет 11-річного українця, який пережив російський удар по Вінниці",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/portret-10-richnogo-ukrajincya-stav-foto-roku-unicef-319961/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/2/b/154129/2b2c7dbad7c8066a67194805b7eef15d.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-23T10:08:00+00:00",
+   "c": [
+    "zhyttia"
+   ],
+   "r": [
+    "vinnytsia"
+   ]
+  },
+  {
+   "t": "Національна опера України представить на Різдво прем'єру балету \"Щедрик\" про життя Леонтовича",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/culture/1256841.html",
+   "x": "Національна опера України у Святвечір та на Різдво, 24 і 25 грудня, представить прем'єру балету \"Щедрик.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/eitwe/iR-IVzdNprtc.jpg",
+   "d": "2026-12-23T10:06:53+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "З військовослужбовцем Ігорем Смульським попрощаються в Ужгороді",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1469025-z-vijskovosluzbovcem-igorem-smulskim-poprosautsa-v-uzgorodi/",
+   "x": "З військовослужбовцем Ігорем Смульським попрощаються в Ужгороді 24 грудня. Про це повідомили на Facebook-сторінці Ужгородської міської ради",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T10:05:26+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zakarpattia"
+   ]
+  },
+  {
+   "t": "Де Дзербі розповів про стан Мудрика: чи допоможе українець у найближчому матчі",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/sporttopnews/mihaylo-mudrik-gratime-ukrayinskiy-futbolist-za-tottengem-nastupnomu_n3231612",
+   "x": "Головний тренер Тоттенгема Роберто Де Дзербі поділився інформацією про процес відновлення Михайла Мудрика. Відомо, чи готовий українець до гри.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3231612.jpg?v=1798017786000&w=1200&h=675&fit=cover",
+   "d": "2026-12-23T10:05:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "НАБУ проводить обшуки через можливе розкрадання на захисті підстанцій Київщини",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/23/8069067/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/f/982936/ff012137f0525b2dab0a6f27aa1a7004.jpeg",
+   "d": "2026-12-23T10:05:00+00:00",
+   "c": [
+    "vazhlyve",
+    "ekonomika"
+   ],
+   "r": [
+    "kyivska"
+   ]
+  },
+  {
+   "t": "У Києві відкрили рух мостами, крім Північного – поліція",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/23/8069065/",
+   "x": "Начальник департаменту патрульної поліції НПУ Олексій Білошицький повідомив, що в Києві відкрили рух мостами, який перекривали через ракетну атаку. Північний міст залишається перекритим для руху транспорту.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/3/982939/a3e364830a76b4382c90455b59bf94e2.jpeg",
+   "d": "2026-12-23T10:04:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "У посольстві Польщі у Києві з’явиться аташе, що займатиметься питаннями перевезень між країнами",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/23/8069066/",
+   "x": "Транспортний аташе у посольстві Польщі в Києві відповідатиме за перевізників і транспорт між країнами. Призначення оголосив Станіслав Буковець.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/b/982929/4b8f25e1f8b8b5060190996d6f4ef80a.jpeg",
+   "d": "2026-12-23T10:04:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "«Справжнє пекло»: Запоріжжя потерпає від безперервних російських обстрілів — CNN",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/spravzhnje-peklo-zaporizhzhja-poterpaje-vid-bezperervnikh-rosijskikh-obstriliv-cnn.html",
+   "x": "Росія використовує в Запоріжжі ту саму тактику невибіркових атак, що й проти інших українських міст протягом останніх чотирьох років.",
+   "i": "https://zn.ua/img/article/7125/91_main.webp",
+   "d": "2026-12-23T10:04:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Лувр відмовився їх рятувати: як дочка жертви \"Титаніка\" вивезла шедеври від нацистів",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/people/pei-uengaym-shho-vidomo-pro-kolektsionerku-yaka-vryatuvala-kartini_n3231618",
+   "x": "Її батько загинув на \"Титаніку\", а сама вона врятувала від нацистів картини, які сьогодні вважають шедеврами світового мистецтва. Пеґґі Ґуґґенгайм не побоялася кинути виклик навіть Лувру, коли той відмовився приймати її…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3231618.jpg?v=1798018074000&w=1200&h=675&fit=cover",
+   "d": "2026-12-23T10:03:56+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Росія розробляє транспортер, який може їздити без водія: характеристики \"Квадриги\"",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/military/rosiyskiy-transporter-kvadriga-20-harakteristiki-foto_n3231593",
+   "x": "Російський концерн \"Калашников\" показав новий гібридний транспортер для фронту. Машина має електричний привід, може отримати дистанційне керування та перевозити до 1500 кілограмів вантажу. Але поки йдеться лише про…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3231593.jpg?v=1798016633000&w=1200&h=675&fit=cover",
+   "d": "2026-12-23T10:03:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "У НАБУ назвали \"заграванням\" розмови Галущенка про угоду зі слідством",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/u-nabu-nazvali-zagravannyam-rozmovi-galushchenka-pro-ugodu-zi-slidstvom-829015/",
+   "x": "Інформація про те, що ексміністр енергетики Герман Галущенко хоче піти на угоду зі слідством – це спроба змусити певних людей зібрати гроші на заставу за нього, вважає керівник підрозділу детективів НАБУ Олександр…",
+   "d": "2026-12-23T10:03:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Європейські екологічні стандарти виробництва сумішей для малюків",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/promo/1256852.html",
+   "x": "Слово «органічний» на упаковці дитячого харчування має чітке значення, визначене законодавством ЄС.",
+   "d": "2026-12-23T10:02:59+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Корецький: За день до припинення вогню Росія цинічно й підло завдає ударів, щоб позбавити людей базових речей",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1256840.html",
+   "x": "Прем'єр-міністр України Сергій Корецький заявляє, що наразі через російські обстріли найважча ситуація у Запоріжжі, Києві та Київській області.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/wbfaa/zw84oVS9z8FP.jpg",
+   "d": "2026-12-23T10:02:36+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia",
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Головні економічні підсумки 2026 року та очікування на 2027 рік",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/blog/1256856.html",
+   "x": "Данило Гетманцев, голова парламентського комітету з питань фінансів, податкової та митної політики",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/06/tiqlc/JpYVuesaeIjY.jpg",
+   "d": "2026-12-23T10:02:36+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Безкоштовний проїзд на Дніпропетровщині: за тиждень пасажири здійснили понад 3,6 млн поїздок",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1469037-bezkostovnij-proizd-na-dnipropetrovsini-za-tizden-pasaziri-zdijsnili-ponad-36-mln-poizdok/",
+   "x": "Загалом в регіоні працюють 90 маршрутів комунального транспорту: 42 тролейбусні, 32 трамвайні та 16 автобусних. Також безоплатно можна користуватися метрополітеном у Дніпрі",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T10:02:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
+   "t": "Українців із тимчасовим захистом у ЄС знову побільшало: де найбільший приріст",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/ECONOMICS/ukrajintsiv-iz-timchasovim-zakhistom-u-jes-znovu-pobilshalo-de-najbilshij-pririst.html",
+   "x": "Уже 4,38 млн українців мають тимчасовий захист у ЄС.",
+   "i": "https://zn.ua/img/article/7125/97_main.webp",
+   "d": "2026-12-23T10:02:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Наркотики у банках з-під ліків: на Житомирщині підозрюють трьох чоловіків у постачанні метадону до колонії",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zhytomyr/1469034-narkotiki-u-bankah-z-pid-likiv-na-zitomirsini-pidozruut-troh-colovikiv-u-postacanni-metadonu-do-kolonii/",
+   "x": "На Житомирщині трьох чоловіків підозрюють в організації постачання та збуту метадону у колонію. Серед них — фельдшер медичної частини установи, а також 2 засуджених. За версією слідства, наркотики у колонію вони…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T10:01:53+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zhytomyr"
+   ]
+  },
+  {
+   "t": "Прикинулися російськими військовими та прорвалися до своїх: історія звільненого з полону захисника з Хмельницького",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/khmelnytskiy/1457381-prikinulisa-rosijskimi-vijskovimi-ta-prorvalisa-do-svoih-istoria-zvilnenogo-z-polonu-zahisnika-z-hmelnickogo/",
+   "x": "Прикинулися російськими військовими та прорвалися до своїх. Військовий Богдан у коментарі Суспільному розповів, як пережив полон, допомагав цивільним та день обміну",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T10:01:35+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "khmelnytskyi"
+   ]
+  },
   {
    "t": "Кохана Дантеса показала красномовне фото на тлі його возз'єднання з Дорофєєвою",
    "s": "24 Канал",
@@ -409,12 +667,58 @@
    ]
   },
   {
+   "t": "Зустріли після 4 років полону",
+   "s": "Суспільне Новини · відео",
+   "u": "https://www.youtube.com/shorts/1mUX9jjt69E",
+   "x": "У селі Гаї на Сумщині зустріли Тараса Ліщенка, який служив у 36-й бригаді морської піхоти. Чоловіка звільнили з російського полону ще 26 червня, опісля він майже 6 місяців був на реабілітації.На нього чекали мама…",
+   "i": "https://i2.ytimg.com/vi/1mUX9jjt69E/hqdefault.jpg",
+   "d": "2026-12-23T10:00:39+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1,
+   "r": [
+    "sumy"
+   ]
+  },
+  {
+   "t": "🔴ПРЯМО ЗАРАЗ! СТРАШНА АТАКА на Київ. Показали перші НАСЛІДКИ. ЕКСТРЕНА ЗАЯВА Кличка",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=tqgFQYWlYLo",
+   "x": "Росія здійснила чергову масовану атаку на Україну. Київ сколихнули потужні вибухи. Унаслідок обстрілу пошкоджено житлові будинки та об'єкти інфраструктури, є загиблі й постраждалі. У столиці виникли перебої з електро…",
+   "i": "https://i1.ytimg.com/vi/tqgFQYWlYLo/hqdefault.jpg",
+   "d": "2026-12-23T10:00:32+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1,
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "🚨ВОРОГ ВИПАЛЮЄ ХАРКІВ та ЗАПОРІЖЖЯ!💥15 сіл під УДАРАМИ дронів і КАБів! Кількість жертв зростає!",
+   "s": "5 канал · відео",
+   "u": "https://www.youtube.com/watch?v=ScnvuT7BwGU",
+   "x": "Росіяни завдали масованих комбінованих ударів по Києву, Запоріжжю та Харківщині, використовуючи балістику, крилаті ракети та дрони. Розбираємо головні наслідки атак, ситуацію з транспортом та енергосистемою у столиці, а…",
+   "i": "https://i4.ytimg.com/vi/ScnvuT7BwGU/hqdefault.jpg",
+   "d": "2026-12-23T10:00:13+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1,
+   "r": [
+    "kharkiv",
+    "zaporizhzhia"
+   ]
+  },
+  {
    "t": "Як зупинити удари ворога: Храпчинський розповів про головну вразливість Росії",
    "s": "24 Канал",
    "u": "https://24tv.ua/military/yak-zupiniti-udari-rf-pro-slabke-mistse-voroga-rozpoviv-hrapchinskiy_n3231641",
-   "x": "Російська армія продовжує бити по українських містах, намагаючись завдати зруйнувати цивільну інфраструктуру та спровокувати гуманітарну кризу. Водночас логістика агресора та його стратегічні можливості в повітрі мають…",
+   "x": "Російська армія продовжує бити по українських містах, намагаючись зруйнувати цивільну інфраструктуру та спровокувати гуманітарну кризу. Водночас логістика агресора та його стратегічні можливості в повітрі мають точки…",
    "i": "https://24tv.ua/resources/photos/news/202612/3231641.jpg?v=1798019418000&w=1200&h=675&fit=cover",
-   "d": "2026-12-23T10:00:18+00:00",
+   "d": "2026-12-23T10:00:00+00:00",
    "c": [
     "holovne",
     "viyna"
@@ -424,7 +728,7 @@
    "t": "Росія у Вірменії готує військових для війни проти України: розслідування InformNapalm",
    "s": "24 Канал",
    "u": "https://24tv.ua/geopolitics/rosiya-virmeniyi-gotuye-viyskovih-dlya-viyni-proti-ukrayini-rozsliduvannya_n3231525",
-   "x": "Росія готує військових для війни проти України на території своєї військової бази у Вірменії в місті Гюмрі – про це свідчать результати великого розслідуваення спільноти InformNapalm.",
+   "x": "Росія готує військових для війни проти України на території своєї військової бази у Вірменії в місті Ґюмрі – про це свідчать результати великого розслідування спільноти InformNapalm.",
    "i": "https://24tv.ua/resources/photos/news/202612/3231525.jpg?v=1798015792000&w=1200&h=675&fit=cover",
    "d": "2026-12-23T10:00:00+00:00",
    "c": [
@@ -472,6 +776,48 @@
    ]
   },
   {
+   "t": "У Криму чоловіка засудили до 11 років колонії за звинуваченням у підтримці ЗСУ",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/crimea/1469053-u-krimu-colovika-zasudili-do-11-rokiv-kolonii-za-zvinuvacennam-u-pidtrimci-zsu/",
+   "x": "В окупованому Криму жителя Сімферополя засудили до 11 років колонії суворого режиму за перекази коштів на потреби ЗСУ та оштрафували на 20 тисяч рублів",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T09:59:12+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "crimea"
+   ]
+  },
+  {
+   "t": "На Львівщині судитимуть підприємця через загибель 17-річного хлопця на складі",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lviv/1469031-na-lvivsini-suditimut-pidpriemca-cerez-zagibel-17-ricnogo-hlopca-na-skladi/",
+   "x": "На Львівщині судитимуть підприємця, якого обвинувачують у порушенні правил охорони праці. На складі 17-річний хлопець потрапив під колеса автонавантажувача та помер у лікарні.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T09:58:09+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "lviv"
+   ]
+  },
+  {
+   "t": "На Тернопільщині горіли господарські будівлі",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ternopil/1469046-na-ternopilsini-gorili-gospodarski-budivli/",
+   "x": "На Тернопільщині в двох пожежах горіли чотири будівлі. Про це 23 грудня повідомили на фейсбук-сторінці Головного управління ДСНС в Тернопільській області",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T09:58:02+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "ternopil"
+   ]
+  },
+  {
    "t": "За винятком одного: у Києві відновили рух мостами",
    "s": "24 Канал",
    "u": "https://24tv.ua/ruh-usima-mostami-kiyevi-bude-perekrito-period-trivogi_n3231494",
@@ -483,6 +829,38 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "Курс валют на 23 грудня: готівковий євро впав на тлі нового мінімуму за рік",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/kursi-valyut-gotivkoviy-yevro-i-dolar-znizilisya-u-bankah-23-grudnya-829014/",
+   "x": "У середу, 23 грудня, курс готівкового євро оновив новий річний мінімум у банках, також дешевшає долар.",
+   "d": "2026-12-23T09:56:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Уряд Польщі закликав громадян запастися готівкою та пальним перед святами через загрозу кібератак",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468970-urad-polsi-zaklikav-gromadan-zapastisa-gotivkou-ta-palnim-pered-svatami-cerez-zagrozu-kiberatak/",
+   "x": "У Польщі фіксують різке зростання кількості кібератак, які загрожують роботі енергетичних, фінансових та інших критично важливих об'єктів. Через це уряд закликав громадян запастися готівкою й пальним на випадок можливих…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T09:55:42+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Санду підтвердила, що обговорювала з Даном об'єднання Молдови і Румунії",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1469017-sandu-pidtverdila-so-obgovoruvala-z-danom-obednanna-moldovi-i-rumunii/",
+   "x": "Президентка Молдови Мая Санду підтвердила, що обговорювала з лідером Румунії Нікушором Даном питання об'єднання двох країн. За її словами, вони обидва сходяться на тому, що рішення мають ухвалювати не президенти, а…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T09:55:33+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -537,6 +915,31 @@
    ]
   },
   {
+   "t": "Депутатці Херсонської облради збільшили термін ув'язнення за колабораціонізм",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1469020-deputatci-hersonskoi-oblradi-zbilsili-termin-uvaznenna-za-kolaboracionizm/",
+   "x": "Депутатці Херсонської облради посилили покарання за колабораціонізм. Апеляційний суд замість семи років ув'язнення призначив їй вісім з половиною років ув'язнення",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T09:52:13+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
+   "t": "НБА вперше за 27 років розшириться: вартість угоди — 13 млн доларів",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1468969-nba-vperse-za-27-rokiv-rozsiritsa-vartist-ugodi-13-mln-dolariv/",
+   "x": "Національна баскетбольна асоціація (НБА) розширить чемпіонат у сезоні-2029/30 шляхом включення до переліку учасників команди із Лас-Вегаса. Для її розбудови загальна вартість складе близько 13 мільярдів доларів.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T09:51:42+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "НБУ допускає втрату банками 5% корпоративного кредитного портфелю у 2027р через погіршення фінстану бізнесу",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/economic/1256835.html",
@@ -548,10 +951,24 @@
    ]
   },
   {
-   "t": "У будівлі Київської ОВА проводять обшуки",
+   "t": "Захиснику з Вінниччини Вадиму Люльці посмертно присвоїли звання Героя України",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/vinnytsia/1469047-zahisniku-z-vinniccini-vadimu-lulci-posmertno-prisvoili-zvanna-geroa-ukraini/",
+   "x": "Президент України присвоїв звання Героя України посмертно сержанту Вадиму Люльці зі Степанівки Теплицької громади. Захисник загинув 16 лютого 2025 року на Донеччині",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T09:50:03+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "vinnytsia"
+   ]
+  },
+  {
+   "t": "НАБУ і САП заявили про антикорупційну операцію у Київській ОВА",
    "s": "Суспільне",
    "u": "https://suspilne.media/kyiv/1469052-u-budivli-kiivskoi-ova-provodat-obsuki/",
-   "x": "Національне антикорупційне бюро і Спеціалізована антикорупційна прокуратура проводять операцію з викриття корупції під час будівництва захисту енергооб'єктів Київщини. Про це повідомили у САП. Про деталі операцію…",
+   "x": "НАБУ і САП заявили, що проводять операцію з викриття корупції під час будівництва захисту енергооб'єктів Київщини. Деталі пообіцяли оприлюднити згодом",
    "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
    "d": "2026-12-23T09:49:27+00:00",
    "c": [
@@ -599,20 +1016,6 @@
    ],
    "r": [
     "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "З військовослужбовцем Ігорем Смульським попрощаються в Ужгороді",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/uzhhorod/1469025-z-vijskovosluzbovcem-igorem-smulskim-poprosautsa-v-uzgorodi/",
-   "x": "З військовослужбовцем Ігорем Смульським попрощаються в Ужгороді 24 грудня. Про це повідомили на Facebook-сторінці Ужгородської міської ради",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T09:48:09+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zakarpattia"
    ]
   },
   {
@@ -986,6 +1389,18 @@
    ]
   },
   {
+   "t": "Російські удари залишили без світла частину Києва та семи областей",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/energetika/ataki-rf-sprichinili-znestrumlennya-u-kiyevi-ta-semi-oblastyah-829012/",
+   "d": "2026-12-23T09:25:00+00:00",
+   "c": [
+    "ekonomika"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
    "t": "Україна, США та РФ обговорили нові категорії обміну після Нового року — Арахамія",
    "s": "Суспільне",
    "u": "https://suspilne.media/1469032-ukraina-ssa-ta-rf-obgovorili-novi-kategorii-obminu-pisla-novogo-roku-arahamia/",
@@ -1276,6 +1691,20 @@
    "d": "2026-12-23T09:11:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "У ДТП у Харкові зіткнулися три машини: серед загиблих — вагітна жінка",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1469015-u-dtp-u-harkovi-zitknulisa-tri-masini-sered-zagiblih-vagitna-zinka/",
+   "x": "23 грудня 2026 року на проспекті Героїв Харкова зіткнулися три автомобілі. Загинули вагітна жінка, 5-місячне немовля та 30-річний водій, ще троє постраждали",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T09:10:03+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
    ]
   },
   {
@@ -1602,7 +2031,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/0/982871/80ac9744ca9feef87fab9a2391d30c3e.jpeg",
    "d": "2026-12-23T08:54:00+00:00",
    "c": [
-    "vazhlyve"
+    "vazhlyve",
+    "ekonomika"
    ]
   },
   {
@@ -1709,6 +2139,19 @@
    "d": "2026-12-23T08:48:00+00:00",
    "c": [
     "polityka"
+   ]
+  },
+  {
+   "t": "На Одещині внаслідок обстрілу пошкоджений газопровід",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/power/infrastruktura-odeshchini-ataka-rf-poshkodila-gazoprovid-i-zhitlo-829010/",
+   "x": "23 грудня російська атака пошкодила побутовий газопровід та приватні будинки в Одеській області.",
+   "d": "2026-12-23T08:47:00+00:00",
+   "c": [
+    "ekonomika"
+   ],
+   "r": [
+    "odesa"
    ]
   },
   {
@@ -1959,7 +2402,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/1/982848/61d125c8951a651ab55ff97b436fd876.jpeg",
    "d": "2026-12-23T08:34:00+00:00",
    "c": [
-    "vazhlyve"
+    "vazhlyve",
+    "ekonomika"
    ]
   },
   {
@@ -2215,8 +2659,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3231537.jpg?v=1798014276000&w=1200&h=675&fit=cover",
    "d": "2026-12-23T08:29:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -2315,7 +2759,6 @@
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/23/8069045/",
    "x": "Президент Польщі Кароль Навроцький став політиком, з яким найбільше поляків хотіли б провести Святвечір.",
-   "i": "https://img.eurointegration.com.ua/images/doc/7/9/794359f----------.jpg",
    "d": "2026-12-23T08:22:00+00:00",
    "c": [
     "holovne",
@@ -2556,6 +2999,20 @@
    ]
   },
   {
+   "t": "На війні загинули двоє захисників із Миколаївщини — Віталій Онощенко та Олександр Приходько",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1469055-na-vijni-zaginuli-dvoe-zahisnikiv-iz-mikolaivsini-vitalij-onosenko-ta-oleksandr-prihodko/",
+   "x": "На війні загинули двоє військових із Миколаївщини — Віталій Онощенко з Вознесенська та Олександр Приходько з Первомайської громади",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T08:05:48+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "mykolaiv"
+   ]
+  },
+  {
    "t": "Міжнародний буксирний оператор Boluda Towage увійшов до капіталу української буксирної компанії ЛБШ співвласників TIS",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/economic/1256741.html",
@@ -2707,6 +3164,19 @@
    "d": "2026-12-23T07:58:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "У Києві зупинили рух наземного електротранспорту",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/infrastruktura/transport-kiyeva-timchasove-prizupinennya-elektrotransportu-cherez-energosistemu-829006/",
+   "x": "У Києві зранку 23 грудня тимчасово призупинили рух наземного електротранспорту, його на маршрутах замінять автобуси.",
+   "d": "2026-12-23T07:57:00+00:00",
+   "c": [
+    "ekonomika"
+   ],
+   "r": [
+    "kyiv"
    ]
   },
   {
@@ -3012,6 +3482,16 @@
    ]
   },
   {
+   "t": "Польща закликає громадян запасатися готівкою та пальним на свята через загрозу кібератак",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/svit/kiberataki-v-polshchi-uryad-radit-zapastisya-gotivkoyu-ta-palivom-829004/",
+   "x": "Польський уряд закликає громадян мати при собі готівку та заправити автомобілі, щоб підготуватися до потенційних кібератак під час свят.",
+   "d": "2026-12-23T07:37:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "\"Рух усіма мостами буде перекрито\": у МВС попередили про нову загрозу обстрілу Києва",
    "s": "24 Канал",
    "u": "https://24tv.ua/ru/dvizhenie-po-vsem-mostam-v-kieve-budet-perekryto-na-vremja-trevogi_n3231500",
@@ -3144,6 +3624,15 @@
    "v": 1
   },
   {
+   "t": "Ціни на нафту розвернулися після слів Трампа про Іран",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/energetika/nafta-deshevshaye-pislya-zayavi-trampa-pro-iran-829005/",
+   "d": "2026-12-23T07:29:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Робота з бронюванням коштує працівникам частини зарплати: що відбувається на ринку праці України",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/ECONOMICS/robota-z-bronjuvannjam-koshtuje-pratsivnikam-chastini-zarplati-shcho-vidbuvajetsja-na-rinku-pratsi-ukrajini.html",
@@ -3152,15 +3641,6 @@
    "d": "2026-12-23T07:29:00+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "Ціни на нафту розвернулися після слів Трампа про Іран",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/energetika/nafta-deshevshaye-pislya-zayavi-trampa-pro-iran-829005/",
-   "d": "2026-12-23T07:29:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -3386,7 +3866,6 @@
    "t": "Німеччина може вперше повернути до Сирії жінку з дитиною після падіння режиму Асада",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/23/8069032/",
-   "i": "https://img.eurointegration.com.ua/images/doc/5/5/557bf3a-----------------.jpg",
    "d": "2026-12-23T07:13:00+00:00",
    "c": [
     "holovne",
@@ -3417,20 +3896,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "У ДТП у Харкові зіткнулися три машини: серед загиблих — вагітна жінка",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1469015-u-dtp-u-harkovi-zitknulisa-tri-masini-sered-zagiblih-vagitna-zinka/",
-   "x": "23 грудня 2026 року на проспекті Героїв Харкова зіткнулися три автомобілі. Загинули вагітна жінка, 5-місячне немовля та 30-річний водій, ще троє постраждали",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T07:10:03+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
    ]
   },
   {
@@ -3658,6 +4123,20 @@
    ]
   },
   {
+   "t": "Росіяни вночі атакували Одесу та Вінницю: пошкоджено інфраструктуру",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/power/infrastruktura-vinnici-ta-odesi-poshkodzhena-vnaslidok-nichnoji-ataki-829003/",
+   "x": "Ворожа атака в ніч на 23 грудня пошкодила цивільну інфраструктуру у Вінниці.",
+   "d": "2026-12-23T07:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ],
+   "r": [
+    "odesa",
+    "vinnytsia"
+   ]
+  },
+  {
    "t": "Готовий до морозів: на UPG зʼявився зимовий дизель, який витримує до −30°C",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/gotoviy-do-moroziv-na-upg-z-yavivsya-zimoviy-dizel-yakiy-vitrimuye-do-300c-319918/",
@@ -3735,20 +4214,6 @@
    "d": "2026-12-23T07:00:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Росіяни вночі атакували Одесу та Вінницю: пошкоджено інфраструктуру",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/power/infrastruktura-vinnici-ta-odesi-poshkodzhena-vnaslidok-nichnoji-ataki-829003/",
-   "x": "Ворожа атака в ніч на 23 грудня пошкодила цивільну інфраструктуру у Вінниці.",
-   "d": "2026-12-23T07:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ],
-   "r": [
-    "odesa",
-    "vinnytsia"
    ]
   },
   {
@@ -3859,7 +4324,6 @@
    "t": "\"Зарегулюють себе до смерті\": посол США у Бельгії обурився системою біометричного контролю в ЄС",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/23/8069031/",
-   "i": "https://img.eurointegration.com.ua/images/doc/c/5/c5eae16---------.jpg",
    "d": "2026-12-23T06:56:00+00:00",
    "c": [
     "holovne",
@@ -4573,8 +5037,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/f/982615/7fe0e7862b8a6cdc7279d9731dc1e705.jpeg",
    "d": "2026-12-23T05:54:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ],
    "r": [
     "zaporizhzhia"
@@ -5392,16 +5856,6 @@
    "v": 1
   },
   {
-   "t": "\"Не падайте духом, діти з гаража\". Пам’яті оператора та військовослужбовця Олександра Урванцева на позивний \"Розбійник\"",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/projects/recviyem/pam-yati-operatora-ta-viyskovogo-oleksandra-urvanceva-319942/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/6/f/154054/6f860394063f59a76cd5808e793b4b85.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-23T04:00:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "Обережно, двері відчиняються. Як зміна вартості проїзду впливає на пасажиропотік",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/weeklycharts/tarifi-kompensaciji-ta-pasazhiropotik-analiz-bezplatnogo-transportu-u-kiyevi-829000/",
@@ -5412,6 +5866,16 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "\"Не падайте духом, діти з гаража\". Пам’яті оператора та військовослужбовця Олександра Урванцева на позивний \"Розбійник\"",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/projects/recviyem/pam-yati-operatora-ta-viyskovogo-oleksandra-urvanceva-319942/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/6/f/154054/6f860394063f59a76cd5808e793b4b85.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-23T04:00:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
@@ -7636,6 +8100,19 @@
    ]
   },
   {
+   "t": "Путін робить ставку на зиму, щоб зламати Україну, – The Independent",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/kreml-gotuye-ukrayini-vazhku-zimu-yaku-strategiyu-obrav-putin_n3231375",
+   "x": "Росія розраховує використати зимовий період, щоб виснажити Україну масованими обстрілами та ударами по критичній інфраструктурі. Кремль намагається посилити тиск на українську енергетику, транспортну логістику та…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3231375.jpg?v=1797964317000&w=1200&h=675&fit=cover",
+   "d": "2026-12-22T18:52:00+00:00",
+   "c": [
+    "vazhlyve",
+    "viyna",
+    "holovne"
+   ]
+  },
+  {
    "t": "Атака на Київ: пошкоджено багатоповерхівки, магазин та бізнес-центр, є постраждалі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/22/8068962/",
@@ -7648,19 +8125,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Путін робить ставку на зиму, щоб зламати Україну, – The Independent",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/kreml-gotuye-ukrayini-vazhku-zimu-yaku-strategiyu-obrav-putin_n3231375",
-   "x": "Росія розраховує використати зимовий період, щоб виснажити Україну масованими обстрілами та ударами по критичній інфраструктурі. Кремль намагається посилити тиск на українську енергетику, транспортну логістику та…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231375.jpg?v=1797964317000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T18:52:00+00:00",
-   "c": [
-    "vazhlyve",
-    "viyna",
-    "holovne"
    ]
   },
   {
@@ -14835,430 +15299,6 @@
    "d": "2026-12-22T12:32:11+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Зимові канікули 2026 – 2027: де школярі відпочиватимуть майже місяць",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/education/koli-zimovi-kanikuli-2026-2027-grafik-dlya-shkolyariv-kiyeva_n3230966",
-   "x": "В українських школах наближаються зимові канікули, проте їхня тривалість суттєво відрізнятиметься залежно від міста та закладу освіти. Частина учнів відпочиватиме близько двох тижнів, тоді як для інших зимову перерву…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230966.jpg?v=1797936587000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T12:32:00+00:00",
-   "c": [
-    "osvita",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Зимові канікули 2026 – 2027: де школярі відпочиватимуть майже місяць",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/education/ru/kogda-zimnie-kanikuly-20262027-goda-raspisanie-dlja-shkolnikov_n3230999",
-   "x": "В українських школах наближаються зимові канікули, проте їхня тривалість суттєво відрізнятиметься залежно від міста та закладу освіти. Частина учнів відпочиватиме близько двох тижнів, тоді як для інших зимову перерву…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230966.jpg?v=1797936587000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T12:32:00+00:00",
-   "c": [
-    "osvita"
-   ]
-  },
-  {
-   "t": "РФ атакувала ракетами підстанцію \"Укренерго\" у Харкові",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1256294.html",
-   "x": "РФ атакувала ракетами підстанцію НЕК \"Укренерго\" в Харкові, постраждав працівник підрядної організації, повідомив системний оператор у вівторок.",
-   "d": "2026-12-22T12:31:33+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
-   "t": "Кількість загиблих на заводі з виробництва вибухівки у Сербії зросла до 20",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068910/",
-   "d": "2026-12-22T12:31:00+00:00",
-   "c": [
-    "holovne",
-    "polityka"
-   ]
-  },
-  {
-   "t": "\"Зовсім інший рівень\": Зеленський заявив про розробку української ракети FP-9",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/military/fp-9-zelenskiy-zayaviv-pro-novu-rozrobku-ukrayinskoyi-balistiki_n3231075",
-   "x": "Україна розробляє балістичну ракету FP-9 з дальністю ураження до 1000 кілометрів. Володимир Зеленський заявив, що далекобійна зброя виведе можливості Сил оборони на зовсім інший рівень.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231075.jpg?v=1797943058000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T12:31:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Роблять все вручну: як на Черкаському хлібозаводі готують різдвяно-новорічну випічку",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/cherkasy/1468532-roblat-vse-vrucnu-ak-na-cerkaskomu-hlibozavodi-gotuut-rizdvano-novoricnu-vipicku/",
-   "x": "На Черкаському хлібозаводі до новорічних свят готують святкову випічку — панеттоне, різдвяні калачі та кекси. Цьогоріч ціни на випічку зросли на 15 відсотків",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T12:31:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "cherkasy"
-   ]
-  },
-  {
-   "t": "Путин УЖЕ ВСЁ РЕШИЛ! Приказ по КАЛИНИНГРАДУ – не поверите, что провернёт Москва в ближайшее время",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=t8nIMzEe4zs",
-   "x": "Журналист Игорь Яковенко @IgorYakovenko и Михаил Савва обсудили последние новости. В частности, в центре внимания – вероятный импичмент Дональда Трампа в США из-за раскола в Республиканской партии. Также обсудили…",
-   "i": "https://i1.ytimg.com/vi/t8nIMzEe4zs/hqdefault.jpg",
-   "d": "2026-12-22T12:30:30+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "Чому частина німців проти вступу України в ЄС і що могло б змінити їхню думку",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/22/7252679/",
-   "x": "Німеччина – одна з найвпливовіших держав ЄС і один із ключових постачальників військової допомоги Україні.",
-   "i": "https://img.eurointegration.com.ua/images/doc/d/b/dbb9133-----------1.jpg",
-   "d": "2026-12-22T12:30:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "«Старшие офицеры называют доклад Герасимова мухляжом»: Борисенко ответил Соловьёву",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=-gQKOyVMFZw",
-   "x": "Разбор обращения обозревателя Дмитрия Борисенко к Владимиру Соловьёву. Спикер сопоставил цифры из отчёта начальника Генштаба РФ (8 тыс. км²) с оценкой Института изучения войны (83 км²) и предложил телеведущему лично…",
-   "i": "https://i2.ytimg.com/vi/-gQKOyVMFZw/hqdefault.jpg",
-   "d": "2026-12-22T12:30:00+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "У Дія Офісі запрацював перший ШІ-сервіс для держслужбовців",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/tech/diyaofis-shi-servis-shho-vidomo-pro-start-novoyi-funktsiyi_n3231060",
-   "x": "У системі Дія.Офіс запустили перший сервіс на базі штучного інтелекту EU AI Tool для прискорення євроінтеграції. Інструмент автоматизує порівняння українських законів з актами Євросоюзу та формує таблиці відповідності.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231060.jpg?v=1797941987000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T12:30:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Затишно та зі смаком: що одягнути на Святвечір, аби мати стильний вигляд",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/lady24/yak-odyagnutis-svyatvechir-2026-ideyi-obraziv-vecheryu-svyatkoviy_n3230831",
-   "x": "Передріздвяна вечеря – це час теплих родинних зустрічей, щирих розмов і особливої атмосфери. Щоб почуватися впевнено й комфортно впродовж усього вечора, не обов'язково обирати помпезні сукні чи суворий офіційний стиль.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230831.jpg?v=1797925683000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T12:30:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Нового міністра у справах ветеранів призначать у січні: Корецький назвав терміни",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/novogo-ministra-spravah-veteraniv-priznachat-sichni-koretskiy_n3231069",
-   "x": "В Україні планують призначити нового міністра у справах ветеранів у січні 2027 року. Зміна на цій посаді має відбутися під час парламентського тижня наступного місяця.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231069.jpg?v=1797942957000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T12:28:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У Франківську готують виставу для діток від шести місяців до трьох років",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ivano-frankivsk/1468662-u-frankivsku-gotuut-vistavu-dla-ditok-vid-sesti-misaciv-do-troh-rokiv/",
-   "x": "У Франківську готують виставу для найменших глядачів — дітей віком від шести місяців до трьох років. Її покажуть у ляльковому театрі імені Марійки Підгірянки",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T12:26:34+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ivanofrankivsk"
-   ]
-  },
-  {
-   "t": "Уряд і Верховна Рада планують ухвалювати закони для вступу в ЄС великими пакетами",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068909/",
-   "x": "Домовленість стосується ухвалення необхідних для євроінтеграції законів пакетами по кластерах. Деталі заяв Стефанчука й Корецького.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/d/982188/4d9b2b5e3078ca4930f0c43735cb4108.jpeg",
-   "d": "2026-12-22T12:26:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ]
-  },
-  {
-   "t": "FlixBus і TOKS передали Укрзалізниці 2 автобуси для проєкту \"УЗ Довезе\"",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/flixbus-i-toks-peredali-avtobusi-ukrzaliznici-dlya-proyektu-uz-doveze-828979/",
-   "x": "Travel-tech компанія FlixBus зі своїм литовським автобусним партнером TOKS передали 2 автобуси Укрзалізниці в межах проєкту \"УЗ Довезе\".",
-   "d": "2026-12-22T12:25:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "В Австрії чоловіка оштрафували на 150 євро за занадто ранній і гучний будильник",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/22/7252674/",
-   "x": "Чоловік в Австрії отримав штраф у розмірі 150 євро за те, що його ранковий будильник постійно було чутно за межами його квартири.",
-   "i": "https://img.eurointegration.com.ua/images/doc/7/d/7dd16e0-l-intro-1681310211.jpg",
-   "d": "2026-12-22T12:24:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "Швейцарія надала \"Нафтогазу\" гарантії на 50 млн франків для закупівлі газу – очільник компанії",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/economic/1256292.html",
-   "x": "Швейцарія надала гарантії Групі \"Нафтогаз\" на суму до 50 млн франків для постачання газу в Україну, які діятимуть до кінця 2028 року, повідомив тво голови правління НАК \"Нафтогаз України\" Сергій Федоренко.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/08/olrkr/SkEHIdKO7Xri.jpg",
-   "d": "2026-12-22T12:23:52+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "«Пропав, як пішов на Курщину»: із солдатом Андрієм Якубцем попрощалися у Рівному",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/rivne/1468643-propav-ak-pisov-na-kursinu-iz-soldatom-andriem-akubcem-poprosalisa-u-rivnomu/",
-   "x": "У Рівному 22 грудня на майдані Незалежності попрощалися із 49-річним солдатом Андрієм Якубцем. Чоловік доєднався до війська у червні 2024 року, воював в Курській області. Понад два роки його вважали зниклим безвісти",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T12:23:52+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "rivne"
-   ]
-  },
-  {
-   "t": "Швейцарія надала гарантії Нафтогазу на суму до 50 мільйонів франків для постачання газу в Україну",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468682-svejcaria-nadala-garantii-naftogazu-na-sumu-do-50-mln-frankiv-dla-postacanna-gazu-v-ukrainu/",
-   "x": "За словами виконувача обовʼязків голови правління Нафтогазу Сергія Федоренка, Це допоможе Україні закуповувати додаткові обсяги газу протягом двох опалювальних сезонів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T12:23:13+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Сума завданих збитків — понад 10 млн грн: подробиці російської атаки по підприємству у Коропі на Чернігівщині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1468620-suma-zavdanih-zbitkiv-ponad-10-mln-grn-podrobici-rosijskoi-ataki-po-pidpriemstvu-u-koropi-na-cernigivsini/",
-   "x": "Підприємство у Коропі, яке атакували двічі російські війська вночі 15 грудня, припинило свою роботу. Відновити наразі його буде складно",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T12:22:27+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
-   ]
-  },
-  {
-   "t": "Корецький: Зміна міністра ветеранів відбудеться в січні",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1256290.html",
-   "x": "Прем'єр-міністр України Сергій Корецький заявив, що міністр у справах ветеранів Віталій Кім все-таки йде у відставку, зміна планується на січень 2027 року.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/09/vubci/dAxfcOTA0-7k.jpg",
-   "d": "2026-12-22T12:22:21+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "ЄС надав Україні майже 10 мільярдів: яку зброю закуплять за ці кошти",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/dopomoga-vid-yes-shho-pidut-mayzhe-10-milyardiv-yevro_n3231042",
-   "x": "Україна отримала нову фінансову допомогу від європейських партнерів за кредитом у 90 мільярдів євро. Ці кошти допоможуть не лише підтримати оборону, а й забезпечити найважливіші бюджетні потреби.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231042.jpg?v=1797940363000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T12:21:00+00:00",
-   "c": [
-    "ekonomika",
-    "holovne"
-   ]
-  },
-  {
-   "t": "ЄС надав Україні майже 10 мільярдів: яку зброю закуплять за ці кошти",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/pomoshh-ot-es-na-chto-budut-napravleny-pochti-10-milliardov-evro_n3231068",
-   "x": "Україна отримала нову фінансову допомогу від європейських партнерів за кредитом у 90 мільярдів євро. Ці кошти допоможуть не лише підтримати оборону, а й забезпечити найважливіші бюджетні потреби.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231042.jpg?v=1797940363000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T12:21:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "Кількість загиблих на заводі з виробництва вибухівки у Сербії зросла до 20",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/22/7252673/",
-   "x": "Виконувач обов’язків міністра внутрішніх справ Сербії Івіца Дачич повідомив, що кількість підтверджених жертв вибуху на заводі \"Прва Іскра\" в Баричі зросла до 20.",
-   "i": "https://img.eurointegration.com.ua/images/doc/8/e/8e33c99-what-to-know-about-deadly-explosions-at-serbias-prva-iskra-plant-outside-belgrade-860x483.jpg",
-   "d": "2026-12-22T12:21:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "Один брат загинув, інший у лікарні: у Києві чоловіки отруїлися чадним газом",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1468644-odin-brat-zaginuv-insij-u-likarni-u-kievi-coloviki-otruilisa-cadnim-gazom/",
-   "x": "У Солом'янському районі Києва двоє братів отруїлися чадним газом, коли обігрівали кімнату газовим балоном. 49-річний чоловік загинув, його 61-річного брата госпіталізували. Поліція з'ясовує обставини трагедії",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T12:20:31+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "В Україні створять ще одну державну енергетичну компанію: Рада ухвалила закон",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/ECONOMICS/v-ukrajini-stvorjat-shche-odnu-derzhavnu-enerhetichnu-kompaniju-rada-ukhvalila-zakon.html",
-   "x": "«Нафтогаз» отримає ще одну державну компанію.",
-   "i": "https://zn.ua/img/article/7122/89_main.webp",
-   "d": "2026-12-22T12:20:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Тест Хауї для України",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/power/zakon-pro-investiciyni-fondi-vimogi-regulyuvannya-vpliv-na-rinok-828956/",
-   "x": "Поки фондам нерухомості ставлять високі вимоги до активів і кількості учасників, на ринку процвітають кооперативи, інвестдоговори та інші схеми, які формально інвестиційними не є. Щоб не з'явилося два паралельні ринки…",
-   "d": "2026-12-22T12:20:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "Корецький: Зміна міністра у справах ветеранів планується в січні",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068907/",
-   "x": "Премʼєр-міністр Сергій Корецький повідомив, що розгляд відставки та призначення нового міністра у справах ветеранів замість Віталія Кіма, планують на час парламентських слухань у січні 2027 року.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/5/982186/b508f3684016d79f822437fb06e722f6.jpeg",
-   "d": "2026-12-22T12:19:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Єврокомісія планує далі обмежувати видачу віз росіянам у 2027 році",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068908/",
-   "x": "Європейська комісія продовжить роботу над обмеженням видачі віз громадянам Росії та на початку 2027 року представить пропозицію щодо перегляду Візового кодексу ЄС.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/7/982187/27066625e79e478c555f20e715606b59.jpeg",
-   "d": "2026-12-22T12:19:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Зірка \"Ліги сміху\" Роман Міщеряков розсекретив, що потайки одружився",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/show24/roman-mishheryakov-odruzhivsya-podrobitsi-tayemnogo-vesillya_n3231062",
-   "x": "Український телеведучий і гуморист Роман Міщеряков офіційно попрощався з холостяцьким життям. 38-річний комік уперше заявив, що уклав шлюб зі своєю обраницею Юлією після восьми років стосунків.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231062.jpg?v=1797941616000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T12:19:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Словаччині загрожує відсторонення від турнірів ФІФА та УЄФА",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/uyefa-fifa-chomu-zbirna-slovachini-mozhe-otrimati-mizhnarodni_n3231012",
-   "x": "Словаччина може опинитися поза міжнародним футболом. Країні загрожує міжнародна ізоляція через внутрішні розбіжності.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231012.jpg?v=1797938642000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T12:19:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Корецький: Ціна не має жодного значення, потрібно захистити Запоріжжя, логістику, енергетику і побут людей",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1256283.html",
-   "x": "Прем'єр-міністр України Сергій Корецький заявив, що в питанні Запоріжжя задачею номер один є збільшення кількості засобів протиповітряної оборони.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/09/mwrps/qQrqiIHYv5xe.jpg",
-   "d": "2026-12-22T12:18:15+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Росіяни вдарили ракетами по підстанції у Харкові, є поранений",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/rosiyani-vdarili-raketami-po-pidstanciji-u-harkovi-ye-poraneniy-828978/",
-   "x": "Збройні сили Російської Федерації вдарили по підстанції Укренерго у Харкові: є поранений, його доправили до лікарні.",
-   "d": "2026-12-22T12:18:00+00:00",
-   "c": [
-    "ekonomika"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
-   "t": "У Єгипті виявили гробницю, пов'язану з родиною фараона Рамзеса II",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1468659-u-egipti-viavili-grobnicu-povazanu-z-rodinou-faraona-ramzesa-ii/",
-   "x": "У некрополі Саккара в Єгипті археологи виявили запечатану гробницю, пов'язану з родиною фараона Рамзеса II. Серед знахідок — саркофаги з рожевого граніту, амулети та інші артефакти.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T12:17:32+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Meta запустила Muse Network: ШІ-агенти спілкуються між собою",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/TECHNOLOGIES/meta-zapustila-muse-network-shi-ahenti-spilkujutsja-mizh-soboju.html",
-   "x": "Компанія оновила функціональні «простори» для створення спільних хабів.",
-   "i": "https://zn.ua/img/article/7122/95_main.webp",
-   "d": "2026-12-22T12:17:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "У Луцьку попрощалися з загиблим на війні 43-річним захисником Богданом Сачуком",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1468497-u-lucku-poprosalisa-z-zagiblim-na-vijni-43-ricnim-zahisnikom-bogdanom-sacukom/",
-   "x": "22 грудня у Луцьку провели в останню путь 43-річного військовослужбовця Богдана Сачука. Відспівали захисника у храмі Святителя Феодосія",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T12:15:32+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
    ]
   }
  ]
