@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:40:40+00:00",
+ "updated": "2026-12-23T01:50:43+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -220,11 +220,15 @@
    "d": "2026-12-22T18:05:00+00:00"
   },
   {
-   "t": "Італія заперечила передачу Україні 12 винищувачів Eurofighter",
-   "u": "https://24tv.ua/military/12-vinishhuvachiv-eurofighter-ppo-bloomberg-rozkrili-detali-dopomogi_n3231303",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231303.jpg?v=1797957108000&w=1200&h=675&fit=cover",
+   "t": "Міноборони Італії спростувало інформацію ЗМІ про передачу Україні винищувачів Eurofighter: «Документи засекречені»",
+   "u": "https://suspilne.media/1468880-minoboroni-italii-sprostuvalo-informaciu-zmi-pro-peredacu-ukraini-vinisuvaciv-eurofighter-dokumenti-zasekreceni/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
    "n": 4,
    "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1468880-minoboroni-italii-sprostuvalo-informaciu-zmi-pro-peredacu-ukraini-vinisuvaciv-eurofighter-dokumenti-zasekreceni/"
+    },
     {
      "s": "24 Канал",
      "u": "https://24tv.ua/military/12-vinishhuvachiv-eurofighter-ppo-bloomberg-rozkrili-detali-dopomogi_n3231303"
@@ -234,15 +238,11 @@
      "u": "https://www.pravda.com.ua/news/2026/12/22/8068987/"
     },
     {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1468880-minoboroni-italii-sprostuvalo-informaciu-zmi-pro-peredacu-ukraini-vinisuvaciv-eurofighter-dokumenti-zasekreceni/"
-    },
-    {
      "s": "Європейська правда",
      "u": "https://www.eurointegration.com.ua/news/2026/12/22/7252703/"
     }
    ],
-   "d": "2026-12-22T19:41:00+00:00"
+   "d": "2026-12-22T20:38:19+00:00"
   },
   {
    "t": "Апеляція залишила без змін запобіжний захід генералу СБУ Дуці",
@@ -410,6 +410,17 @@
  ],
  "items": [
   {
+   "t": "Трамп хоче перевірити, чи виробляє Куба зброю – Politico",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/23/8069009/",
+   "x": "Трамп каже, що \"невідкладної ситуації\", яка б вимагала військових дій на Кубі, але хоче перевірити, чи виробляє Куба зброю.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/1/982661/9161221c2e4e6a8eef54a591293c8154.jpeg",
+   "d": "2026-12-23T01:44:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Ліван засудив понад 50 посадовців за вибух, під час якого загинуло 220 людей",
    "s": "Суспільне",
    "u": "https://suspilne.media/1468934-livan-zasudiv-ponad-50-posadovciv-za-vibuh-pid-cas-akogo-zaginulo-220-ludej/",
@@ -539,6 +550,20 @@
    "d": "2026-12-23T00:27:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "ЮНІСЕФ обрав фото року: його героєм став десятирічний Роман з Вінниці, що постраждав від обстрілів",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468933-unisef-obrav-foto-roku-jogo-geroem-stav-desatiricnij-roman-z-vinnici-so-postrazdav-vid-obstriliv/",
+   "x": "ЮНІСЕФ Німеччина оголосив переможця конкурсу «Фото року 2026»: нагороду отримала французька фотографка Гаель Жірб, яка живе та працює в Україні",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T00:12:20+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "vinnytsia"
    ]
   },
   {
@@ -695,7 +720,6 @@
    "t": "Уряд Франції просить регіони посилити заходи безпеки на свята через терористичну загрозу",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/23/8069004/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/c/3c4e22f-le-ministre-de-l-interieur-laurent-nunez-a-bordeaux-le-18-septembre-2026-2350955.jpg",
    "d": "2026-12-22T22:52:00+00:00",
    "c": [
     "holovne",
@@ -785,20 +809,6 @@
    "d": "2026-12-22T22:17:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "ЮНІСЕФ обрав фото року: його героєм став десятирічний Роман з Вінниці, що постраждав від обстрілів",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468933-unisef-obrav-foto-roku-jogo-geroem-stav-desatiricnij-roman-z-vinnici-so-postrazdav-vid-obstriliv/",
-   "x": "ЮНІСЕФ Німеччина оголосив переможця конкурсу «Фото року 2026»: нагороду отримала французька фотографка Гаель Жірб, яка живе та працює в Україні",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T22:12:20+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "vinnytsia"
    ]
   },
   {
@@ -1155,17 +1165,6 @@
    ]
   },
   {
-   "t": "Клуб українців підпише форварда збірної Бразилії з АПЛ: які умови переходу",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1468733-klub-ukrainciv-pidpise-forvarda-zbirnoi-brazilii-z-apl-so-vidomo/",
-   "x": "«Трабзонспор»: турецька футбольна команда, представники України в клубі, перехід до команди нападника з АПЛ, що відомо про майбутню угоду",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T21:00:58+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "⚡У Польщі ошелешили пропозицією щодо України #shorts",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/shorts/dBIsv1DfXE8",
@@ -1361,11 +1360,21 @@
    "t": "Трамп хоче перетворити історичну будівлю Червоного Хреста на частину комплексу Білого дому",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/22/8068997/",
-   "i": "https://img.eurointegration.com.ua/images/doc/8/e/8ec6965-gettyimages-2310385174.png",
    "d": "2026-12-22T20:39:00+00:00",
    "c": [
     "holovne",
     "polityka"
+   ]
+  },
+  {
+   "t": "Міноборони Італії спростувало інформацію ЗМІ про передачу Україні винищувачів Eurofighter: «Документи засекречені»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468880-minoboroni-italii-sprostuvalo-informaciu-zmi-pro-peredacu-ukraini-vinisuvaciv-eurofighter-dokumenti-zasekreceni/",
+   "x": "Управління комунікацій Міністерства оборони Італії спростувало повідомлення агентства Bloomberg про нібито включення 12 винищувачів Eurofighter до 13 пакета італійської військової допомоги Україні",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T20:38:19+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2207,20 +2216,6 @@
    ]
   },
   {
-   "t": "Трьох працівників АТ «Херсонобленерго» відзначили державними нагородами",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1468900-troh-pracivnikiv-at-hersonoblenergo-vidznacili-derzavnimi-nagorodami/",
-   "x": "Троє енергетиків із Херсонщини отримали державні нагороди. Президент відзначив працівників АТ «Херсонобленерго» орденами «За мужність» та «За заслуги»",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T19:12:36+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kherson"
-   ]
-  },
-  {
    "t": "Пошкоджені приватні будинки: наслідки атаки РФ на Київщині",
    "s": "Суспільне",
    "u": "https://suspilne.media/kyiv/1468905-poskodzeni-privatni-budinki-naslidki-ataki-rf-na-kiivsini/",
@@ -2398,6 +2393,17 @@
    "x": "В Аргентині винесли вироки у справі про смерть Дієго Марадони. Його особистий лікар отримав 10 років в'язниці.",
    "i": "https://24tv.ua/resources/photos/news/202612/3231374.jpg?v=1797964142000&w=1200&h=675&fit=cover",
    "d": "2026-12-22T19:01:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Клуб українців підпише форварда збірної Бразилії з АПЛ: які умови переходу",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1468733-klub-ukrainciv-pidpise-forvarda-zbirnoi-brazilii-z-apl-so-vidomo/",
+   "x": "«Трабзонспор»: турецька футбольна команда, представники України в клубі, перехід до команди нападника з АПЛ, що відомо про майбутню угоду",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T19:00:58+00:00",
    "c": [
     "holovne"
    ]
@@ -2733,17 +2739,6 @@
    ]
   },
   {
-   "t": "Міноборони Італії спростувало інформацію ЗМІ про передачу Україні винищувачів Eurofighter: «Документи засекречені»",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1468880-minoboroni-italii-sprostuvalo-informaciu-zmi-pro-peredacu-ukraini-vinisuvaciv-eurofighter-dokumenti-zasekreceni/",
-   "x": "Управління комунікацій Міністерства оборони Італії спростувало повідомлення агентства Bloomberg про нібито включення 12 винищувачів Eurofighter до 13 пакета італійської військової допомоги Україні",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-22T18:38:19+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Як зростуть мінімальна та максимальна пенсії з 1 січня 2027 року",
    "s": "24 Канал",
    "u": "https://24tv.ua/economy/minimalna-pensiya-yak-vona-zroste-1-sichnya-2027-roku_n3228447",
@@ -3046,7 +3041,6 @@
    "t": "Главу Пентагону викликали до Сенату для свідчень щодо війни з Іраном",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/22/8068985/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/4/441d7bc-22dc-hegseth-testify-cklw-superjumbo.jpg",
    "d": "2026-12-22T18:18:00+00:00",
    "c": [
     "holovne",
@@ -3446,7 +3440,6 @@
    "t": "Хакери атакували сервери Міноборони та збройних сил Литви",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/22/8068982/",
-   "i": "https://img.eurointegration.com.ua/images/doc/a/4/a404718-2556080-885767-1287x836.jpg",
    "d": "2026-12-22T17:50:00+00:00",
    "c": [
     "holovne",
@@ -4055,6 +4048,20 @@
    "d": "2026-12-22T17:13:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Трьох працівників АТ «Херсонобленерго» відзначили державними нагородами",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1468900-troh-pracivnikiv-at-hersonoblenergo-vidznacili-derzavnimi-nagorodami/",
+   "x": "Троє енергетиків із Херсонщини отримали державні нагороди. Президент відзначив працівників АТ «Херсонобленерго» орденами «За мужність» та «За заслуги»",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-22T17:12:36+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
    ]
   },
   {
@@ -15145,18 +15152,6 @@
    "d": "2026-12-22T08:17:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Йому 81, але м'язам позаздрять молоді: як зараз виглядає зірка \"Мисливців за привидами\"",
-   "s": "24 Канал",
-   "u": "https://kino.24tv.ua/ru/jerni-hadson-kak-sejchas-vygljadit-zvezda-seriala-ohotniki-za-prividenijami_n3230819",
-   "x": "Схоже, Ерні Гадсон знає про старіння щось таке, чого не знають інші. Понад 40 років тому він полював на привидів у культовій комедії, а сьогодні дивує шанувальників м'язами та підтягнутою фігурою. І поки одні…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230789.jpg?v=1797923994000&w=1200&h=675&fit=cover",
-   "d": "2026-12-22T08:17:00+00:00",
-   "c": [
-    "holovne",
-    "kino"
    ]
   }
  ]
