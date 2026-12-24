@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:40:40+00:00",
+ "updated": "2026-12-24T06:50:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -212,6 +212,31 @@
    "d": "2026-12-24T06:33:53+00:00"
   },
   {
+   "t": "У компанії Маска вперше визнали, що свідомо обмежували швидкість Starlink для України",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/24/7252772/",
+   "i": "https://img.eurointegration.com.ua/images/doc/a/8/a8f2cfb-starlink-resize.png",
+   "n": 4,
+   "l": [
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/24/7252772/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1469369-spacex-viznala-so-svidomo-obmezuvala-svidkist-starlink-v-ukraini-cerez-nesankcionovane-vikoristanna-dla-droniv/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/spacex-zajavila-shcho-v-ukrajini-masovo-vikoristovuvali-starlink-na-dronakh-bez-dozvolu-reuters.html"
+    },
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/svit/spacex-zayavlyaye-shcho-starlink-shiroko-vikoristovuyut-nesankcionovani-droni-v-ukrajini-829041/"
+    }
+   ],
+   "d": "2026-12-24T06:30:00+00:00"
+  },
+  {
    "t": "Трамп заявив, що різдвяне перемир’я між Україною та РФ кроком до миру",
    "u": "https://suspilne.media/1469415-tramp-zaaviv-so-rizdvane-peremira-miz-ukrainou-ta-rf-krokom-do-miru/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -385,34 +410,36 @@
     }
    ],
    "d": "2026-12-23T13:25:32+00:00"
-  },
-  {
-   "t": "Санду підтвердила, що обговорювала з румунським президентом приєднання Молдови до Румунії",
-   "u": "https://zn.ua/ukr/europe/sandu-pidtverdila-shcho-obhovorjuvala-z-rumunskim-prezidentom-prijednanja-moldovi-do-rumuniji.html",
-   "i": "https://zn.ua/img/article/7126/57_main.webp",
-   "n": 4,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/europe/sandu-pidtverdila-shcho-obhovorjuvala-z-rumunskim-prezidentom-prijednanja-moldovi-do-rumuniji.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/23/8069088/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/23/7252727/"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1469017-sandu-pidtverdila-so-obgovoruvala-z-danom-obednanna-moldovi-i-rumunii/"
-    }
-   ],
-   "d": "2026-12-23T12:48:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Росія влаштувала масштабний штурм під Оріховим перед різдвяним перемир'ям, – Міноборони України",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/shturm-rosiyi-pid-orihovom-naperedodni-rizdva-yak-vidpovili-zsu_n3232240",
+   "x": "Російські окупанти перед початком різдвяно-новорічного перемир'я здійснили масштабний штурм на Оріхівському напрямку в Запорізькій області. Ворог намагався захопити нові рубежі поблизу Новоданилівки та Малої Токмачки.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232240.jpg?v=1798093818000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T06:46:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Росіяни ввечері перед перемир'ям запустили по Україні більше 50 далекобійних дронів",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/24/8069228/",
+   "x": "Ввечері 23 грудня перед початком першої частини святкового перемир'я",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/c/983492/5cc6e2ad53211cf87be0bc77c17c9a22.jpeg",
+   "d": "2026-12-24T06:39:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Група \"Монако\". Історія успіху друзів Давида Арахамії",
    "s": "Українська правда",
@@ -473,6 +500,17 @@
    ],
    "r": [
     "kyivska"
+   ]
+  },
+  {
+   "t": "У компанії Маска вперше визнали, що свідомо обмежували швидкість Starlink для України",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/24/7252772/",
+   "x": "Компанія Ілона Маска SpaceX визнала, що обмежила швидкість підключення Starlink для українських військових, – вперше після того, як в Україні повідомили про збої в її роботі.",
+   "i": "https://img.eurointegration.com.ua/images/doc/a/8/a8f2cfb-starlink-resize.png",
+   "d": "2026-12-24T06:30:00+00:00",
+   "c": [
+    "polityka"
    ]
   },
   {
@@ -713,22 +751,22 @@
    "v": 1
   },
   {
-   "t": "Перша зірка на Святвечір: звідки походить традиція і що вона означає",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1468085-persa-zirka-na-svatvecir-zvidki-pohodit-tradicia-i-so-vona-oznacae/",
-   "x": "Чому на Святвечір чекають першої зорі, як вона пов'язана з Вифлеємською зорею та народженням Ісуса Христа, коли можна починати вечерю і колядувати",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "t": "У Карпатах навіть сніжитиме: яку погоду синоптики прогнозують на Різдво",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/pogoda-ukrayini-rizdvo-2026-de-prognozuyut-snig-tuman-yak-teplo_n3232156",
+   "x": "На Святвечір та Різдво погодні умови в Україні формуватимуться під впливом різних метеорологічних процесів. Синоптики прогнозують тумани, дощі та мокрий сніг на тлі коливань температури.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232156.jpg?v=1798057426000&w=1200&h=675&fit=cover",
    "d": "2026-12-24T06:00:00+00:00",
    "c": [
     "holovne"
    ]
   },
   {
-   "t": "У Карпатах навіть сніжитиме: яку погоду синоптики прогнозують на Різдво",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/pogoda-ukrayini-rizdvo-2026-de-prognozuyut-snig-tuman-yak-teplo_n3232156",
-   "x": "На Святвечір та Різдво погодні умови в Україні формуватимуться під впливом різних метеорологічних процесів. Синоптики прогнозують тумани, дощі та мокрий сніг на тлі коливань температури.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3232156.jpg?v=1798057426000&w=1200&h=675&fit=cover",
+   "t": "Перша зірка на Святвечір: звідки походить традиція і що вона означає",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/culture/1468085-persa-zirka-na-svatvecir-zvidki-pohodit-tradicia-i-so-vona-oznacae/",
+   "x": "Чому на Святвечір чекають першої зорі, як вона пов'язана з Вифлеємською зорею та народженням Ісуса Христа, коли можна починати вечерю і колядувати",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2026-12-24T06:00:00+00:00",
    "c": [
     "holovne"
@@ -865,6 +903,18 @@
    ]
   },
   {
+   "t": "\"Справедливий і міцний мир\": Рубіо заявив про продовження роботи США з Україною та Росією",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/geopolitics/spravedliviy-mitsniy-mir-rubio-zayaviv-pro-robotu-ssha-ukrayinoyu_n3232221",
+   "x": "У ніч проти 24 грудня між Україною та Росією набув чинності перший етап святкового перемир'я. Держсекретар США Марко Рубіо заявив, що Вашингтон шукатиме з обома сторонами компроміс для міцного миру.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232221.jpg?v=1798089279000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T05:42:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
    "t": "На Черкащині внаслідок атаки РФ була пошкоджена лінія електропередачі",
    "s": "Суспільне",
    "u": "https://suspilne.media/cherkasy/1468232-na-cerkasini-vnaslidok-ataki-rf-bula-poskodzena-linia-elektroperedaci/",
@@ -876,18 +926,6 @@
    ],
    "r": [
     "cherkasy"
-   ]
-  },
-  {
-   "t": "\"Справедливий і міцний мир\": Рубіо заявив про продовження роботи США з Україною та Росією",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/spravedliviy-mitsniy-mir-rubio-zayaviv-pro-robotu-ssha-ukrayinoyu_n3232221",
-   "x": "У ніч проти 24 грудня між Україною та Росією набув чинності перший етап святкового перемир'я. Держсекретар США Марко Рубіо заявив, що Вашингтон шукатиме з обома сторонами компроміс для міцного миру.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3232221.jpg?v=1798089279000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T05:42:00+00:00",
-   "c": [
-    "holovne",
-    "viyna"
    ]
   },
   {
@@ -1124,6 +1162,31 @@
    ]
   },
   {
+   "t": "Оновлення військового права у країні, що воює: що змінили урядові постанови й закони 2026 року",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/law/novi-pravila-mobilizatsiyi-viyskovoyi-sluzhbi-2026-rotsi-shho_n3231823",
+   "x": "Зміни у військовому праві в країні, де службовці постійно стоять на захисті, мають відповідати їхнім найкращим правам. Тому держава у 2026 році передбачила й ухвалила низку норм, які стають в нагоді…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3231823.jpg?v=1798034166000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T05:00:00+00:00",
+   "c": [
+    "holovne",
+    "mobilizatsiya",
+    "vazhlyve"
+   ]
+  },
+  {
+   "t": "Пенсії для українців за кордоном: як не втратити виплати з 1 січня",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/economy/pensiyi-za-kordonom-yak-pidtverditi-osobu-do-31-grudnya_n3228936",
+   "x": "Для тисяч громадян похилого віку, які виїхали з країни, наближається вирішальний фінансовий дедлайн. Невиконання однієї базової формальності загрожує несподіваним блокуванням рахунків уже на початку року.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3228936.jpg?v=1797601423000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T05:00:00+00:00",
+   "c": [
+    "holovne",
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Якою буде погода на Миколаївщині 24 грудня",
    "s": "Суспільне",
    "u": "https://suspilne.media/mykolaiv/1469275-akou-bude-pogoda-na-mikolaivsini-24-grudna-2/",
@@ -1149,31 +1212,6 @@
    ],
    "r": [
     "vinnytsia"
-   ]
-  },
-  {
-   "t": "Оновлення військового права у країні, що воює: що змінили урядові постанови й закони 2026 року",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/law/novi-pravila-mobilizatsiyi-viyskovoyi-sluzhbi-2026-rotsi-shho_n3231823",
-   "x": "Зміни у військовому праві в країні, де службовці постійно стоять на захисті, мають відповідати їхнім найкращим правам. Тому держава у 2026 році передбачила й ухвалила низку норм, які стають в нагоді…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231823.jpg?v=1798034166000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T05:00:00+00:00",
-   "c": [
-    "holovne",
-    "mobilizatsiya",
-    "vazhlyve"
-   ]
-  },
-  {
-   "t": "Пенсії для українців за кордоном: як не втратити виплати з 1 січня",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/pensiyi-za-kordonom-yak-pidtverditi-osobu-do-31-grudnya_n3228936",
-   "x": "Для тисяч громадян похилого віку, які виїхали з країни, наближається вирішальний фінансовий дедлайн. Невиконання однієї базової формальності загрожує несподіваним блокуванням рахунків уже на початку року.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3228936.jpg?v=1797601423000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T05:00:00+00:00",
-   "c": [
-    "holovne",
-    "ekonomika"
    ]
   },
   {
@@ -1260,17 +1298,6 @@
    "v": 1
   },
   {
-   "t": "«Перемир'я застосовується противником, у першу чергу, щоб перегрупуватися» — командир бригади «Ахіллес» Федоренко",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1469402-peremira-zastosovuetsa-protivnikom-u-persu-cergu-sob-peregrupuvatisa-komandir-brigadi-ahilles-fedorenko/",
-   "x": "Під час запровадження режиму тиші та припинення вогню між Росією та Україною, росіяни намагаються покращити свою логістику, підвезти боєприпаси та перегрупувати сили, розповів командир бригади «Ахіллес» Юрій Федоренко",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T04:30:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Кіно, яке хочеться поставити на паузу: 6 фільмів із візуально незабутніми кадрами",
    "s": "24 Канал",
    "u": "https://kino.24tv.ua/filmi-iz-nezvichaynim-vizualnim-stilem-yaki-varto-podivitisya_n3231880",
@@ -1312,6 +1339,17 @@
    "d": "2026-12-24T04:30:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "«Перемир'я застосовується противником, у першу чергу, щоб перегрупуватися» — командир бригади «Ахіллес» Федоренко",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1469402-peremira-zastosovuetsa-protivnikom-u-persu-cergu-sob-peregrupuvatisa-komandir-brigadi-ahilles-fedorenko/",
+   "x": "Під час запровадження режиму тиші та припинення вогню між Росією та Україною, росіяни намагаються покращити свою логістику, підвезти боєприпаси та перегрупувати сили, розповів командир бригади «Ахіллес» Юрій Федоренко",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T04:30:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1770,7 +1808,7 @@
    ]
   },
   {
-   "t": "Кушнер і Віткофф можуть піти з переговорів щодо України: хто здатен їх замінити",
+   "t": "Кушнер і Віткофф можуть піти з переговорів щодо України: хто здатний їх замінити",
    "s": "24 Канал",
    "u": "https://24tv.ua/geopolitics/peregovori-shhodo-ukrayini-kushner-vitkoff-mozhut-piti-zaminit_n3231508",
    "x": "Переговори про завершення війни Росії проти України опинилися під додатковою увагою у США. До команди Дональда Трампа виникають запитання через підхід до діалогу з Москвою, а в Конгресі хочуть отримати пояснення щодо…",
@@ -2127,8 +2165,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3231496.jpg?v=1798012010000&w=1200&h=675&fit=cover",
    "d": "2026-12-23T22:15:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "zaporizhzhia"
@@ -2455,17 +2493,6 @@
    ]
   },
   {
-   "t": "Понад 300 метрів різдвяних побажань: зі Словенії до Лапландії відправили незвичайного листа",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469398-ponad-300-metriv-rizdvanih-pobazan-zi-slovenii-do-laplandii-vidpravili-nezvicajnogo-lista/",
-   "x": "Діти та дорослі у Словенії протягом місяця записували різдвяні побажання. Лист завдовжки 314 метрів відправили до фінської Лапландії",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T21:14:50+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Центральний офіс МКЧХ у Києві потрапив під удар дрона, одна особа дістала легку травму",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1257305.html",
@@ -2477,6 +2504,17 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "Понад 300 метрів різдвяних побажань: зі Словенії до Лапландії відправили незвичайного листа",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1469398-ponad-300-metriv-rizdvanih-pobazan-zi-slovenii-do-laplandii-vidpravili-nezvicajnogo-lista/",
+   "x": "Діти та дорослі у Словенії протягом місяця записували різдвяні побажання. Лист завдовжки 314 метрів відправили до фінської Лапландії",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-23T21:14:50+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -3410,8 +3448,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/3/983267/73464f003fd2673ea9cc99f0cdb38105.jpeg",
    "d": "2026-12-23T19:45:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ],
    "r": [
     "kyiv"
@@ -15223,45 +15261,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "У Чернігові водій без прав наїхав на бордюр і відмовився від перевірки на алкоголь",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1469038-u-cernigovi-vodij-bez-prav-naihav-na-bordur-i-vidmovivsa-vid-perevirki-na-alkogol/",
-   "x": "У Чернігові відсторонили від керування водія автомобіля Kia Sorento, який наїхав на бордюрний камінь на вулиці Шевченка. Патрульні помітили у 30-річного чоловіка ознаки алкогольного сп'яніння, однак той відмовився…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T09:45:49+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
-   ]
-  },
-  {
-   "t": "У ДТП на Черкащині травми отримали дві людини: поліція відкрила провадження",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/cherkasy/1469041-u-dtp-na-cerkasini-travmi-otrimali-dvi-ludini-policia-vidkrila-provadzenna/",
-   "x": "На Черкащині сталася автопригода за участі вантажівки та легковика. Унаслідок зіткнення травми отримали двоє людей — їх госпіталізували до лікарні",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T09:44:39+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Підпалив будинок колишньої співмешканки, де було троє її дітей: буковинцю повідомили про підозру",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernivtsi/1469042-pidpaliv-budinok-kolisnoi-spivmeskanki-de-bulo-troe-ii-ditej-bukovincu-povidomili-pro-pidozru/",
-   "x": "На Буковині чоловіку повідомили про підозру в підпалі будинку колишньої співмешканки. Усередині були троє неповнолітніх дітей та мати жінки. Жінка припускає, що мотив це ревнощі. Підозрюваний заперечує причетність до…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-23T09:44:12+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernivtsi"
-   ]
   }
  ]
 }
