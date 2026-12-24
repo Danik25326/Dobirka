@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:01:12+00:00",
+ "updated": "2026-12-24T20:10:44+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -266,31 +266,6 @@
    "d": "2026-12-24T17:22:00+00:00"
   },
   {
-   "t": "США і Китай продовжили торговельне перемир'я",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/24/7252795/",
-   "i": "https://img.eurointegration.com.ua/images/doc/7/a/7a1f8df----------.jpg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/24/7252795/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/economy/torgivelne-peremirya-ssha-kitayu-chomu-storoni-prodovzhili-ugodu_n3232618"
-    },
-    {
-     "s": "Економічна правда",
-     "u": "https://epravda.com.ua/svit/ssha-ta-kitay-domovilisya-prodovzhiti-torgovelne-peremir-ya-829064/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1257319.html"
-    }
-   ],
-   "d": "2026-12-24T15:21:00+00:00"
-  },
-  {
    "t": "Північна Корея практично припинила постачати Росії зброю — Bloomberg",
    "u": "https://suspilne.media/1469698-pivnicna-korea-prakticno-pripinila-postacati-rosii-zbrou-bloomberg/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -410,9 +385,77 @@
     }
    ],
    "d": "2026-12-24T19:07:02+00:00"
+  },
+  {
+   "t": "На сході Румунії оголосили попередження через потенційну повітряну загрозу",
+   "u": "https://www.pravda.com.ua/news/2026/12/24/8069355/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/6/983936/46d6eb50c0cff40edddf5485b1872fec.jpeg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/24/8069355/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1469778-na-shodi-rumunii-rozislali-poperedzenna-pro-mozlivu-povitranu-zagrozu/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/24/7252799/"
+    }
+   ],
+   "d": "2026-12-24T18:52:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Втрати Волині: на війні загинули солдати Сергій Борисюк і Василь Нестерович",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1469693-vtrati-volini-na-vijni-zaginuli-soldati-sergij-borisuk-i-vasil-nesterovic/",
+   "x": "У Володимирській громаді 24 грудня сповістили про дві втрати — на війні загинули військовослужбовці Василь Нестерович і Сергій Борисюк",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T20:09:20+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
+   ]
+  },
+  {
+   "t": "\"Народився Бог на санях\": де шукати реальне містечко з колядки Антонича і що там є",
+   "s": "24 Канал",
+   "u": "https://travel.24tv.ua/mistechko-kolyadki-antonicha-de-roztashovana-duklya-shho-tam_n3232829",
+   "x": "Рядки \"Народився Бог на санях в лемківськім містечку Дуклі\" щороку звучать у різдвяний час і нагадують про особливу атмосферу Лемківщини. Але Дукля – не вигадане місце з поетичної історії, а реальне містечко в Польщі…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232829.jpg?v=1798141586000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T20:05:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Чи буде світло на Різдво: які графіки відключень готують для українців",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/avariyni-vidklyuchennya-svitla-v-ukrayini-grafiki-ta-perelik-mist_n2175821",
+   "x": "Різдво для українців може минути не лише зі святковими вогнями, а й без електроенергії. Через складну ситуацію в енергосистемі та наслідки російських атак в Україні продовжують застосовувати обмеження електропостачання…",
+   "i": "https://24tv.ua/resources/photos/news/202210/2175821.jpg?v=1765370703000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T20:03:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Ніколи не робіть ці 4 речі, коли труби замерзають: тільки нашкодите",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/lifehacks24/zamerzannya-trub-shho-ne-mozhna-nimi-robiti-shhob-ne-lopnuli_n3232005",
+   "x": "Коли температура опускається нижче нуля та тримається на такій позначці протягом тривалого часу, це може призвести до замерзання труб. І кілька поширених дій можуть призвести до поломок і проблем з сантехнікою.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232005.jpg?v=1798042668000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T20:02:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Зворушливі привітання з Різдвом Христовим 2026 – добірка святкових листівок і віршів",
    "s": "24 Канал",
@@ -436,6 +479,22 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "💣 РФ ПЛЮНУЛА на ПЕРЕМИР’Я. ДРОНИ АТАКУЮТЬ МІСТА. АРТИЛЕРІЯ Б’Є по ЗСУ.😱 пУТІН ГОТУЄ НОВИЙ УДАР",
+   "s": "5 канал · відео",
+   "u": "https://www.youtube.com/watch?v=8dlDFPIc0rc",
+   "x": "Різдвяне перемир’я не протрималося й 13 годин – росіяни продовжують атакувати українські міста та прифронтові громади. Запоріжжя оговтується від ударів по енергетичній інфраструктурі, а Краматорськ після атаки залишився…",
+   "i": "https://i1.ytimg.com/vi/8dlDFPIc0rc/hqdefault.jpg",
+   "d": "2026-12-24T20:00:30+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1,
+   "r": [
+    "zaporizhzhia",
+    "donetsk"
    ]
   },
   {
@@ -464,17 +523,14 @@
    ]
   },
   {
-   "t": "Під час атаки на Київ загинув головний лікар ветклініки",
+   "t": "Святковий настрій: українські колядки на Різдво",
    "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/HEALTH/pid-chas-ataki-na-kijiv-zahinuv-holovnij-likar-vetkliniki.html",
-   "x": "Головний лікар Kyiv Vet Podil присвятив десять років допомозі тваринам.",
-   "i": "https://zn.ua/img/article/7130/71_main.webp",
-   "d": "2026-12-24T19:59:59+00:00",
+   "u": "https://zn.ua/ukr/UKRAINE/svjatkovij-nastrij-ukrajinski-koljadki-na-rizdvo.html",
+   "x": "Різдво вважається одним з найбільших свят для вірян.",
+   "i": "https://zn.ua/img/article/7117/77_main.webp",
+   "d": "2026-12-24T20:00:00+00:00",
    "c": [
     "statti"
-   ],
-   "r": [
-    "kyiv"
    ]
   },
   {
@@ -486,6 +542,20 @@
    "d": "2026-12-24T19:59:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Під час атаки на Київ загинув головний лікар ветклініки",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/HEALTH/pid-chas-ataki-na-kijiv-zahinuv-holovnij-likar-vetkliniki.html",
+   "x": "Головний лікар Kyiv Vet Podil присвятив десять років допомозі тваринам.",
+   "i": "https://zn.ua/img/article/7130/71_main.webp",
+   "d": "2026-12-24T19:59:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
    ]
   },
   {
@@ -2341,8 +2411,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3231610.jpg?v=1798017463000&w=1200&h=675&fit=cover",
    "d": "2026-12-24T17:17:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -5436,20 +5506,20 @@
    ]
   },
   {
-   "t": "Підвищує рівень серотоніну: яка їжа може покращити настрій та сон",
+   "t": "Чому Голлівуд так любить різдвяні злочини",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/produkti-yaki-pidvishchuyut-riven-serotoninu-319991/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/4/4/154282/44f7aa034b4d577cd0011ffe8e641825.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/chomu-nam-podobayutsya-rizdvyani-eksheni-fenomen-svyatkovogo-kriminalu-319913/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/4/1/153889/41cbfc348c26731d87e03c8c822e64a8.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-24T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Чому Голлівуд так любить різдвяні злочини",
+   "t": "Підвищує рівень серотоніну: яка їжа може покращити настрій та сон",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/chomu-nam-podobayutsya-rizdvyani-eksheni-fenomen-svyatkovogo-kriminalu-319913/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/4/1/153889/41cbfc348c26731d87e03c8c822e64a8.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/society/produkti-yaki-pidvishchuyut-riven-serotoninu-319991/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/4/4/154282/44f7aa034b4d577cd0011ffe8e641825.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-24T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -8114,20 +8184,20 @@
    ]
   },
   {
-   "t": "Соковита курка з грибами в беконі: ситний \"рулет\" для святкового столу",
+   "t": "Купи, приготуй, організуй. Як скоротити свій список святкових справ?",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/food/yak-prigotuvati-kurku-z-gribnoyu-nachinkoyu-v-bekoni-319986/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/2/f/154255/2f544354aed8b534ab27b0a9b9cc169d.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/society/yak-sprostiti-sviy-spisok-svyatkovih-sprav-319926/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/7/f/153957/7fe8e41383c329c76110413891013e19.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-24T12:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Купи, приготуй, організуй. Як скоротити свій список святкових справ?",
+   "t": "Соковита курка з грибами в беконі: ситний \"рулет\" для святкового столу",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/yak-sprostiti-sviy-spisok-svyatkovih-sprav-319926/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/7/f/153957/7fe8e41383c329c76110413891013e19.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/food/yak-prigotuvati-kurku-z-gribnoyu-nachinkoyu-v-bekoni-319986/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/2/f/154255/2f544354aed8b534ab27b0a9b9cc169d.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-24T12:00:00+00:00",
    "c": [
     "zhyttia"
@@ -14000,17 +14070,6 @@
    ]
   },
   {
-   "t": "Графіки відключень впроваджують у більшості областей України: де не буде світла 24 грудня",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/avariyni-vidklyuchennya-svitla-v-ukrayini-grafiki-ta-perelik-mist_n2175821",
-   "x": "24 грудня в низці регіонів України знову вимикають світло. Обмеження вводяться для стабілізації ситуації в енергосистемі після російських атак.",
-   "i": "https://24tv.ua/resources/photos/news/202210/2175821.jpg?v=1765370703000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T06:23:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Скільки людей зі статусом ВПО проживають на Івано-Франківщині та де їх селять",
    "s": "Суспільне",
    "u": "https://suspilne.media/ivano-frankivsk/1468640-skilki-ludej-zi-statusom-vpo-prozivaut-na-ivano-frankivsini-ta-de-ih-selat/",
@@ -15087,61 +15146,6 @@
    "x": "Сьогодні, 24 грудня, в Україні святкують Святвечір, тож настав ідеальний момент оновити свій зимовий плейлист. Сучасні українські виконавці дарують нове життя давнім обрядовим пісням.",
    "i": "https://24tv.ua/resources/photos/news/202612/3227214.jpg?v=1797409147000&w=1200&h=675&fit=cover",
    "d": "2026-12-24T04:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Франція перенесла президентські вибори",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/24/8069219/",
-   "x": "Голосування у Франції відбудеться 11 та 25 квітня 2027 року замість раніше запланованих дат. Рішення ухвалили після консультацій з партіями.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/4/983465/742c822d2accfd4707078357efd159e0.jpeg",
-   "d": "2026-12-24T03:59:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Росіяни та білоруси, які проводитимуть заходи у Литві, тепер мають письмово засудити війну в Україні",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469407-rosiani-ta-bilorusi-aki-provoditimut-zahodi-u-litvi-teper-maut-pismovo-zasuditi-vijnu-v-ukraini/",
-   "x": "З 1 січня 2027 року громадяни Росії та Білорусі, які мають намір проводити в Литві заходи у сфері науки, освіти, культури або спорту, повинні будуть підписувати декларацію із засудженням війни РФ проти України",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T03:58:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "США та Китай продовжили торговельне перемир'я до липня 2027 року – Бессент",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1257319.html",
-   "x": "США та Китай домовилися продовжити торговельне перемир'я ще на шість місяців, повідомив міністр фінансів США Скотт Бессент.",
-   "d": "2026-12-24T03:54:53+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "\"Він увійде в історію\": легенда боксу в захваті від Усика",
-   "s": "24 Канал",
-   "u": "https://fight.24tv.ua/lennoks-lyuyis-podilivsya-vrazhennyami-vid-oleksandra-usika-shho_n3231988",
-   "x": "Колишній абсолютний чемпіон світу в надважкій вазі Леннокс Льюїс висловився про ймовірне повернення Олександра Усика до першої важкої ваги (крузервейту). Британська легенда відзначив високий рівень технічної…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231988.jpg?v=1798041263000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T03:52:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "\"Він увійде в історію\": легенда боксу в захваті від Усика",
-   "s": "24 Канал",
-   "u": "https://fight.24tv.ua/ru/lennoks-ljuis-podelilsja-vpechatlenijami-ob-aleksandre-usike_n3232017",
-   "x": "Колишній абсолютний чемпіон світу в надважкій вазі Леннокс Льюїс висловився про ймовірне повернення Олександра Усика до першої важкої ваги (крузервейту). Британська легенда відзначив високий рівень технічної…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231988.jpg?v=1798041263000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T03:52:00+00:00",
    "c": [
     "holovne"
    ]
