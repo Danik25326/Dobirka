@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:20:43+00:00",
+ "updated": "2026-12-24T22:31:13+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -216,6 +216,31 @@
    "d": "2026-12-24T13:56:10+00:00"
   },
   {
+   "t": "У Києві розгортають пункти незламності в районах без тепла",
+   "u": "https://suspilne.media/kyiv/1469813-u-kievi-rozgortaut-punkti-nezlamnosti-v-rajonah-bez-tepla/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/kyiv/1469813-u-kievi-rozgortaut-punkti-nezlamnosti-v-rajonah-bez-tepla/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1257775.html"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/CULTURE/pislja-vorozhikh-atak-u-kijevi-bez-tepla-zalishilisja-2100-bahatopoverkhivok.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/24/8069359/"
+    }
+   ],
+   "d": "2026-12-24T22:18:57+00:00"
+  },
+  {
    "t": "У Києві чоловік в магазині підірвав гранту: його затримали, є постраждалі",
    "u": "https://www.pravda.com.ua/news/2026/12/24/8069349/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/6/983916/360280f4c8d57b5b449018bd52ce97a5.jpeg",
@@ -366,27 +391,6 @@
    "d": "2026-12-24T08:13:00+00:00"
   },
   {
-   "t": "У Києві розгортають пункти незламності: без тепла 2 100 будинків, відновлення займе 5-7 днів – КМДА",
-   "u": "https://interfax.com.ua/news/general/1257775.html",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1257775.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/kyiv/1469807-u-kievi-2100-budinkiv-zalisautsa-bez-tepla-pisla-ataki-rf-u-kmda-rozpovili-de-rozgortaut-punkti-nezlamnosti/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/24/8069359/"
-    }
-   ],
-   "d": "2026-12-24T22:11:43+00:00"
-  },
-  {
    "t": "Сили безпілотних систем підняли над Києвом Вифлеємську зірку за допомогою дрона",
    "u": "https://www.pravda.com.ua/news/2026/12/24/8069361/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/2/983960/d27fa7252be55352266b818e83918b4b.jpeg",
@@ -410,7 +414,35 @@
  ],
  "items": [
   {
-   "t": "Збій у військовій логістиці окупантів: \"Атеш\" вивів із ладу тепловоз у Станиці Луганській",
+   "t": "На деяких ділянках РФ порушила перемирʼя, у Києві розгортають пункти незламності. 1766 день війни",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1469810-na-deakih-dilankah-rf-porusila-peremira-u-kievi-rozgortaut-punkti-nezlamnosti-1766-den-vijni/",
+   "x": "У Києві через ситуацію в енергосистемі розгортають пункти незламності, ще понад дві тисячі будинків досі без світла. РФ на деяких ділянках порушила перемирʼя",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T22:26:59+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "У Києві розгортають пункти незламності в районах без тепла",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kyiv/1469813-u-kievi-rozgortaut-punkti-nezlamnosti-v-rajonah-bez-tepla/",
+   "x": "У Києві розгортають пункти незламності в районах, де після російської атаки й пошкодження кількох обʼєктів критичної інфраструктури відсутнє теплопостачання",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T22:18:57+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Збій у військовій логістиці окупантів: \"Атеш\" вивів з ладу тепловоз у Станиці Луганській",
    "s": "24 Канал",
    "u": "https://24tv.ua/vtrati-rosiyi-atesh-spaliv-manevroviy-teplovoz-stanitsi-luganskiy_n3232222",
    "x": "Партизани провели успішну диверсію в окупованій Станиці Луганській. Агенти руху вивели з ладу маневровий тепловоз, який забезпечував паливом передові позиції російської армії.",
@@ -438,6 +470,17 @@
    ]
   },
   {
+   "t": "САП підозрює бізнесмена Соколова у наданні хабаря експосадовцю Олійнику",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1469811-sap-pidozrue-biznesmena-sokolova-u-nadanni-habara-eksposadovcu-olijniku/",
+   "x": "САП підозрює бізнесмена Владислава Соколова у наданні хабаря у вигляді нової Шкоди Суперб вартістю 2,2 млн грн ексзаступнику міністра відновлення Руслану Олійнику",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T22:08:14+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Маск назвав конгресмена Панетту зрадником США через критику обмежень Starlink в Україні",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/usa/mask-nazvav-konhresmena-panettu-zradnikom-ssha-cherez-kritiku-obmezhen-starlink-v-ukrajini.html",
@@ -446,6 +489,21 @@
    "d": "2026-12-24T22:08:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Новий етап «Вівальді», просування біля Великої Новосілки. Фронт на Донеччині та Луганщині 25 грудня 2026 року",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1459605-novij-etap-vivaldi-prosuvanna-bila-velikoi-novosilki-front-na-doneccini-ta-lugansini-25-grudna-2026-roku/",
+   "x": "Хроніка боїв на фронті в Донецькій та Луганській областях, дані Генштабу у грудні 2026, мапа і ситуація на фронті, чи захопили Костянтинівку, що на Покровському напрямку, звільнення біля Лимана — фото, відео, коментарі…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T21:57:02+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "luhansk"
    ]
   },
   {
@@ -490,6 +548,20 @@
    "d": "2026-12-24T21:53:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "«Золотий тиждень» замість години та уламки, що не магнітяться: як працює стабпункт «Дружківка» на Донеччині (Відео)",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1469523-zolotij-tizden-zamist-godini-ta-ulamki-so-ne-magnitatsa-ak-pracue-stabpunkt-druzkivka-na-doneccini-video/",
+   "x": "Медики стабілізаційного пункту на Донеччині розповіли про «золотий тиждень» евакуації, телемедицину по рації та уламки дронів, які не магнітяться.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T21:50:55+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
    ]
   },
   {
@@ -632,7 +704,7 @@
    ]
   },
   {
-   "t": "У Києві 2100 будинків залишаються без тепла після атаки РФ: у КМДА розповіли, де розгортають пункти незламності",
+   "t": "У Києві 2100 будинків залишаються без тепла після атаки РФ: де розгортають пункти незламності",
    "s": "Суспільне",
    "u": "https://suspilne.media/kyiv/1469807-u-kievi-2100-budinkiv-zalisautsa-bez-tepla-pisla-ataki-rf-u-kmda-rozpovili-de-rozgortaut-punkti-nezlamnosti/",
    "x": "Без тепла залишаються 2100 багатоквартирних будинків на лівому березі (Березняки і Русанівка), у частині Печерського, Голосіївського та Соломʼянського районів міста",
@@ -745,6 +817,17 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "США планують продати Європі СПГ на $45 мільярдів після заборони російського газу",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1469801-ssa-planuut-prodati-evropi-spg-na-45-milardiv-pisla-zaboroni-rosijskogo-gazu/",
+   "x": "Вайт наголосив, що плани американських компаній передбачають також витіснення з ринку російської компанії Новатек. Наразі вона використовує для перевалки вантажів із РФ єдиний у Бельгії СПГ-термінал у Зебрюгге",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T20:51:01+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1487,6 +1570,17 @@
    "v": 1
   },
   {
+   "t": "Винищувачі Typhoon за цей рік вісім разів злітали в небо, реагуючи на потенційні загрози для Британії — Стрітінг",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1469783-vinisuvaci-typhoon-za-cej-rik-visim-raziv-zlitali-v-nebo-reaguuci-na-potencijni-zagrozi-dla-britanii-striting/",
+   "x": "За словми очільника Міноборони Великої Британії Веса Стрітінга, за останні 12 місяців пілоти авіабази Конінгсбі були змушені вісім разів вилітати на чергування на винищувачах Typhoon для патрулювання неба",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T19:07:02+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "«Воєнкома» із окупованої Луганщини судитимуть за незаконний призов понад 600 людей в армію РФ",
    "s": "Суспільне",
    "u": "https://suspilne.media/donbas/1469652-voenkoma-iz-okupovanoi-lugansini-suditimut-za-nezakonnij-prizov-ponad-600-ludej-v-armiu-rf/",
@@ -1622,6 +1716,15 @@
    ]
   },
   {
+   "t": "Новини 24 грудня: зимова тисяча, гроші Світового банку та борги \"Нібулону\"",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/novini-24-grudnya-zimovi-viplati-svitoviy-bank-i-borgi-nibulonu-829095/",
+   "d": "2026-12-24T19:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Шість боєздатних і чотири на запчастини: міністр оборони Бельгії підписав угоду про передачу Україні десяти F-16",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/europe/shist-bojezdatnikh-i-chotiri-na-zapchastini-ministr-oboroni-belhiji-pidpisav-uhodu-pro-peredachu-ukrajini-desjati-f-16.html",
@@ -1667,17 +1770,6 @@
    ]
   },
   {
-   "t": "США планують продати Європі СПГ на $45 мільярдів після заборони російського газу",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469801-ssa-planuut-prodati-evropi-spg-na-45-milardiv-pisla-zaboroni-rosijskogo-gazu/",
-   "x": "Вайт наголосив, що плани американських компаній передбачають також витіснення з ринку російської компанії Новатек. Наразі вона використовує для перевалки вантажів із РФ єдиний у Бельгії СПГ-термінал у Зебрюгге",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T18:51:01+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "😱МИЛОВ: МРАЧНЫЙ ПРОГНОЗ для Путина! Набиуллина ПОШЛА НА КРАЙНОСТЬ. В 2027 РФ УГРОБЯТ ОКОНЧАТЕЛЬНО",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=m1jV8N9u1LE",
@@ -1688,20 +1780,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Епіфаній привітав українців із Різдвом і звернувся з особливим побажанням до захисників",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/epifaniy-privitav-ukrayintsiv-iz-rizdvom-shho-pobazhav-ukrayini_n3232818",
-   "x": "У різдвяному зверненні предстоятель Православної церкви України згадав про святині Києва, які постраждали від російських обстрілів, та українських воїнів, які зустрічають свято далеко від рідних. Він також побажав…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3232818.jpg?v=1798137809000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T18:50:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
   },
   {
    "t": "В Одесі вперше в українському хокеї провели акцію «Teddy Bear Toss»: іграшки передадуть дітям у лікарню",
@@ -1718,6 +1796,20 @@
    ]
   },
   {
+   "t": "Епіфаній привітав українців із Різдвом і звернувся з особливим побажанням до захисників",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/epifaniy-privitav-ukrayintsiv-iz-rizdvom-shho-pobazhav-ukrayini_n3232818",
+   "x": "У різдвяному зверненні предстоятель Православної церкви України згадав про святині Києва, які постраждали від російських обстрілів, та українських воїнів, які зустрічають свято далеко від рідних. Він також побажав…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232818.jpg?v=1798137809000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T18:50:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
    "t": "\"Я йду по твою голову\": у мережі завірусилося відео зі словами що Джошуа та Ф'юрі на ринзі",
    "s": "24 Канал",
    "u": "https://fight.24tv.ua/dzhoshua-proti-fyuri-ochima-shtuchnogo-intelektu-zvidki-vzyalisya_n3232457",
@@ -1726,20 +1818,6 @@
    "d": "2026-12-24T18:46:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Якою буде погода на Херсонщині 25 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1469741-akou-bude-pogoda-na-hersonsini-25-grudna/",
-   "x": "25 грудня на Херсонщині буде хмарно з проясненнями, вночі та вранці туман, вдень невеликий дощ. Вітер північно-східний, зі швидкістю 5-10 метрів за секунду",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T18:45:14+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kherson"
    ]
   },
   {
@@ -1754,6 +1832,15 @@
    ],
    "r": [
     "poltava"
+   ]
+  },
+  {
+   "t": "Кабмін хоче зайти у 2027 рік \"у кредит\"",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/derzhavniy-byudzhet-minfin-zaluchit-do-25-mlrd-grn-ponadplanovih-pozik-829094/",
+   "d": "2026-12-24T18:45:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -1888,17 +1975,6 @@
    "v": 1
   },
   {
-   "t": "\"Last Christmas\" насправді не про Різдво: який сумний зміст приховує легендарний хіт",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/last-christmas-pro-shho-pisnya-wham-yakiy-sens-prihovuye-rizdvyaniy_n3223727",
-   "x": "Пісня \"Last Christmas\" британського дуету Wham! вже понад 40 років залишається одним із найвпізнаваніших різдвяних хітів у світі. Водночас за її життєрадісною мелодією приховується зовсім не весела історія.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3223727.jpg?v=1796901393000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T18:32:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Ніч без атак, як святкуватимуть Різдво, перемир'я. Головні новини Дніпра та області 24 грудня",
    "s": "Суспільне",
    "u": "https://suspilne.media/dnipro/1469413-golovni-novini-dnipra-ta-oblasti-24-grudna-2/",
@@ -1910,6 +1986,17 @@
    ],
    "r": [
     "dnipro"
+   ]
+  },
+  {
+   "t": "\"Last Christmas\" насправді не про Різдво: який сумний зміст приховує легендарний хіт",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/trends24/last-christmas-pro-shho-pisnya-wham-yakiy-sens-prihovuye-rizdvyaniy_n3223727",
+   "x": "Пісня \"Last Christmas\" британського дуету Wham! вже понад 40 років залишається одним із найвпізнаваніших різдвяних хітів у світі. Водночас за її життєрадісною мелодією приховується зовсім не весела історія.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3223727.jpg?v=1796901393000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T18:32:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -3107,17 +3194,6 @@
    ]
   },
   {
-   "t": "Винищувачі Typhoon за цей рік вісім разів злітали в небо, реагуючи на потенційні загрози для Британії — Стрітінг",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469783-vinisuvaci-typhoon-za-cej-rik-visim-raziv-zlitali-v-nebo-reaguuci-na-potencijni-zagrozi-dla-britanii-striting/",
-   "x": "За словми очільника Міноборони Великої Британії Веса Стрітінга, за останні 12 місяців пілоти авіабази Конінгсбі були змушені вісім разів вилітати на чергування на винищувачах Typhoon для патрулювання неба",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T17:07:02+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Розстріляний «енкаведистами» вертеп. Що сталося у ніч на Різдво 1947 року в селі Дорогів на Франківщині",
    "s": "Суспільне",
    "u": "https://suspilne.media/ivano-frankivsk/1468842-rozstrilanij-enkavedistami-vertep-so-stalosa-u-nic-na-rizdvo-1947-roku-v-seli-dorogiv-na-frankivsini/",
@@ -3342,6 +3418,20 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Якою буде погода на Херсонщині 25 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1469741-akou-bude-pogoda-na-hersonsini-25-grudna/",
+   "x": "25 грудня на Херсонщині буде хмарно з проясненнями, вночі та вранці туман, вдень невеликий дощ. Вітер північно-східний, зі швидкістю 5-10 метрів за секунду",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T16:45:14+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
   },
   {
    "t": "Корецький: Україна запускає цифрові документи, які визнаватимуть у ЄС",
@@ -4712,21 +4802,21 @@
    "v": 1
   },
   {
-   "t": "Каркасне житло для громад: як LEROY MERLIN Україна та фонд Solidarity зводять будинки й школи за місяці",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/karkasne-zhytlo-dlia-hromad-solidarity-319987/",
-   "d": "2026-12-24T15:15:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "Криптогаманець Trustee Plus блокує гроші користувачів? Що насправді показує статистика",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/finances/kriptogamanec-trustee-plus-blokuye-groshi-koristuvachiv-shcho-naspravdi-pokazuye-statistika-829063/",
    "d": "2026-12-24T15:15:00+00:00",
    "c": [
     "ekonomika"
+   ]
+  },
+  {
+   "t": "Каркасне житло для громад: як LEROY MERLIN Україна та фонд Solidarity зводять будинки й школи за місяці",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/karkasne-zhytlo-dlia-hromad-solidarity-319987/",
+   "d": "2026-12-24T15:15:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
@@ -5022,6 +5112,16 @@
    ]
   },
   {
+   "t": "У Міноборони підрахували, скільки пенсіонерів ЗСУ віком до 60 років підлягають призову",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/power/u-minoboroni-pidrahuvali-skilki-pensioneriv-zsu-vikom-do-60-rokiv-pidlyagayut-prizovu-829080/",
+   "x": "В Україні налічується 25,8 тисяч чоловіків віком до 60 років, які отримують пенсію за вислугу років як пенсіонери ЗСУ і лише 5,9 тисяч з них підлягають призову на військову службу.",
+   "d": "2026-12-24T15:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Таємниці різдвяних оберегів: як влаштований солом’яний павук і чому він повертається в моду",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/CULTURE/tajemnitsi-rizdvjanikh-oberehiv-jak-vlashtovanij-solomjanij-pavuk-i-chomu-vin-povertajetsja-v-modu.html",
@@ -5037,16 +5137,6 @@
    "u": "https://24tv.ua/economy/ru/cena-gaz-evrope-pochemu-padaet-stoimost-topliva_n3232708",
    "x": "Європейський енергетичний ринок переживає нетипове затишшя у розпал опалювального сезону. Річ у тім, що напередодні різдвяних свят ф'ючерси на газ у Європі обвалилися до найнижчого рівня із серпня, втративши за тиждень…",
    "i": "https://24tv.ua/resources/photos/news/202612/3232690.jpg?v=1798122717000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T15:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "У Міноборони підрахували, скільки пенсіонерів ЗСУ віком до 60 років підлягають призову",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/power/u-minoboroni-pidrahuvali-skilki-pensioneriv-zsu-vikom-do-60-rokiv-pidlyagayut-prizovu-829080/",
-   "x": "В Україні налічується 25,8 тисяч чоловіків віком до 60 років, які отримують пенсію за вислугу років як пенсіонери ЗСУ і лише 5,9 тисяч з них підлягають призову на військову службу.",
    "d": "2026-12-24T15:00:00+00:00",
    "c": [
     "ekonomika"
@@ -6112,16 +6202,6 @@
    ]
   },
   {
-   "t": "Чому Голлівуд так любить різдвяні злочини",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/chomu-nam-podobayutsya-rizdvyani-eksheni-fenomen-svyatkovogo-kriminalu-319913/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/4/1/153889/41cbfc348c26731d87e03c8c822e64a8.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-24T14:00:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "Святвечір на порозі: як відзначали наші предки, а які традиції шануємо дотепер",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/svyatvechir-tradiciji-istoriya-svyatkovi-stravi-305551/",
@@ -6136,6 +6216,16 @@
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/produkti-yaki-pidvishchuyut-riven-serotoninu-319991/",
    "i": "https://imglife.pravda.com.ua/life/images/doc/4/4/154282/44f7aa034b4d577cd0011ffe8e641825.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-24T14:00:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
+   "t": "Чому Голлівуд так любить різдвяні злочини",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/culture/chomu-nam-podobayutsya-rizdvyani-eksheni-fenomen-svyatkovogo-kriminalu-319913/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/4/1/153889/41cbfc348c26731d87e03c8c822e64a8.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-24T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15093,91 +15183,6 @@
    ],
    "r": [
     "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "В Україні почалось Різдвяне перемир'я, Зеленський анонсував нові виплати для українців: новини ранку 24 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469409-v-ukraini-pocalos-rizdvane-peremira-zelenskij-anonsuvav-novi-viplati-dla-ukrainciv-novini-ranku-24-grudna/",
-   "x": "Різдвяне перемир'я; зимова тисяча гривень; Арахамія про обмін полоненими між Україною та РФ у форматі «700 на 700»; SpaceX визнала, що свідомо обмежувала швидкість Starlink в Україні через використання для дронів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T05:39:37+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "\"Те, свідком чого ми є, викликає серйозне занепокоєння\": Драгоне відповів, що вважає найбільшою загрозою для НАТО",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/UKRAINE/te-svidkom-choho-mi-je-viklikaje-serjozne-zanepokojennja-drahone-vidpoviv-shcho-vvazhaje-najbilshoju-zahrozoju-dlja-nato.html",
-   "x": "Він пояснив, що ворожі сили можуть спробувати посіяти недовіру між країнами всередині Альянсу.",
-   "i": "https://zn.ua/img/article/7128/17_main.webp",
-   "d": "2026-12-24T05:36:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Екстрені відключення електроенергії: графіки у Херсоні й оновлення ситуації на 24 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1469412-ekstreni-vidklucenna-elektroenergii-grafiki-u-hersoni-j-onovlenna-situacii-na-24-grudna/",
-   "x": "У Херсоні 24 грудня діють екстренні графіки відключення електроенергії. Їх ввели, щоб запобігти винекринню аварійних ситуацій. Інформація обленерго",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T05:34:52+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kherson"
-   ]
-  },
-  {
-   "t": "🤯БЛОКАДА России НАЧАЛАСЬ: там КОММУНАЛЬНЫЙ АД! Люди СИДЯТ ЗАПЕРТЫМИ в домах БЕЗ СВЕТА, ВОДЫ И ТЕПЛА",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=l7lQaha8uXY",
-   "x": "Россия всё глубже погружается в изоляцию: получить визу и выехать за границу становится сложнее, а внутри страны люди остаются без света, воды и отопления. В Дудинке борются за воду, в Крыму очереди на заправках, а в…",
-   "i": "https://i1.ytimg.com/vi/l7lQaha8uXY/hqdefault.jpg",
-   "d": "2026-12-24T05:30:36+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "💥Кримський МІСТ ДОБРЯЧЕ ПОТРІПАЛО! 🚀УКРАЇНСЬКА БАЛІСТИКА ВЖЕ ПРАЦЮЄ? РОСІЯНИ ЗАСТРЯГЛИ ПОСЕРЕД ПОЛЯ",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=yKHW48FLFrk",
-   "x": "Трагічна загибель 13-річної Терези порушила питання цифрової безпеки дітей. Що відомо про небезпечні онлайн-спільноти та чи можуть в Україні заблокувати Telegram? Тим часом Україна повідомила про перше успішне…",
-   "i": "https://i2.ytimg.com/vi/yKHW48FLFrk/hqdefault.jpg",
-   "d": "2026-12-24T05:30:02+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1,
-   "r": [
-    "crimea"
-   ]
-  },
-  {
-   "t": "Трудових мігрантів кликатимуть в Україну: кого саме шукатимуть роботодавці",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/business/trudovi-migranti-ukrayini-zaluchatimutsya-dlya-defitsitnih-profesiy_n3231229",
-   "x": "Україна готується залучати трудових мігрантів на професії, для яких роботодавцям не вистачає працівників на внутрішньому ринку. До переліку затребуваних спеціальностей можуть увійти не лише висококваліфіковані фахівці…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231229.jpg?v=1797953107000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T05:22:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Генштаб: РФ за добу втратила ще 1 448 військових та 17 артсистем",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/24/8069223/",
-   "x": "За добу Сили оборони України ліквідували 1 448 окупантів. Усього втрати російських військ становлять близько 1 703 459 – дані Генштабу ЗСУ.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/e/983475/8eb42d2011c387b5a1b41fe9aa2027cf.jpeg",
-   "d": "2026-12-24T05:21:00+00:00",
-   "c": [
-    "holovne"
    ]
   }
  ]
