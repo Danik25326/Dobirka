@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:30:58+00:00",
+ "updated": "2026-12-24T21:40:43+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -366,6 +366,27 @@
    "d": "2026-12-24T08:13:00+00:00"
   },
   {
+   "t": "Сили безпілотних систем підняли над Києвом Вифлеємську зірку за допомогою дрона",
+   "u": "https://www.pravda.com.ua/news/2026/12/24/8069361/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/2/983960/d27fa7252be55352266b818e83918b4b.jpeg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/24/8069361/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/vifleyemska-zirka-nad-kiyevom-yak-sili-bezpilotnih-sistem-privitali_n3232836"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1469795-sili-bezpilotnih-sistem-zsu-pidnali-vifleemsku-zirku-v-nebo-nad-kievom/"
+    }
+   ],
+   "d": "2026-12-24T21:33:00+00:00"
+  },
+  {
    "t": "Винищувачі Typhoon за цей рік вісім разів злітали в небо, реагуючи на потенційні загрози для Британії — Стрітінг",
    "u": "https://suspilne.media/1469783-vinisuvaci-typhoon-za-cej-rik-visim-raziv-zlitali-v-nebo-reaguuci-na-potencijni-zagrozi-dla-britanii-striting/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -385,30 +406,59 @@
     }
    ],
    "d": "2026-12-24T19:07:02+00:00"
-  },
-  {
-   "t": "На сході Румунії оголосили попередження через потенційну повітряну загрозу",
-   "u": "https://www.pravda.com.ua/news/2026/12/24/8069355/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/6/983936/46d6eb50c0cff40edddf5485b1872fec.jpeg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/24/8069355/"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1469778-na-shodi-rumunii-rozislali-poperedzenna-pro-mozlivu-povitranu-zagrozu/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/24/7252799/"
-    }
-   ],
-   "d": "2026-12-24T18:52:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Рідкісний спорткар Міхаеля Шумахера продадуть на аукціоні за мільйони євро",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/sporttopnews/mihael-shumaher-ridkisniy-sportkar-legendi-formuli-1-vistavili_n3232680",
+   "x": "Рідкісний автомобіль Bugatti EB110 Super Sport, який належав семиразовому чемпіону Формули-1 Міхаелю Шумахеру, виставили на аукціон. Вартість унікального спорткара оцінюють у 7 – 8 мільйонів євро.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232680.jpg?v=1798121492000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T21:40:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Після ворожих атак у Києві без тепла залишилися 2100 багатоповерхівок",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/CULTURE/pislja-vorozhikh-atak-u-kijevi-bez-tepla-zalishilisja-2100-bahatopoverkhivok.html",
+   "x": "Найскладніша ситуація на Русанівці, Березняках та в частині трьох районів столиці.",
+   "i": "https://zn.ua",
+   "d": "2026-12-24T21:37:24+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Сили безпілотних систем підняли над Києвом Вифлеємську зірку за допомогою дрона",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/24/8069361/",
+   "x": "Сили безпілотних систем ЗСУ на Святвечір підняли в небо за допомогою евакуаційного безпілотника StarGate Вифлеємську зірку.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/2/983960/d27fa7252be55352266b818e83918b4b.jpeg",
+   "d": "2026-12-24T21:33:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Частина перейшла до ПЦ України: скільки церков досі підпорядковуються московському патріархату",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/moskovskiy-patriarhat-ukrayini-skilki-tserkov-pereyshli-do-ptsu_n3232434",
+   "x": "Лише 79 релігійних громад Української православної церкви (УПЦ МП) перейшли до Православної церкви України (ПЦУ) у 2026 році за даними Єдиного державного реєстру. Це майже у 5 разів менше, ніж у піковому 2023 році…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232434.jpg?v=1798109764000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T21:33:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "ГУР МО, 3 ОШБр і 425 ОШП лідирують за часткою взятих у полон ворогів – Коордштаб",
    "s": "Інтерфакс-Україна",
@@ -436,7 +486,7 @@
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/europe/v-mzs-italiji-pidtverdili-vidilennja-13-ho-paketa-vijskovoji-dopomohi-ukrajini-a-nastupnij-pid-pitannjam.html",
    "x": "В уряді Італії сподіваються, що Путін буде змушений сісти за стіл переговорів.",
-   "i": "https://zn.ua/img/article/7130/80_main.webp",
+   "i": "https://zn.ua",
    "d": "2026-12-24T21:08:58+00:00",
    "c": [
     "statti"
@@ -523,7 +573,7 @@
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/POLITICS/trom-ukrajinskim-vijskovosluzhbovtsjam-posmertno-prisvojili-zvannja-heroja-ukrajini.html",
    "x": "Відповідні укази оприлюднили на сайті президента 24 грудня.",
-   "i": "https://zn.ua/img/article/7130/82_main.webp",
+   "i": "https://zn.ua",
    "d": "2026-12-24T20:58:00+00:00",
    "c": [
     "statti"
@@ -612,7 +662,7 @@
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/war/putin-zajaviv-pro-namir-zakhopiti-novi-teritoriji-ukrajini-ta-nazvav-onovleni-umovi-mirnoji-uhodi.html",
    "x": "Очільник Кремля заявив про бажання укласти з Україною «вічний мир», але додав нових умов для нього.",
-   "i": "https://zn.ua/img/article/7130/76_main.webp",
+   "i": "https://zn.ua",
    "d": "2026-12-24T20:46:00+00:00",
    "c": [
     "statti"
@@ -753,7 +803,7 @@
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/anticorruption/kolishnoho-zastupnika-ministra-vzjali-pid-vartu-u-spravi-pro-zakhist-enerhetiki-kijivshchini.html",
    "x": "Прокурор просив заставу майже 200 млн грн, однак суд визначив її у 80 млн. Сам колишній заступник міністра заявив, що не має таких грошей і не причетний до розкрадання.",
-   "i": "https://zn.ua/img/article/7130/74_main.webp",
+   "i": "https://zn.ua",
    "d": "2026-12-24T20:21:00+00:00",
    "c": [
     "statti"
@@ -2262,17 +2312,6 @@
    "v": 1
   },
   {
-   "t": "В Україну йде похолодання: де на свята випаде сніг",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/pogoda-ukrayini-ukrgidromettsentr-prognozuye-snig-poholodannya_n3232494",
-   "x": "В Україні на різдвяні свята не очікується утворення сталого снігового покриву через додатну денну температуру. Сніг цього тижня можливий лише у Карпатах, тоді як в інших регіонах прогнозують дощі та мокрий сніг.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3232494.jpg?v=1798111559000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T18:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "\"Путін – нечисть перед Різдвом\": як удари по Києву та втрати росіян на фронті викривають агонію в Кремлі",
    "s": "24 Канал",
    "u": "https://24tv.ua/obstrili-kiyeva-vtrati-rosiyan-fronti-yak-putin-rozvalyuye-rosiyu_n3232438",
@@ -2280,8 +2319,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3232438.jpg?v=1798119161000&w=1200&h=675&fit=cover",
    "d": "2026-12-24T18:00:00+00:00",
    "c": [
-    "holovne",
     "viyna",
+    "holovne",
     "vazhlyve"
    ],
    "r": [
@@ -2309,6 +2348,17 @@
    "d": "2026-12-24T18:00:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "В Україну йде похолодання: де на свята випаде сніг",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/pogoda-ukrayini-ukrgidromettsentr-prognozuye-snig-poholodannya_n3232494",
+   "x": "В Україні на різдвяні свята не очікується утворення сталого снігового покриву через додатну денну температуру. Сніг цього тижня можливий лише у Карпатах, тоді як в інших регіонах прогнозують дощі та мокрий сніг.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232494.jpg?v=1798111559000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T18:00:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -5650,6 +5700,17 @@
    ],
    "r": [
     "zhytomyr"
+   ]
+  },
+  {
+   "t": "Макрон провів розмову з президентом Ірану про \"ворожі дії\" Тегерану",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/24/7252792/",
+   "x": "Президент Франції Емманюель Макрон повідомив, що поспілкувався зі своїм іранським колегою Масудом Пезешкіаном.",
+   "i": "https://img.eurointegration.com.ua/images/doc/9/0/903b091-------.jpg",
+   "d": "2026-12-24T14:16:00+00:00",
+   "c": [
+    "polityka"
    ]
   },
   {
@@ -15114,69 +15175,6 @@
    ],
    "r": [
     "donetsk"
-   ]
-  },
-  {
-   "t": "Радник президента пояснив, чому система \"Рассвет\" несе загрозу не лише для України",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/military/tochne-onlayn-keruvannya-shahedami-radnik-prezidenta-poyasniv_n3232215",
-   "x": "Росія готується повноцінно розгорнути супутникову систему зв'язку \"Рассвет\", яка є аналогом Starlink. Вона дозволить ворогу вести розвідку по всій Україні та онлайн керувати ракетами й безпілотниками.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3232215.jpg?v=1798087995000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T05:01:42+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Радник президента пояснив, чому система \"Рассвет\" несе загрозу не лише для України",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/military/ru/tochnoe-onlajn-upravlenie-shahedami-sovetnik-prezidenta-objasnil-ugrozu-ishodjashhuju-ot-rossijskoj-sistemy-rassvet_n3232216",
-   "x": "Росія готується повноцінно розгорнути супутникову систему зв'язку \"Рассвет\", яка є аналогом Starlink. Вона дозволить ворогу вести розвідку по всій Україні та онлайн керувати ракетами й безпілотниками.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3232215.jpg?v=1798087995000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T05:01:42+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "⚡️НЕ ВЫДЕРЖАЛ ДАЖЕ Лукашенко! Путина ЗАСТАВЛЯЮТ ПРЕКРАТИТЬ \"СВО\" после АТАКИ Киева. Важное 24.12",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=sQS8Yg7eUIw",
-   "x": "Ведущая 24 Канала Яна Богославская в программе \"Важное\" разобрала главные события на 24 декабря. Лукашенко призвал к переговорам и раскритиковал споры о \"нелегитимности\" в Украине, но на Киев снова полетели ракеты, в…",
-   "i": "https://i4.ytimg.com/vi/sQS8Yg7eUIw/hqdefault.jpg",
-   "d": "2026-12-24T05:00:25+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "🔥ОЙ, ЩО Ж ТИ НЕСЕШ?! Росіянин поліз у СУПЕРЕЧКУ ПРО КРИМ. Аргументи ВИКЛИКАЛИ ІСТЕРИКУ",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=NNxreOAz4ew",
-   "x": "Росіянин намагався виправдати вторгнення в Україну, заговорив про загрозу росіянам у Криму та звинуватив Хрущова у викраденні півострова. Але що сталося, коли йому нагадали про договір щодо українсько-російського…",
-   "i": "https://i3.ytimg.com/vi/NNxreOAz4ew/hqdefault.jpg",
-   "d": "2026-12-24T05:00:07+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1,
-   "r": [
-    "crimea"
-   ]
-  },
-  {
-   "t": "Оновлення військового права у країні, що воює: що змінили урядові постанови й закони 2026 року",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/law/novi-pravila-mobilizatsiyi-viyskovoyi-sluzhbi-2026-rotsi-shho_n3231823",
-   "x": "Зміни у військовому праві в країні, де службовці постійно стоять на захисті, мають відповідати їхнім найкращим правам. Тому держава у 2026 році передбачила й ухвалила низку норм, які стають в нагоді…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3231823.jpg?v=1798034166000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T05:00:00+00:00",
-   "c": [
-    "mobilizatsiya",
-    "holovne",
-    "vazhlyve"
    ]
   }
  ]
