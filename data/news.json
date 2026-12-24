@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:40:43+00:00",
+ "updated": "2026-12-24T22:50:43+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -158,6 +158,35 @@
  ],
  "top": [
   {
+   "t": "Лише 5 рейсів за рік: КНДР майже припинила постачання зброї до Росії, – Bloomberg",
+   "u": "https://24tv.ua/geopolitics/zbroya-kndr-rosiyi-pivnichna-koreya-mayzhe-ne-postachaye-boyepripasi_n3232270",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232270.jpg?v=1798097227000&w=1200&h=675&fit=cover",
+   "n": 5,
+   "l": [
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/geopolitics/zbroya-kndr-rosiyi-pivnichna-koreya-mayzhe-ne-postachaye-boyepripasi_n3232270"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1469698-pivnicna-korea-prakticno-pripinila-postacati-rosii-zbrou-bloomberg/"
+    },
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/svit/postavki-zbroji-z-kndr-do-rosiji-skorotilis-do-minimumu-dani-osc-829059/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/WORLD/potik-zbroji-z-kndr-do-rosiji-vicherpujetsja-postachannja-vpali-do-minimumu-bloomberg.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/24/8069251/"
+    }
+   ],
+   "d": "2026-12-24T22:49:00+00:00"
+  },
+  {
    "t": "Шість боєздатних і чотири на запчастини: міністр оборони Бельгії підписав угоду про передачу Україні десяти F-16",
    "u": "https://zn.ua/ukr/europe/shist-bojezdatnikh-i-chotiri-na-zapchastini-ministr-oboroni-belhiji-pidpisav-uhodu-pro-peredachu-ukrajini-desjati-f-16.html",
    "i": "https://zn.ua/img/article/7130/55_main.webp",
@@ -291,31 +320,6 @@
    "d": "2026-12-24T17:22:00+00:00"
   },
   {
-   "t": "Північна Корея практично припинила постачати Росії зброю — Bloomberg",
-   "u": "https://suspilne.media/1469698-pivnicna-korea-prakticno-pripinila-postacati-rosii-zbrou-bloomberg/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1469698-pivnicna-korea-prakticno-pripinila-postacati-rosii-zbrou-bloomberg/"
-    },
-    {
-     "s": "Економічна правда",
-     "u": "https://epravda.com.ua/svit/postavki-zbroji-z-kndr-do-rosiji-skorotilis-do-minimumu-dani-osc-829059/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/WORLD/potik-zbroji-z-kndr-do-rosiji-vicherpujetsja-postachannja-vpali-do-minimumu-bloomberg.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/24/8069251/"
-    }
-   ],
-   "d": "2026-12-24T14:14:38+00:00"
-  },
-  {
    "t": "У Вінниці 18-річна дівчина отруїла колишнього військового під час побачення",
    "u": "https://24tv.ua/vinnitsi-18-richna-divchina-otruyila-kolishnogo-viyskovogo-pid_n3232599",
    "i": "https://24tv.ua/resources/photos/news/202612/3232599.jpg?v=1798117104000&w=1200&h=675&fit=cover",
@@ -413,6 +417,18 @@
   }
  ],
  "items": [
+  {
+   "t": "Лише 5 рейсів за рік: КНДР майже припинила постачання зброї до Росії, – Bloomberg",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/geopolitics/zbroya-kndr-rosiyi-pivnichna-koreya-mayzhe-ne-postachaye-boyepripasi_n3232270",
+   "x": "У 2026 році постачання зброї та боєприпасів з Північної Кореї до Росії практично зупинилося. Супутникові знімки зафіксували майже повне припинення рейсів російських вантажних суден до портів КНДР.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232270.jpg?v=1798097227000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T22:49:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
   {
    "t": "Україна щомісяця бере в полон на понад 100 росіян більше, ніж РФ — українців",
    "s": "ZN.UA",
@@ -1805,20 +1821,6 @@
    "v": 1
   },
   {
-   "t": "В Одесі вперше в українському хокеї провели акцію «Teddy Bear Toss»: іграшки передадуть дітям у лікарню",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1469761-v-odesi-vperse-v-ukrainskomu-hokei-proveli-akciu-teddy-bear-toss-igraski-peredadut-ditam-u-likarnu/",
-   "x": "В Одесі вперше в українському хокеї провели благодійну акцію Teddy Bear Toss. Під час матчу між командами «Одещина» та «Дніпро» вболівальники кидали на лід м'які іграшки. Їх передадуть маленьким пацієнтам обласної…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T18:50:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "odesa"
-   ]
-  },
-  {
    "t": "Епіфаній привітав українців із Різдвом і звернувся з особливим побажанням до захисників",
    "s": "24 Канал",
    "u": "https://24tv.ua/epifaniy-privitav-ukrayintsiv-iz-rizdvom-shho-pobazhav-ukrayini_n3232818",
@@ -1830,6 +1832,20 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "В Одесі вперше в українському хокеї провели акцію «Teddy Bear Toss»: іграшки передадуть дітям у лікарню",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/odesa/1469761-v-odesi-vperse-v-ukrainskomu-hokei-proveli-akciu-teddy-bear-toss-igraski-peredadut-ditam-u-likarnu/",
+   "x": "В Одесі вперше в українському хокеї провели благодійну акцію Teddy Bear Toss. Під час матчу між командами «Одещина» та «Дніпро» вболівальники кидали на лід м'які іграшки. Їх передадуть маленьким пацієнтам обласної…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T18:50:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "odesa"
    ]
   },
   {
@@ -2012,6 +2028,17 @@
    "v": 1
   },
   {
+   "t": "\"Last Christmas\" насправді не про Різдво: який сумний зміст приховує легендарний хіт",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/trends24/last-christmas-pro-shho-pisnya-wham-yakiy-sens-prihovuye-rizdvyaniy_n3223727",
+   "x": "Пісня \"Last Christmas\" британського дуету Wham! вже понад 40 років залишається одним із найвпізнаваніших різдвяних хітів у світі. Водночас за її життєрадісною мелодією приховується зовсім не весела історія.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3223727.jpg?v=1796901393000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T18:32:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Ніч без атак, як святкуватимуть Різдво, перемир'я. Головні новини Дніпра та області 24 грудня",
    "s": "Суспільне",
    "u": "https://suspilne.media/dnipro/1469413-golovni-novini-dnipra-ta-oblasti-24-grudna-2/",
@@ -2023,17 +2050,6 @@
    ],
    "r": [
     "dnipro"
-   ]
-  },
-  {
-   "t": "\"Last Christmas\" насправді не про Різдво: який сумний зміст приховує легендарний хіт",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/last-christmas-pro-shho-pisnya-wham-yakiy-sens-prihovuye-rizdvyaniy_n3223727",
-   "x": "Пісня \"Last Christmas\" британського дуету Wham! вже понад 40 років залишається одним із найвпізнаваніших різдвяних хітів у світі. Водночас за її життєрадісною мелодією приховується зовсім не весела історія.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3223727.jpg?v=1796901393000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T18:32:00+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -2093,8 +2109,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3232811.jpg?v=1798136958000&w=1200&h=675&fit=cover",
    "d": "2026-12-24T18:30:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -15170,20 +15186,6 @@
    "d": "2026-12-24T05:42:00+00:00",
    "c": [
     "viyna"
-   ]
-  },
-  {
-   "t": "На Черкащині внаслідок атаки РФ була пошкоджена лінія електропередачі",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/cherkasy/1468232-na-cerkasini-vnaslidok-ataki-rf-bula-poskodzena-linia-elektroperedaci/",
-   "x": "У Черкасах та Черкаській області 23 грудня працювали сили протиповітряної оборони. Армія РФ атакувала регіон реактивними безпілотниками та ракетами",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T05:42:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "cherkasy"
    ]
   }
  ]
