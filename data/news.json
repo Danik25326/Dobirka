@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:01:17+00:00",
+ "updated": "2026-12-25T00:10:45+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -388,7 +388,7 @@
      "u": "https://suspilne.media/zaporizhzhia/1469557-evrejska-gromada-zaporizza-gotue-terminovu-evakuaciu-ludej-do-dnipra-cerez-rosijski-obstrili/"
     }
    ],
-   "d": "2026-12-24T23:58:07+00:00"
+   "d": "2026-12-24T23:58:00+00:00"
   },
   {
    "t": "Сили безпілотних систем підняли над Києвом Вифлеємську зірку за допомогою дрона",
@@ -419,7 +419,7 @@
    "u": "https://zn.ua/ukr/war/jevrejska-hromada-zaporizhzhja-oholosila-nadzvichajnij-stan-i-hotuje-evakuatsiju-do-dnipra.html",
    "x": "Через посилення російських ударів члени громади, серед яких сім'ї з дітьми, літні люди та люди, які пережили Голокост, просять про термінове вивезення.",
    "i": "https://zn.ua/img/article/7130/99_main.webp",
-   "d": "2026-12-24T23:58:07+00:00",
+   "d": "2026-12-24T23:58:00+00:00",
    "c": [
     "statti"
    ],
@@ -1925,20 +1925,6 @@
    "v": 1
   },
   {
-   "t": "В Одесі вперше в українському хокеї провели акцію «Teddy Bear Toss»: іграшки передадуть дітям у лікарню",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1469761-v-odesi-vperse-v-ukrainskomu-hokei-proveli-akciu-teddy-bear-toss-igraski-peredadut-ditam-u-likarnu/",
-   "x": "В Одесі вперше в українському хокеї провели благодійну акцію Teddy Bear Toss. Під час матчу між командами «Одещина» та «Дніпро» вболівальники кидали на лід м'які іграшки. Їх передадуть маленьким пацієнтам обласної…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T18:50:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "odesa"
-   ]
-  },
-  {
    "t": "Епіфаній привітав українців із Різдвом і звернувся з особливим побажанням до захисників",
    "s": "24 Канал",
    "u": "https://24tv.ua/epifaniy-privitav-ukrayintsiv-iz-rizdvom-shho-pobazhav-ukrayini_n3232818",
@@ -1950,6 +1936,20 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "В Одесі вперше в українському хокеї провели акцію «Teddy Bear Toss»: іграшки передадуть дітям у лікарню",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/odesa/1469761-v-odesi-vperse-v-ukrainskomu-hokei-proveli-akciu-teddy-bear-toss-igraski-peredadut-ditam-u-likarnu/",
+   "x": "В Одесі вперше в українському хокеї провели благодійну акцію Teddy Bear Toss. Під час матчу між командами «Одещина» та «Дніпро» вболівальники кидали на лід м'які іграшки. Їх передадуть маленьким пацієнтам обласної…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T18:50:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "odesa"
    ]
   },
   {
