@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:40:55+00:00",
+ "updated": "2026-12-25T02:50:44+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -418,6 +418,19 @@
  ],
  "items": [
   {
+   "t": "Трамп пообіцяв Україні \"трохи\" ракет до Patriot та оцінив різдвяне перемир'я",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/geopolitics/tramp-poobitsyav-ukrayini-raketi-do-patriot-vislovivsya-pro-peremirya_n3232876",
+   "x": "Дональд Трамп у ніч проти 25 грудня висловився щодо перемир'я та надання ракет Україні. Президент США сподівається на дотримання тиші й пообіцяв забезпечити державу партією снарядів для систем Patriot.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232876.jpg?v=1798164905000&w=1200&h=675&fit=cover",
+   "d": "2026-12-25T02:41:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ]
+  },
+  {
    "t": "Трамп заявив, що США допоможуть Україні отримати ракети Patriot через НАТО, оплатить їх Альянс",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1257781.html",
@@ -435,6 +448,17 @@
    "d": "2026-12-25T02:30:08+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Собор Пресвятої Богородиці: традиції дня",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/711489-sobor-presvjatoji-bohoroditsi-traditsiji-dnja.html",
+   "x": "Свято присвячене Діві Марії, Святому Йосипу та названому брату Христа, Якову.",
+   "i": "https://zn.ua/img/article/7114/89_main.webp",
+   "d": "2026-12-25T02:30:00+00:00",
+   "c": [
+    "statti"
    ]
   },
   {
@@ -775,17 +799,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "САП підозрює бізнесмена Соколова у наданні хабаря експосадовцю Олійнику",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469811-sap-pidozrue-biznesmena-sokolova-u-nadanni-habara-eksposadovcu-olijniku/",
-   "x": "САП підозрює бізнесмена Владислава Соколова у наданні хабаря у вигляді нової Шкоди Суперб вартістю 2,2 млн грн ексзаступнику міністра відновлення Руслану Олійнику",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T22:08:14+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -1405,6 +1418,17 @@
    ]
   },
   {
+   "t": "САП підозрює бізнесмена Соколова у наданні хабаря експосадовцю Олійнику",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1469811-sap-pidozrue-biznesmena-sokolova-u-nadanni-habara-eksposadovcu-olijniku/",
+   "x": "САП підозрює бізнесмена Владислава Соколова у наданні хабаря у вигляді нової Шкоди Суперб вартістю 2,2 млн грн ексзаступнику міністра відновлення Руслану Олійнику",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T20:08:14+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "\"Народився Бог на санях\": де шукати реальне містечко з колядки Антонича та що там є",
    "s": "24 Канал",
    "u": "https://travel.24tv.ua/mistechko-kolyadki-antonicha-de-roztashovana-duklya-shho-tam_n3232829",
@@ -1890,6 +1914,20 @@
    ]
   },
   {
+   "t": "«Воєнкома» із окупованої Луганщини судитимуть за незаконний призов понад 600 людей в армію РФ",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1469652-voenkoma-iz-okupovanoi-lugansini-suditimut-za-nezakonnij-prizov-ponad-600-ludej-v-armiu-rf/",
+   "x": "СБУ передала до суду справа російського «воєкома» із Сорокиного Луганської області. Вважають, що через його дії в армію РФ потрапили понад 600 чоловіків",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T19:06:50+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "luhansk"
+   ]
+  },
+  {
    "t": "На вулицях побільшало людей і з'явилися автівки: як пройшов перший день перемир'я у прикордонній Семенівці",
    "s": "Суспільне",
    "u": "https://suspilne.media/chernihiv/1469768-na-vulicah-pobilsalo-ludej-i-zavilisa-avtivki-ak-projsov-persij-den-peremira-u-prikordonnij-semenivci/",
@@ -1988,17 +2026,6 @@
    ]
   },
   {
-   "t": "OpenAI відмовляється від Intel Mac для ChatGPT і Codex",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/tech/openai-pripinit-pidtrimku-chatgpt-codex-intel-mac_n3232414",
-   "x": "З 15 січня 2027 року OpenAI припинить офіційну підтримку застосунку ChatGPT і інструментів Codex на комп'ютерах Mac із процесорами Intel. Водночас уже встановлені програми не перестануть працювати.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3232414.jpg?v=1798106513000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T19:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Старі шини в Україні: як заробити на вживаній гумі та не влетіти на штрафи",
    "s": "24 Канал",
    "u": "https://24tv.ua/economy/stari-shini-ukrayini-yak-zarobiti-vzhivaniy-gumi-uniknuti-shtrafiv_n3231227",
@@ -2007,6 +2034,17 @@
    "d": "2026-12-24T19:00:00+00:00",
    "c": [
     "ekonomika",
+    "holovne"
+   ]
+  },
+  {
+   "t": "OpenAI відмовляється від Intel Mac для ChatGPT і Codex",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/tech/openai-pripinit-pidtrimku-chatgpt-codex-intel-mac_n3232414",
+   "x": "З 15 січня 2027 року OpenAI припинить офіційну підтримку застосунку ChatGPT і інструментів Codex на комп'ютерах Mac із процесорами Intel. Водночас уже встановлені програми не перестануть працювати.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232414.jpg?v=1798106513000&w=1200&h=675&fit=cover",
+   "d": "2026-12-24T19:00:00+00:00",
+   "c": [
     "holovne"
    ]
   },
@@ -3596,20 +3634,6 @@
    "d": "2026-12-24T17:08:35+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "«Воєнкома» із окупованої Луганщини судитимуть за незаконний призов понад 600 людей в армію РФ",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1469652-voenkoma-iz-okupovanoi-lugansini-suditimut-za-nezakonnij-prizov-ponad-600-ludej-v-armiu-rf/",
-   "x": "СБУ передала до суду справа російського «воєкома» із Сорокиного Луганської області. Вважають, що через його дії в армію РФ потрапили понад 600 чоловіків",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T17:06:50+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "luhansk"
    ]
   },
   {
@@ -5338,21 +5362,21 @@
    "v": 1
   },
   {
-   "t": "Криптогаманець Trustee Plus блокує гроші користувачів? Що насправді показує статистика",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/kriptogamanec-trustee-plus-blokuye-groshi-koristuvachiv-shcho-naspravdi-pokazuye-statistika-829063/",
-   "d": "2026-12-24T15:15:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Каркасне житло для громад: як LEROY MERLIN Україна та фонд Solidarity зводять будинки й школи за місяці",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/karkasne-zhytlo-dlia-hromad-solidarity-319987/",
    "d": "2026-12-24T15:15:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "Криптогаманець Trustee Plus блокує гроші користувачів? Що насправді показує статистика",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/kriptogamanec-trustee-plus-blokuye-groshi-koristuvachiv-shcho-naspravdi-pokazuye-statistika-829063/",
+   "d": "2026-12-24T15:15:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -15156,32 +15180,6 @@
    "d": "2026-12-24T06:45:38+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Півфінал «Шахтаря», Україна за бортом ЧС, рекорд Ярмоленка: яким був 2026 рік у футболі",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1469229-pivfinal-sahtara-ukraina-za-bortom-cs-rekord-armolenka-akim-buv-2026-rik-u-futboli/",
-   "x": "Головні підсумки 2026 року в українському футболі: від вильоту України у відборі на чемпіонат світу до перемоги Іллі Забарного у фіналі Ліги чемпіонів та рекорду Андрія Ярмоленка",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T06:45:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Новий етап «Вівальді», просування біля Великої Новосілки. Фронт на Донеччині та Луганщині 24 грудня 2026 року",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1459605-novij-etap-vivaldi-prosuvanna-bila-velikoi-novosilki-front-na-doneccini-ta-lugansini-24-grudna-2026-roku/",
-   "x": "Хроніка боїв на фронті в Донецькій та Луганській областях, дані Генштабу у грудні 2026, мапа і ситуація на фронті, чи захопили Костянтинівку, що на Покровському напрямку, звільнення біля Лимана — фото, відео, коментарі…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T06:41:24+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk",
-    "luhansk"
    ]
   }
  ]
