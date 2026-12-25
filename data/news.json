@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:11:03+00:00",
+ "updated": "2026-12-25T04:20:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -418,6 +418,17 @@
  ],
  "items": [
   {
+   "t": "У Вифлеємі вперше за сотні років реставрують місце, де, як вважається, народився Ісус Христос",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/CULTURE/u-viflejemi-vpershe-za-sotni-rokiv-restavrujut-mistse-de-jak-vvazhajetsja-narodivsja-isus-khristos.html",
+   "x": "Для реставрації довелося досягнути домовленості між трьома церквами.",
+   "i": "https://zn.ua/img/article/7131/7_main.webp",
+   "d": "2026-12-25T04:16:59+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Не Холіфілд і не Льюїс: Майк Тайсон здивував вибором найскладнішого суперника",
    "s": "24 Канал",
    "u": "https://fight.24tv.ua/mayk-tayson-nespodivano-nazvav-nayvazhchogo-supernika-svoyiy_n3232622",
@@ -451,16 +462,6 @@
    ]
   },
   {
-   "t": "ШІ як атомна бомба, бум на Ozempic і кривавий світ енергоносіїв. Головні бізнес-книги року від FT",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/svit/shtuchniy-intelekt-premiya-ft-ta-ekonomichni-tendenciji-2026-roku-829096/",
-   "x": "Одне з провідних ділових видань світу Financial Times уже 22 роки обирає найкращу бізнес-книгу року. Чому втретє поспіль тріумфувала робота про штучний інтелект?",
-   "d": "2026-12-25T04:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "\"Звізда ясна засіяла\": як родина зі Львова відтворює давню традицію звіздарства – репортаж із майстерні",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/maysternya-zvizd-istoriya-ukrajinskogo-rizdvyanogo-simvolu-319994/",
@@ -471,6 +472,16 @@
    ],
    "r": [
     "lviv"
+   ]
+  },
+  {
+   "t": "ШІ як атомна бомба, бум на Ozempic і кривавий світ енергоносіїв. Головні бізнес-книги року від FT",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/svit/shtuchniy-intelekt-premiya-ft-ta-ekonomichni-tendenciji-2026-roku-829096/",
+   "x": "Одне з провідних ділових видань світу Financial Times уже 22 роки обирає найкращу бізнес-книгу року. Чому втретє поспіль тріумфувала робота про штучний інтелект?",
+   "d": "2026-12-25T04:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -611,10 +622,12 @@
    "t": "Трамп каже, що США допоможуть Україні отримати ракети Patriot",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/25/8069367/",
-   "x": "Президент США Дональд Трамп заявив, що США відправлять до Європи, до України, ракети для систем протиповітряної оборони Patriot.",
+   "x": "Президент Трамп оголосив про передачу Україні ракет Patriot, які оплачують союзники. Допомога надійде найближчим часом – подробиці заяви.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/5/983996/9557a105785eb31ba309bd62487de4e9.jpeg",
    "d": "2026-12-25T01:40:00+00:00",
    "c": [
-    "holovne"
+    "holovne",
+    "vazhlyve"
    ]
   },
   {
@@ -5506,21 +5519,21 @@
    "v": 1
   },
   {
-   "t": "Криптогаманець Trustee Plus блокує гроші користувачів? Що насправді показує статистика",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/kriptogamanec-trustee-plus-blokuye-groshi-koristuvachiv-shcho-naspravdi-pokazuye-statistika-829063/",
-   "d": "2026-12-24T15:15:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Каркасне житло для громад: як LEROY MERLIN Україна та фонд Solidarity зводять будинки й школи за місяці",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/karkasne-zhytlo-dlia-hromad-solidarity-319987/",
    "d": "2026-12-24T15:15:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "Криптогаманець Trustee Plus блокує гроші користувачів? Що насправді показує статистика",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/kriptogamanec-trustee-plus-blokuye-groshi-koristuvachiv-shcho-naspravdi-pokazuye-statistika-829063/",
+   "d": "2026-12-24T15:15:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -15151,19 +15164,6 @@
    "d": "2026-12-24T07:00:00+00:00",
    "c": [
     "ekonomika"
-   ]
-  },
-  {
-   "t": "На Черкащині уламки крилатої ракети пошкодили ЛЕП",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/energetika/elektropostachannya-u-cherkaskiy-oblasti-vidnovleno-pislya-poshkodzhennya-lep-829046/",
-   "x": "Внаслідок падіння уламків ракети 23 грудня у Черкаській області була пошкоджена лінія електропередач.",
-   "d": "2026-12-24T07:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ],
-   "r": [
-    "cherkasy"
    ]
   }
  ]
