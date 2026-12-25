@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:40:59+00:00",
+ "updated": "2026-12-25T05:50:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -418,6 +418,20 @@
  ],
  "items": [
   {
+   "t": "Перемир’я по-російськи: у Запорізькій області за добу четверо постраждалих",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/peremirja-po-rosijski-u-zaporizkij-oblasti-za-dobu-chetvero-postrazhdalikh.html",
+   "x": "Місцева влада отримала понад сотню повідомлень про пошкодження.",
+   "i": "https://zn.ua/img/article/7131/11_main.webp",
+   "d": "2026-12-25T05:43:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
    "t": "Якою буде погода на Закарпатті 25 грудня",
    "s": "Суспільне",
    "u": "https://suspilne.media/uzhhorod/1469812-akou-bude-pogoda-na-zakarpatti-25-grudna-2/",
@@ -453,20 +467,6 @@
    "c": [
     "holovne",
     "ekonomika"
-   ]
-  },
-  {
-   "t": "Попри оголошене різдвяне перемир'я армія РФ завдала понад 500 ударів по Запорізькій області: четверо людей поранені",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1469826-popri-ogolosene-rizdvane-peremira-armia-rf-zavdala-ponad-500-udariv-po-zaporizkij-oblasti-cetvero-ludej-poraneni/",
-   "x": "Упродовж доби, 24 грудня, окупанти завдали понад 500 ударів по території 47 населених пунктах Запорізької області. Внаслідок обстрілів четверо людей дістали поранення",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T05:28:40+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
    ]
   },
   {
@@ -531,21 +531,6 @@
    ]
   },
   {
-   "t": "Головні новини Донецької та Луганської областей 25 грудня — на Різдво",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1469799-golovni-novini-doneckoi-ta-luganskoi-oblastej-25-grudna-na-rizdvo/",
-   "x": "Новини Донбасу: події в Донецькій області 25 грудня 2026 року, ситуація в Луганській області. Обстріли, загиблі, інформація з окупації. Краматорськ, Слов'янськ, Костянтинівка, Дружківка, Добропілля 25.12.2026 — відео…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T05:09:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk",
-    "luhansk"
-   ]
-  },
-  {
    "t": "Скільки окупантів ліквідовано до Різдва: втрати Росії на 25 грудня",
    "s": "24 Канал",
    "u": "https://24tv.ua/vtrati-rosiyi-viyni-25-grudnya-2026-rik-skilki-rosiyan-zaginulo_n3232881",
@@ -555,20 +540,6 @@
    "c": [
     "holovne",
     "viyna"
-   ]
-  },
-  {
-   "t": "Туман і невеликий дощ: прогноз погоди в Миколаївській області 25 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1469735-tuman-i-nevelikij-dos-prognoz-pogodi-v-mikolaivskij-oblasti-25-grudna/",
-   "x": "Прогноз погоди в Миколаївській області на 25 грудня: вранці місцями туман, вдень невеликий дощ і температура +4...+9°C. Вітер північно-східний, 5–10 м/с.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T05:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "mykolaiv"
    ]
   },
   {
@@ -783,27 +754,6 @@
    ]
   },
   {
-   "t": "В Австрії чоловіка оштрафували за голосний ранковий будильник",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469823-v-avstrii-colovika-ostrafuvali-za-golosnij-rankovij-budilnik/",
-   "x": "Чоловіка в Австрії оштрафували на 150 євро через будильник, який він вмикав о п'ятій ранку і звук якого постійно було чутно за межами квартири",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T04:04:16+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "ШІ як атомна бомба, бум на Ozempic і кривавий світ енергоносіїв. Головні бізнес-книги року від FT",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/svit/shtuchniy-intelekt-premiya-ft-ta-ekonomichni-tendenciji-2026-roku-829096/",
-   "x": "Одне з провідних ділових видань світу Financial Times уже 22 роки обирає найкращу бізнес-книгу року. Чому втретє поспіль тріумфувала робота про штучний інтелект?",
-   "d": "2026-12-25T04:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "\"Звізда ясна засіяла\": як родина зі Львова відтворює давню традицію звіздарства – репортаж із майстерні",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/maysternya-zvizd-istoriya-ukrajinskogo-rizdvyanogo-simvolu-319994/",
@@ -814,6 +764,16 @@
    ],
    "r": [
     "lviv"
+   ]
+  },
+  {
+   "t": "ШІ як атомна бомба, бум на Ozempic і кривавий світ енергоносіїв. Головні бізнес-книги року від FT",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/svit/shtuchniy-intelekt-premiya-ft-ta-ekonomichni-tendenciji-2026-roku-829096/",
+   "x": "Одне з провідних ділових видань світу Financial Times уже 22 роки обирає найкращу бізнес-книгу року. Чому втретє поспіль тріумфувала робота про штучний інтелект?",
+   "d": "2026-12-25T04:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -848,6 +808,20 @@
    ]
   },
   {
+   "t": "Попри оголошене різдвяне перемир'я армія РФ завдала понад 500 ударів по Запорізькій області: четверо людей поранені",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1469826-popri-ogolosene-rizdvane-peremira-armia-rf-zavdala-ponad-500-udariv-po-zaporizkij-oblasti-cetvero-ludej-poraneni/",
+   "x": "Упродовж доби, 24 грудня, окупанти завдали понад 500 ударів по території 47 населених пунктах Запорізької області. Внаслідок обстрілів четверо людей дістали поранення",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-25T03:28:40+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
    "t": "Росія взялася за мости через Дніпро: Храпчинський пояснив, що стоїть за ударами",
    "s": "24 Канал",
    "u": "https://24tv.ua/udari-rosiyi-po-mostah-defitsit-raket-do-patriot-poyasnennya_n3232567",
@@ -873,6 +847,21 @@
    ]
   },
   {
+   "t": "Головні новини Донецької та Луганської областей 25 грудня — на Різдво",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1469799-golovni-novini-doneckoi-ta-luganskoi-oblastej-25-grudna-na-rizdvo/",
+   "x": "Новини Донбасу: події в Донецькій області 25 грудня 2026 року, ситуація в Луганській області. Обстріли, загиблі, інформація з окупації. Краматорськ, Слов'янськ, Костянтинівка, Дружківка, Добропілля 25.12.2026 — відео…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-25T03:09:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "luhansk"
+   ]
+  },
+  {
    "t": "Найтепліші привітання з Різдвом 2026: святкові листівки, душевні вірші та проза",
    "s": "24 Канал",
    "u": "https://24tv.ua/traditions24/privitannya-rizdvom-2026-kartinki-virshi-proza-shhob-rozislati_n3231580",
@@ -881,6 +870,20 @@
    "d": "2026-12-25T03:01:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Туман і невеликий дощ: прогноз погоди в Миколаївській області 25 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1469735-tuman-i-nevelikij-dos-prognoz-pogodi-v-mikolaivskij-oblasti-25-grudna/",
+   "x": "Прогноз погоди в Миколаївській області на 25 грудня: вранці місцями туман, вдень невеликий дощ і температура +4...+9°C. Вітер північно-східний, 5–10 м/с.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-25T03:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "mykolaiv"
    ]
   },
   {
@@ -962,6 +965,17 @@
    ]
   },
   {
+   "t": "В Австрії чоловіка оштрафували за голосний ранковий будильник",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1469823-v-avstrii-colovika-ostrafuvali-za-golosnij-rankovij-budilnik/",
+   "x": "Чоловіка в Австрії оштрафували на 150 євро через будильник, який він вмикав о п'ятій ранку і звук якого постійно було чутно за межами квартири",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-25T02:04:16+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Трамп каже, що США допоможуть Україні отримати ракети Patriot",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/25/8069367/",
@@ -1025,17 +1039,6 @@
    ],
    "r": [
     "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Трамп: ми передамо Україні декілька комплексів Patriot",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469820-tramp-mi-peredamo-ukraini-dekilka-kompleksiv-patriot/",
-   "x": "Президент Дональд Трамп заявив, що США передасть Україні найближчим часом декілька ракетних комплексів Patriot, проте оплачувати їх буде НАТО",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T00:47:51+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -1203,6 +1206,17 @@
    ]
   },
   {
+   "t": "Трамп: ми передамо Україні декілька комплексів Patriot",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1469820-tramp-mi-peredamo-ukraini-dekilka-kompleksiv-patriot/",
+   "x": "Президент Дональд Трамп заявив, що США передасть Україні найближчим часом декілька ракетних комплексів Patriot, проте оплачувати їх буде НАТО",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T22:47:51+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Україна щомісяця бере в полон на понад 100 росіян більше, ніж РФ — українців",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/war/ukrajina-shchomisjatsja-bere-v-polon-na-ponad-100-rosijan-bilshe-nizh-rf-ukrajintsiv.html",
@@ -1303,21 +1317,6 @@
    ]
   },
   {
-   "t": "Новий етап «Вівальді», просування біля Великої Новосілки. Фронт на Донеччині та Луганщині 25 грудня 2026 року",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1459605-novij-etap-vivaldi-prosuvanna-bila-velikoi-novosilki-front-na-doneccini-ta-lugansini-25-grudna-2026-roku/",
-   "x": "Хроніка боїв на фронті в Донецькій та Луганській областях, дані Генштабу у грудні 2026, мапа і ситуація на фронті, чи захопили Костянтинівку, що на Покровському напрямку, звільнення біля Лимана — фото, відео, коментарі…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T21:57:02+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk",
-    "luhansk"
-   ]
-  },
-  {
    "t": "Після поразки від Усика зірковий кікбоксер отримав нового суперника",
    "s": "24 Канал",
    "u": "https://fight.24tv.ua/riko-verhoven-yakogo-peremig-oleksandr-usik-znayshov-nastupnogo_n3232667",
@@ -1413,20 +1412,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Головні новини Сум та Сумської області за 24 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1469432-golovni-novini-sum-ta-sumskoi-oblasti-za-24-grudna/",
-   "x": "Головні новини Сум та області за 24 грудня 2026 року. Суспільне Суми збирає оперативну інформацію про події за 24 грудня в текстовому онлайні",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T21:34:45+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
    ]
   },
   {
@@ -1666,20 +1651,6 @@
    "v": 1
   },
   {
-   "t": "У Сумах родини загиблих захисників зібралися на Святвечір на майдані Незалежності",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1469803-u-sumah-rodini-zagiblih-zahisnikiv-zibralisa-na-svatvecir-na-majdani-nezaleznosti/",
-   "x": "У Сумах на майдані Незалежності провели Святвечір у пам'ять про загиблих захисників. Близько 30 родин полеглих воїнів зібралися на спільну молитву",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T20:47:57+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
-   ]
-  },
-  {
    "t": "Путін заявив про намір захопити нові території України та назвав оновлені умови мирної угоди",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/war/putin-zajaviv-pro-namir-zakhopiti-novi-teritoriji-ukrajini-ta-nazvav-onovleni-umovi-mirnoji-uhodi.html",
@@ -1832,20 +1803,6 @@
    ],
    "r": [
     "kyivska"
-   ]
-  },
-  {
-   "t": "У Сумах військові 71-ї бригади роздавали кутю та катали містян на НРК",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1469797-u-sumah-vijskovi-71-i-brigadi-rozdavali-kutu-ta-katali-mistan-na-nrk/",
-   "x": "24 грудня бійці 71-ї аеромобільної бригади привітали сумʼян із Різдвом: роздавали кутю та катали всіх охочих на наземних роботизованих комплексах",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T20:20:05+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
    ]
   },
   {
@@ -2043,6 +2000,21 @@
    ]
   },
   {
+   "t": "Новий етап «Вівальді», просування біля Великої Новосілки. Фронт на Донеччині та Луганщині 25 грудня 2026 року",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1459605-novij-etap-vivaldi-prosuvanna-bila-velikoi-novosilki-front-na-doneccini-ta-lugansini-25-grudna-2026-roku/",
+   "x": "Хроніка боїв на фронті в Донецькій та Луганській областях, дані Генштабу у грудні 2026, мапа і ситуація на фронті, чи захопили Костянтинівку, що на Покровському напрямку, звільнення біля Лимана — фото, відео, коментарі…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T19:57:02+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "luhansk"
+   ]
+  },
+  {
    "t": "💥РАШКИН: Трамп ВЗОРВАЛ обращением по Украине! НЕ ПОВЕРИТЕ, что заявил после НАЧАЛА ПЕРЕМИРИЯ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=pgFESnW2o8k",
@@ -2109,20 +2081,6 @@
    ]
   },
   {
-   "t": "У легіоні «Свобода Росії» розповіли про загиблу напередодні Різдва жительку прикордоння Сумщини",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1469788-u-legioni-svoboda-rosii-rozpovili-pro-zagiblu-zitelku-prikordonna-sumsini/",
-   "x": "Легіон «Свобода Росії» повідомив про загибель 63-річної Валентини Боровик із села Гнилиця через удар КАБу 18 грудня. Вона писала вірші для бійців",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T19:44:31+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
-   ]
-  },
-  {
    "t": "У Києві Малюків-засновників міста переодягли до Різдва та Нового року",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/CULTURE/u-kijevi-maljukiv-zasnovnikiv-mista-pereodjahli-do-rizdva-ta-novoho-roku.html",
@@ -2180,6 +2138,20 @@
    ],
    "r": [
     "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Головні новини Сум та Сумської області за 24 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1469432-golovni-novini-sum-ta-sumskoi-oblasti-za-24-grudna/",
+   "x": "Головні новини Сум та області за 24 грудня 2026 року. Суспільне Суми збирає оперативну інформацію про події за 24 грудня в текстовому онлайні",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T19:34:45+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
    ]
   },
   {
@@ -2365,17 +2337,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Винищувачі Typhoon за цей рік вісім разів злітали в небо, реагуючи на потенційні загрози для Британії — Стрітінг",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469783-vinisuvaci-typhoon-za-cej-rik-visim-raziv-zlitali-v-nebo-reaguuci-na-potencijni-zagrozi-dla-britanii-striting/",
-   "x": "За словми очільника Міноборони Великої Британії Веса Стрітінга, за останні 12 місяців пілоти авіабази Конінгсбі були змушені вісім разів вилітати на чергування на винищувачах Typhoon для патрулювання неба",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T19:07:02+00:00",
-   "c": [
-    "holovne"
-   ]
   },
   {
    "t": "«Воєнкома» із окупованої Луганщини судитимуть за незаконний призов понад 600 людей в армію РФ",
@@ -2619,6 +2580,20 @@
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "У Сумах родини загиблих захисників зібралися на Святвечір на майдані Незалежності",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1469803-u-sumah-rodini-zagiblih-zahisnikiv-zibralisa-na-svatvecir-na-majdani-nezaleznosti/",
+   "x": "У Сумах на майдані Незалежності провели Святвечір у пам'ять про загиблих захисників. Близько 30 родин полеглих воїнів зібралися на спільну молитву",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T18:47:57+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
    ]
   },
   {
@@ -2976,6 +2951,20 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "У Сумах військові 71-ї бригади роздавали кутю та катали містян на НРК",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1469797-u-sumah-vijskovi-71-i-brigadi-rozdavali-kutu-ta-katali-mistan-na-nrk/",
+   "x": "24 грудня бійці 71-ї аеромобільної бригади привітали сумʼян із Різдвом: роздавали кутю та катали всіх охочих на наземних роботизованих комплексах",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T18:20:05+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
+   ]
   },
   {
    "t": "Відключення електрики на Кіровоградщині: яким буде графік на Різдво",
@@ -3637,6 +3626,20 @@
    "v": 1
   },
   {
+   "t": "У легіоні «Свобода Росії» розповіли про загиблу напередодні Різдва жительку прикордоння Сумщини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1469788-u-legioni-svoboda-rosii-rozpovili-pro-zagiblu-zitelku-prikordonna-sumsini/",
+   "x": "Легіон «Свобода Росії» повідомив про загибель 63-річної Валентини Боровик із села Гнилиця через удар КАБу 18 грудня. Вона писала вірші для бійців",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T17:44:31+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
+   ]
+  },
+  {
    "t": "Ці 5 речей роблять ваш дім неймовірно безладним: їх слід прибрати негайно",
    "s": "24 Канал",
    "u": "https://24tv.ua/lifehacks24/shho-pribrati-kvartiri-tsi-rechi-roblyat-yiyi-neohaynoyu_n3231977",
@@ -4110,6 +4113,17 @@
    "x": "У Святвечір напередодні Різдва є традиція приготування 12 пісних страв, які символізують 12 апостолів. Головна з них — кутя. Суспільне розповідає, з чого та як її приготувати",
    "i": "https://cdn4.suspilne.media/images/b8fa59e56a91acd0.png",
    "d": "2026-12-24T17:08:35+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Винищувачі Typhoon за цей рік вісім разів злітали в небо, реагуючи на потенційні загрози для Британії — Стрітінг",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1469783-vinisuvaci-typhoon-za-cej-rik-visim-raziv-zlitali-v-nebo-reaguuci-na-potencijni-zagrozi-dla-britanii-striting/",
+   "x": "За словми очільника Міноборони Великої Британії Веса Стрітінга, за останні 12 місяців пілоти авіабази Конінгсбі були змушені вісім разів вилітати на чергування на винищувачах Typhoon для патрулювання неба",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-24T17:07:02+00:00",
    "c": [
     "holovne"
    ]
@@ -5838,21 +5852,21 @@
    "v": 1
   },
   {
-   "t": "Криптогаманець Trustee Plus блокує гроші користувачів? Що насправді показує статистика",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/kriptogamanec-trustee-plus-blokuye-groshi-koristuvachiv-shcho-naspravdi-pokazuye-statistika-829063/",
-   "d": "2026-12-24T15:15:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Каркасне житло для громад: як LEROY MERLIN Україна та фонд Solidarity зводять будинки й школи за місяці",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/karkasne-zhytlo-dlia-hromad-solidarity-319987/",
    "d": "2026-12-24T15:15:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "Криптогаманець Trustee Plus блокує гроші користувачів? Що насправді показує статистика",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/kriptogamanec-trustee-plus-blokuye-groshi-koristuvachiv-shcho-naspravdi-pokazuye-statistika-829063/",
+   "d": "2026-12-24T15:15:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -15152,20 +15166,6 @@
    "d": "2026-12-24T07:18:07+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "У Києві тривають екстрені відключення світла — ДТЕК",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1469437-u-kievi-trivaut-ekstreni-vidklucenna-svitla-dtek/",
-   "x": "Сьогодні у Києві, 24 грудня, тривають екстрені відключення електроенергії. Стабілізаційні графіки не діють. Такі обмеження запровадили від учора, внаслідок масованої російської атаки",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T07:15:55+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
    ]
   }
  ]
