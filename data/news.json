@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:20:43+00:00",
+ "updated": "2026-12-25T16:31:01+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -267,7 +267,7 @@
      "u": "https://24tv.ua/economy/ru/granty-dlja-ukrainy-na-kakie-jekologicheskie-proekty-budut-napravleny-sredstva-vsemirnogo-banka_n3233026"
     }
    ],
-   "d": "2026-12-25T15:54:25+00:00"
+   "d": "2026-12-25T15:54:00+00:00"
   },
   {
    "t": "Трамп підпише закон про обмеження експорту чипів до Китаю, у Пекіні пригрозили контрзаходами",
@@ -345,6 +345,27 @@
    "d": "2026-12-24T17:51:00+00:00"
   },
   {
+   "t": "Кабмін спрямував 965 млн грн на житло для 370 ветеранів і родин загиблих Захисників",
+   "u": "https://zn.ua/ukr/UKRAINE/kabmin-sprjamuvav-965-mln-hrn-na-zhitlo-dlja-370-veteraniv-i-rodin-zahiblikh-zakhisnikiv.html",
+   "i": "https://zn.ua/img/article/7132/33_main.webp",
+   "n": 3,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/UKRAINE/kabmin-sprjamuvav-965-mln-hrn-na-zhitlo-dlja-370-veteraniv-i-rodin-zahiblikh-zakhisnikiv.html"
+    },
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/power/derzhavni-vitrati-965-mln-grn-kompensaciy-na-zhitlo-dlya-veteraniv-829107/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1470023-urad-napraviv-965-miljoniv-griven-kompensacii-na-pridbanna-zitla-veteranam-i-rodinam-zagiblih-vijskovih-koreckij/"
+    }
+   ],
+   "d": "2026-12-25T16:29:45+00:00"
+  },
+  {
    "t": "Летіла прямо на склад зі зброєю: у ВПС Фінляндії пояснили збиття російської ракети",
    "u": "https://24tv.ua/vps-finlyandiyi-poyasnili-zbittya-rosiyskoyi-raketi-yaka-letila_n3233226",
    "i": "https://24tv.ua/resources/photos/news/202612/3233226.jpg?v=1798214898000&w=1200&h=675&fit=cover",
@@ -385,30 +406,35 @@
     }
    ],
    "d": "2026-12-25T16:07:46+00:00"
-  },
-  {
-   "t": "У Бельгії попередили про загрозу диверсій проти оборонних компаній",
-   "u": "https://24tv.ua/belgiyi-poperedili-153-oboronni-kompaniyi-pro-zagrozu-pidpaliv_n3233197",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233197.jpg?v=1798211944000&w=1200&h=675&fit=cover",
-   "n": 3,
-   "l": [
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/belgiyi-poperedili-153-oboronni-kompaniyi-pro-zagrozu-pidpaliv_n3233197"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/25/8069398/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/25/7252806/"
-    }
-   ],
-   "d": "2026-12-25T15:25:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Кабмін спрямував 965 млн грн на житло для 370 ветеранів і родин загиблих Захисників",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/kabmin-sprjamuvav-965-mln-hrn-na-zhitlo-dlja-370-veteraniv-i-rodin-zahiblikh-zakhisnikiv.html",
+   "x": "Найбільші субвенції отримають Київська, Львівська та Вінницька області й столиця.",
+   "i": "https://zn.ua/img/article/7132/33_main.webp",
+   "d": "2026-12-25T16:29:45+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "lviv",
+    "vinnytsia"
+   ]
+  },
+  {
+   "t": "Президент ФІФА Інфантіно зробив чергову ганебну заяву на користь росіян",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/SPORT/prezident-fifa-infantino-zrobiv-cherhovu-hanebnu-zajavu-na-korist-rosijan.html",
+   "x": "Функціонер висловив підтримку РФ.",
+   "i": "https://zn.ua/img/article/7132/35_main.webp",
+   "d": "2026-12-25T16:29:19+00:00",
+   "c": [
+    "statti"
+   ]
+  },
   {
    "t": "У Львові на різдвяні свята організували обіди для людей у потребі",
    "s": "Суспільне",
@@ -460,6 +486,30 @@
    ],
    "r": [
     "cherkasy"
+   ]
+  },
+  {
+   "t": "😮У Росії ПОЧАВСЯ АПОКАЛІПСИС! ТИСЯЧІ росіян без СВІТЛА, ВОДИ і ТЕПЛА. Почалися сутички. Там пекло",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=dBEvLgdSP2k",
+   "x": "У заполярному російському місті Дудінка, де понад 19 тисяч жителів третю добу не мають електрики, води та опалення. Повідомляється, що є загиблі. 24 грудня до Дудінки з Норильська, розташованого за 90 кілометрів…",
+   "i": "https://i1.ytimg.com/vi/dBEvLgdSP2k/hqdefault.jpg",
+   "d": "2026-12-25T16:15:40+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
+   "t": "У Фінляндії показали фото з місця падіння збитої російської ракети",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/25/8069449/",
+   "x": "Прикордонна служба Фінляндії опублікувала фотографію місця, де в середу впала збита російська ракета Х-101 у Пюхяярві.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/6/984503/e6f25e83d50399c02c208bf56785ac6d.jpeg",
+   "d": "2026-12-25T16:14:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
    ]
   },
   {
@@ -669,20 +719,6 @@
    ]
   },
   {
-   "t": "На Хмельниччині чоловіка підозрюють у побитті людини",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/khmelnytskiy/1470067-na-hmelniccini-colovika-pidozruut-u-pobitti-ludini/",
-   "x": "Правоохоронці оголосили підозру чоловікові, який, за даними слідства, під час сварки побив 26-річного місцевого жителя Нетішина, що на Хмельниччині. Медики діагностували у нього перелом",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T16:01:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "khmelnytskyi"
-   ]
-  },
-  {
    "t": "Майже мільярд гривень на житло для ветеранів: хто отримає компенсацію",
    "s": "24 Канал",
    "u": "https://24tv.ua/realestate24/zhitlo-dlya-veteraniv-2027-kabmin-vidiliv-965-mln-grn-kompensatsiyi_n3233220",
@@ -704,6 +740,20 @@
     "holovne",
     "vazhlyve",
     "viyna"
+   ]
+  },
+  {
+   "t": "На Хмельниччині чоловіка підозрюють у побитті людини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/khmelnytskiy/1470067-na-hmelniccini-colovika-pidozruut-u-pobitti-ludini/",
+   "x": "Правоохоронці оголосили підозру чоловікові, який, за даними слідства, під час сварки побив 26-річного місцевого жителя Нетішина, що на Хмельниччині. Медики діагностували у нього перелом",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-25T16:01:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "khmelnytskyi"
    ]
   },
   {
@@ -800,7 +850,7 @@
    "u": "https://zn.ua/ukr/UKRAINE/ukrajina-otrimala-ponad-1-4-mlrd-vid-svitovoho-banku-za-pidtrimki-japoniji.html",
    "x": "Гроші допоможуть профінансувати освіту, медицину, соціальну підтримку та забезпечити стабільну роботу залізничного сектору.",
    "i": "https://zn.ua/img/article/7132/15_main.webp",
-   "d": "2026-12-25T15:54:25+00:00",
+   "d": "2026-12-25T15:54:00+00:00",
    "c": [
     "statti"
    ]
@@ -985,6 +1035,17 @@
    ]
   },
   {
+   "t": "Учасник двох Олімпіад загадково помер у 28 років",
+   "s": "24 Канал",
+   "u": "https://sportnews.24tv.ua/klarens-munyayi-uchasnik-dvoh-olimpiad-pomer-28-richnomu-vitsi_n3233207",
+   "x": "У 28-річному віці пішов із життя відомий південноафриканський бігун Кларенс Муньяї. Причини смерті спортсмена наразі невідомі.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233207.jpg?v=1798212709000&w=1200&h=675&fit=cover",
+   "d": "2026-12-25T15:35:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Учні та вчителі вінницького ліцею №31 передали автомобіль військовим на Покровський напрямок",
    "s": "Суспільне",
    "u": "https://suspilne.media/vinnytsia/1469917-ucni-ta-vciteli-vinnickogo-liceu-no31-peredali-avtomobil-vijskovim-na-pokrovskij-napramok/",
@@ -997,17 +1058,6 @@
    "r": [
     "vinnytsia",
     "donetsk"
-   ]
-  },
-  {
-   "t": "Учасник двох Олімпіад загадково помер у 28 років",
-   "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/klarens-munyayi-uchasnik-dvoh-olimpiad-pomer-28-richnomu-vitsi_n3233207",
-   "x": "У 28-річному віці пішов із життя відомий південноафриканський бігун Кларенс Муньяї. Причини смерті спортсмена наразі невідомі.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233207.jpg?v=1798212709000&w=1200&h=675&fit=cover",
-   "d": "2026-12-25T15:35:00+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -1261,20 +1311,6 @@
    "v": 1
   },
   {
-   "t": "На Ковельщині водійка наїхала в гаражі на неповнолітнього та жінку: хлопець загинув",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1470011-na-kovelsini-vodijka-naihala-v-garazi-na-nepovnolitnogo-ta-zinku-hlopec-zaginuv/",
-   "x": "На Волині судили водійку за ДТП у гаражі на Ковельщині. Жінка не мала водійського посвідчення, заїжджаючи на оглядову яму, наїхала на дитину та жінку. Неповнолітній загинув. Подробиці справи",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T15:15:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
-   ]
-  },
-  {
    "t": "Близько 70 суббоєприпасів: у Києві на кладовищі знайшли уламки ракети",
    "s": "24 Канал",
    "u": "https://24tv.ua/kiyevi-kladovishhi-viyavili-ulamki-rosiyskoyi-raketi-kasetni_n3233191",
@@ -1301,6 +1337,20 @@
    ],
    "r": [
     "lviv"
+   ]
+  },
+  {
+   "t": "На Ковельщині водійка наїхала в гаражі на неповнолітнього та жінку: хлопець загинув",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1470011-na-kovelsini-vodijka-naihala-v-garazi-na-nepovnolitnogo-ta-zinku-hlopec-zaginuv/",
+   "x": "На Волині судили водійку за ДТП у гаражі на Ковельщині. Жінка не мала водійського посвідчення, заїжджаючи на оглядову яму, наїхала на дитину та жінку. Неповнолітній загинув. Подробиці справи",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-25T15:15:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
    ]
   },
   {
@@ -1430,17 +1480,6 @@
    ]
   },
   {
-   "t": "«Коли азовців немає в обмінах, опускаються руки»: як родина бійця п'ятий рік чекає на повернення сина з полону",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1467692-koli-azovciv-nemae-v-obminah-opuskautsa-ruki-ak-rodina-bijca-patij-rik-cekae-na-povernenna-sina-z-polonu/",
-   "x": "Вадим Безуглий уже 55 місяців у російському полоні. Його батько Сергій розповів про сина, листи з неволі, болісне очікування та віру в його повернення",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T15:02:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Німеччина готується до війни, але приховує це від громадян, – Die Welt",
    "s": "24 Канал",
    "u": "https://24tv.ua/nimechchina-gotuyetsya-do-mozhlivogo-napadu-rosiyi-boyitsya-nalyakati_n3233182",
@@ -1461,6 +1500,17 @@
    "c": [
     "holovne",
     "ekonomika"
+   ]
+  },
+  {
+   "t": "«Коли азовців немає в обмінах, опускаються руки»: як родина бійця п'ятий рік чекає на повернення сина з полону",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1467692-koli-azovciv-nemae-v-obminah-opuskautsa-ruki-ak-rodina-bijca-patij-rik-cekae-na-povernenna-sina-z-polonu/",
+   "x": "Вадим Безуглий уже 55 місяців у російському полоні. Його батько Сергій розповів про сина, листи з неволі, болісне очікування та віру в його повернення",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-25T15:02:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -15255,53 +15305,6 @@
    ],
    "r": [
     "rivne"
-   ]
-  },
-  {
-   "t": "Fozzy Group змінює модель управління бізнесом",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/fozzy-group-zminyuye-model-upravlinnya-biznesom-829084/",
-   "x": "Fozzy Group впроваджує нову модель управління: формує керуючу компанію, яка координуватиме роботу 40 бізнесів групи.",
-   "d": "2026-12-24T15:35:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "Згадати, як було вдома: бойова медикиня з Волині готує різдвяну вечерю для побратимів",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1469609-zgadati-ak-bulo-vdoma-bojova-medikina-z-volini-gotue-rizdvanu-veceru-dla-pobratimiv/",
-   "x": "Волонтерка, бойова медикиня та мати чотирьох дітей Альона Максименко готує різдвяну вечерю для побратимів на фронті. Для цього приймає посилки, заготовила та заморозила кілька страв, придбала дідуха",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T15:35:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
-   ]
-  },
-  {
-   "t": "Железняк пояснив, що робив з Арахамією в офісі НАБУ",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/24/8069334/",
-   "x": "Обговорили законопроєкти, зміни до бюджету та декларації правоохоронців. Про зарплати депутатів у конвертах не йшлося.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/0/983856/f0063847ba4cc5a7f097c2a34e5f6333.jpeg",
-   "d": "2026-12-24T15:34:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Нідерланди заборонили розумні окуляри Meta: де ще розглядають обмеження",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/TECHNOLOGIES/niderlandi-zaboronili-rozumni-okuljari-meta-de-shche-rozhljadajut-obmezhennja.html",
-   "x": "Компанії загрожує штраф до 10 мільйонів євро.",
-   "i": "https://zn.ua/img/article/7130/7_main.webp",
-   "d": "2026-12-24T15:32:21+00:00",
-   "c": [
-    "statti"
    ]
   }
  ]
