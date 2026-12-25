@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:50:42+00:00",
+ "updated": "2026-12-25T14:01:17+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -295,31 +295,6 @@
    "d": "2026-12-24T22:18:57+00:00"
   },
   {
-   "t": "Шість боєздатних і чотири на запчастини: міністр оборони Бельгії підписав угоду про передачу Україні десяти F-16",
-   "u": "https://zn.ua/ukr/europe/shist-bojezdatnikh-i-chotiri-na-zapchastini-ministr-oboroni-belhiji-pidpisav-uhodu-pro-peredachu-ukrajini-desjati-f-16.html",
-   "i": "https://zn.ua/img/article/7130/55_main.webp",
-   "n": 4,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/europe/shist-bojezdatnikh-i-chotiri-na-zapchastini-ministr-oboroni-belhiji-pidpisav-uhodu-pro-peredachu-ukrajini-desjati-f-16.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1469704-u-belgii-pidpisali-dokument-pro-peredacu-ukraini-10-vinisuvaciv-f-16/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/24/8069312/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/24/7252791/"
-    }
-   ],
-   "d": "2026-12-24T18:58:17+00:00"
-  },
-  {
    "t": "У Києві чоловік в магазині підірвав гранту: його затримали, є постраждалі",
    "u": "https://www.pravda.com.ua/news/2026/12/24/8069349/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/6/983916/360280f4c8d57b5b449018bd52ce97a5.jpeg",
@@ -406,9 +381,99 @@
     }
    ],
    "d": "2026-12-25T08:24:00+00:00"
+  },
+  {
+   "t": "Маск звинуватив Україну у порушенні правил використання Starlink",
+   "u": "https://24tv.ua/geopolitics/starlink-ukrayini-mask-nazvav-kongresmena-panettu-zradnikom-cherez_n3232903",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232903.jpg?v=1798183038000&w=1200&h=675&fit=cover",
+   "n": 3,
+   "l": [
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/geopolitics/starlink-ukrayini-mask-nazvav-kongresmena-panettu-zradnikom-cherez_n3232903"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1469821-mask-zaaviv-so-ukraina-svidomo-porusila-umovi-vikoristanna-starlink-na-fronti/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/25/8069364/"
+    }
+   ],
+   "d": "2026-12-25T07:19:58+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Трампа може зупинити лише страх: республіканець пояснив, що зміниться з 3 січня",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/impichment-trampa-shho-mozhe-zminitisya-pislya-3-sichnya-2027_n3233109",
+   "x": "Республіканець Борис Пінкус в ексклюзивному інтерв'ю 24 Каналу пояснив причини тиску Трампа на Україну, оцінив перспективи імпічменту та розслідувань у Конгресі після 3 січня. Він також розповів про роль Європи та…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233109.jpg?v=1798206598000&w=1200&h=675&fit=cover",
+   "d": "2026-12-25T14:01:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Коли Різдво йде не за планом: 3 дотепні комедії про сімейні застілля та дивних родичів",
+   "s": "24 Канал",
+   "u": "https://kino.24tv.ua/smishni-rizdvyani-komediyi-pro-rodichiv-dobirka-filmiv-pro-nevdali_n3231856",
+   "x": "Ці смішні стрічки допоможуть із гумором поглянути на передсвятковий хаос та вкотре переконатися, що ваша сім'я – просто взірець спокою.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3231856.jpg?v=1798033122000&w=1200&h=675&fit=cover",
+   "d": "2026-12-25T14:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У собак є 5 типів особистості – який у вашого?",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/yak-zrozumiti-yakiy-tip-osobistosti-u-sobaki-319927/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/4/5/153963/45d9c7f7e8d6279d2a6cac2bb91c39bc.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-25T14:00:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
+   "t": "\"Темрява – це холод\": Папа Лев XIV на Різдво згадав про страждання дітей в Україні",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/papa-lev-xiv-zgadav-pro-strazhdannya-ditey-ukrayini-podrobitsi_n3233151",
+   "x": "Папа Лев XIV 25 грудня звернув увагу на гуманітарні наслідки збройних конфліктів у різних куточках світу. Він наголосив на стражданнях дітей від холоду та насильства в Україні, секторі Гази та Судані.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233151.jpg?v=1798207081000&w=1200&h=675&fit=cover",
+   "d": "2026-12-25T13:58:38+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Одразу 4 лідери Динамо можуть продовжити кар'єру в іншому клубі",
+   "s": "24 Канал",
+   "u": "https://sportnews.24tv.ua/gravtsi-dinamo-trener-kendzorek-nazvav-chotiroh-kandidativ-transfer_n3233147",
+   "x": "Наставник київського Динамо Мацей Кендзьорек розповів про інтерес закордонних команд до футболістів столичного клубу. Польський фахівець виокремив 4 гравців, які привернули увагу представників інших чемпіонатів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233147.jpg?v=1798206670000&w=1200&h=675&fit=cover",
+   "d": "2026-12-25T13:55:00+00:00",
+   "c": [
+    "holovne",
+    "sport"
+   ]
+  },
+  {
+   "t": "Імпорт сталі з Китаю: чому дешева продукція знищує промисловість Британії",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/economy/import-stali-kitayu-yak-desheviy-metal-znishhuye-robochi-mistsya_n3233141",
+   "x": "Світовий ринок металу знову опинився під колосальним тиском через агресивну торговельну експансію зі Сходу. Попри запровадження захисних бар'єрів, місцеві виробники б'ють на сполох через загрозу виживанню цілої галузі.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233141.jpg?v=1798205855000&w=1200&h=675&fit=cover",
+   "d": "2026-12-25T13:54:00+00:00",
+   "c": [
+    "holovne",
+    "ekonomika"
+   ]
+  },
   {
    "t": "Срібло на різдвяному столі: навіщо британці ховають монети у святкових стравах",
    "s": "24 Канал",
@@ -2333,8 +2398,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3233050.jpg?v=1798196671000&w=1200&h=675&fit=cover",
    "d": "2026-12-25T11:19:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -2418,8 +2483,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3233055.jpg?v=1798196409000&w=1200&h=675&fit=cover",
    "d": "2026-12-25T11:15:00+00:00",
    "c": [
-    "holovne",
-    "ekonomika"
+    "ekonomika",
+    "holovne"
    ]
   },
   {
@@ -2611,8 +2676,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3233045.jpg?v=1798195861000&w=1200&h=675&fit=cover",
    "d": "2026-12-25T11:03:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -15168,80 +15233,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Міністр оборони Бельгії підписав документи про передачу Україні десяти F-16",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/24/7252791/",
-   "x": "Міністр оборони Бельгії Тео Франкен підписав угоду про передачу винищувачів F-16 Україні.",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/b/3b4cf10---16.jpg",
-   "d": "2026-12-24T13:51:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "Не намагайтеся втекти: як уникнути травмувань внаслідок вибухової хвилі",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/yak-vberegtisya-vid-vibuhovoji-hvili-algoritm-diy-308938/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/1/2/100131/123fcf10924a94a743262e265d2dcf59.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-24T13:50:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
-   "t": "В Одесі готують до відкриття новий бювет на вулиці Академіка Сахарова",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1469694-v-odesi-gotuut-do-vidkritta-novij-buvet-na-vulici-akademika-saharova/",
-   "x": "В Одесі на вулиці Академіка Сахарова, 32, готують до відкриття новий бювет з артезіанською свердловиною. Він розрахований на 400–500 відвідувачів щодня",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T13:49:18+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "odesa"
-   ]
-  },
-  {
-   "t": "Лише 10% українців активно святкуватимуть зимові свята цього року, 27% робитимуть це стримано – опитування Kantar",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1257633.html",
-   "x": "Опитані українці розділилися в очікуваннях зимових свят – 38% ставляться до них спокійно, 27% чекають на свята, але планують святкувати скромно, 10% дуже чекають та святкуватимуть активно, йдеться в результатах…",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2021/12/dZyt1EgVnaxK.jpg",
-   "d": "2026-12-24T13:48:04+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "«Збираємося сім'єю, готуємо смачні страви, колядуємо». Коли дніпряни святкують Різдво та яких традицій дотримуються",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1469589-zbiraemosa-simeu-gotuemo-smacni-stravi-koladuemo-koli-dniprani-svatkuut-rizdvo-ta-akih-tradicij-dotrimuutsa/",
-   "x": "25 грудня, 7 січня чи два рази? Суспільне запитало жителів Дніпра, яку дату святкування Різдва вони обрали та які різдвяні традиції зберігають у родинах",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T13:47:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
-   ]
-  },
-  {
-   "t": "У Львові курсуватиме різдвяний трамвай: на якому маршруті його можна зустріти",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lviv/1469687-u-lvovi-kursuvatime-rizdvanij-tramvaj-na-akomu-marsruti-jogo-mozna-zustriti/",
-   "x": "У Львові 24 грудня запустили різдвяний трамвай. Святковий вагон № 1184 курсуватиме за маршрутом № 1 до 1 січня 2027 року. Де відстежувати його рух онлайн.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T13:46:25+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "lviv"
    ]
   }
  ]
