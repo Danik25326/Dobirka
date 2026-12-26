@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:10:43+00:00",
+ "updated": "2026-12-26T04:20:41+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -158,11 +158,19 @@
  ],
  "top": [
   {
-   "t": "Міністр оборони Польщі назвав російську ракету над Фінляндією сигналом для всього НАТО",
-   "u": "https://zn.ua/ukr/WORLD/ministr-oboroni-polshchi-nazvav-rosijsku-raketu-nad-finljandijeju-sihnalom-dlja-vsoho-nato.html",
-   "i": "https://zn.ua/img/article/7132/77_main.webp",
-   "n": 5,
+   "t": "Російська ракета над Фінляндією є сигналом для всього НАТО — міністр оборони Польщі",
+   "u": "https://suspilne.media/1470149-rosijska-raketa-nad-finlandieu-e-signalom-dla-vsogo-nato-ministr-oboroni-polsi/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 6,
    "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1470149-rosijska-raketa-nad-finlandieu-e-signalom-dla-vsogo-nato-ministr-oboroni-polsi/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/ministr-oboroni-polshhi-kosinyak-kamish-vidreaguvav-rosiysku_n3233355"
+    },
     {
      "s": "ZN.UA",
      "u": "https://zn.ua/ukr/WORLD/ministr-oboroni-polshchi-nazvav-rosijsku-raketu-nad-finljandijeju-sihnalom-dlja-vsoho-nato.html"
@@ -176,15 +184,11 @@
      "u": "https://interfax.com.ua/news/general/1258126.html"
     },
     {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/rosiyska-raketa-nad-finlyandiyeyu-ryutte-vistupiv-iz-zayavoyu_n3233163"
-    },
-    {
      "s": "Європейська правда",
      "u": "https://www.eurointegration.com.ua/news/2026/12/25/7252819/"
     }
    ],
-   "d": "2026-12-26T03:32:00+00:00"
+   "d": "2026-12-26T04:18:58+00:00"
   },
   {
    "t": "Російський військовий літак міг порушити повітряний простір Фінляндії 25 грудня – Міноборони",
@@ -417,6 +421,42 @@
   }
  ],
  "items": [
+  {
+   "t": "Російська ракета над Фінляндією є сигналом для всього НАТО — міністр оборони Польщі",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470149-rosijska-raketa-nad-finlandieu-e-signalom-dla-vsogo-nato-ministr-oboroni-polsi/",
+   "x": "Міністр оборони Косіняк-Камиш заявив про повну солідарність із Фінляндією. За його словами, Польща очікує підтримки союзників і готова допомагати іншим",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T04:18:58+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У Вінниці зафіксували пошкодження житлових будинків після атаки РФ",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/vinnytsia/1470150-u-vinnici-zafiksuvali-poskodzenna-zitlovih-budinkiv-pisla-ataki-rf/",
+   "x": "У Вінниці після російської атаки пошкоджений житловий сектор в одному з мікрорайонів громади. На місці працюють відповідні служби. За попередніми даними, інформації про травмованих не надходило. Дані уточнюють",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T04:18:34+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "vinnytsia"
+   ]
+  },
+  {
+   "t": "Сигнал для всього Альянсу, – польський міністр оборони про російську ракету над Фінляндією",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ministr-oboroni-polshhi-kosinyak-kamish-vidreaguvav-rosiysku_n3233355",
+   "x": "Російська ракета над Фінляндією стала викликом для всіх країн НАТО. Владислав Косіняк-Камиш заявив про необхідність спільної відповіді та висловив солідарність Гельсінкі.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233355.jpg?v=1798258165000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T04:15:31+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Головні новини Донецької та Луганської областей 26 грудня 2026 року",
    "s": "Суспільне",
@@ -2210,6 +2250,20 @@
    ]
   },
   {
+   "t": "Київ відновив 88% пошкоджених обстрілами будинків",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kyiv/1466750-kiiv-vidnoviv-88-poskodzenih-obstrilami-budinkiv/",
+   "x": "У Києві відновили 88% багатоквартирних будинків, пошкоджених від початку повномасштабної війни. Ще на 563 будинках тривають роботи. Цього року на відновлення житла місто передбачило понад 1,5 млрд грн",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-25T19:38:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
    "t": "«Використовують паузу для накопичення сил»: яка ситуація на Запорізькому напрямку під час різдвяного перемир'я",
    "s": "Суспільне",
    "u": "https://suspilne.media/zaporizhzhia/1470130-vikoristovuut-pauzu-dla-nakopicenna-sil-aka-situacia-na-zaporizkomu-napramku-pid-cas-rizdvanogo-peremira/",
@@ -3379,7 +3433,6 @@
    "t": "Сікорський привітав Україну з Різдвом і подякував українським військовим",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/25/8069458/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/3/43a13b0-0c6b49f1b8097f5547574f0360a36872.jpg",
    "d": "2026-12-25T17:51:00+00:00",
    "c": [
     "holovne",
@@ -3503,24 +3556,9 @@
    "v": 1
   },
   {
-   "t": "Київ відновив 88% пошкоджених обстрілами будинків",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1466750-kiiv-vidnoviv-88-poskodzenih-obstrilami-budinkiv/",
-   "x": "У Києві відновили 88% багатоквартирних будинків, пошкоджених від початку повномасштабної війни. Ще на 563 будинках тривають роботи. Цього року на відновлення житла місто передбачило понад 1,5 млрд грн",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T17:38:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
    "t": "Король Британії у різдвяному зверненні застеріг від загроз, пов'язаних з ШІ",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/25/8069457/",
-   "i": "https://img.eurointegration.com.ua/images/doc/a/2/a27dead-screenshot-2026-12-25-191742.png",
    "d": "2026-12-25T17:37:00+00:00",
    "c": [
     "holovne",
@@ -3956,7 +3994,6 @@
    "t": "У Німеччині в результаті вибуху в житловому будинку постраждали 10 людей",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/25/8069453/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/6/361301a-dpa-com-261225-936-182281-jpg.png",
    "d": "2026-12-25T16:56:00+00:00",
    "c": [
     "holovne",
@@ -15242,44 +15279,6 @@
     "sport",
     "holovne"
    ]
-  },
-  {
-   "t": "У Києві 2100 будинків залишаються без тепла після атаки РФ: де розгортають пункти незламності",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1469807-u-kievi-2100-budinkiv-zalisautsa-bez-tepla-pisla-ataki-rf-u-kmda-rozpovili-de-rozgortaut-punkti-nezlamnosti/",
-   "x": "Без тепла залишаються 2100 багатоквартирних будинків на лівому березі (Березняки і Русанівка), у частині Печерського, Голосіївського та Соломʼянського районів міста",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-24T21:03:38+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Капитуляция Ваньки из Ростова | Чат рулетка",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=fhVyEasp7dg",
-   "x": "Підпишись на соціальні мереж і будь в курсі нових відео та ефірів: @Mykhailo_Medvediev t.me/medvedievmykhailo instagram.com/mykhailo.m95 Патреон: https://patreon.com/projects5 Долучайтеся до збору на рації для ЗСУ…",
-   "i": "https://i3.ytimg.com/vi/fhVyEasp7dg/hqdefault.jpg",
-   "d": "2026-12-24T21:00:29+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "⚡️Эти слова ГАЛКИНА ВЫВЕЛИ Путина из себя. МАКАРЕВИЧ сорвался: ЖЁСТКО ОТВЕТИЛ россиянам",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=tdPUtsEg2qA",
-   "x": "Максим Галкин, который пародировал Владимира Путина в разрешённых Кремлём рамках, после 24 февраля 2022 года открыто выступил против войны России против Украины. Лидер группы \"Машина времени\" Андрей Макаревич жёстко о…",
-   "i": "https://i1.ytimg.com/vi/tdPUtsEg2qA/hqdefault.jpg",
-   "d": "2026-12-24T21:00:24+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
   }
  ]
 }
