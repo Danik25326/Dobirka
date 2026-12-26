@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:20:59+00:00",
+ "updated": "2026-12-26T15:31:03+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -332,31 +332,6 @@
    "d": "2026-12-25T19:21:00+00:00"
   },
   {
-   "t": "Фінляндія збила над своєю територією ймовірно російську крилату ракету Х-101 — Стубб",
-   "u": "https://suspilne.media/1469996-finlandia-zbila-nad-svoeu-teritorieu-jmovirno-rosijsku-krilatu-raketu-h-101-stubb/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1469996-finlandia-zbila-nad-svoeu-teritorieu-jmovirno-rosijsku-krilatu-raketu-h-101-stubb/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/25/8069414/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1257976.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/geopolitics/ymovirno-zapushhena-litaka-h-101-nad-finlyandiyeyu-zbili-rosiysku_n3233083"
-    }
-   ],
-   "d": "2026-12-25T12:44:46+00:00"
-  },
-  {
    "t": "У Румунії зафіксували понад 10 землетрусів упродовж двох днів",
    "u": "https://suspilne.media/1470276-u-rumunii-zafiksuvali-ponad-10-zemletrusiv-uprodovz-dvoh-dniv/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -418,9 +393,44 @@
     }
    ],
    "d": "2026-12-26T09:54:40+00:00"
+  },
+  {
+   "t": "Британія заборонить нелегальним гральним компаніям спонсорувати спортивні клуби",
+   "u": "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/",
+   "i": "https://img.eurointegration.com.ua/images/doc/a/7/a7263fd------------.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Економічна правда",
+     "u": "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/26/8069484/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/26/7252834/"
+    }
+   ],
+   "d": "2026-12-26T09:20:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Тимчасові переправи через Дніпро будують в Запоріжжі замість пошкоджених мостів – прем'єр",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1258244.html",
+   "x": "Прем'єр-міністр України Сергій Корецький повідомив про будівництво тимчасових переправ в місті Запоріжжя через річку Дніпро замість пошкоджених обстрілами мостів.",
+   "d": "2026-12-26T15:23:23+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro",
+    "zaporizhzhia"
+   ]
+  },
   {
    "t": "Як розпізнати насильство й куди звертатися по допомогу: у громаді на Дніпропетровщині запустили кампанію «Запитай»",
    "s": "Суспільне",
@@ -450,6 +460,18 @@
    ]
   },
   {
+   "t": "⚡️ШЕЙТЕЛЬМАН: Слит ТАЙНЫЙ РАЗГОВОР Зеленского с Трампом! Путин СОБРАЛ СОВЕЩАНИЕ. Перемирие СОРВАЛИ",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=A_Cloniw5f8",
+   "x": "Перед рождественским перемирием Зеленский попросил Трампа повлиять на Путина, чтобы тот не обстреливал Украину. Но Путин всё же нанёс удар. Президент США в ответ заявил, что сделал всё, что мог. Тем временем сам…",
+   "i": "https://i2.ytimg.com/vi/A_Cloniw5f8/hqdefault.jpg",
+   "d": "2026-12-26T15:15:09+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
    "t": "Державний викуп зерна, 100% бронювання та пільгові кредити: що влада пообіцяла бізнесу",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/ECONOMICS/derzhavnij-vikup-zerna-100-bronjuvannja-ta-pilhovi-krediti-shcho-vlada-poobitsjala-biznesu.html",
@@ -464,7 +486,8 @@
    "t": "Сили оборони уразили пункт управління БпЛА й ретранслятор MESH-мережі РФ",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069534/",
-   "x": "Генштаб ЗСУ повідомив про ураження пункту управління БпЛА на окупованій Херсонщині та ретранслятора MESH-мережі у Брянській області РФ.",
+   "x": "Генштаб ЗСУ повідомив про ураження пункту управління безпілотників у Херсонській області та ретранслятора MESH-мережі у Брянській області РФ.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/3/984942/2316aaf79f0e156132214032ee2346ad.jpeg",
    "d": "2026-12-26T15:14:00+00:00",
    "c": [
     "holovne"
@@ -614,15 +637,6 @@
    ]
   },
   {
-   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
-   "d": "2026-12-26T15:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Від запорожця з люлькою до Діда Мороза на ракеті: історія України в різдвяних листівках",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/CULTURE/vid-zaporozhtsja-z-ljulkoju-do-dida-moroza-na-raketi-istorija-ukrajini-v-rizdvjanikh-listivkakh.html",
@@ -630,6 +644,15 @@
    "d": "2026-12-26T15:00:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
+   "d": "2026-12-26T15:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -662,6 +685,7 @@
    "t": "Польські повітряні сили перехопили літак-розвідник РФ над міжнародними водами",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069532/",
+   "i": "https://img.eurointegration.com.ua/images/doc/0/0/00014c1-had3sjkxaaafpla.png",
    "d": "2026-12-26T14:53:00+00:00",
    "c": [
     "holovne",
@@ -1055,20 +1079,6 @@
    ]
   },
   {
-   "t": "Брав участь в авіапроривах на «Азовсталь». У Дніпрі відкрили меморіальну дошку Герою України Назару Боровицькому",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1470289-brav-ucast-v-aviaprorivah-na-azovstal-u-dnipri-vidkrili-memorialnu-dosku-gerou-ukraini-nazaru-borovickomu/",
-   "x": "У Дніпрі встановили меморіальну дошку майору Головного управління розвідки Назару Боровицькому. Воїн боронив Київщину, а також брав участь в авіаційних місіях з доставки допомоги та евакуації поранених із «Азовсталі»",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T14:25:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
-   ]
-  },
-  {
    "t": "Усик дав пораду Джейку Полу після важкого нокауту в Дубаї",
    "s": "24 Канал",
    "u": "https://fight.24tv.ua/usik-zvernuvsya-do-dzheyka-pola-pislya-porazki-dav-yomu-poradu_n3233277",
@@ -1091,6 +1101,20 @@
    ]
   },
   {
+   "t": "Брав участь в авіапроривах на «Азовсталь». У Дніпрі відкрили меморіальну дошку Герою України Назару Боровицькому",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1470289-brav-ucast-v-aviaprorivah-na-azovstal-u-dnipri-vidkrili-memorialnu-dosku-gerou-ukraini-nazaru-borovickomu/",
+   "x": "У Дніпрі встановили меморіальну дошку майору Головного управління розвідки Назару Боровицькому. Воїн боронив Київщину, а також брав участь в авіаційних місіях з доставки допомоги та евакуації поранених із «Азовсталі»",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T14:25:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
    "t": "Росія атакувала Черкаси реактивними БпЛА: є постраждалий",
    "s": "24 Канал",
    "u": "https://24tv.ua/rosiya-atakuvala-cherkasi-reaktivnimi-bpla-shho-vidomo-pro-naslidki_n3233539",
@@ -1109,6 +1133,7 @@
    "t": "У Німеччині закликали зміцнити східний фланг після інциденту з ракетою РФ у Фінляндії",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069528/",
+   "i": "https://img.eurointegration.com.ua/images/doc/2/5/25537df-germany-resize.png",
    "d": "2026-12-26T14:21:00+00:00",
    "c": [
     "holovne",
@@ -1332,15 +1357,6 @@
    ]
   },
   {
-   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
-   "d": "2026-12-26T14:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Коли немає навіть могили, яку можна відвідати: як меморіалізація під час війни наближає справедливість",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/yak-ukrajinci-zberigayut-pam-yat-pro-viynu-memoriali-ta-iniciativi-319953/",
@@ -1371,6 +1387,15 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
+   "d": "2026-12-26T14:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
   },
   {
    "t": "Терміново поповніть свій гардероб аксесуарів: це намисто знову підкорює модниць",
@@ -1648,6 +1673,7 @@
    "t": "У Сербії готуються до президентських виборів: за кордоном голосування вже розпочалося",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069521/",
+   "i": "https://img.eurointegration.com.ua/images/doc/6/a/6acd8b8--------------.jpg",
    "d": "2026-12-26T13:33:00+00:00",
    "c": [
     "holovne",
@@ -2102,6 +2128,7 @@
    "t": "В аеропорту Дюссельдорфа через технічну несправність виникли затримки з реєстрацією багажу",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069516/",
+   "i": "https://img.eurointegration.com.ua/images/doc/d/9/d97174a----.jpg",
    "d": "2026-12-26T12:46:00+00:00",
    "c": [
     "holovne",
@@ -2768,15 +2795,6 @@
    ]
   },
   {
-   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
-   "d": "2026-12-26T11:40:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Від мацьківської до донецьких: якими бувають українські різдвяні звізди",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/yakimi-buvayut-ukrajinski-rizdvyani-zvizdi-foto-320006/",
@@ -2787,6 +2805,15 @@
    ],
    "r": [
     "donetsk"
+   ]
+  },
+  {
+   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
+   "d": "2026-12-26T11:40:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -7374,16 +7401,6 @@
    "v": 1
   },
   {
-   "t": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
-   "x": "Володимир Біленький уже вклав у господарство понад 16 млн грн, облаштував 12 басейнів і зібрав перший урожай. Однак тепер йому доводиться долати дві проблеми: втрати поголів'я та збитковий збут.",
-   "d": "2026-12-26T04:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Пари за графіком, світло – ні: як київські студенти пережили семестр тривог та відключень",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/yak-prohodit-navchannya-v-kijivskih-vishah-319997/",
@@ -7391,6 +7408,16 @@
    "d": "2026-12-26T04:00:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
+   "x": "Володимир Біленький уже вклав у господарство понад 16 млн грн, облаштував 12 басейнів і зібрав перший урожай. Однак тепер йому доводиться долати дві проблеми: втрати поголів'я та збитковий збут.",
+   "d": "2026-12-26T04:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -15337,29 +15364,6 @@
    ],
    "r": [
     "kharkiv"
-   ]
-  },
-  {
-   "t": "Над Фінляндією збили російську ракету Х-101, запущену з літака, – Стубб",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ymovirno-zapushhena-litaka-h-101-nad-finlyandiyeyu-zbili-rosiysku_n3233083",
-   "x": "Повітряний об'єкт, який фінські військові спершу ідентифікували як можливий безпілотник, виявився крилатою ракетою російського виробництва. Президент Фінляндії наголосив, що наразі немає підстав вважати інцидент…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233083.jpg?v=1798199544000&w=1200&h=675&fit=cover",
-   "d": "2026-12-25T11:43:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Над Фінляндією збили російську ракету Х-101, запущену з літака, – Стубб",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/verojatno-zapushhena-s-samoleta-h-101-nad-finljandiej-sbili-rossijskuju-krylatuju-raketu_n3233086",
-   "x": "Повітряний об'єкт, який фінські військові спершу ідентифікували як можливий безпілотник, виявився крилатою ракетою російського виробництва. Президент Фінляндії наголосив, що наразі немає підстав вважати інцидент…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233083.jpg?v=1798199544000&w=1200&h=675&fit=cover",
-   "d": "2026-12-25T11:43:00+00:00",
-   "c": [
-    "vazhlyve"
    ]
   }
  ]
