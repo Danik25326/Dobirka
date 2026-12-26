@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:50:43+00:00",
+ "updated": "2026-12-26T16:01:26+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -332,27 +332,6 @@
    "d": "2026-12-25T19:21:00+00:00"
   },
   {
-   "t": "У Румунії зафіксували понад 10 землетрусів упродовж двох днів",
-   "u": "https://suspilne.media/1470276-u-rumunii-zafiksuvali-ponad-10-zemletrusiv-uprodovz-dvoh-dniv/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1470276-u-rumunii-zafiksuvali-ponad-10-zemletrusiv-uprodovz-dvoh-dniv/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/26/8069501/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/26/7252837/"
-    }
-   ],
-   "d": "2026-12-26T14:36:27+00:00"
-  },
-  {
    "t": "У Німеччині закликали зміцнити східний фланг після інциденту з ракетою РФ у Фінляндії",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069528/",
    "i": "https://img.eurointegration.com.ua/images/doc/2/5/25537df-germany-resize.png",
@@ -372,6 +351,27 @@
     }
    ],
    "d": "2026-12-26T14:21:00+00:00"
+  },
+  {
+   "t": "У Румунії зафіксували понад 10 землетрусів упродовж двох днів",
+   "u": "https://suspilne.media/1470276-u-rumunii-zafiksuvali-ponad-10-zemletrusiv-uprodovz-dvoh-dniv/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1470276-u-rumunii-zafiksuvali-ponad-10-zemletrusiv-uprodovz-dvoh-dniv/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/26/8069501/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/26/7252837/"
+    }
+   ],
+   "d": "2026-12-26T12:36:27+00:00"
   },
   {
    "t": "Морпіхи доставили різдвяні подарунки жителям окупованих Олешок за допомогою дронів",
@@ -417,6 +417,65 @@
   }
  ],
  "items": [
+  {
+   "t": "Батько-мільярдер і життя подалі від камер: що відомо про дітей Джеффа Безоса",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/show24/diti-dzheffa-bezosa-shho-vidomo-pro-chotiroh-spadkoyemtsiv-milyardera_n3233570",
+   "x": "У Джеффа Безоса та його колишньої дружини Маккензі Скотт четверо дітей – троє синів і донька. Проте про спадкоємців засновника Amazon відомо небагато: батьки свідомо не робили їх частиною публічного життя.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233570.jpg?v=1798299235000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T16:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "РФ атакувала три підстанції \"Укрзалізниці\" та залізничні мости",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/",
+   "d": "2026-12-26T16:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Військового з Луганщини Сергія Соловйова посмертно нагородили «Лицарським хрестом»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1470304-vijskovogo-z-lugansini-sergia-solovjova-posmertno-nagorodili-licarskim-hrestom/",
+   "x": "Військового з Біловодська Сергія Соловйова, який загинув під Лисичанськом, посмертно нагородили «Лицарським хрестом». Нагороду вручили його родині",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T15:59:16+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "luhansk"
+   ]
+  },
+  {
+   "t": "У Харкові російський дрон влучив біля АЗС: загинув водій автомобіля",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/26/8069536/",
+   "x": "У Київському районі Харкова в суботу російський безпілотник влучив поблизу АЗС, загинув водій автомобіля.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/d/984955/dd235b55e34ed8bbd8bace80bd0d6292.jpeg",
+   "d": "2026-12-26T15:57:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
+   "t": "Saab стала однією з лідерів оборонного ринку Європи завдяки Gripen: чим особливий винищувач",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/military/saab-rozvivaye-vinishhuvach-gripen-chomu-yevropa-zatsikavilasya_n3233577",
+   "x": "Шведська компанія Saab опинилася в центрі уваги європейської оборонної промисловості. Її винищувач Gripen приваблює партнерів не лише бойовими характеристиками, а й можливістю швидко оновлювати програмне забезпечення та…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233577.jpg?v=1798300044000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T15:53:24+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Електрики із зарплатою до 290 тисяч доларів на рік: як штучний інтелект змінює ринок праці у США",
    "s": "ZN.UA",
@@ -783,7 +842,7 @@
    ]
   },
   {
-   "t": "Росія атакує Україну \"Шахедами\": у Києві оголошено повітряну тривогу",
+   "t": "Росія атакує Україну \"Шахедами\": де лунає тривога",
    "s": "24 Канал",
    "u": "https://24tv.ua/ataka-bpla-sogodni-26-grudnya-kudi-rosiya-zapustila-droni-raketi_n3233342",
    "x": "Російська армія вкотре запустила ударні безпілотники по території України. У низці областей оголосили тривогу через різні загрози.",
@@ -792,9 +851,6 @@
    "c": [
     "holovne",
     "viyna"
-   ],
-   "r": [
-    "kyiv"
    ]
   },
   {
@@ -935,6 +991,15 @@
    ]
   },
   {
+   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
+   "d": "2026-12-26T15:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Від запорожця з люлькою до Діда Мороза на ракеті: історія України в різдвяних листівках",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/CULTURE/vid-zaporozhtsja-z-ljulkoju-do-dida-moroza-na-raketi-istorija-ukrajini-v-rizdvjanikh-listivkakh.html",
@@ -942,15 +1007,6 @@
    "d": "2026-12-26T15:00:00+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
-   "d": "2026-12-26T15:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -980,13 +1036,15 @@
    "v": 1
   },
   {
-   "t": "Польські повітряні сили перехопили літак-розвідник РФ над міжнародними водами",
+   "t": "Польща перехопила літак-розвідник РФ над міжнародними водами",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069532/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/9/984944/39360cfffb6c216d585e9c70d254b025.jpeg",
+   "x": "Польська ППО 26 грудня перехопила російський літак-розвідник над міжнародними водами.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/a/984954/8aad5f871d3157e1cfa4f9448a4d04f2.jpeg",
    "d": "2026-12-26T14:53:00+00:00",
    "c": [
     "holovne",
+    "vazhlyve",
     "polityka"
    ]
   },
@@ -1253,17 +1311,6 @@
    ]
   },
   {
-   "t": "У Румунії зафіксували понад 10 землетрусів упродовж двох днів",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470276-u-rumunii-zafiksuvali-ponad-10-zemletrusiv-uprodovz-dvoh-dniv/",
-   "x": "На Різдво, 25 грудня, дослідники інституту зафіксували загалом дев'ять землетрусів. Перший із цієї серії стався приблизно о 05:30, а останній — о 22:34",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T14:36:27+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "\"Не має бути\": Шовковський відреагував на розмови про призначення Ярмоленка у структуру Динамо",
    "s": "24 Канал",
    "u": "https://sportnews.24tv.ua/oleksandr-shovkovskiy-andriy-yarmolenko-slova-kolishnogo-trenera_n3233545",
@@ -1419,7 +1466,6 @@
    "t": "У Німеччині закликали зміцнити східний фланг після інциденту з ракетою РФ у Фінляндії",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069528/",
-   "i": "https://img.eurointegration.com.ua/images/doc/2/5/25537df-germany-resize.png",
    "d": "2026-12-26T14:21:00+00:00",
    "c": [
     "holovne",
@@ -1515,6 +1561,17 @@
    "d": "2026-12-26T14:08:00+00:00",
    "c": [
     "polityka"
+   ]
+  },
+  {
+   "t": "Пісня Last Christmas втретє очолила різдвяний чарт Великої Британії",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/culture/1470279-pisna-last-christmas-vtrete-ocolila-rizdvanij-cart-velikoi-britanii/",
+   "x": "Пісня Last Christmas гурту Wham! стала першою композицією, яка тричі очолювала перше місце у різдвяному чарті Великої Британії з одним і тим самим записом — у 2023 , 2024 та 2026 роках",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T14:06:39+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1646,6 +1703,15 @@
    ]
   },
   {
+   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
+   "d": "2026-12-26T14:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Коли немає навіть могили, яку можна відвідати: як меморіалізація під час війни наближає справедливість",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/yak-ukrajinci-zberigayut-pam-yat-pro-viynu-memoriali-ta-iniciativi-319953/",
@@ -1676,15 +1742,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
-   "d": "2026-12-26T14:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
   },
   {
    "t": "Терміново поповніть свій гардероб аксесуарів: це намисто знову підкорює модниць",
@@ -1741,7 +1798,7 @@
    "u": "https://24tv.ua/economy/bezkoshtovniy-proyizd-kiyevi-klichko-dopustiv-povernennya-dobrovilnoyi_n3233527",
    "x": "У Києві можуть ввімкнути частину турнікетів у метро та валідаторів у наземному транспорті. Це дозволить пасажирам добровільно оплачувати проїзд і підтримувати перевізників.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233527.jpg?v=1798293236000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T13:54:32+00:00",
+   "d": "2026-12-26T13:54:00+00:00",
    "c": [
     "holovne",
     "ekonomika"
@@ -1962,7 +2019,6 @@
    "t": "У Сербії готуються до президентських виборів: за кордоном голосування вже розпочалося",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069521/",
-   "i": "https://img.eurointegration.com.ua/images/doc/6/a/6acd8b8--------------.jpg",
    "d": "2026-12-26T13:33:00+00:00",
    "c": [
     "holovne",
@@ -2417,7 +2473,6 @@
    "t": "В аеропорту Дюссельдорфа через технічну несправність виникли затримки з реєстрацією багажу",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069516/",
-   "i": "https://img.eurointegration.com.ua/images/doc/d/9/d97174a----.jpg",
    "d": "2026-12-26T12:46:00+00:00",
    "c": [
     "holovne",
@@ -2511,6 +2566,17 @@
    ],
    "r": [
     "sumy"
+   ]
+  },
+  {
+   "t": "У Румунії зафіксували понад 10 землетрусів упродовж двох днів",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470276-u-rumunii-zafiksuvali-ponad-10-zemletrusiv-uprodovz-dvoh-dniv/",
+   "x": "На Різдво, 25 грудня, дослідники інституту зафіксували загалом дев'ять землетрусів. Перший із цієї серії стався приблизно о 05:30, а останній — о 22:34",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T12:36:27+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2630,8 +2696,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3233494.jpg?v=1798287909000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T12:29:16+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "kherson"
@@ -2794,17 +2860,6 @@
    ],
    "r": [
     "poltava"
-   ]
-  },
-  {
-   "t": "Пісня Last Christmas втретє очолила різдвяний чарт Великої Британії",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1470279-pisna-last-christmas-vtrete-ocolila-rizdvanij-cart-velikoi-britanii/",
-   "x": "Пісня Last Christmas гурту Wham! стала першою композицією, яка тричі очолювала перше місце у різдвяному чарті Великої Британії з одним і тим самим записом — у 2023 , 2024 та 2026 роках",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T12:06:39+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -3084,6 +3139,15 @@
    ]
   },
   {
+   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
+   "d": "2026-12-26T11:40:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Від мацьківської до донецьких: якими бувають українські різдвяні звізди",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/yakimi-buvayut-ukrajinski-rizdvyani-zvizdi-foto-320006/",
@@ -3094,15 +3158,6 @@
    ],
    "r": [
     "donetsk"
-   ]
-  },
-  {
-   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
-   "d": "2026-12-26T11:40:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -3688,6 +3743,17 @@
    ],
    "r": [
     "mykolaiv"
+   ]
+  },
+  {
+   "t": "Сили спеціальних операцій України отримали високу оцінку командування ССО НАТО",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1258187.html",
+   "x": "Командування сил спеціальних операцій НАТО (NATO Allied SOF Command) відзначило професіоналізм, стійкість і рішучість Сил спеціальних операцій Збройних сил України, назвавши їх прикладом для спецпідрозділів усього…",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2023/07/_3dj0H9UVDEv.jpg",
+   "d": "2026-12-26T10:43:35+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -7690,16 +7756,6 @@
    "v": 1
   },
   {
-   "t": "Пари за графіком, світло – ні: як київські студенти пережили семестр тривог та відключень",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/yak-prohodit-navchannya-v-kijivskih-vishah-319997/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/3/a/154317/3a250ff6d490deed0475056d68df72e2.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-26T04:00:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
@@ -7707,6 +7763,16 @@
    "d": "2026-12-26T04:00:00+00:00",
    "c": [
     "ekonomika"
+   ]
+  },
+  {
+   "t": "Пари за графіком, світло – ні: як київські студенти пережили семестр тривог та відключень",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/yak-prohodit-navchannya-v-kijivskih-vishah-319997/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/3/a/154317/3a250ff6d490deed0475056d68df72e2.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-26T04:00:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
@@ -15315,78 +15381,6 @@
    "x": "Джейк Пол програв нокаутом у шостому раунді ексчемпіону світу з кікбоксингу Седріку Думбе в Дубаї: перебіг бою, коментар переможця та сутичка з KSI після оголошення поєдинку на 2027 рік",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2026-12-25T12:05:37+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "⚡️ВСЕ! Кремль ЗРИВАЄ ПЕРЕМИР’Я. Зеленський ОШЕЛЕШИВ ЗВЕРНЕННЯМ. ТЕРМІНОВА РЕАКЦІЯ Трампа @24онлайн",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=l0LGAC6B9aA",
-   "x": "Ведуча 24 Каналу Анастасія Норіцина @Anastasia_Noritsyna у прямому ефірі розповість про найважливіші новини станом на 13:00 за 25 грудня. Росія порушує різдвяне перемир'я: президент України Володимир Зеленський…",
-   "i": "https://i1.ytimg.com/vi/l0LGAC6B9aA/hqdefault.jpg",
-   "d": "2026-12-25T12:04:02+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "«Це не перемир'я»: що чують 24 грудня на Донеччині та чи вірять у припинення вогню (Відео)",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469974-ce-ne-peremira-so-cuut-24-grudna-na-doneccini-ta-ci-virat-u-pripinenna-vognu-video/",
-   "x": "У переддень Різдва, в першу добу перемир'я між РФ та Україною російська армія вдарила по критичній інфраструктурі Донеччини, унаслідок чого постраждав Краматорськ: місто знеструмлене, без водопостачання та газу",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T12:03:03+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
-   ]
-  },
-  {
-   "t": "Трамп сумнівається у причетності РФ до вибуху на заводі в Сербії",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469981-tramp-sumnivaetsa-u-pricetnosti-rf-do-vibuhu-na-zavodi-v-serbii/",
-   "x": "Президент США Дональд Трамп поставив під сумнів причетність Росії до смертельних вибухів на заводі з виробництва вибухових речовин у Сербії",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T12:01:57+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Фінляндія збила російську ракету Х-101, яка пів години перебувала в її повітряному просторі",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/war/finljandija-zbila-rosijsku-raketu-kh-101-jaka-piv-hodini-perebuvala-v-jiji-povitrjanomu-prostori.html",
-   "x": "Влада країни наразі не вважає, що інцидент був навмисною атакою на Фінляндію.",
-   "i": "https://zn.ua/img/article/7131/73_main.webp",
-   "d": "2026-12-25T12:01:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Хмельницькі синоптики дали прогноз погоди на 26 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/khmelnytskiy/1445955-hmelnicki-sinoptiki-dali-prognoz-pogodi-na-26-grudna/",
-   "x": "За прогнозами синоптиків, у Хмельницькій області завтра, 26 грудня, буде хмарно, без опадів. Температура повітря в регіоні коливатиметься від 0° до 5° тепла",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T12:01:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "khmelnytskyi"
-   ]
-  },
-  {
-   "t": "Нацбанк після наради у президента анонсував зустріч з бізнесом та урядом щодо розширення кредитування",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/economic/1257980.html",
-   "x": "Зустріч з метою спільного пошуку нових ефективних рішень та подальших практичних кроків щодо розширення доступу бізнесу до кредитів за участю представників Національного банку України, профільних міністерств, Офісу…",
-   "d": "2026-12-25T12:00:40+00:00",
    "c": [
     "holovne"
    ]
