@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:39:08+00:00",
+ "updated": "2026-12-26T20:40:53+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -417,6 +417,20 @@
   }
  ],
  "items": [
+  {
+   "t": "За другий день «різдвяного» перемир'я екіпажі «Проліски» евакуювали із прифронту Донеччини 183 людини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1470363-za-drugij-den-rizdvanogo-peremira-ekipazi-proliski-evakuuvali-iz-prifrontu-doneccini-183-ludini/",
+   "x": "25 грудня гуманітарна місія «Проліска» евакуювала з прифронтових міст і сіл Донеччини 183 людини, зокрема з Краматорська та Слов'янська. Про це повідомив Євген Ткачов",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T20:39:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
+   ]
+  },
   {
    "t": "«Моїй дитині з цією кулею жити все життя» — мама дівчини, яку поранили в селищі Кам'янець на Кіровоградщині",
    "s": "Суспільне",
@@ -1772,7 +1786,6 @@
    "t": "Кілька грецьких островів накрили шторми та повені: затоплені будинки, перекриті дороги",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069549/",
-   "i": "https://img.eurointegration.com.ua/images/doc/c/1/c151e96-kriti.png",
    "d": "2026-12-26T18:01:00+00:00",
    "c": [
     "holovne",
@@ -2733,7 +2746,6 @@
    "t": "Прихильники возз’єднання Кіпру домовилися сформувати уряд в його окупованій частині",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069541/",
-   "i": "https://img.eurointegration.com.ua/images/doc/6/3/63161aa-northern-cyprus.png",
    "d": "2026-12-26T16:43:00+00:00",
    "c": [
     "holovne",
@@ -4055,6 +4067,15 @@
    "v": 1
   },
   {
+   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
+   "d": "2026-12-26T15:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Від запорожця з люлькою до Діда Мороза на ракеті: історія України в різдвяних листівках",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/CULTURE/vid-zaporozhtsja-z-ljulkoju-do-dida-moroza-na-raketi-istorija-ukrajini-v-rizdvjanikh-listivkakh.html",
@@ -4073,15 +4094,6 @@
    "d": "2026-12-26T15:00:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
-   "d": "2026-12-26T15:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -4919,6 +4931,15 @@
    ]
   },
   {
+   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
+   "d": "2026-12-26T14:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Коли немає навіть могили, яку можна відвідати: як меморіалізація під час війни наближає справедливість",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/yak-ukrajinci-zberigayut-pam-yat-pro-viynu-memoriali-ta-iniciativi-319953/",
@@ -4936,15 +4957,6 @@
    "d": "2026-12-26T14:00:00+00:00",
    "c": [
     "zhyttia"
-   ]
-  },
-  {
-   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
-   "d": "2026-12-26T14:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -6355,6 +6367,15 @@
    ]
   },
   {
+   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
+   "d": "2026-12-26T11:40:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Від мацьківської до донецьких: якими бувають українські різдвяні звізди",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/yakimi-buvayut-ukrajinski-rizdvyani-zvizdi-foto-320006/",
@@ -6365,15 +6386,6 @@
    ],
    "r": [
     "donetsk"
-   ]
-  },
-  {
-   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
-   "d": "2026-12-26T11:40:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -10910,16 +10922,6 @@
    "v": 1
   },
   {
-   "t": "Пари за графіком, світло – ні: як київські студенти пережили семестр тривог та відключень",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/yak-prohodit-navchannya-v-kijivskih-vishah-319997/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/3/a/154317/3a250ff6d490deed0475056d68df72e2.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-26T04:00:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
@@ -10927,6 +10929,16 @@
    "d": "2026-12-26T04:00:00+00:00",
    "c": [
     "ekonomika"
+   ]
+  },
+  {
+   "t": "Пари за графіком, світло – ні: як київські студенти пережили семестр тривог та відключень",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/yak-prohodit-navchannya-v-kijivskih-vishah-319997/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/3/a/154317/3a250ff6d490deed0475056d68df72e2.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-26T04:00:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
@@ -15135,21 +15147,21 @@
    ]
   },
   {
-   "t": "Хто з пенсіонерів має пройти ідентифікацію, щоб не втратити виплати з 1 січня",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/identifikacija-pensionerov-v-2026-godu-komu-neobhodimo-podtverdit-lichnost-do-konca-goda_n3230645",
-   "x": "Тисячам українців загрожує заморожування виплат уже найближчими днями. Щоб зберегти щомісячні надходження, частині пенсіонерів треба пройти ідентифікацію до кінця року.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230621.jpg?v=1797875434000&w=1200&h=675&fit=cover",
+   "t": "Трамп підпише закон про обмеження експорту чипів до Китаю: Пекін пригрозив контрзаходами",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/svit/eksportniy-kontrol-ssha-obmezhennya-na-chipi-dlya-kitayu-zagroza-zahodiv-knr-829112/",
+   "x": "Президент США Дональд Трамп заявив у четвер, що підпише законопроєкт, який посилює обмеження щодо доступу Китаю до передових американських чипів для штучного інтелекту; Пекін готує економічні заходи у відповідь.",
    "d": "2026-12-25T16:00:00+00:00",
    "c": [
     "ekonomika"
    ]
   },
   {
-   "t": "Трамп підпише закон про обмеження експорту чипів до Китаю: Пекін пригрозив контрзаходами",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/svit/eksportniy-kontrol-ssha-obmezhennya-na-chipi-dlya-kitayu-zagroza-zahodiv-knr-829112/",
-   "x": "Президент США Дональд Трамп заявив у четвер, що підпише законопроєкт, який посилює обмеження щодо доступу Китаю до передових американських чипів для штучного інтелекту; Пекін готує економічні заходи у відповідь.",
+   "t": "Хто з пенсіонерів має пройти ідентифікацію, щоб не втратити виплати з 1 січня",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/economy/ru/identifikacija-pensionerov-v-2026-godu-komu-neobhodimo-podtverdit-lichnost-do-konca-goda_n3230645",
+   "x": "Тисячам українців загрожує заморожування виплат уже найближчими днями. Щоб зберегти щомісячні надходження, частині пенсіонерів треба пройти ідентифікацію до кінця року.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3230621.jpg?v=1797875434000&w=1200&h=675&fit=cover",
    "d": "2026-12-25T16:00:00+00:00",
    "c": [
     "ekonomika"
@@ -15403,20 +15415,6 @@
    ],
    "r": [
     "donetsk"
-   ]
-  },
-  {
-   "t": "Втратив ногу на війні та повернувся у лісництво: як ветеран із Полтавщини на протезі охороняє ліс",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/poltava/1466460-vtrativ-nogu-na-vijni-ta-povernuvsa-u-lisnictvo-ak-veteran-iz-poltavsini-na-protezi-ohoronae-lis/",
-   "x": "Ветеран війни Володимир Стишук із Полтави після реабілітації та протезування повернувся на роботу у Новоорлицького лісництво. Як колишній військовий патрулює лісове господарство та що згадав про службу в ЗСУ - у сюжеті",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T15:35:15+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "poltava"
    ]
   }
  ]
