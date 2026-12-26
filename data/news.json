@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:31:00+00:00",
+ "updated": "2026-12-26T05:40:43+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -158,15 +158,11 @@
  ],
  "top": [
   {
-   "t": "Російська ракета над Фінляндією є сигналом для всього НАТО — міністр оборони Польщі",
-   "u": "https://suspilne.media/1470149-rosijska-raketa-nad-finlandieu-e-signalom-dla-vsogo-nato-ministr-oboroni-polsi/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "t": "Сигнал для всього Альянсу, – польський міністр оборони про російську ракету над Фінляндією",
+   "u": "https://24tv.ua/ministr-oboroni-polshhi-kosinyak-kamish-vidreaguvav-rosiysku_n3233355",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233355.jpg?v=1798258165000&w=1200&h=675&fit=cover",
    "n": 6,
    "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1470149-rosijska-raketa-nad-finlandieu-e-signalom-dla-vsogo-nato-ministr-oboroni-polsi/"
-    },
     {
      "s": "24 Канал",
      "u": "https://24tv.ua/ministr-oboroni-polshhi-kosinyak-kamish-vidreaguvav-rosiysku_n3233355"
@@ -174,6 +170,10 @@
     {
      "s": "ZN.UA",
      "u": "https://zn.ua/ukr/WORLD/ministr-oboroni-polshchi-nazvav-rosijsku-raketu-nad-finljandijeju-sihnalom-dlja-vsoho-nato.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1470149-rosijska-raketa-nad-finlandieu-e-signalom-dla-vsogo-nato-ministr-oboroni-polsi/"
     },
     {
      "s": "Українська правда",
@@ -188,7 +188,7 @@
      "u": "https://www.eurointegration.com.ua/news/2026/12/25/7252819/"
     }
    ],
-   "d": "2026-12-26T04:18:58+00:00"
+   "d": "2026-12-26T04:15:31+00:00"
   },
   {
    "t": "Російський військовий літак міг порушити повітряний простір Фінляндії 25 грудня – Міноборони",
@@ -426,6 +426,21 @@
  ],
  "items": [
   {
+   "t": "Ворог кілька разів вдарив дронами по Вінниці: є пошкодження житлового сектора",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/vinnitsi-prolunali-vibuhi-vnochi-26-grudnya-shho-vidomo-novini_n3233353",
+   "x": "Російські війська атакували Вінницю безпілотником уранці 26 грудня. У місті прогриміли вибухи після попередження про реактивний дрон.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233353.jpg?v=1798263292000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T05:33:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ],
+   "r": [
+    "vinnytsia"
+   ]
+  },
+  {
    "t": "\"Відповідь на дії США\": угруповання з Іраку атакувало базу американців у Кувейті",
    "s": "24 Канал",
    "u": "https://24tv.ua/geopolitics/ugrupovannya-katayib-hezbolla-iraku-atakuvalo-amerikansku-viyskovu_n3233362",
@@ -612,20 +627,6 @@
    "v": 1
   },
   {
-   "t": "Без істотних опадів: якою буде погода 26 грудня на Миколаївщині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1470070-bez-istotnih-opadiv-akou-bude-pogoda-26-grudna-na-mikolaivsini/",
-   "x": "26 грудня у Миколаївській області прогнозують хмарність з проясненнями, без істотних опадів. Температура може сягати до +5 градусів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T05:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "mykolaiv"
-   ]
-  },
-  {
    "t": "Теплі та щирі привітання з іменинами Марії для найкращої подруги",
    "s": "24 Канал",
    "u": "https://24tv.ua/traditions24/privitannya-imeninami-mariyi-chudovi-pobazhannya-yaki-potishat_n3231800",
@@ -723,21 +724,6 @@
    ]
   },
   {
-   "t": "У Вінниці пролунали нові вибухи: попередня атака завдала пошкоджень житлового сектора",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/vinnitsi-prolunali-vibuhi-vnochi-26-grudnya-shho-vidomo-novini_n3233353",
-   "x": "Російські війська атакували Вінницю безпілотником уранці 26 грудня. У місті прогриміли вибухи після попередження про реактивний дрон.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233353.jpg?v=1798256075000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T04:33:00+00:00",
-   "c": [
-    "holovne",
-    "viyna"
-   ],
-   "r": [
-    "vinnytsia"
-   ]
-  },
-  {
    "t": "СРАЗУ после РАЗГОВОРА с Зеленским и Путиным! Трамп поразил ЗАЯВЛЕНИЕМ по ВОЙНЕ.ПИНКУС, РАШКИН.ЛУЧШЕЕ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=DhPO44KRvaI",
@@ -778,17 +764,6 @@
    "x": "Британський боксер Ентоні Джошуа, який володіє титулом WBA Super у надважкій вазі, підтвердив намір повернутися на ринг у 2027 році. Спортсмен натякнув, що на вболівальників чекає масштабний поєдинок.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233136.jpg?v=1798204950000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T04:21:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Російська ракета над Фінляндією є сигналом для всього НАТО — міністр оборони Польщі",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470149-rosijska-raketa-nad-finlandieu-e-signalom-dla-vsogo-nato-ministr-oboroni-polsi/",
-   "x": "Міністр оборони Косіняк-Камиш заявив про повну солідарність із Фінляндією. За його словами, Польща очікує підтримки союзників і готова допомагати іншим",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T04:18:58+00:00",
    "c": [
     "holovne"
    ]
@@ -1010,6 +985,20 @@
    ]
   },
   {
+   "t": "Без істотних опадів: якою буде погода 26 грудня на Миколаївщині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1470070-bez-istotnih-opadiv-akou-bude-pogoda-26-grudna-na-mikolaivsini/",
+   "x": "26 грудня у Миколаївській області прогнозують хмарність з проясненнями, без істотних опадів. Температура може сягати до +5 градусів",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T03:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "mykolaiv"
+   ]
+  },
+  {
    "t": "З Собором Пресвятої Богородиці 2026: щирі привітання у прозі для рідних, друзів і колег",
    "s": "24 Канал",
    "u": "https://24tv.ua/traditions24/sobor-presvyatoyi-bogoroditsi-2026-yak-garno-privitati-prozi_n3231190",
@@ -1100,6 +1089,17 @@
    "c": [
     "holovne",
     "viyna"
+   ]
+  },
+  {
+   "t": "Російська ракета над Фінляндією є сигналом для всього НАТО — міністр оборони Польщі",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470149-rosijska-raketa-nad-finlandieu-e-signalom-dla-vsogo-nato-ministr-oboroni-polsi/",
+   "x": "Міністр оборони Косіняк-Камиш заявив про повну солідарність із Фінляндією. За його словами, Польща очікує підтримки союзників і готова допомагати іншим",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T02:18:58+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -3798,7 +3798,6 @@
    "t": "Сікорський привітав Україну з Різдвом і подякував українським військовим",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/25/8069458/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/3/43a13b0-0c6b49f1b8097f5547574f0360a36872.jpg",
    "d": "2026-12-25T17:51:00+00:00",
    "c": [
     "holovne",
@@ -3925,7 +3924,6 @@
    "t": "Король Британії у різдвяному зверненні застеріг від загроз, пов'язаних з ШІ",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/25/8069457/",
-   "i": "https://img.eurointegration.com.ua/images/doc/a/2/a27dead-screenshot-2026-12-25-191742.png",
    "d": "2026-12-25T17:37:00+00:00",
    "c": [
     "holovne",
@@ -4361,7 +4359,6 @@
    "t": "У Німеччині в результаті вибуху в житловому будинку постраждали 10 людей",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/25/8069453/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/6/361301a-dpa-com-261225-936-182281-jpg.png",
    "d": "2026-12-25T16:56:00+00:00",
    "c": [
     "holovne",
