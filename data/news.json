@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:01:15+00:00",
+ "updated": "2026-12-26T03:10:41+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -378,6 +378,27 @@
    "d": "2026-12-24T22:18:57+00:00"
   },
   {
+   "t": "На Одещині затримали військового, через вибух гранати в його будинку загинула жінка – поліція",
+   "u": "https://interfax.com.ua/news/general/1258136.html",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/1/984591/31b59dabedfa31c2fa92e0192223fb09.jpeg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1258136.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/25/8069463/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/odesa/1470039-na-odesini-vijskovij-pidirvav-granatu-v-budinku-zaginula-zinka/"
+    }
+   ],
+   "d": "2026-12-26T03:04:57+00:00"
+  },
+  {
    "t": "Фінські прикордонники показали фото місця падіння збитої російської ракети Х-101",
    "u": "https://24tv.ua/finski-prikordonniki-pokazali-de-vpala-rosiyska-raketa-h-101_n3233295",
    "i": "https://24tv.ua/resources/photos/news/202612/3233295.jpg?v=1798226732000&w=1200&h=675&fit=cover",
@@ -397,30 +418,36 @@
     }
    ],
    "d": "2026-12-25T19:43:00+00:00"
-  },
-  {
-   "t": "На Подолі під час пожежі в кав'ярні загинула людина",
-   "u": "https://suspilne.media/kyiv/1470105-na-podoli-pid-cas-pozezi-v-kavarni-zaginula-ludina/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/kyiv/1470105-na-podoli-pid-cas-pozezi-v-kavarni-zaginula-ludina/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/kavyarni-tsentri-kiyeva-stavsya-vibuh-zaginula-lyudina-podrobitsi_n3233258"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/25/8069447/"
-    }
-   ],
-   "d": "2026-12-25T18:11:13+00:00"
   }
  ],
  "items": [
+  {
+   "t": "РФ ударила балістикою по Києву одразу після завершення перемир’я: пошкоджено п’ятиповерхівку, 11 постраждалих",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/rosija-vdarila-balistikoju-po-kijevu.html",
+   "x": "Окупанти намагаються вибити світло.",
+   "i": "https://zn.ua/img/article/7132/63_main.webp",
+   "d": "2026-12-26T03:06:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "На Одещині затримали військового, через вибух гранати в його будинку загинула жінка – поліція",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1258136.html",
+   "x": "На Одещині поліцейські затримали 32-річного військовослужбовця, через необережне поводження якого з гранатою в його будинку загинула жінка, повідомляє ГУНП в Одеській області.",
+   "d": "2026-12-26T03:04:57+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "odesa"
+   ]
+  },
   {
    "t": "З Собором Пресвятої Богородиці 2026: щирі привітання у прозі для рідних, друзів і колег",
    "s": "24 Канал",
@@ -883,20 +910,6 @@
    "d": "2026-12-25T22:30:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Росія вдарила балістикою по Києву",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/war/rosija-vdarila-balistikoju-po-kijevu.html",
-   "x": "окупанти намагаються вибити світло.",
-   "i": "https://zn.ua/img/article/7132/63_main.webp",
-   "d": "2026-12-25T22:30:00+00:00",
-   "c": [
-    "statti"
-   ],
-   "r": [
-    "kyiv"
    ]
   },
   {
@@ -15275,21 +15288,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Над Софійською площею в Києві підняли Вифлеємську зірку",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/vifleyemska-zirka-nad-kiyevom-yak-sili-bezpilotnih-sistem-privitali_n3232836",
-   "x": "Сили безпілотних систем ЗСУ 24 грудня підняли в небо над Софійською площею в Києві Вифлеємську зірку. Для цього військові о 16:08 запустили евакуаційний безпілотник StarGate на знак подяки воїнам на фронті.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3232836.jpg?v=1798144767000&w=1200&h=675&fit=cover",
-   "d": "2026-12-24T20:44:24+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
   }
  ]
 }
