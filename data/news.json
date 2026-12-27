@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:40:44+00:00",
+ "updated": "2026-12-27T02:50:58+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -397,7 +397,7 @@
   {
    "t": "Данія створює новий підрозділ у своїх збройних силах для Гренландії",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069561/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/a/4a20777-greenland-resize.png",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
    "n": 3,
    "l": [
     {
@@ -417,6 +417,32 @@
   }
  ],
  "items": [
+  {
+   "t": "27 грудня 1979 – вторгнення СРСР до Афганістану: чому Москва вбила союзника і влізла у пастку",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/history/vtorgnennya-srsr-afganistan-shho-stalosya-27-grudnya-1979-roku_n3233345",
+   "x": "Той холодний вечір у Кабулі розірвали глухі вибухи та автоматні черги, які рвучко змінили геополітичну карту світу. 27 грудня 1979 року радянські спецпризначенці штурмували палац Тадж-Бек, щоб безжально ліквідувати…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233345.jpg?v=1798242519000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T02:48:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Вночі під удар потрапили щонайменше два російські аеродроми",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/droni-atakuvali-aerodromi-hanska-krimsk-27-grudnya-2026-shho_n3233701",
+   "x": "Ніч проти 27 грудня виявилася тривожною для Росії. Зокрема, вибухи лунали на щонайменше двох ворожих аеродромах – \"Ханська\" та \"Кримськ\".",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233701.jpg?v=1798338507000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T02:45:28+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ],
+   "r": [
+    "crimea"
+   ]
+  },
   {
    "t": "Україну атакують реактивні БпЛА: де існує загроза ударів",
    "s": "24 Канал",
@@ -517,6 +543,17 @@
    ],
    "r": [
     "khmelnytskyi"
+   ]
+  },
+  {
+   "t": "Над Ер-Ріядом перехопили ракету: через її уламки загинули дві жінки, ще 24 людини постраждали",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470383-nad-er-riadom-perehopili-raketu-cerez-ii-ulamki-zaginuli-dvi-zinki-se-24-ludini-postrazdali/",
+   "x": "Хусити з Ємену, яких влада королівства звинуватила в атаці, погрожують ескалацією. Ракету перехопили, але її уламки вбили громадянок Єгипту та Сирії",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T00:45:13+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -683,17 +720,6 @@
    ]
   },
   {
-   "t": "Ізраїль заявив про ймовірну загибель начальника штабу «Хезболли» внаслідок удару поблизу Бейрута",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470381-izrail-zaaviv-pro-jmovirnu-zagibel-nacalnika-stabu-hezbolli-vnaslidok-udaru-poblizu-bejruta/",
-   "x": "Білала Абу Іссу вважають другою людиною в Хезболлі. За оцінкою ЦАХАЛ, він, імовірно, загинув після удару по квартирі біля Бейрута, але підтвердження ще чекають",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T23:31:10+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "РФ атакувала Рівненщину: пошкоджено житлові будинки, постраждала людина",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/27/8069543/",
@@ -808,17 +834,6 @@
    ]
   },
   {
-   "t": "Над Ер-Ріядом перехопили ракету: через її уламки загинули дві жінки, ще 24 людини постраждали",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470383-nad-er-riadom-perehopili-raketu-cerez-ii-ulamki-zaginuli-dvi-zinki-se-24-ludini-postrazdali/",
-   "x": "Хусити з Ємену, яких влада королівства звинуватила в атаці, погрожують ескалацією. Ракету перехопили, але її уламки вбили громадянок Єгипту та Сирії",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T22:45:13+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Без ухвалення законів: Держдума дозволила Путіну одноосібно блокувати соцмережі",
    "s": "24 Канал",
    "u": "https://24tv.ua/derzhduma-rozshirila-povnovazhennya-putina-it-rosiya-perehodit_n3233408",
@@ -915,17 +930,6 @@
    ],
    "r": [
     "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Кількість померлих від Еболи в ДР Конго перевищила сім тисяч",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470379-kilkist-pomerlih-vid-eboli-v-dr-kongo-perevisila-sim-tisac/",
-   "x": "Вірус поширився на вісім провінцій ДР Конго, підтвердили майже 14 тисяч випадків. За оцінкою Reuters, у двох районах кількість померлих може бути заниженою",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T22:23:07+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -1179,6 +1183,17 @@
    ]
   },
   {
+   "t": "Ізраїль заявив про ймовірну загибель начальника штабу «Хезболли» внаслідок удару поблизу Бейрута",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470381-izrail-zaaviv-pro-jmovirnu-zagibel-nacalnika-stabu-hezbolli-vnaslidok-udaru-poblizu-bejruta/",
+   "x": "Білала Абу Іссу вважають другою людиною в Хезболлі. За оцінкою ЦАХАЛ, він, імовірно, загинув після удару по квартирі біля Бейрута, але підтвердження ще чекають",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T21:31:10+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Пасажиропотік через кордон у різдвяний тиждень підскочив ще на 25,7%, чистий притік в Україну за склав 35 тис.",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1258282.html",
@@ -1264,7 +1279,6 @@
    "t": "Данія створює новий підрозділ у своїх збройних силах для Гренландії",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069561/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/a/4a20777-greenland-resize.png",
    "d": "2026-12-26T21:10:00+00:00",
    "c": [
     "holovne",
@@ -1595,6 +1609,17 @@
    ],
    "r": [
     "khmelnytskyi"
+   ]
+  },
+  {
+   "t": "Кількість померлих від Еболи в ДР Конго перевищила сім тисяч",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470379-kilkist-pomerlih-vid-eboli-v-dr-kongo-perevisila-sim-tisac/",
+   "x": "Вірус поширився на вісім провінцій ДР Конго, підтвердили майже 14 тисяч випадків. За оцінкою Reuters, у двох районах кількість померлих може бути заниженою",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T20:23:07+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2600,9 +2625,9 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3233622.jpg?v=1798310389000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T18:51:00+00:00",
    "c": [
-    "holovne",
     "vazhlyve",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -2638,8 +2663,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3233624.jpg?v=1798310522000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T18:50:00+00:00",
    "c": [
-    "holovne",
-    "sport"
+    "sport",
+    "holovne"
    ]
   },
   {
@@ -3160,7 +3185,6 @@
    "t": "Кілька грецьких островів накрили шторми та повені: затоплені будинки, перекриті дороги",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069549/",
-   "i": "https://img.eurointegration.com.ua/images/doc/c/1/c151e96-kriti.png",
    "d": "2026-12-26T18:01:00+00:00",
    "c": [
     "holovne",
@@ -5467,6 +5491,15 @@
    "v": 1
   },
   {
+   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
+   "d": "2026-12-26T15:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Від запорожця з люлькою до Діда Мороза на ракеті: історія України в різдвяних листівках",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/CULTURE/vid-zaporozhtsja-z-ljulkoju-do-dida-moroza-na-raketi-istorija-ukrajini-v-rizdvjanikh-listivkakh.html",
@@ -5474,15 +5507,6 @@
    "d": "2026-12-26T15:00:00+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
-   "d": "2026-12-26T15:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -6345,6 +6369,15 @@
    ]
   },
   {
+   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
+   "d": "2026-12-26T14:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Хатинка, яку можна з’їсти: історія пряникових будиночків і рецепт для початківців",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/food/budinok-z-pryanikiv-na-rizdvo-istoriya-tradiciji-ta-recept-319917/",
@@ -6362,15 +6395,6 @@
    "d": "2026-12-26T14:00:00+00:00",
    "c": [
     "zhyttia"
-   ]
-  },
-  {
-   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
-   "d": "2026-12-26T14:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -7831,6 +7855,15 @@
    ]
   },
   {
+   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
+   "d": "2026-12-26T11:40:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Від мацьківської до донецьких: якими бувають українські різдвяні звізди",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/yakimi-buvayut-ukrajinski-rizdvyani-zvizdi-foto-320006/",
@@ -7841,15 +7874,6 @@
    ],
    "r": [
     "donetsk"
-   ]
-  },
-  {
-   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
-   "d": "2026-12-26T11:40:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -12386,16 +12410,6 @@
    "v": 1
   },
   {
-   "t": "Пари за графіком, світло – ні: як київські студенти пережили семестр тривог та відключень",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/yak-prohodit-navchannya-v-kijivskih-vishah-319997/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/3/a/154317/3a250ff6d490deed0475056d68df72e2.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-26T04:00:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
@@ -12403,6 +12417,16 @@
    "d": "2026-12-26T04:00:00+00:00",
    "c": [
     "ekonomika"
+   ]
+  },
+  {
+   "t": "Пари за графіком, світло – ні: як київські студенти пережили семестр тривог та відключень",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/yak-prohodit-navchannya-v-kijivskih-vishah-319997/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/3/a/154317/3a250ff6d490deed0475056d68df72e2.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-26T04:00:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
@@ -15364,34 +15388,6 @@
    "c": [
     "sport",
     "holovne"
-   ]
-  },
-  {
-   "t": "Вогонь охопив 100 квадратів: у кав'ярні в центрі Києва стався вибух, є загиблий",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/kavyarni-tsentri-kiyeva-stavsya-vibuh-zaginula-lyudina-podrobitsi_n3233258",
-   "x": "У Подільському районі Києва 25 грудня стався вибух у приміщенні кав'ярні, після чого спалахнула масштабна пожежа. Під час ліквідації вогню рятувальники виявили тіло загиблої людини.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233258.jpg?v=1798220860000&w=1200&h=675&fit=cover",
-   "d": "2026-12-25T17:48:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Хмарно і без опадів: погода на Тернопільщині 26 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1470066-hmarno-i-bez-opadiv-pogoda-na-ternopilsini-26-grudna/",
-   "x": "На Тернопільщині 26 грудня синоптики прогнозують хмарну погоду без істотних опадів. Про це повідомили на фейсбук-сторінці Тернопільського обласного центру з гідрометеорології",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T17:48:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
    ]
   }
  ]
