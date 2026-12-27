@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:50:47+00:00",
+ "updated": "2026-12-27T14:01:12+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -320,6 +320,27 @@
    "d": "2026-12-26T18:38:44+00:00"
   },
   {
+   "t": "Херсонщина: поранених під час перемир'я посадовців МВА вдалося евакуювати лише через три дні",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069613/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/4/985293/44f45d293d7944f77b2c10fc77c87040.jpeg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/27/8069613/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/na-khersonshchini-zavershili-skladnu-evakuatsiju-dvokh-poranenikh-posadovtsiv.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/kherson/1470485-poraneni-pid-cas-gumanitarnoi-misii-z-berislava-na-hersonsini-vdalos-evakuuvati-dvoh-posadovciv-novokahovskoi-mva/"
+    }
+   ],
+   "d": "2026-12-27T13:56:00+00:00"
+  },
+  {
    "t": "Сили оборони вперше вразили ціль на території РФ українськими балістичними ракетами – Зеленський",
    "u": "https://interfax.com.ua/news/general/1258361.html",
    "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
@@ -381,30 +402,173 @@
     }
    ],
    "d": "2026-12-27T11:31:24+00:00"
-  },
-  {
-   "t": "Захід і РФ потребують взаємних запевнень щодо безпеки в Балтійському морі — президент Фінляндії",
-   "u": "https://zn.ua/ukr/WORLD/zakhid-i-rf-potrebujut-vzajemnikh-zapevnen-shchodo-bezpeki-v-baltijskomu-mori-prezident-finljandiji.html",
-   "i": "https://zn.ua/img/article/7134/33_main.webp",
-   "n": 3,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/WORLD/zakhid-i-rf-potrebujut-vzajemnikh-zapevnen-shchodo-bezpeki-v-baltijskomu-mori-prezident-finljandiji.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/27/8069581/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/27/7252860/"
-    }
-   ],
-   "d": "2026-12-27T10:22:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Кріштіану Роналду очолив список найпопулярніших спортсменів за кількістю підписників у соціальних мережах",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/SPORT/krishtianu-ronaldu-ocholiv-spisok-najpopuljarnishikh-sportsmeniv-za-kilkistju-pidpisnikiv-u-sotsialnikh-merezhakh.html",
+   "x": "Португалець випереджає свого головного футбольного конкурента.",
+   "i": "https://zn.ua/img/article/7134/75_main.webp",
+   "d": "2026-12-27T14:00:32+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Мокрий сніг з дощем прогнозують синоптики на Хмельниччині 28 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/khmelnytskiy/1429189-mokrij-snig-z-dosem-prognozuut-sinoptiki-na-hmelniccini-28-grudna/",
+   "x": "За прогнозами синоптиків, у Хмельницькій області завтра, 28 грудня, буде хмарно, вночі без опадів, вдень мокрий сніг з дощем. Місцями туман. Температура повітря в регіоні коливатиметься від 3° морозу до 5° тепла",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T14:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "khmelnytskyi"
+   ]
+  },
+  {
+   "t": "Росіяни сидять без тепла, а олігархи замислюються про бунт: Путін власними руками добиває свій режим",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/problemi-rosiyskoyi-ekonomiki-shho-vidbuvayetsya-rosiyi_n3233762",
+   "x": "Дипломат і колишній міністр закордонних справ України Володимир Огризко в етері з Іриною Узловою на 24 Каналі проаналізував наслідки нічної зустрічі Владіміра Путіна з російським великим бізнесом.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233762.jpg?v=1798370034000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T14:00:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Верховен знову вийде на ринг: коли чекати на повернення нідерландця",
+   "s": "24 Канал",
+   "u": "https://fight.24tv.ua/riko-verhoven-gotuyetsya-do-povernennya-ring-pislya-porazki-vid_n3233678",
+   "x": "Колишній чемпіон світу з кікбоксингу Ріко Верховен планує повернутися на боксерський ринг навесні 2027 року. Ймовірними термінами наступного поєдинку називають березень або квітень.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233678.jpg?v=1798319063000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T14:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Кубок світу з біатлону – розклад гонок сезону 2026/2027",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/sporttopnews/kubok-svitu-biatlonu-rozklad-gonok-sezonu-20262027_n3182252",
+   "x": "У листопаді стартував новий біатлонний сезон, який налічує 10 етапів Кубка світу. Також на вболівальників очікує чемпіонат світу, який відбудеться у 2027 році в Естонії.",
+   "i": "https://24tv.ua/resources/photos/news/202611/3182252.jpg?v=1794922833000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T14:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "На війні загинув прикордонник Ігор Тимошенко з Луганської області",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1470518-na-vijni-zaginuv-prikordonnik-igor-timosenko-z-luganskoi-oblasti/",
+   "x": "На війні загинув прикордонник і ветеран військової служби Ігор Тимошенко з Краснодона, який воював з 2014 року. Його поховають у Хмельницькій області",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T13:59:41+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "luhansk"
+   ]
+  },
+  {
+   "t": "Російський БпЛА влучив у 5-поверхівку в Києві: є загиблий",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/rosiyskiy-bpla-vluchiv-5-poverhivku-kiyevi-ye-zagibliy_n3233919",
+   "x": "У неділю, 27 грудня, Росія завдала удару по Києву. Вороожий безпілотник влучив у п'ятиповерхівку в одному з районів міста.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233919.jpg?v=1798379856000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T13:57:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Херсонщина: поранених під час перемир'я посадовців МВА вдалося евакуювати лише через три дні",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069613/",
+   "x": "Евакуацію посадовців Новокаховської міської військової адміністрації провели лише на третій день після російських атак поблизу Берислава.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/4/985293/44f45d293d7944f77b2c10fc77c87040.jpeg",
+   "d": "2026-12-27T13:56:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
+   "t": "По одному студенту набрали на семи спеціальностях у вишах Чернігівщини у 2026 році",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernihiv/1427627-po-odnomu-studentu-nabrali-na-semi-specialnostah-u-visah-cernigivsini-u-2026-roci/",
+   "x": "Одного майбутнього вчителя математики навчають на першому курсі вишу у Чернігові, ще трьох — у Ніжині. І жодного вчителя фізики. Йдеться про цьогорічний набір студентів на денну форму навчання на Чернігівщині",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T13:54:23+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "chernihiv"
+   ]
+  },
+  {
+   "t": "Нові обмеження Starshield не підтвердилися: «Флеш» повідомив про іншу загрозу",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/novi-obmezhennja-starshield-ne-pidtverdilisja-flesh-povidomiv-pro-inshu-zahrozu.html",
+   "x": "Українські фахівці фіксують появу нових засобів радіоелектронної боротьби, які впливають на роботу супутникових терміналів.",
+   "i": "https://zn.ua/img/article/7134/71_main.webp",
+   "d": "2026-12-27T13:54:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "ФАБ-500 і ФАБ-250 по чотирьох локаціях: унаслідок масованого авіаудару РФ по Слов’янську загинула людина, ще п’ятеро поранені",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/fab-500-i-fab-250-po-chotirokh-lokatsijakh-unaslidok-masovanoho-aviaudaru-rf-po-slovjansku-zahinula-ljudina-shche-pjatero-poraneni.html",
+   "i": "https://zn.ua/img/article/7134/73_main.webp",
+   "d": "2026-12-27T13:53:45+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "donetsk"
+   ]
+  },
+  {
+   "t": "Вертепи та різдвяний ярмарок: пластуни Житомира провели щорічну святкову акцію «Різдвяна свічечка»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zhytomyr/1470523-vertepi-ta-rizdvanij-armarok-plastuni-zitomira-proveli-soricnu-svatkovu-akciu-rizdvana-svicecka/",
+   "x": "У Житомирі пластова організація провела традиційну святкову різдвяну акцію «Різдвяна свічечка». Представили колядки і вертепи на різні історичні теми",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T13:53:07+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zhytomyr"
+   ]
+  },
+  {
+   "t": "Фінські та російські прикордонники зустрінуться, щоб обговорити інцидент з ракетою",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069612/",
+   "d": "2026-12-27T13:49:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Ексфутболісту Німеччини приписали критику Салаха за привітання з Різдвом: він пригрозив судом",
    "s": "Суспільне",
@@ -427,20 +591,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "«Пакунки тепла» та газові нагрівачі: до Херсона надійшла допомога для жителів, які залишилися без опалення",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1470517-pakunki-tepla-ta-gazovi-nagrivaci-do-hersona-nadijsla-dopomoga-dla-ziteliv-aki-zalisilisa-bez-opalenna/",
-   "x": "Херсонці, які залишилися без централізованого опалення через російські атаки на ТЕЦ, отримають «пакунки тепла» та газові нагрівачі. Першу партію вже доставили",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-27T13:44:19+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kherson"
-   ]
   },
   {
    "t": "Ножові поранення двом перехожим. У Кривому Розі затримали підозрюваного у завданні тяжких тілесних ушкоджень",
@@ -695,20 +845,6 @@
    ]
   },
   {
-   "t": "«Наша боротьба триває»: понад 100 волинян вийшли на акцію «Не мовчи — полон вбиває» у Ковелі на Волині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1470508-nasa-borotba-trivae-ponad-100-volinan-vijsli-na-akciu-ne-movci-polon-vbivae-u-koveli-na-volini/",
-   "x": "У Ковелі 27 грудня відбулася акція «Не мовчи — полон вбиває». Понад 100 людей вимагали повернення про військовополонених та зниклих безвісти захисників",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-27T13:20:10+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
-   ]
-  },
-  {
    "t": "У Москві померла тренерка з фігурного катання Тарасова, яка підтримувала війну проти України",
    "s": "24 Канал",
    "u": "https://24tv.ua/sporttopnews/tetyana-tarasova-shho-vidomo-pro-smert-trenerki-figurnogo-katannya_n3233902",
@@ -945,17 +1081,6 @@
    "d": "2026-12-27T12:57:00+00:00",
    "c": [
     "zhyttia"
-   ]
-  },
-  {
-   "t": "Війська РФ намагаються повернути втрачені позиції на Лиманському напрямку, але зазнають втрат — 3 ОШБр",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1470478-vijska-rf-namagautsa-povernuti-vtraceni-pozicii-na-limanskomu-napramku-ale-zaznaut-vtrat-3-osbr/",
-   "x": "Після операції «Вівальді» росіяни на Лиманському напрямку мають проблеми з логістикою та резервами, але продовжують штурми малими групами",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-27T12:55:28+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -1530,6 +1655,21 @@
    ]
   },
   {
+   "t": "Туман та невеликий температурний плюс. Прогноз погоди для Донецької та Луганської областей на 28 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1470491-tuman-ta-nevelikij-temperaturnij-plus-prognoz-pogodi-dla-doneckoi-ta-luganskoi-oblastej-na-28-grudna/",
+   "x": "У понеділок, 28 грудня, у Донецькій та Луганській областях очікується переважно хмарна погода. Хмарно, туман і до +4°C: погода на Донеччині та Луганщині 28 грудня",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T12:03:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "luhansk"
+   ]
+  },
+  {
    "t": "Видалені ікла та «зламана психіка». На Київщині врятували леопарда із будинку китайського блогера",
    "s": "Суспільне",
    "u": "https://suspilne.media/kyiv/1470481-vidaleni-ikla-ta-zlamana-psihika-na-kiivsini-vratuvali-leoparda-iz-budinku-kitajskogo-blogera/",
@@ -1769,6 +1909,20 @@
    "d": "2026-12-27T11:44:53+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "«Пакунки тепла» та газові нагрівачі: до Херсона надійшла допомога для жителів, які залишилися без опалення",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1470517-pakunki-tepla-ta-gazovi-nagrivaci-do-hersona-nadijsla-dopomoga-dla-ziteliv-aki-zalisilisa-bez-opalenna/",
+   "x": "Херсонці, які залишилися без централізованого опалення через російські атаки на ТЕЦ, отримають «пакунки тепла» та газові нагрівачі. Першу партію вже доставили",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T11:44:19+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
    ]
   },
   {
@@ -2068,6 +2222,20 @@
    ]
   },
   {
+   "t": "«Наша боротьба триває»: понад 100 волинян вийшли на акцію «Не мовчи — полон вбиває» у Ковелі на Волині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1470508-nasa-borotba-trivae-ponad-100-volinan-vijsli-na-akciu-ne-movci-polon-vbivae-u-koveli-na-volini/",
+   "x": "У Ковелі 27 грудня відбулася акція «Не мовчи — полон вбиває». Понад 100 людей вимагали повернення про військовополонених та зниклих безвісти захисників",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T11:20:10+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
+   ]
+  },
+  {
    "t": "Кубок світу з біатлону – календар сезону 2026/2027",
    "s": "24 Канал",
    "u": "https://sportnews.24tv.ua/kubok-svitu-biatlonu-kalendar-sezonu-20262027_n3182248",
@@ -2314,6 +2482,16 @@
    ]
   },
   {
+   "t": "Дитина бачила насильство. Чому захист не може чекати на вирок",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/ditina-bachila-nasilstvo-chomu-zakhist-ne-mozhe-chekati-na-virok.html",
+   "i": "https://zn.ua/img/article/7134/19_main.webp",
+   "d": "2026-12-27T11:00:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Замість сережок та каблучок: ці сумки стали головним трендом святкових вечірок 2026 – 2027",
    "s": "24 Канал",
    "u": "https://24tv.ua/lady24/modni-vechirni-sumki-2027-trendi-svyatkovih-aksesuariv-vid-dior_n3233754",
@@ -2336,16 +2514,6 @@
    ]
   },
   {
-   "t": "Дитина бачила насильство. Чому захист не може чекати на вирок",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/UKRAINE/ditina-bachila-nasilstvo-chomu-zakhist-ne-mozhe-chekati-na-virok.html",
-   "i": "https://zn.ua/img/article/7134/19_main.webp",
-   "d": "2026-12-27T11:00:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
    "t": "Став відомий найдорожчий український футболіст за версією Transfermarkt",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/SPORT/stalo-vidomo-khto-je-najdorozhchim-ukrajinskim-futbolistom-za-versijeju-transfermarkt.html",
@@ -2354,6 +2522,17 @@
    "d": "2026-12-27T10:58:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Війська РФ намагаються повернути втрачені позиції на Лиманському напрямку, але зазнають втрат — 3 ОШБр",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1470478-vijska-rf-namagautsa-povernuti-vtraceni-pozicii-na-limanskomu-napramku-ale-zaznaut-vtrat-3-osbr/",
+   "x": "Після операції «Вівальді» росіяни на Лиманському напрямку мають проблеми з логістикою та резервами, але продовжують штурми малими групами",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T10:55:28+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2512,17 +2691,6 @@
    ]
   },
   {
-   "t": "\"Мені не подобалося так смердіти\": ким працював Сильвестр Сталлоне до світової слави",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/silvestr-stallone-kim-pratsyuvav-aktor-do-slavi_n3233460",
-   "x": "Сьогодні Сильвестр Сталлоне відомий у всьому світі завдяки ролям у культових фільмах \"Роккі\" та \"Рембо\".Однак до того, як стати однією з найбільших зірок бойовиків Голлівуду, актор переживав непрості часи.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233460.jpg?v=1798284425000&w=1200&h=675&fit=cover",
-   "d": "2026-12-27T10:38:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Майже 1000 КАБів і 87 ракет: Зеленський розповів про масштаби атак РФ за тиждень",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/war/majzhe-1000-kabiv-i-87-raket-zelenskij-rozpoviv-pro-masshtabi-atak-rf-za-tizhden.html",
@@ -2531,6 +2699,17 @@
    "d": "2026-12-27T10:38:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "\"Мені не подобалося так смердіти\": ким працював Сильвестр Сталлоне до світової слави",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/trends24/silvestr-stallone-kim-pratsyuvav-aktor-do-slavi_n3233460",
+   "x": "Сьогодні Сильвестр Сталлоне відомий у всьому світі завдяки ролям у культових фільмах \"Роккі\" та \"Рембо\".Однак до того, як стати однією з найбільших зірок бойовиків Голлівуду, актор переживав непрості часи.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233460.jpg?v=1798284425000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T10:38:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2893,21 +3072,6 @@
    "d": "2026-12-27T10:05:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Туман та невеликий температурний плюс. Прогноз погоди для Донецької та Луганської областей на 28 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1470491-tuman-ta-nevelikij-temperaturnij-plus-prognoz-pogodi-dla-doneckoi-ta-luganskoi-oblastej-na-28-grudna/",
-   "x": "У понеділок, 28 грудня, у Донецькій та Луганській областях очікується переважно хмарна погода. Хмарно, туман і до +4°C: погода на Донеччині та Луганщині 28 грудня",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-27T10:03:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk",
-    "luhansk"
    ]
   },
   {
@@ -4925,8 +5089,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/6/985165/e64fb7d832bafdd67b3fdcc02e5b7bdf.jpeg",
    "d": "2026-12-27T06:55:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -5256,8 +5420,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/0/985163/2090ded1f32c0c40e250cf06744adfff.jpeg",
    "d": "2026-12-27T06:28:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -15278,173 +15442,6 @@
    "d": "2026-12-26T09:09:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "У Чернігові 22-річний водій BMW пошкодив три автомобілі",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1470196-u-cernigovi-22-ricnij-vodij-bmw-poskodiv-tri-avtomobili/",
-   "x": "У Чернігові 26 грудня під час комендантської години 22-річний водій BMW скоїв дорожньо-транспортну пригоду та пошкодив три автомобілі",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T09:08:27+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
-   ]
-  },
-  {
-   "t": "На Волині горіли господарська будівля та літня кухня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1470199-na-volini-gorili-gospodarska-budivla-ta-litna-kuhna/",
-   "x": "У місті Любомлі та селі Баїв Луцького на Волині вночі 26 грудня горіли господарська будівля та літня кухня. Рятувальники ліквідували займання, травмованих і загиблих немає.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T09:06:24+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
-   ]
-  },
-  {
-   "t": "У Перу в окрузі Сан-Габан через зсув ґрунту загинули понад 70 людей",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470183-u-peru-v-okruzi-san-gaban-cerez-zsuv-gruntu-zaginuli-ponad-70-ludej/",
-   "x": "Цей зсув ґрунту стався ще увечері 21 грудня на тлі затяжних злив. Потік бруду, каміння та уламків накрив автівки й два міжрегіональні два на автомагістралі й що сполучає Перу з Бразилією",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T09:06:20+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Тумани, вологе повітря та зниження температури: якою буде погода на Житомирщині у передноворічні вихідні",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zhytomyr/1470058-tumani-vologe-povitra-ta-znizenna-temperaturi-akou-bude-pogoda-na-zitomirsini-u-perednovoricni-vihidni/",
-   "x": "На Житомирщині в останні вихідні грудня очікується зниження температури повітря, тумани та незначні опади. Із початком нового тижня можливі слабкі дощі з мокрим снігом. У нічні та ранкові години місцями…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T09:05:22+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zhytomyr"
-   ]
-  },
-  {
-   "t": "Ожеледиця та мокрий сніг: погода на Сумщині наприкінці грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1470207-ozeledica-ta-mokrij-snig-pogoda-na-sumsini-naprikinci-grudna/",
-   "x": "26 грудня на дорогах Сумщини ожеледиця. Температура повітря -3°..+2°. Про це написали в обласному гідрометцентрі. Деталі у новині на сайті",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T09:02:39+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
-   ]
-  },
-  {
-   "t": "Андрій Шевченко показав рідкісне фото на Різдво: уся родина разом",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/andriy-shevchenko-pokazav-ridkisne-foto-rizdvo-shho-nomu-zobrazheno_n3233406",
-   "x": "Президент УАФ Андрій Шевченко поділився святковою світлиною на честь Різдва. Це дуже рідкісне фото, на якому в зборі вся родина легенди українського футболу.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233406.jpg?v=1798275508000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T09:01:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "😮Реакція НАТО на російську ракету над Фінляндією #shorts",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/shorts/GLY_0FzvMTE",
-   "x": "24 Канал запускає подкасти! Шукайте нас на різних, зручних для вас платформах: https://linktr.ee/podcast24tv.ua",
-   "i": "https://i4.ytimg.com/vi/GLY_0FzvMTE/hqdefault.jpg",
-   "d": "2026-12-26T09:00:30+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "😂\"Я НАБРАВ ЛИШНЬОГО!\"🍯50 літрів БОРЩУ та зрази о 4:30 ранку. Чим годують у 5-й Слобожанській",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=9heBoPeZ_Eg",
-   "x": "Прокинутися о пів на п’яту, щоб опівдні нагодувати цілий підрозділ. Такий графік у кухарів 5-ї Слобожанської бригади. Їхній робочий день починається задовго до сніданку, адже треба приготувати кілька страв і встигнути…",
-   "i": "https://i2.ytimg.com/vi/9heBoPeZ_Eg/hqdefault.jpg",
-   "d": "2026-12-26T09:00:27+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "❗СТРАШНИЙ ОБСТРІЛ України! ВИБУХИ в Києві, Вінниці, Запоріжжі. Наслідки ЖАХЛИВІ: є жертви і загиблі",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=WHzQKTJXt4k",
-   "x": "Одразу після завершення різдвяного перемир’я Росія знову атакувала українські міста. У Києві балістичні ракети влучили в об’єкт інфраструктури, а в Деснянському районі пошкодили житлову п’ятиповерхівку. На лівому та…",
-   "i": "https://i4.ytimg.com/vi/WHzQKTJXt4k/hqdefault.jpg",
-   "d": "2026-12-26T09:00:15+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1,
-   "r": [
-    "kyiv",
-    "vinnytsia"
-   ]
-  },
-  {
-   "t": "Павло Зібров розкрив секретні інгредієнти олів'є та головну новорічну традицію сім'ї",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/show24/pavlo-zibrov-rozkriv-sekretniy-retsept-olivye-novorichni-traditsiyi_n3230389",
-   "x": "Українські знаменитості нерідко проводять новорічні свята на сцені чи знімальних майданчиках, проте домашній затишок і тепло для них завжди залишаються на першому місці. Народний артист України Павло Зібров показав, що…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3230389.jpg?v=1797858758000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T09:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У Миколаєві після зіткнення авто з електроопорою госпіталізували водія",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1470204-u-mikolaevi-pisla-zitknenna-avto-z-elektrooporou-gospitalizuvali-vodia/",
-   "x": "На проспекті Героїв України в Миколаєві сталася ДТП за участю Opel Astra. Після зіткнення електроопора впала на авто, 29-річного водія госпіталізували.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T08:59:55+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "mykolaiv"
-   ]
-  },
-  {
-   "t": "Святкова пошта: до Різдва військові доставили посилки з їжею в окуповані Олешки",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/pered-rizdvom-v-oleshki-dostavili-produkti-dronom-video-320004/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/b/0/154340/b05d84ddd248f8c96761d99863a4293c.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-26T08:55:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
-   "t": "Нічна атака на Київ: загинула людина, частина міста без світла й води",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1460777-nicna-ataka-na-kiiv-zaginula-ludina-castina-mista-bez-svitla-j-vodi/",
-   "x": "Унаслідок російської атаки на Київ 26 грудня загинула людина, ще 14 постраждали. Пошкоджені 11 житлових будинків та інфраструктура. Частина столиці без світла й води",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T08:51:02+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
    ]
   }
  ]
