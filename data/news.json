@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:01:17+00:00",
+ "updated": "2026-12-27T01:10:44+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -376,7 +376,7 @@
   {
    "t": "Данія створює новий підрозділ у своїх збройних силах для Гренландії",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069561/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "i": "https://img.eurointegration.com.ua/images/doc/4/a/4a20777-greenland-resize.png",
    "n": 3,
    "l": [
     {
@@ -429,17 +429,14 @@
    ]
   },
   {
-   "t": "БпЛА над Чернівцями: де ще існує загроза ударів",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/rossija-provodit-ataku-na-ukrainu-s-pomoshhju-shahedov-gde-zvuchit-vozdushnaja-trevoga_n3233681",
-   "x": "Російські війська продовжують атакувати Україну ударними та реактивними безпілотниками. Повітряні сили попереджали про рух ворожих цілей одразу в кількох областях, зокрема на заході країни.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233680.jpg?v=1798319373000&w=1200&h=675&fit=cover",
-   "d": "2026-12-27T00:37:00+00:00",
+   "t": "Рік, який може змінити світ: у понад 40 країнах відбудуться вибори",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/POLITICS/rik-jakij-mozhe-zminiti-svit-u-ponad-40-krajinakh-vidbudutsja-vibori.html",
+   "x": "Виборчий календар 2027 року стане випробуванням для чинних політичних лідерів, урядів, що переживають кризу, та нових політичних сил, які набирають популярності.",
+   "i": "https://zn.ua/img/article/7133/89_main.webp",
+   "d": "2026-12-27T00:43:28+00:00",
    "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernivtsi"
+    "statti"
    ]
   },
   {
@@ -457,9 +454,23 @@
    ]
   },
   {
+   "t": "БпЛА над Чернівцями: де ще існує загроза ударів",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/rossija-provodit-ataku-na-ukrainu-s-pomoshhju-shahedov-gde-zvuchit-vozdushnaja-trevoga_n3233681",
+   "x": "Російські війська продовжують атакувати Україну ударними та реактивними безпілотниками. Повітряні сили попереджали про рух ворожих цілей одразу в кількох областях, зокрема на заході країни.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233680.jpg?v=1798319373000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T00:37:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "chernivtsi"
+   ]
+  },
+  {
    "t": "Потужний приклад для всього Альянсу: командування НАТО відзначило українські ССО",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/komandovanie-specoperacij-nato-otmetilo-ukrainskie-sso_n3233538",
+   "u": "https://24tv.ua/komanduvannya-spetsoperatsiy-nato-vidznachilo-ukrayinski-sso_n3233537",
    "x": "Командування сил спеціальних операцій НАТО відзначило Сили спеціальних операцій ЗСУ. Союзники назвали стійкість українських воїнів потужним прикладом для спецпризначенців усього Альянсу.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233537.jpg?v=1798294020000&w=1200&h=675&fit=cover",
    "d": "2026-12-27T00:31:00+00:00",
@@ -470,7 +481,7 @@
   {
    "t": "Потужний приклад для всього Альянсу: командування НАТО відзначило українські ССО",
    "s": "24 Канал",
-   "u": "https://24tv.ua/komanduvannya-spetsoperatsiy-nato-vidznachilo-ukrayinski-sso_n3233537",
+   "u": "https://24tv.ua/ru/komandovanie-specoperacij-nato-otmetilo-ukrainskie-sso_n3233538",
    "x": "Командування сил спеціальних операцій НАТО відзначило Сили спеціальних операцій ЗСУ. Союзники назвали стійкість українських воїнів потужним прикладом для спецпризначенців усього Альянсу.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233537.jpg?v=1798294020000&w=1200&h=675&fit=cover",
    "d": "2026-12-27T00:31:00+00:00",
@@ -506,12 +517,12 @@
    ]
   },
   {
-   "t": "Українська балістика могла вдарити по Росії: у Fire Point показали пуск ракети",
+   "t": "Українська балістика вдарила по Росії: у Fire Point показали пуск ракети",
    "s": "24 Канал",
    "u": "https://24tv.ua/ukrayina-vdarila-balistikoyu-po-rosiyi-27122026-video-pusku-raketi_n3233692",
    "x": "За даними OSINT-ресурсів, після опівночі 27 грудня українські ракети \"Фламінго\" FP-5, \"Нептун\" і балістична FP-7 атакували Брянську область Росії. Під ударом опинилося місто Карачев.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233692.jpg?v=1798330496000&w=1200&h=675&fit=cover",
-   "d": "2026-12-27T00:27:32+00:00",
+   "d": "2026-12-27T00:27:00+00:00",
    "c": [
     "holovne",
     "vazhlyve",
@@ -545,7 +556,7 @@
   {
    "t": "Росія посилила обстріли Запоріжжя: що відбувається на Південному напрямку",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/rossijane-zajavljajut-chto-podoshli-k-zaporozhju-kakova-voennaja_n3223290",
+   "u": "https://24tv.ua/rosiyani-zayavlyayut-shho-pidiyshli-do-zaporizhzhya-yaka-voyenna_n3223284",
    "x": "Російське командування поширило неправдиві заяви про захоплення Оріхова та вихід до меж Запоріжжя. В ОВА та Генштабі ЗСУ офіційно спростували ці твердження, наголосивши, що українські військові міцно тримають оборону.",
    "i": "https://24tv.ua/resources/photos/news/202612/3223284.jpg?v=1796833992000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T23:45:00+00:00",
@@ -560,7 +571,7 @@
   {
    "t": "Росія посилила обстріли Запоріжжя: що відбувається на Південному напрямку",
    "s": "24 Канал",
-   "u": "https://24tv.ua/rosiyani-zayavlyayut-shho-pidiyshli-do-zaporizhzhya-yaka-voyenna_n3223284",
+   "u": "https://24tv.ua/ru/rossijane-zajavljajut-chto-podoshli-k-zaporozhju-kakova-voennaja_n3223290",
    "x": "Російське командування поширило неправдиві заяви про захоплення Оріхова та вихід до меж Запоріжжя. В ОВА та Генштабі ЗСУ офіційно спростували ці твердження, наголосивши, що українські військові міцно тримають оборону.",
    "i": "https://24tv.ua/resources/photos/news/202612/3223284.jpg?v=1796833992000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T23:45:00+00:00",
@@ -611,7 +622,7 @@
   {
    "t": "106 інцидентів проти країн НАТО та ЄС: як Росія весь 2026 рік тиснула на партнерів України",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/rossija-na-protjazhenii-vsego-2026-goda-okazyvala-davlenie-na-partnerov-ukrainy-chto-izvestno_n3233487",
+   "u": "https://24tv.ua/rosiya-ves-2026-rik-tisnula-partneriv-ukrayini-shho-vidomo_n3233480",
    "x": "За 2026 рік Росія вчинила 106 ворожих інцидентів проти держав НАТО і ЄС нижче межі відкритої війни. Ворог намагався виснажити союзників України через порушення неба, морські диверсії та підпали військових заводів.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233480.jpg?v=1798285226000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T23:29:00+00:00",
@@ -623,7 +634,7 @@
   {
    "t": "106 інцидентів проти країн НАТО та ЄС: як Росія весь 2026 рік тиснула на партнерів України",
    "s": "24 Канал",
-   "u": "https://24tv.ua/rosiya-ves-2026-rik-tisnula-partneriv-ukrayini-shho-vidomo_n3233480",
+   "u": "https://24tv.ua/ru/rossija-na-protjazhenii-vsego-2026-goda-okazyvala-davlenie-na-partnerov-ukrainy-chto-izvestno_n3233487",
    "x": "За 2026 рік Росія вчинила 106 ворожих інцидентів проти держав НАТО і ЄС нижче межі відкритої війни. Ворог намагався виснажити союзників України через порушення неба, морські диверсії та підпали військових заводів.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233480.jpg?v=1798285226000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T23:29:00+00:00",
@@ -635,7 +646,7 @@
   {
    "t": "З ракетами у Росії можуть бути проблеми: балістика, \"Фламінго\" та \"Нептуни\" атакували Брянщину",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/ballistika-rakety-po-karachevu-brjanskoj-oblasti-27122026-kuda_n3233691",
+   "u": "https://24tv.ua/balistika-raketi-po-karachevu-bryanskoyi-oblasti-27122026-kudi_n3233690",
    "x": "Брянська область зазнала комбінованої атаки після опівночі 27 грудня. За даними українських ресурсів, туди прилетіли ракети FP-5 \"Фламінго\", \"Нептун\" і балістична FP-7. Водночас російські монітори повідомляли про…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233690.jpg?v=1798325987000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T23:21:00+00:00",
@@ -648,7 +659,7 @@
   {
    "t": "З ракетами у Росії можуть бути проблеми: балістика, \"Фламінго\" та \"Нептуни\" атакували Брянщину",
    "s": "24 Канал",
-   "u": "https://24tv.ua/balistika-raketi-po-karachevu-bryanskoyi-oblasti-27122026-kudi_n3233690",
+   "u": "https://24tv.ua/ru/ballistika-rakety-po-karachevu-brjanskoj-oblasti-27122026-kuda_n3233691",
    "x": "Брянська область зазнала комбінованої атаки після опівночі 27 грудня. За даними українських ресурсів, туди прилетіли ракети FP-5 \"Фламінго\", \"Нептун\" і балістична FP-7. Водночас російські монітори повідомляли про…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233690.jpg?v=1798325987000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T23:21:00+00:00",
@@ -711,7 +722,7 @@
   {
    "t": "Без ухвалення законів: Держдума дозволила Путіну одноосібно блокувати соцмережі",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/gosduma-rasshirila-polnomochija-putina-v-sfere-it-rossija-perehodit-k-personalnoj-cenzure_n3233414",
+   "u": "https://24tv.ua/derzhduma-rozshirila-povnovazhennya-putina-it-rosiya-perehodit_n3233408",
    "x": "У Росії створили новий правовий механізм для тотального контролю над інформаційним простором. Відтепер президент країни зможе власними указами встановлювати особливі правила у сфері зв'язку та IT.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233408.jpg?v=1798275404000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T22:43:00+00:00",
@@ -722,7 +733,7 @@
   {
    "t": "Без ухвалення законів: Держдума дозволила Путіну одноосібно блокувати соцмережі",
    "s": "24 Канал",
-   "u": "https://24tv.ua/derzhduma-rozshirila-povnovazhennya-putina-it-rosiya-perehodit_n3233408",
+   "u": "https://24tv.ua/ru/gosduma-rasshirila-polnomochija-putina-v-sfere-it-rossija-perehodit-k-personalnoj-cenzure_n3233414",
    "x": "У Росії створили новий правовий механізм для тотального контролю над інформаційним простором. Відтепер президент країни зможе власними указами встановлювати особливі правила у сфері зв'язку та IT.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233408.jpg?v=1798275404000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T22:43:00+00:00",
@@ -821,7 +832,7 @@
   {
    "t": "\"Провалили дедлайн щодо Лимана\": у Росії зняли командувача 25-ї армії",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/v-rossii-otstranili-komandujushhego-25-j-armiej-iz-za-provala-operacii-po-zahvatu-limana_n3233378",
+   "u": "https://24tv.ua/rosiyi-znyali-komanduvacha-25-armiyi-cherez-proval-zahoplennya_n3233372",
    "x": "У російській армії відбулися серйозні кадрові перестановки на рівні керівництва армійських з'єднань. Генерал-майора Шелухіна зняли з посади через нездатність захопити місто Лиман до кінця 2026 року.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233372.jpg?v=1798268283000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T22:19:00+00:00",
@@ -833,7 +844,7 @@
   {
    "t": "\"Провалили дедлайн щодо Лимана\": у Росії зняли командувача 25-ї армії",
    "s": "24 Канал",
-   "u": "https://24tv.ua/rosiyi-znyali-komanduvacha-25-armiyi-cherez-proval-zahoplennya_n3233372",
+   "u": "https://24tv.ua/ru/v-rossii-otstranili-komandujushhego-25-j-armiej-iz-za-provala-operacii-po-zahvatu-limana_n3233378",
    "x": "У російській армії відбулися серйозні кадрові перестановки на рівні керівництва армійських з'єднань. Генерал-майора Шелухіна зняли з посади через нездатність захопити місто Лиман до кінця 2026 року.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233372.jpg?v=1798268283000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T22:19:00+00:00",
@@ -947,7 +958,7 @@
   {
    "t": "Відомий тренер спрогнозував, хто об'єднає всі пояси надважкої ваги після Усика",
    "s": "24 Канал",
-   "u": "https://fight.24tv.ua/ru/dzhoshua-nashel-opasnogo-sopernika-piter-fjuri-predupredil-britanca_n3233271",
+   "u": "https://fight.24tv.ua/dzhoshua-znayshli-nebezpechnogo-supernika-piter-fyuri-poperediv_n3233257",
    "x": "Відомий британський тренер Пітер Ф'юрі порадив Ентоні Джошуа не виходити на ринг проти чемпіона світу за версією WBC Агіта Кабаєля. На думку фахівця, німецький боксер має всі якості, щоб стати наступним абсолютним…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233257.jpg?v=1798221665000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T21:42:00+00:00",
@@ -958,21 +969,10 @@
   {
    "t": "Відомий тренер спрогнозував, хто об'єднає всі пояси надважкої ваги після Усика",
    "s": "24 Канал",
-   "u": "https://fight.24tv.ua/dzhoshua-znayshli-nebezpechnogo-supernika-piter-fyuri-poperediv_n3233257",
+   "u": "https://fight.24tv.ua/ru/dzhoshua-nashel-opasnogo-sopernika-piter-fjuri-predupredil-britanca_n3233271",
    "x": "Відомий британський тренер Пітер Ф'юрі порадив Ентоні Джошуа не виходити на ринг проти чемпіона світу за версією WBC Агіта Кабаєля. На думку фахівця, німецький боксер має всі якості, щоб стати наступним абсолютним…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233257.jpg?v=1798221665000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T21:42:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Через обстріли відключення діятимуть протягом всієї доби: графіки в Україні 27 грудня",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/avarijnye-otkljuchenija-sveta-v-ukraine-grafiki-i-perechen-gorodov_n2175827",
-   "x": "У неділю, 27 грудня, в низці областей України діятимуть графіки погодинних відключень електроенергії. Час знеструмлень і кількість черг відрізнятимуться залежно від регіону.",
-   "i": "https://24tv.ua/resources/photos/news/202210/2175821.jpg?v=1765370703000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T21:41:00+00:00",
    "c": [
     "holovne"
    ]
@@ -989,12 +989,12 @@
    ]
   },
   {
-   "t": "Баварія знайшла підсилення в АПЛ: футболіст покликаний замінити володаря \"Золотого м'яча\"",
+   "t": "Через обстріли відключення діятимуть протягом всієї доби: графіки в Україні 27 грудня",
    "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/ru/garri-kejn-markus-reshford-bavarija-popytaetsja-priobresti-futbolista_n3233673",
-   "x": "Мюнхенська Баварія шукає підсилення позиції центрфорварда. Після травми Гаррі Кейна у Німеччині звернули увагу на кандидатуру Маркуса Решфорда.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233669.jpg?v=1798317507000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T21:40:00+00:00",
+   "u": "https://24tv.ua/ru/avarijnye-otkljuchenija-sveta-v-ukraine-grafiki-i-perechen-gorodov_n2175827",
+   "x": "У неділю, 27 грудня, в низці областей України діятимуть графіки погодинних відключень електроенергії. Час знеструмлень і кількість черг відрізнятимуться залежно від регіону.",
+   "i": "https://24tv.ua/resources/photos/news/202210/2175821.jpg?v=1765370703000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T21:41:00+00:00",
    "c": [
     "holovne"
    ]
@@ -1011,9 +1011,20 @@
    ]
   },
   {
+   "t": "Баварія знайшла підсилення в АПЛ: футболіст покликаний замінити володаря \"Золотого м'яча\"",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/sporttopnews/ru/garri-kejn-markus-reshford-bavarija-popytaetsja-priobresti-futbolista_n3233673",
+   "x": "Мюнхенська Баварія шукає підсилення позиції центрфорварда. Після травми Гаррі Кейна у Німеччині звернули увагу на кандидатуру Маркуса Решфорда.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233669.jpg?v=1798317507000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T21:40:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Квартира оформлена до 2013 року: чи потрібно вносити її до держреєстру",
    "s": "24 Канал",
-   "u": "https://24tv.ua/realestate24/ru/objazatelno-li-vnosit-kvartiru-v-gosudarstvennyj-reestr-chto-sleduet-znat-vladelcam_n3233686",
+   "u": "https://24tv.ua/realestate24/obovyazkovo-vnositi-kvartiru-do-derzhavnogo-reyestru-shho-varto_n3233682",
    "x": "Частина квартир, право власності на які оформили до 2013 року, досі відсутня в електронному реєстрі. Навіть якщо власники мають усі документи на житло, без відповідного запису вони не отримають компенсацію за програмою…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233682.jpg?v=1798320411000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T21:38:00+00:00",
@@ -1024,7 +1035,7 @@
   {
    "t": "Квартира оформлена до 2013 року: чи потрібно вносити її до держреєстру",
    "s": "24 Канал",
-   "u": "https://24tv.ua/realestate24/obovyazkovo-vnositi-kvartiru-do-derzhavnogo-reyestru-shho-varto_n3233682",
+   "u": "https://24tv.ua/realestate24/ru/objazatelno-li-vnosit-kvartiru-v-gosudarstvennyj-reestr-chto-sleduet-znat-vladelcam_n3233686",
    "x": "Частина квартир, право власності на які оформили до 2013 року, досі відсутня в електронному реєстрі. Навіть якщо власники мають усі документи на житло, без відповідного запису вони не отримають компенсацію за програмою…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233682.jpg?v=1798320411000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T21:38:00+00:00",
@@ -1108,7 +1119,7 @@
   {
    "t": "Чи справді не можна кип'ятити воду двічі: розбираємося, правда чи міф про отруту та накип",
    "s": "24 Канал",
-   "u": "https://24tv.ua/interesting24/ru/mozhno-li-kipjatit-vodu-dvazhdy-pravda-o-mife-i-vrede_n3233677",
+   "u": "https://24tv.ua/interesting24/mozhna-kipyatiti-vodu-dvichi-pravda-pro-mif-shkodu_n3233674",
    "x": "Майже кожен хоча б раз чув на кухні суворе застереження: \"Не кип'яти воду двічі, бо вона стане мертвою і шкідливою\".",
    "i": "https://24tv.ua/resources/photos/news/202612/3233674.jpg?v=1798318108000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T21:15:00+00:00",
@@ -1119,7 +1130,7 @@
   {
    "t": "Чи справді не можна кип'ятити воду двічі: розбираємося, правда чи міф про отруту та накип",
    "s": "24 Канал",
-   "u": "https://24tv.ua/interesting24/mozhna-kipyatiti-vodu-dvichi-pravda-pro-mif-shkodu_n3233674",
+   "u": "https://24tv.ua/interesting24/ru/mozhno-li-kipjatit-vodu-dvazhdy-pravda-o-mife-i-vrede_n3233677",
    "x": "Майже кожен хоча б раз чув на кухні суворе застереження: \"Не кип'яти воду двічі, бо вона стане мертвою і шкідливою\".",
    "i": "https://24tv.ua/resources/photos/news/202612/3233674.jpg?v=1798318108000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T21:15:00+00:00",
@@ -1154,6 +1165,7 @@
    "t": "Данія створює новий підрозділ у своїх збройних силах для Гренландії",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069561/",
+   "i": "https://img.eurointegration.com.ua/images/doc/4/a/4a20777-greenland-resize.png",
    "d": "2026-12-26T21:10:00+00:00",
    "c": [
     "holovne",
@@ -1163,7 +1175,7 @@
   {
    "t": "Якщо не почати прямий діалог з Путіним – ця війна не закінчиться, – Стубб",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/bez-prjamogo-dialoga-s-putinym-vojna-ne-zakonchitsja-stubb_n3233679",
+   "u": "https://24tv.ua/geopolitics/bez-pryamogo-dialogu-putinim-viyna-ne-zakinchitsya-stubb_n3233675",
    "x": "Президент Фінляндії Александр Стубб висловився про необхідність прямого діалогу з російським диктатором Володимиром Путіним. На його думку, без цього завершити війну в Україні не вдасться.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233675.jpg?v=1798318083000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T21:05:00+00:00",
@@ -1176,7 +1188,7 @@
   {
    "t": "Якщо не почати прямий діалог з Путіним – ця війна не закінчиться, – Стубб",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/bez-pryamogo-dialogu-putinim-viyna-ne-zakinchitsya-stubb_n3233675",
+   "u": "https://24tv.ua/geopolitics/ru/bez-prjamogo-dialoga-s-putinym-vojna-ne-zakonchitsja-stubb_n3233679",
    "x": "Президент Фінляндії Александр Стубб висловився про необхідність прямого діалогу з російським диктатором Володимиром Путіним. На його думку, без цього завершити війну в Україні не вдасться.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233675.jpg?v=1798318083000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T21:05:00+00:00",
@@ -1225,7 +1237,7 @@
   {
    "t": "У цих містах Польщі найвищий рівень злочинності: вони популярні серед українців",
    "s": "24 Канал",
-   "u": "https://24tv.ua/zakordon24/ru/uroven-prestupnosti-v-polshe-v-kakih-gorodah-on-samyj-vysokij_n3233636",
+   "u": "https://24tv.ua/zakordon24/riven-zlochinnosti-polshhi-yakih-mistah-vin-nayvishhiy_n3233632",
    "x": "Польща вважається досить безпечною країною – але при цьому рівень злочинності у різних містах досить сильно відрізняється.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233632.jpg?v=1798312002000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:56:00+00:00",
@@ -1236,7 +1248,7 @@
   {
    "t": "У цих містах Польщі найвищий рівень злочинності: вони популярні серед українців",
    "s": "24 Канал",
-   "u": "https://24tv.ua/zakordon24/riven-zlochinnosti-polshhi-yakih-mistah-vin-nayvishhiy_n3233632",
+   "u": "https://24tv.ua/zakordon24/ru/uroven-prestupnosti-v-polshe-v-kakih-gorodah-on-samyj-vysokij_n3233636",
    "x": "Польща вважається досить безпечною країною – але при цьому рівень злочинності у різних містах досить сильно відрізняється.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233632.jpg?v=1798312002000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:56:00+00:00",
@@ -1273,7 +1285,7 @@
   {
    "t": "Пенсія буде меншою на 75%: чому українці можуть залишитись без грошей після свят",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/pensii-v-ukraine-sokratjat-komu-i-pochemu-umenshat-vyplaty_n3233332",
+   "u": "https://24tv.ua/economy/pensiya-ukrayini-skorotyat-komu-chomu-zmenshat-viplati_n3233306",
    "x": "Українське законодавство передбачає чіткі випадки, коли щомісячні виплати пенсіонерів суттєво зменшуються або взагалі блокуються. Проте багатьох неприємностей із грішми можна уникнути, якщо вчасно знати про встановлені…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233306.jpg?v=1798231291000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:48:00+00:00",
@@ -1285,7 +1297,7 @@
   {
    "t": "Пенсія буде меншою на 75%: чому українці можуть залишитись без грошей після свят",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/pensiya-ukrayini-skorotyat-komu-chomu-zmenshat-viplati_n3233306",
+   "u": "https://24tv.ua/economy/ru/pensii-v-ukraine-sokratjat-komu-i-pochemu-umenshat-vyplaty_n3233332",
    "x": "Українське законодавство передбачає чіткі випадки, коли щомісячні виплати пенсіонерів суттєво зменшуються або взагалі блокуються. Проте багатьох неприємностей із грішми можна уникнути, якщо вчасно знати про встановлені…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233306.jpg?v=1798231291000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:48:00+00:00",
@@ -1321,20 +1333,6 @@
    "v": 1
   },
   {
-   "t": "За другий день «різдвяного» перемир'я екіпажі «Проліски» евакуювали із прифронту Донеччини 183 людини",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1470363-za-drugij-den-rizdvanogo-peremira-ekipazi-proliski-evakuuvali-iz-prifrontu-doneccini-183-ludini/",
-   "x": "25 грудня гуманітарна місія «Проліска» евакуювала з прифронтових міст і сіл Донеччини 183 людини, зокрема з Краматорська та Слов'янська. Про це повідомив Євген Ткачов",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T20:39:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
-   ]
-  },
-  {
    "t": "Росіяни атакували критичну інфраструктуру на Хмельниччині, пошкоджено будинки",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069560/",
@@ -1346,6 +1344,20 @@
    ],
    "r": [
     "khmelnytskyi"
+   ]
+  },
+  {
+   "t": "За другий день «різдвяного» перемир'я екіпажі «Проліски» евакуювали із прифронту Донеччини 183 людини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1470363-za-drugij-den-rizdvanogo-peremira-ekipazi-proliski-evakuuvali-iz-prifrontu-doneccini-183-ludini/",
+   "x": "25 грудня гуманітарна місія «Проліска» евакуювала з прифронтових міст і сіл Донеччини 183 людини, зокрема з Краматорська та Слов'янська. Про це повідомив Євген Ткачов",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T20:39:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
    ]
   },
   {
@@ -1377,7 +1389,7 @@
   {
    "t": "Потенційний трансфер Довбика спричинив фінансові проблеми в європейському клубі",
    "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/ru/artem-dovbik-transfer-perejdet-li-futbolist-sbornoj-ukrainy-valensiju_n3233663",
+   "u": "https://sportnews.24tv.ua/artem-dovbik-transfer-pereyde-futbolist-zbirnoyi-ukrayini-valensiyu_n3233658",
    "x": "Підписання форварда збірної України виявилося непідйомним для легендарного клубу Ла Ліги. Там перемкнули увагу на футболіста АПЛ.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233658.jpg?v=1798315312000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:30:00+00:00",
@@ -1389,7 +1401,7 @@
   {
    "t": "Потенційний трансфер Довбика спричинив фінансові проблеми в європейському клубі",
    "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/artem-dovbik-transfer-pereyde-futbolist-zbirnoyi-ukrayini-valensiyu_n3233658",
+   "u": "https://sportnews.24tv.ua/ru/artem-dovbik-transfer-perejdet-li-futbolist-sbornoj-ukrainy-valensiju_n3233663",
    "x": "Підписання форварда збірної України виявилося непідйомним для легендарного клубу Ла Ліги. Там перемкнули увагу на футболіста АПЛ.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233658.jpg?v=1798315312000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:30:00+00:00",
@@ -1401,7 +1413,7 @@
   {
    "t": "У Львові пролунали вибухи: місто атакують реактивні дрони",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/vzryvy-vo-lvove-26-dekabrja-rossija-napravila-na-gorod-reaktivnye-bpla_n3233671",
+   "u": "https://24tv.ua/lvovi-prolunali-vibuhi-misto-atakuyut-reaktivni-droni_n3233665",
    "x": "Увечері 26 грудня у Львові пролунали вибухи на тлі загрози атаки російських безпілотників. Реактивні дрони рухалися з Волині в напрямку Львівщини.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233665.jpg?v=1798316871000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:27:00+00:00",
@@ -1416,7 +1428,7 @@
   {
    "t": "У Львові пролунали вибухи: місто атакують реактивні дрони",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lvovi-prolunali-vibuhi-misto-atakuyut-reaktivni-droni_n3233665",
+   "u": "https://24tv.ua/ru/vzryvy-vo-lvove-26-dekabrja-rossija-napravila-na-gorod-reaktivnye-bpla_n3233671",
    "x": "Увечері 26 грудня у Львові пролунали вибухи на тлі загрози атаки російських безпілотників. Реактивні дрони рухалися з Волині в напрямку Львівщини.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233665.jpg?v=1798316871000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:27:00+00:00",
@@ -1459,7 +1471,7 @@
   {
    "t": "Пошкодили будинки та критичні об'єкти: Росія атакувала Хмельниччину дронами",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/rossija-sovershila-ataku-s-pomoshhju-dronov-po-hmelnickoj-oblasti-povrezhdeny-doma-i-obekty-kriticheski-vazhnoj-infrastruktury_n3233664",
+   "u": "https://24tv.ua/rosiya-atakuvala-dronami-hmelnichchinu-poshkodzheno-budinki-kritichnu_n3233662",
    "x": "Російські безпілотники протягом доби неодноразово перебували в повітряному просторі Хмельниччини та атакували область. Внаслідок ударів зафіксовані пошкодження.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233662.jpg?v=1798316494000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:24:00+00:00",
@@ -1474,7 +1486,7 @@
   {
    "t": "Пошкодили будинки та критичні об'єкти: Росія атакувала Хмельниччину дронами",
    "s": "24 Канал",
-   "u": "https://24tv.ua/rosiya-atakuvala-dronami-hmelnichchinu-poshkodzheno-budinki-kritichnu_n3233662",
+   "u": "https://24tv.ua/ru/rossija-sovershila-ataku-s-pomoshhju-dronov-po-hmelnickoj-oblasti-povrezhdeny-doma-i-obekty-kriticheski-vazhnoj-infrastruktury_n3233664",
    "x": "Російські безпілотники протягом доби неодноразово перебували в повітряному просторі Хмельниччини та атакували область. Внаслідок ударів зафіксовані пошкодження.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233662.jpg?v=1798316494000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:24:00+00:00",
@@ -1548,7 +1560,7 @@
   {
    "t": "Ворог атакував багатоповерхівку у Запоріжжі: палають кілька поверхів",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/26-dekabrja-rossija-sovershila-ataku-na-mnogojetazhnyj-dom-v-zaporozhe-na-treh-jetazhah-vspyhnul-pozhar_n3233661",
+   "u": "https://24tv.ua/rosiya-atakuvala-bagatopoverhivku-zaporizhzhi-26-grudnya-troh_n3233660",
    "x": "Російські війська атакували житлову багатоповерхівку в Запоріжжі. Унаслідок удару пошкоджено будинок.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233660.jpg?v=1798315610000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:16:00+00:00",
@@ -1563,7 +1575,7 @@
   {
    "t": "Ворог атакував багатоповерхівку у Запоріжжі: палають кілька поверхів",
    "s": "24 Канал",
-   "u": "https://24tv.ua/rosiya-atakuvala-bagatopoverhivku-zaporizhzhi-26-grudnya-troh_n3233660",
+   "u": "https://24tv.ua/ru/26-dekabrja-rossija-sovershila-ataku-na-mnogojetazhnyj-dom-v-zaporozhe-na-treh-jetazhah-vspyhnul-pozhar_n3233661",
    "x": "Російські війська атакували житлову багатоповерхівку в Запоріжжі. Унаслідок удару пошкоджено будинок.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233660.jpg?v=1798315610000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:16:00+00:00",
@@ -1578,7 +1590,7 @@
   {
    "t": "Росія атакувала Україну \"Шахедами\", тривога лунала у Львові: де була небезпека атаки",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/ataka-bpla-segodnja-26-dekabrja-kuda-rossija-zapustila-drony-i-rakety-novosti-ukrainy_n3233343",
+   "u": "https://24tv.ua/ataka-bpla-sogodni-26-grudnya-kudi-rosiya-zapustila-droni-raketi_n3233342",
    "x": "Російська армія вкотре запустила ударні безпілотники по території України. У низці областей оголошували тривогу через різні загрози.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233342.jpg?v=1798238304000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:11:00+00:00",
@@ -1593,7 +1605,7 @@
   {
    "t": "Росія атакувала Україну \"Шахедами\", тривога лунала у Львові: де була небезпека атаки",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ataka-bpla-sogodni-26-grudnya-kudi-rosiya-zapustila-droni-raketi_n3233342",
+   "u": "https://24tv.ua/ru/ataka-bpla-segodnja-26-dekabrja-kuda-rossija-zapustila-drony-i-rakety-novosti-ukrainy_n3233343",
    "x": "Російська армія вкотре запустила ударні безпілотники по території України. У низці областей оголошували тривогу через різні загрози.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233342.jpg?v=1798238304000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:11:00+00:00",
@@ -1623,32 +1635,6 @@
   {
    "t": "У Сербії збили дрон поблизу заводу вибухівки, де два тижні тому стався масштабний вибух",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/serbskie-voennye-sbili-bespilotnik-vblizi-zavoda-pervaja-iskra_n3233659",
-   "x": "У Сербії військовослужбовці збили безпілотник поблизу заводу \"Перша Іскра\" в місті Барич. Після інциденту на місце виїхала поліція, яка виявила збитий апарат.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233651.jpg?v=1798314417000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T20:04:00+00:00",
-   "c": [
-    "holovne",
-    "vazhlyve"
-   ]
-  },
-  {
-   "t": "У Харкові є річка, яку майже ніхто не бачить: де вона ховається та як дала назву цілому району",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/ru/reka-nemishlja-v-harkove-gde-ona-protekaet-i-pochemu-v-ee-chest-nazvali-celyj-rajon-trendy_n3232315",
-   "x": "У Харкові є річка, над якою можна проїхати й навіть не помітити її. На одній із ділянок Немишля проходить під проспектом, а в інших місцях її береги заховані серед приватної забудови. Водночас саме цю річку перетинає…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3232301.jpg?v=1798100077000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T20:04:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
-   "t": "У Сербії збили дрон поблизу заводу вибухівки, де два тижні тому стався масштабний вибух",
-   "s": "24 Канал",
    "u": "https://24tv.ua/geopolitics/serbski-viyskovi-zbili-bezpilotnik-poblizu-zavodu-persha-iskra_n3233651",
    "x": "У Сербії військовослужбовці збили безпілотник поблизу заводу \"Перша Іскра\" в місті Барич. Після інциденту на місце виїхала поліція, яка виявила збитий апарат.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233651.jpg?v=1798314417000&w=1200&h=675&fit=cover",
@@ -1662,6 +1648,32 @@
    "t": "У Харкові є річка, яку майже ніхто не бачить: де вона ховається та як дала назву цілому району",
    "s": "24 Канал",
    "u": "https://24tv.ua/trends24/richka-nemishlya-harkovi-de-vona-protikaye-chomu-yiyi-chest-nazvali_n3232301",
+   "x": "У Харкові є річка, над якою можна проїхати й навіть не помітити її. На одній із ділянок Немишля проходить під проспектом, а в інших місцях її береги заховані серед приватної забудови. Водночас саме цю річку перетинає…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3232301.jpg?v=1798100077000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T20:04:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
+   "t": "У Сербії збили дрон поблизу заводу вибухівки, де два тижні тому стався масштабний вибух",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/geopolitics/ru/serbskie-voennye-sbili-bespilotnik-vblizi-zavoda-pervaja-iskra_n3233659",
+   "x": "У Сербії військовослужбовці збили безпілотник поблизу заводу \"Перша Іскра\" в місті Барич. Після інциденту на місце виїхала поліція, яка виявила збитий апарат.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233651.jpg?v=1798314417000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T20:04:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ]
+  },
+  {
+   "t": "У Харкові є річка, яку майже ніхто не бачить: де вона ховається та як дала назву цілому району",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/trends24/ru/reka-nemishlja-v-harkove-gde-ona-protekaet-i-pochemu-v-ee-chest-nazvali-celyj-rajon-trendy_n3232315",
    "x": "У Харкові є річка, над якою можна проїхати й навіть не помітити її. На одній із ділянок Немишля проходить під проспектом, а в інших місцях її береги заховані серед приватної забудови. Водночас саме цю річку перетинає…",
    "i": "https://24tv.ua/resources/photos/news/202612/3232301.jpg?v=1798100077000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T20:04:00+00:00",
@@ -1759,7 +1771,7 @@
   {
    "t": "У мережі поширюють ймовірне відео падіння реактивного дрона у Польщі",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/polshe-pojavilos-video-kotorom-predpolozhitelno-zapechatleno_n3233656",
+   "u": "https://24tv.ua/polshhi-poshirili-video-ymovirnogo-padinnya-reaktivnogo-drona_n3233655",
    "x": "У мережі з'явилися кадри, на яких, імовірно, зафіксовано падіння реактивного безпілотника на території Польщі. Однак достовірність відео та обставини події поки не підтверджені.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233655.jpg?v=1798314694000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:57:00+00:00",
@@ -1771,7 +1783,7 @@
   {
    "t": "У мережі поширюють ймовірне відео падіння реактивного дрона у Польщі",
    "s": "24 Канал",
-   "u": "https://24tv.ua/polshhi-poshirili-video-ymovirnogo-padinnya-reaktivnogo-drona_n3233655",
+   "u": "https://24tv.ua/ru/polshe-pojavilos-video-kotorom-predpolozhitelno-zapechatleno_n3233656",
    "x": "У мережі з'явилися кадри, на яких, імовірно, зафіксовано падіння реактивного безпілотника на території Польщі. Однак достовірність відео та обставини події поки не підтверджені.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233655.jpg?v=1798314694000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:57:00+00:00",
@@ -1808,7 +1820,7 @@
   {
    "t": "В Україні знову обмежили швидкість Starshield: останні новини",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/novoe-ogranichenie-raboty-starshield-gde-nabljudajut-chemu-jeto_n3179409",
+   "u": "https://24tv.ua/nove-obmezhennya-roboti-starshield-de-sposterigayut-chomu-zavazhaye_n3179407",
    "x": "Швидкість руху терміналів військового зв'язку Starshield уздовж фронту та на окупованих територіях обмежили до 161 кілометра на годину. Через це українські дрони втрачають здатність збивати російські реактивні Shahed.",
    "i": "https://24tv.ua/resources/photos/news/202611/3179407.jpg?v=1794521784000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:52:00+00:00",
@@ -1820,7 +1832,7 @@
   {
    "t": "В Україні знову обмежили швидкість Starshield: останні новини",
    "s": "24 Канал",
-   "u": "https://24tv.ua/nove-obmezhennya-roboti-starshield-de-sposterigayut-chomu-zavazhaye_n3179407",
+   "u": "https://24tv.ua/ru/novoe-ogranichenie-raboty-starshield-gde-nabljudajut-chemu-jeto_n3179409",
    "x": "Швидкість руху терміналів військового зв'язку Starshield уздовж фронту та на окупованих територіях обмежили до 161 кілометра на годину. Через це українські дрони втрачають здатність збивати російські реактивні Shahed.",
    "i": "https://24tv.ua/resources/photos/news/202611/3179407.jpg?v=1794521784000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:52:00+00:00",
@@ -1844,7 +1856,7 @@
   {
    "t": "Росія нарощує випуск Су-34: чи зможе Україна знищити завод у Новосибірську",
    "s": "24 Канал",
-   "u": "https://24tv.ua/military/ru/zavod-su-34-novosibirske-smozhet-li-ukraina-nanesti-po-nemu-udar_n3233649",
+   "u": "https://24tv.ua/military/zavod-su-34-novosibirsku-zmozhe-ukrayina-zavdati-po-nomu-udaru_n3233647",
    "x": "Росія продовжує поповнювати парк літаків, які використовує для ударів керованими авіабомбами по Україні. Водночас підприємство, де виробляють ці винищувачі-бомбардувальники, розташоване за тисячі кілометрів від…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233647.jpg?v=1798313922000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:48:41+00:00",
@@ -1856,27 +1868,13 @@
   {
    "t": "Росія нарощує випуск Су-34: чи зможе Україна знищити завод у Новосибірську",
    "s": "24 Канал",
-   "u": "https://24tv.ua/military/zavod-su-34-novosibirsku-zmozhe-ukrayina-zavdati-po-nomu-udaru_n3233647",
+   "u": "https://24tv.ua/military/ru/zavod-su-34-novosibirske-smozhet-li-ukraina-nanesti-po-nemu-udar_n3233649",
    "x": "Росія продовжує поповнювати парк літаків, які використовує для ударів керованими авіабомбами по Україні. Водночас підприємство, де виробляють ці винищувачі-бомбардувальники, розташоване за тисячі кілометрів від…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233647.jpg?v=1798313922000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:48:41+00:00",
    "c": [
     "holovne",
     "viyna"
-   ]
-  },
-  {
-   "t": "10 найкрихітніших держав світу: деякі з них площею менші за Львів",
-   "s": "24 Канал",
-   "u": "https://travel.24tv.ua/ru/10-samyh-malenkih-gosudarstv-planety-nekotorye-iz-nih-dazhe-menshe-lvova_n3233653",
-   "x": "У десятці найменших країн світу поруч із європейськими карликовими – опинилися острівні держави з Тихого, Індійського океанів та Карибського басейну.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233648.jpg?v=1798314008000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T19:48:13+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "lviv"
    ]
   },
   {
@@ -1894,9 +1892,23 @@
    ]
   },
   {
+   "t": "10 найкрихітніших держав світу: деякі з них площею менші за Львів",
+   "s": "24 Канал",
+   "u": "https://travel.24tv.ua/ru/10-samyh-malenkih-gosudarstv-planety-nekotorye-iz-nih-dazhe-menshe-lvova_n3233653",
+   "x": "У десятці найменших країн світу поруч із європейськими карликовими – опинилися острівні держави з Тихого, Індійського океанів та Карибського басейну.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233648.jpg?v=1798314008000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T19:48:13+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "lviv"
+   ]
+  },
+  {
    "t": "Родинам загиблих через війну цивільних виплачуватимуть 100 тисяч гривень: як отримати гроші",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/vyplaty-semjam-pogibshih-grazhdanskih-lic-v-ukraine-kto-poluchit-100-tysjach-griven-i-kak-podat-zajavlenie_n3233650",
+   "u": "https://24tv.ua/economy/viplati-simyam-zagiblih-tsivilnih-ukrayini-hto-otrimaye-100-tisyach_n3233643",
    "x": "З 1 січня 2027 року в Україні почнуть виплачувати одноразову грошову допомогу родинам цивільних, які загинули або померли внаслідок російської агресії після 24 лютого 2022 року. Розмір виплати становитиме 100 тисяч…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233643.jpg?v=1798313071000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:42:00+00:00",
@@ -1909,7 +1921,7 @@
   {
    "t": "Родинам загиблих через війну цивільних виплачуватимуть 100 тисяч гривень: як отримати гроші",
    "s": "24 Канал",
-   "u": "https://24tv.ua/economy/viplati-simyam-zagiblih-tsivilnih-ukrayini-hto-otrimaye-100-tisyach_n3233643",
+   "u": "https://24tv.ua/economy/ru/vyplaty-semjam-pogibshih-grazhdanskih-lic-v-ukraine-kto-poluchit-100-tysjach-griven-i-kak-podat-zajavlenie_n3233650",
    "x": "З 1 січня 2027 року в Україні почнуть виплачувати одноразову грошову допомогу родинам цивільних, які загинули або померли внаслідок російської агресії після 24 лютого 2022 року. Розмір виплати становитиме 100 тисяч…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233643.jpg?v=1798313071000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:42:00+00:00",
@@ -2121,7 +2133,7 @@
   {
    "t": "\"Є два шляхи\": Шовковський виніс вердикт Мальдері у збірній України",
    "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/ru/aleksandr-shovkovskij-trener-rasskazal-sbornoj-ukrainy-dobitsja_n3233644",
+   "u": "https://24tv.ua/sporttopnews/oleksandr-shovkovskiy-trener-nazvav-shlyahi-dlya-uspihu-zbirnoyi_n3233640",
    "x": "Колишній головний тренер Динамо Олександр Шовковський оцінив роботу Андреа Мальдери у збірній України. Спеціаліст назвав необхідні кроки для успіху команди.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233640.jpg?v=1798312450000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:24:00+00:00",
@@ -2133,7 +2145,7 @@
   {
    "t": "\"Є два шляхи\": Шовковський виніс вердикт Мальдері у збірній України",
    "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/oleksandr-shovkovskiy-trener-nazvav-shlyahi-dlya-uspihu-zbirnoyi_n3233640",
+   "u": "https://24tv.ua/sporttopnews/ru/aleksandr-shovkovskij-trener-rasskazal-sbornoj-ukrainy-dobitsja_n3233644",
    "x": "Колишній головний тренер Динамо Олександр Шовковський оцінив роботу Андреа Мальдери у збірній України. Спеціаліст назвав необхідні кроки для успіху команди.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233640.jpg?v=1798312450000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:24:00+00:00",
@@ -2145,7 +2157,7 @@
   {
    "t": "Як обрати ноутбук для віддаленої роботи під час відключень світла",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/ru/noutbuk-dlja-udalennoj-raboty-kak-ego-vybrat_n3233645",
+   "u": "https://24tv.ua/lifehacks24/noutbuk-dlya-distantsiynoyi-roboti-yak-yogo-obrati_n3233637",
    "x": "Для людей, що працюють дистанційно, якісний ноутбук – це не розкіш, а необхідність. Він має витримувати кілька годин роботи без розетки, стабільно працювати під час відеодзвінків та не втрачати продуктивність після…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233637.jpg?v=1798312887000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:23:06+00:00",
@@ -2156,7 +2168,7 @@
   {
    "t": "Як обрати ноутбук для віддаленої роботи під час відключень світла",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/noutbuk-dlya-distantsiynoyi-roboti-yak-yogo-obrati_n3233637",
+   "u": "https://24tv.ua/lifehacks24/ru/noutbuk-dlja-udalennoj-raboty-kak-ego-vybrat_n3233645",
    "x": "Для людей, що працюють дистанційно, якісний ноутбук – це не розкіш, а необхідність. Він має витримувати кілька годин роботи без розетки, стабільно працювати під час відеодзвінків та не втрачати продуктивність після…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233637.jpg?v=1798312887000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:23:06+00:00",
@@ -2179,7 +2191,7 @@
   {
    "t": "Росія не зможе повноцінно ремонтувати Кримський міст до квітня, – Чистіков",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/krymskij-most-ne-udastsja-polnocenno-otremontirovat-do-aprelja_n3233642",
+   "u": "https://24tv.ua/krimskiy-mist-ne-zmozhut-povnotsinno-remontuvati-do-kvitnya-prichina_n3233634",
    "x": "Попри заяви окупаційної влади про відновлення автомобільного сполучення, насправді рух запустили за тимчасовою схемою. Повноцінні ремонтні роботи на пошкодженій частині переправи, за оцінкою українського посадовця…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233634.jpg?v=1798312242000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:22:00+00:00",
@@ -2194,7 +2206,7 @@
   {
    "t": "Росія не зможе повноцінно ремонтувати Кримський міст до квітня, – Чистіков",
    "s": "24 Канал",
-   "u": "https://24tv.ua/krimskiy-mist-ne-zmozhut-povnotsinno-remontuvati-do-kvitnya-prichina_n3233634",
+   "u": "https://24tv.ua/ru/krymskij-most-ne-udastsja-polnocenno-otremontirovat-do-aprelja_n3233642",
    "x": "Попри заяви окупаційної влади про відновлення автомобільного сполучення, насправді рух запустили за тимчасовою схемою. Повноцінні ремонтні роботи на пошкодженій частині переправи, за оцінкою українського посадовця…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233634.jpg?v=1798312242000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:22:00+00:00",
@@ -2223,7 +2235,7 @@
   {
    "t": "Готують розвідників і штурмовиків: росіяни активізувалися в острівній зоні на Придніпров'ї",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/rossijane-gotovjat-shturmovye-gruppy-na-pridneprovskom-napravlenii-tam-gde-sobirajutsja-vysaditsja_n3233641",
+   "u": "https://24tv.ua/rosiyani-gotuyut-shturmovi-grupi-pridniprovskomu-napryamku-de_n3233633",
    "x": "На Придніпровському напрямку російські військові намагаються покращити своє тактичне положення в острівній зоні. Для цього вони готують штурмові групи та тренуються долати водні перешкоди.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233633.jpg?v=1798311573000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:16:00+00:00",
@@ -2235,7 +2247,7 @@
   {
    "t": "Готують розвідників і штурмовиків: росіяни активізувалися в острівній зоні на Придніпров'ї",
    "s": "24 Канал",
-   "u": "https://24tv.ua/rosiyani-gotuyut-shturmovi-grupi-pridniprovskomu-napryamku-de_n3233633",
+   "u": "https://24tv.ua/ru/rossijane-gotovjat-shturmovye-gruppy-na-pridneprovskom-napravlenii-tam-gde-sobirajutsja-vysaditsja_n3233641",
    "x": "На Придніпровському напрямку російські військові намагаються покращити своє тактичне положення в острівній зоні. Для цього вони готують штурмові групи та тренуються долати водні перешкоди.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233633.jpg?v=1798311573000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:16:00+00:00",
@@ -2369,6 +2381,17 @@
    ]
   },
   {
+   "t": "Яку побутову техніку можна живити від зарядної станції на 3000 Вт·год",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/tech/5-vidiv-tehniki-yaki-mozhna-zhiviti-vid-zaryadnoyi-stantsiyi_n3233559",
+   "x": "Скільки часу холодильник працюватиме без розетки, чи можна пережити спеку з кондиціонером і чи вистачить заряду на ігрову консоль? Розбираємося, на що здатна зарядна станція ємністю 3000 Вт·год.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233559.jpg?v=1798297270000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T19:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Непродані ялинки перероблятимуть для потреб одеських парків та скверів",
    "s": "Суспільне",
    "u": "https://suspilne.media/odesa/1470335-neprodani-alinki-pereroblatimut-dla-potreb-odeskih-parkiv-ta-skveriv/",
@@ -2394,34 +2417,12 @@
    ]
   },
   {
-   "t": "Яку побутову техніку можна живити від зарядної станції на 3000 Вт·год",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/tech/5-vidiv-tehniki-yaki-mozhna-zhiviti-vid-zaryadnoyi-stantsiyi_n3233559",
-   "x": "Скільки часу холодильник працюватиме без розетки, чи можна пережити спеку з кондиціонером і чи вистачить заряду на ігрову консоль? Розбираємося, на що здатна зарядна станція ємністю 3000 Вт·год.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233559.jpg?v=1798297270000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T19:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "У неділю протягом доби в більшості областей діятимуть графіки відключень",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069553/",
    "x": "27 грудня в Україні діятимуть погодинні відключення та обмеження потужності для промисловості – подробиці від НЕК Укренерго.",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/7/985056/d79a71b8767c959693f568b179030cea.jpeg",
    "d": "2026-12-26T18:58:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Працівникам у Польщі радять приготуватися: в яких галузях очікують скорочень у 2027",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/zakordon24/ru/sokrashhenija-v-polshe-v-2027-godu-v-kakih-otrasljah-budut-uvolnenija_n3233631",
-   "x": "Експерти переконують, що попри те, що на польському ринку праці немає кризи, він все ж став менш динамічним. Загальна кількість вакансій падає, і в кількох галузях ризик втратити роботу наступного року буде найвищим.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233619.jpg?v=1798311062000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T18:55:35+00:00",
    "c": [
     "holovne"
    ]
@@ -2438,9 +2439,20 @@
    ]
   },
   {
+   "t": "Працівникам у Польщі радять приготуватися: в яких галузях очікують скорочень у 2027",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/zakordon24/ru/sokrashhenija-v-polshe-v-2027-godu-v-kakih-otrasljah-budut-uvolnenija_n3233631",
+   "x": "Експерти переконують, що попри те, що на польському ринку праці немає кризи, він все ж став менш динамічним. Загальна кількість вакансій падає, і в кількох галузях ризик втратити роботу наступного року буде найвищим.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233619.jpg?v=1798311062000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T18:55:35+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Музей Різдва з унікальною колекцією: експонати мають понад 100-річну історію",
    "s": "24 Канал",
-   "u": "https://travel.24tv.ua/ru/muzej-rozhdestva-v-zalcburge-nekotorym-jeksponatam-uzhe-po-100-let_n3233630",
+   "u": "https://travel.24tv.ua/muzey-rizdva-zaltsburzi-deyakim-eksponatam-azh-po-100-rokiv_n3233627",
    "x": "Крім традиційних ярмарків та історичних пам’яток, туристи в грудні мають можливість звернути увагу на тематичні зимові локації. До прикладу, в австрійському Зальцбурзі можна відвідати музей, присвячений різдвяним…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233627.jpg?v=1798310999000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T18:54:24+00:00",
@@ -2451,7 +2463,7 @@
   {
    "t": "Музей Різдва з унікальною колекцією: експонати мають понад 100-річну історію",
    "s": "24 Канал",
-   "u": "https://travel.24tv.ua/muzey-rizdva-zaltsburzi-deyakim-eksponatam-azh-po-100-rokiv_n3233627",
+   "u": "https://travel.24tv.ua/ru/muzej-rozhdestva-v-zalcburge-nekotorym-jeksponatam-uzhe-po-100-let_n3233630",
    "x": "Крім традиційних ярмарків та історичних пам’яток, туристи в грудні мають можливість звернути увагу на тематичні зимові локації. До прикладу, в австрійському Зальцбурзі можна відвідати музей, присвячений різдвяним…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233627.jpg?v=1798310999000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T18:54:24+00:00",
@@ -2484,7 +2496,7 @@
   {
    "t": "Російська \"Герань\" залетіла до Польщі: у Варшаві звинуватили українську РЕБ",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/geran-5-peresekla-granicu-polshi-26-dekabrja-dron-dvigalsja-so-storony-volyni_n3233629",
+   "u": "https://24tv.ua/geran-5-peretnula-kordon-polshhi-26-grudnya-dron-ruhavsya-boku_n3233622",
    "x": "Реактивний безпілотник порушив повітряний простір Польщі поблизу населеного пункту Крилув. За повідомленнями моніторингових каналів, йдеться про російський БпЛА типу \"Герань-5\".",
    "i": "https://24tv.ua/resources/photos/news/202612/3233622.jpg?v=1798310389000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T18:51:00+00:00",
@@ -2497,7 +2509,7 @@
   {
    "t": "Російська \"Герань\" залетіла до Польщі: у Варшаві звинуватили українську РЕБ",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geran-5-peretnula-kordon-polshhi-26-grudnya-dron-ruhavsya-boku_n3233622",
+   "u": "https://24tv.ua/ru/geran-5-peresekla-granicu-polshi-26-dekabrja-dron-dvigalsja-so-storony-volyni_n3233629",
    "x": "Реактивний безпілотник порушив повітряний простір Польщі поблизу населеного пункту Крилув. За повідомленнями моніторингових каналів, йдеться про російський БпЛА типу \"Герань-5\".",
    "i": "https://24tv.ua/resources/photos/news/202612/3233622.jpg?v=1798310389000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T18:51:00+00:00",
@@ -2522,7 +2534,7 @@
   {
    "t": "\"Перспектива вимальовується\": російські клуби готуються до повернення в УЄФА",
    "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/ru/rossijskie-kluby-gotovjatsja-k-vozvrashheniju-uefa-insajderskaja_n3233628",
+   "u": "https://sportnews.24tv.ua/rosiyski-klubi-gotuyutsya-do-povernennya-uyefa-insayd-romena_n3233624",
    "x": "Клуби з Росії активно готуються до можливого повернення в міжнародні турніри під егідою УЄФА. За лаштунками командам уже обіцяють відновлення виступів у Європі.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233624.jpg?v=1798310522000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T18:50:00+00:00",
@@ -2534,28 +2546,13 @@
   {
    "t": "\"Перспектива вимальовується\": російські клуби готуються до повернення в УЄФА",
    "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/rosiyski-klubi-gotuyutsya-do-povernennya-uyefa-insayd-romena_n3233624",
+   "u": "https://sportnews.24tv.ua/ru/rossijskie-kluby-gotovjatsja-k-vozvrashheniju-uefa-insajderskaja_n3233628",
    "x": "Клуби з Росії активно готуються до можливого повернення в міжнародні турніри під егідою УЄФА. За лаштунками командам уже обіцяють відновлення виступів у Європі.",
    "i": "https://24tv.ua/resources/photos/news/202612/3233624.jpg?v=1798310522000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T18:50:00+00:00",
    "c": [
     "holovne",
     "sport"
-   ]
-  },
-  {
-   "t": "Доплати до пенсій у січні: хто з українців отримає нові надбавки",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/doplaty-k-pensijam-zimoj-2027-goda-kto-poluchit-novye-nadbavki-v-janvare_n3233320",
-   "x": "З початком нового року для сотень тисяч українських пенсіонерів зміняться щомісячні суми у платіжках. Держава оновлює правила надання грошової підтримки та готує додатковий фінансовий захист на зимовий період.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233305.jpg?v=1798230063000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T18:47:00+00:00",
-   "c": [
-    "holovne",
-    "ekonomika"
-   ],
-   "r": [
-    "sumy"
    ]
   },
   {
@@ -2574,14 +2571,18 @@
    ]
   },
   {
-   "t": "Шви між плитками знову будуть чистими: допоможе суміш з двох інгредієнтів",
+   "t": "Доплати до пенсій у січні: хто з українців отримає нові надбавки",
    "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/ru/grjaz-ischeznet-iz-shvov-mezhdu-plitkami-prostoe-domashnee-sredstvo-iz-dvuh-komponentov_n3233626",
-   "x": "Під час прибирання шви між плитками потребують особливої уваги. Через пористу поверхню затирка накопичує пил, жир, бруд і вологу, що з часом призводить до появи цвілі.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233567.jpg?v=1798298328000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T18:45:11+00:00",
+   "u": "https://24tv.ua/economy/ru/doplaty-k-pensijam-zimoj-2027-goda-kto-poluchit-novye-nadbavki-v-janvare_n3233320",
+   "x": "З початком нового року для сотень тисяч українських пенсіонерів зміняться щомісячні суми у платіжках. Держава оновлює правила надання грошової підтримки та готує додатковий фінансовий захист на зимовий період.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233305.jpg?v=1798230063000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T18:47:00+00:00",
    "c": [
-    "holovne"
+    "holovne",
+    "ekonomika"
+   ],
+   "r": [
+    "sumy"
    ]
   },
   {
@@ -2596,9 +2597,20 @@
    ]
   },
   {
+   "t": "Шви між плитками знову будуть чистими: допоможе суміш з двох інгредієнтів",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/lifehacks24/ru/grjaz-ischeznet-iz-shvov-mezhdu-plitkami-prostoe-domashnee-sredstvo-iz-dvuh-komponentov_n3233626",
+   "x": "Під час прибирання шви між плитками потребують особливої уваги. Через пористу поверхню затирка накопичує пил, жир, бруд і вологу, що з часом призводить до появи цвілі.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233567.jpg?v=1798298328000&w=1200&h=675&fit=cover",
+   "d": "2026-12-26T18:45:11+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Джошуа відповів, чи планує продовжувати професійну кар'єру",
    "s": "24 Канал",
-   "u": "https://fight.24tv.ua/ru/jentoni-dzhoshua-podelilsja-svoimi-planami-posle-pobedy-nad-tajsonom_n3233245",
+   "u": "https://fight.24tv.ua/entoni-dzhoshua-podilivsya-svoyimi-planami-pislya-peremogi-nad_n3233237",
    "x": "Чемпіон світу за версією WBA Super у надважкій вазі Ентоні Джошуа заявив, що не планує завершувати професійну боксерську кар'єру. Своїми планами на майбутнє 37-річний британець поділився під час боксерського шоу Джейк…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233237.jpg?v=1798217206000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T18:45:00+00:00",
@@ -2609,7 +2621,7 @@
   {
    "t": "Джошуа відповів, чи планує продовжувати професійну кар'єру",
    "s": "24 Канал",
-   "u": "https://fight.24tv.ua/entoni-dzhoshua-podilivsya-svoyimi-planami-pislya-peremogi-nad_n3233237",
+   "u": "https://fight.24tv.ua/ru/jentoni-dzhoshua-podelilsja-svoimi-planami-posle-pobedy-nad-tajsonom_n3233245",
    "x": "Чемпіон світу за версією WBA Super у надважкій вазі Ентоні Джошуа заявив, що не планує завершувати професійну боксерську кар'єру. Своїми планами на майбутнє 37-річний британець поділився під час боксерського шоу Джейк…",
    "i": "https://24tv.ua/resources/photos/news/202612/3233237.jpg?v=1798217206000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T18:45:00+00:00",
@@ -3049,6 +3061,7 @@
    "t": "Кілька грецьких островів накрили шторми та повені: затоплені будинки, перекриті дороги",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069549/",
+   "i": "https://img.eurointegration.com.ua/images/doc/c/1/c151e96-kriti.png",
    "d": "2026-12-26T18:01:00+00:00",
    "c": [
     "holovne",
@@ -5355,15 +5368,6 @@
    "v": 1
   },
   {
-   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
-   "d": "2026-12-26T15:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Від запорожця з люлькою до Діда Мороза на ракеті: історія України в різдвяних листівках",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/CULTURE/vid-zaporozhtsja-z-ljulkoju-do-dida-moroza-na-raketi-istorija-ukrajini-v-rizdvjanikh-listivkakh.html",
@@ -5371,6 +5375,15 @@
    "d": "2026-12-26T15:00:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
+   "d": "2026-12-26T15:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -6233,15 +6246,6 @@
    ]
   },
   {
-   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
-   "d": "2026-12-26T14:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Хатинка, яку можна з’їсти: історія пряникових будиночків і рецепт для початківців",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/food/budinok-z-pryanikiv-na-rizdvo-istoriya-tradiciji-ta-recept-319917/",
@@ -6259,6 +6263,15 @@
    "d": "2026-12-26T14:00:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
+   "d": "2026-12-26T14:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -7719,15 +7732,6 @@
    ]
   },
   {
-   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
-   "d": "2026-12-26T11:40:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Від мацьківської до донецьких: якими бувають українські різдвяні звізди",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/yakimi-buvayut-ukrajinski-rizdvyani-zvizdi-foto-320006/",
@@ -7738,6 +7742,15 @@
    ],
    "r": [
     "donetsk"
+   ]
+  },
+  {
+   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
+   "d": "2026-12-26T11:40:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -12274,16 +12287,6 @@
    "v": 1
   },
   {
-   "t": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
-   "x": "Володимир Біленький уже вклав у господарство понад 16 млн грн, облаштував 12 басейнів і зібрав перший урожай. Однак тепер йому доводиться долати дві проблеми: втрати поголів'я та збитковий збут.",
-   "d": "2026-12-26T04:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Пари за графіком, світло – ні: як київські студенти пережили семестр тривог та відключень",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/yak-prohodit-navchannya-v-kijivskih-vishah-319997/",
@@ -12291,6 +12294,16 @@
    "d": "2026-12-26T04:00:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
+   "x": "Володимир Біленький уже вклав у господарство понад 16 млн грн, облаштував 12 басейнів і зібрав перший урожай. Однак тепер йому доводиться долати дві проблеми: втрати поголів'я та збитковий збут.",
+   "d": "2026-12-26T04:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -15391,18 +15404,6 @@
    "c": [
     "holovne"
    ]
-  },
-  {
-   "t": "🎄 рОСІЯНИ ЗНИЩУВАЛИ РІЗДВО з часів ПЕРШОЇ СВІТОВОЇ. ⚔️БОЯЛИСЯ армійців УНР. 🤯ПРИЧИНА ШОКУЄ",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=7ROE7dgrED8",
-   "x": "У випуску говоримо про історію різдвяних перемир’їв, українців у російській та австро-угорській арміях і випадки, коли спільна мова в окопах ставала перешкодою для продовження бойових дій. Як Різдво впливало на…",
-   "i": "https://i4.ytimg.com/vi/7ROE7dgrED8/hqdefault.jpg",
-   "d": "2026-12-25T17:30:24+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
   }
  ]
 }
