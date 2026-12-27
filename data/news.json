@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:50:55+00:00",
+ "updated": "2026-12-27T02:01:10+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -397,7 +397,7 @@
   {
    "t": "Данія створює новий підрозділ у своїх збройних силах для Гренландії",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069561/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/a/4a20777-greenland-resize.png",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
    "n": 3,
    "l": [
     {
@@ -417,6 +417,17 @@
   }
  ],
  "items": [
+  {
+   "t": "«Викрадачі облич»: хакери КНДР перетворили американський ШІ на інструмент багатомільйонних крадіжок",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/TECHNOLOGIES/vikradachi-oblich-khakeri-kndr-peretvorili-amerikanskij-shi-na-instrument-bahatomiljonnikh-kradizhok.html",
+   "x": "Масштабна хакерська операція охопила понад 1400 жертв, серед яких навіть фахівці з кібербезпеки.",
+   "i": "https://zn.ua/img/article/7133/93_main.webp",
+   "d": "2026-12-27T01:52:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
   {
    "t": "Росія могла готувати вибухи на оборонному заводі в Сербії: що зараз відомо",
    "s": "24 Канал",
@@ -805,6 +816,21 @@
    ]
   },
   {
+   "t": "Новий етап «Вівальді», просування біля Великої Новосілки. Фронт на Донеччині та Луганщині 27 грудня 2026 року",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1459605-novij-etap-vivaldi-prosuvanna-bila-velikoi-novosilki-front-na-doneccini-ta-lugansini-27-grudna-2026-roku/",
+   "x": "Хроніка боїв на фронті в Донецькій та Луганській областях, дані Генштабу у грудні 2026, мапа і ситуація на фронті, чи захопили Костянтинівку, що на Покровському напрямку, звільнення біля Лимана — фото, відео, коментарі…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T22:40:41+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "luhansk"
+   ]
+  },
+  {
    "t": "Росія своїми ударами намагається принизити дипломатичні зусилля США – Зеленський",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/27/8069564/",
@@ -1185,7 +1211,6 @@
    "t": "Данія створює новий підрозділ у своїх збройних силах для Гренландії",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069561/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/a/4a20777-greenland-resize.png",
    "d": "2026-12-26T21:10:00+00:00",
    "c": [
     "holovne",
@@ -1327,18 +1352,17 @@
    ]
   },
   {
-   "t": "Новий етап «Вівальді», просування біля Великої Новосілки. Фронт на Донеччині та Луганщині 27 грудня 2026 року",
+   "t": "«Ми вже не чекали на порятунок»: як військові переобладнали наземного робота й евакуювали людей (Відео)",
    "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1459605-novij-etap-vivaldi-prosuvanna-bila-velikoi-novosilki-front-na-doneccini-ta-lugansini-27-grudna-2026-roku/",
-   "x": "Хроніка боїв на фронті в Донецькій та Луганській областях, дані Генштабу у грудні 2026, мапа і ситуація на фронті, чи захопили Костянтинівку, що на Покровському напрямку, звільнення біля Лимана — фото, відео, коментарі…",
+   "u": "https://suspilne.media/1470365-mi-vze-ne-cekali-na-poratunok-ak-vijskovi-pereobladnali-nazemnogo-robota-j-evakuuvali-ludej-video/",
+   "x": "Чотирьох цивільних евакуювали із сірої зони на прикордонні Харківщини за допомогою наземного робота «ТОР-800» у перший день різдвяного перемирʼя",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T20:40:41+00:00",
+   "d": "2026-12-26T20:42:55+00:00",
    "c": [
     "holovne"
    ],
    "r": [
-    "donetsk",
-    "luhansk"
+    "kharkiv"
    ]
   },
   {
@@ -1520,6 +1544,20 @@
    ]
   },
   {
+   "t": "Пошкоджені будинки та автомобілі: наслідки російського обстрілу Хмельниччини 26 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/khmelnytskiy/1470367-poskodzeni-budinki-ta-avtomobili-naslidki-rosijskogo-obstrilu-hmelniccini-26-grudna/",
+   "x": "Житлові будинки пошкоджено у Хмельницькому районі унаслідок російського обстрілу. Там, зокрема, вибито вікна. Також пошкоджено легкові автомобілі",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T20:22:36+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "khmelnytskyi"
+   ]
+  },
+  {
    "t": "❗НЕ ТОЛЬКО ИМПИЧМЕНТ грозит Трампу! Не поверите, чем закончился год для США. ЯКОВЕНКО, АЙЗЕНБЕРГ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=VdGl4hXsW3k",
@@ -1548,7 +1586,7 @@
    "u": "https://zn.ua/ukr/POLITICS/rosijski-miljardi-mozhut-zminiti-perebih-vijni-britanija-napoljahaje-na-vikoristanni-rosijskikh-aktiviv.html",
    "x": "Британський прем'єр-міністр закликає європейських союзників знайти «інноваційні» способи використання заморожених мільярдів.",
    "i": "https://zn.ua/img/article/7133/67_main.webp",
-   "d": "2026-12-26T20:17:33+00:00",
+   "d": "2026-12-26T20:17:00+00:00",
    "c": [
     "statti"
    ]
@@ -2637,20 +2675,6 @@
    ]
   },
   {
-   "t": "«Ми вже не чекали на порятунок»: як військові переобладнали наземного робота й евакуювали людей (Відео)",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470365-mi-vze-ne-cekali-na-poratunok-ak-vijskovi-pereobladnali-nazemnogo-robota-j-evakuuvali-ludej-video/",
-   "x": "Чотирьох цивільних евакуювали із сірої зони на прикордонні Харківщини за допомогою наземного робота «ТОР-800» у перший день різдвяного перемирʼя",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T18:42:55+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
    "t": "Померла Катерина Сичик — багаторічна освітянка та очільниця рівненської «Просвіти»",
    "s": "Суспільне",
    "u": "https://suspilne.media/rivne/1470351-pomerla-katerina-sicik-bagatoricna-osvitanka-ta-ocilnica-rivnenskoi-prosviti/",
@@ -2876,20 +2900,6 @@
    ]
   },
   {
-   "t": "Пошкоджені будинки та автомобілі: наслідки російського обстрілу Хмельниччини 26 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/khmelnytskiy/1470367-poskodzeni-budinki-ta-avtomobili-naslidki-rosijskogo-obstrilu-hmelniccini-26-grudna/",
-   "x": "Житлові будинки пошкоджено у Хмельницькому районі унаслідок російського обстрілу. Там, зокрема, вибито вікна. Також пошкоджено легкові автомобілі",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T18:22:36+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "khmelnytskyi"
-   ]
-  },
-  {
    "t": "Кількість загиблих у Києві внаслідок нічного обстрілу зросла до 2, постраждалих 18 – ДСНС",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1258265.html",
@@ -3096,7 +3106,6 @@
    "t": "Кілька грецьких островів накрили шторми та повені: затоплені будинки, перекриті дороги",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069549/",
-   "i": "https://img.eurointegration.com.ua/images/doc/c/1/c151e96-kriti.png",
    "d": "2026-12-26T18:01:00+00:00",
    "c": [
     "holovne",
@@ -5403,15 +5412,6 @@
    "v": 1
   },
   {
-   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
-   "d": "2026-12-26T15:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Від запорожця з люлькою до Діда Мороза на ракеті: історія України в різдвяних листівках",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/CULTURE/vid-zaporozhtsja-z-ljulkoju-do-dida-moroza-na-raketi-istorija-ukrajini-v-rizdvjanikh-listivkakh.html",
@@ -5419,6 +5419,15 @@
    "d": "2026-12-26T15:00:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
+   "d": "2026-12-26T15:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -6281,15 +6290,6 @@
    ]
   },
   {
-   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
-   "d": "2026-12-26T14:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Хатинка, яку можна з’їсти: історія пряникових будиночків і рецепт для початківців",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/food/budinok-z-pryanikiv-na-rizdvo-istoriya-tradiciji-ta-recept-319917/",
@@ -6307,6 +6307,15 @@
    "d": "2026-12-26T14:00:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
+   "d": "2026-12-26T14:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -7767,15 +7776,6 @@
    ]
   },
   {
-   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
-   "d": "2026-12-26T11:40:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Від мацьківської до донецьких: якими бувають українські різдвяні звізди",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/yakimi-buvayut-ukrajinski-rizdvyani-zvizdi-foto-320006/",
@@ -7786,6 +7786,15 @@
    ],
    "r": [
     "donetsk"
+   ]
+  },
+  {
+   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
+   "d": "2026-12-26T11:40:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -12322,16 +12331,6 @@
    "v": 1
   },
   {
-   "t": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
-   "x": "Володимир Біленький уже вклав у господарство понад 16 млн грн, облаштував 12 басейнів і зібрав перший урожай. Однак тепер йому доводиться долати дві проблеми: втрати поголів'я та збитковий збут.",
-   "d": "2026-12-26T04:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Пари за графіком, світло – ні: як київські студенти пережили семестр тривог та відключень",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/yak-prohodit-navchannya-v-kijivskih-vishah-319997/",
@@ -12339,6 +12338,16 @@
    "d": "2026-12-26T04:00:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
+   "x": "Володимир Біленький уже вклав у господарство понад 16 млн грн, облаштував 12 басейнів і зібрав перший урожай. Однак тепер йому доводиться долати дві проблеми: втрати поголів'я та збитковий збут.",
+   "d": "2026-12-26T04:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -15392,18 +15401,6 @@
    "c": [
     "holovne"
    ]
-  },
-  {
-   "t": "⚡️ТО, ЧТО НАЧАЛОСЬ В ЦЕНТРЕ Москвы, ПОВЕРГЛО россиян в ужас! Замес в Кремле. Путин ОГРЁБ ПО ПОЛНОЙ",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=r7Z4okLkSdc",
-   "x": "Пропустили предыдущий выпуск? Смотрите тут 👉https://youtu.be/hnDCUFOvPtg Журналист Алексей Душка @МирВранья в новом выпуске разобрал последние новости. разобрал горячие темы дня. На закрытых и полуофициальных встречах в…",
-   "i": "https://i3.ytimg.com/vi/r7Z4okLkSdc/hqdefault.jpg",
-   "d": "2026-12-25T17:40:00+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
   }
  ]
 }
