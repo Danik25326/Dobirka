@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:40:43+00:00",
+ "updated": "2026-12-27T04:50:56+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -422,6 +422,17 @@
  ],
  "items": [
   {
+   "t": "З Днем контррозвідки Служби Безпеки України 2026 – листівки та привітання своїми словами",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/traditions24/privitannya-dnem-kontrrozvidki-sbu-2026-kartinki-proza-shhob_n3233639",
+   "x": "26 грудня в Україні відзначають День контррозвідки СБУ – професійне свято людей, чиї успіхи не завжди потрапляють у новини, а робочі історії навряд чи можна розповідати за святковим столом.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233639.jpg?v=1798312559000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T04:45:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Служив у лавах ГУР: на війні загинув військовий із Прикарпаття Юрій Глум",
    "s": "24 Канал",
    "u": "https://24tv.ua/yuriy-glum-zaginuv-viyni-vin-sluzhiv-gur-buv-rodom-prikarpattya_n3233707",
@@ -814,6 +825,18 @@
    ],
    "r": [
     "khmelnytskyi"
+   ]
+  },
+  {
+   "t": "Над військовою базою у передмісті Белграда помітили невідомий безпілотник",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069572/",
+   "x": "Увечері 26 грудня безпілотник помітили над базою в Яково. Влада Сербії розпочала розслідування інциденту та з'ясовує обставини.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/2/985150/9284bc160cc3d38f8613884bf27529b8.jpeg",
+   "d": "2026-12-27T01:34:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
    ]
   },
   {
@@ -2296,9 +2319,9 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3233643.jpg?v=1798313071000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T19:42:00+00:00",
    "c": [
-    "holovne",
     "viyna",
-    "ekonomika"
+    "ekonomika",
+    "holovne"
    ]
   },
   {
@@ -6629,6 +6652,15 @@
    ]
   },
   {
+   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
+   "d": "2026-12-26T14:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Хатинка, яку можна з’їсти: історія пряникових будиночків і рецепт для початківців",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/food/budinok-z-pryanikiv-na-rizdvo-istoriya-tradiciji-ta-recept-319917/",
@@ -6646,15 +6678,6 @@
    "d": "2026-12-26T14:00:00+00:00",
    "c": [
     "zhyttia"
-   ]
-  },
-  {
-   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
-   "d": "2026-12-26T14:00:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -8115,6 +8138,15 @@
    ]
   },
   {
+   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
+   "d": "2026-12-26T11:40:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Від мацьківської до донецьких: якими бувають українські різдвяні звізди",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/yakimi-buvayut-ukrajinski-rizdvyani-zvizdi-foto-320006/",
@@ -8125,15 +8157,6 @@
    ],
    "r": [
     "donetsk"
-   ]
-  },
-  {
-   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
-   "d": "2026-12-26T11:40:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   },
   {
@@ -12670,16 +12693,6 @@
    "v": 1
   },
   {
-   "t": "Пари за графіком, світло – ні: як київські студенти пережили семестр тривог та відключень",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/yak-prohodit-navchannya-v-kijivskih-vishah-319997/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/3/a/154317/3a250ff6d490deed0475056d68df72e2.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-26T04:00:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
@@ -12687,6 +12700,16 @@
    "d": "2026-12-26T04:00:00+00:00",
    "c": [
     "ekonomika"
+   ]
+  },
+  {
+   "t": "Пари за графіком, світло – ні: як київські студенти пережили семестр тривог та відключень",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/yak-prohodit-navchannya-v-kijivskih-vishah-319997/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/3/a/154317/3a250ff6d490deed0475056d68df72e2.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-26T04:00:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
@@ -15343,34 +15366,6 @@
    ],
    "r": [
     "chernivtsi"
-   ]
-  },
-  {
-   "t": "На Подолі під час пожежі в кав'ярні загинула людина",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1470105-na-podoli-pid-cas-pozezi-v-kavarni-zaginula-ludina/",
-   "x": "У Подільському районі Києва сталася пожежа в кав'ярні на вулиці Хорива. Рятувальники виявили тіло людини та ліквідували загоряння на площі 100 квадратних метрів. Причину пожежі встановлюють правоохоронці",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T18:11:13+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "«Небо дзижчить, як вулик з бджолами»: як живуть прикордонні села Сновщини під атаками FPV-дронів",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1470022-nebo-dzizcit-ak-vulik-z-bdzolami-ak-zivut-prikordonni-sela-snovsini-pid-atakami-fpv-droniv/",
-   "x": "На прикордонні Сновської громади на Чернігівщині за 5-10 кілометрів від кордону з РФ російські FPV-дрони, зокрема на оптоволокні, щодня полюють на цивільних і техніку",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-25T18:10:49+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
    ]
   }
  ]
