@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:11:00+00:00",
+ "updated": "2026-12-27T17:20:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -216,35 +216,6 @@
    "d": "2026-12-27T08:14:00+00:00"
   },
   {
-   "t": "Росія накопичує ракети для нового масованого удару наприкінці року — Зеленський",
-   "u": "https://zn.ua/ukr/war/rosija-nakopichuje-raketi-dlja-novoho-masovanoho-udaru-naprikintsi-roku-zelenskij.html",
-   "i": "https://zn.ua/img/article/7133/37_main.webp",
-   "n": 5,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/rosija-nakopichuje-raketi-dlja-novoho-masovanoho-udaru-naprikintsi-roku-zelenskij.html"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1258223.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1470278-u-gur-dopovili-pro-pidgotovku-masovanogo-udaru-rf-na-ostanni-dni-cogo-roku-zelenskij/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/26/8069517/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/rosiya-gotuye-noviy-masovaniy-udar-ostanni-dni-tsogo-roku_n3233511"
-    }
-   ],
-   "d": "2026-12-26T14:48:00+00:00"
-  },
-  {
    "t": "Уряд схвалив законопроєкт про спрощення оформлення документів для українців за кордоном",
    "u": "https://zn.ua/ukr/UKRAINE/urjad-skhvaliv-zakonoprojekt-pro-sproshchennja-oformlennja-dokumentiv-dlja-ukrajintsiv-za-kordonom.html",
    "i": "https://zn.ua/img/article/7134/85_main.webp",
@@ -402,9 +373,115 @@
     }
    ],
    "d": "2026-12-27T13:29:51+00:00"
+  },
+  {
+   "t": "Зеленський: за тиждень РФ випустила по Україні понад 1750 дронів, майже тисячу КАБів та 87 ракет",
+   "u": "https://suspilne.media/1470497-zelenskij-za-tizden-rf-vipustila-po-ukraini-ponad-1750-droniv-majze-tisacu-kabiv-ta-87-raket/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1470497-zelenskij-za-tizden-rf-vipustila-po-ukraini-ponad-1750-droniv-majze-tisacu-kabiv-ta-87-raket/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/majzhe-1000-kabiv-i-87-raket-zelenskij-rozpoviv-pro-masshtabi-atak-rf-za-tizhden.html"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1258335.html"
+    }
+   ],
+   "d": "2026-12-27T12:46:29+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Друга багатоповерхівка за день: російський дрон поцілив у будинок у Києві",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/druha-bahatopoverkhivka-za-den-rosijskij-dron-potsiliv-u-budinok-u-kijevi.html",
+   "x": "Удень під ударом був Дніпровський район, де загинула людина, а ввечері загорівся житловий будинок у Деснянському.",
+   "i": "https://zn.ua/img/article/7134/93_main.webp",
+   "d": "2026-12-27T17:18:04+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Робота в EVA без досвіду: скільки насправді платять касирам і що потрібно робити",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/business/zarplati-eva-2026-skilki-zaroblyayut-prodavtsi-yaki-ye-vakansiyi_n3233016",
+   "x": "Мережа магазинів EVA шукає продавців-касирів у різних містах України та пропонує зарплати від 17 000 до 27 000 гривень залежно від розташування магазину. Найвищі пропозиції серед проаналізованих вакансій є у Києві, тоді…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233016.jpg?v=1798192263000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T17:18:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "У Новомиргороді на Кіровоградщині попрощалися з військовим Олександром Пишохою",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kropyvnytskiy/1470545-u-novomirgorodi-na-kirovogradsini-poprosalisa-z-vijskovim-oleksandrom-pisohou/",
+   "x": "27 грудня в Новомиргороді Кіровоградській області попрощалися з військовим Олександром Пишохою. Сержант загинув 24 листопада в районі села Новояковлівка Запорізької області",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T17:15:44+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kirovohrad"
+   ]
+  },
+  {
+   "t": "🤯ГЕРАСИМОВ ОСОРОМИВСЯ З ЛИМАНОМ! У РФ чистки серед генералів. Путін НЕ ПРОБАЧИВ",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=y7AwFEZe4rg",
+   "x": "Російського генерала Шелухіна, за повідомленнями, відправили у відставку через провал операції із захоплення Лимана. Його місце зайняв генерал-майор Носов. Водночас російська пропаганда вже намагається видати місто за…",
+   "i": "https://i2.ytimg.com/vi/y7AwFEZe4rg/hqdefault.jpg",
+   "d": "2026-12-27T17:15:18+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
+  {
+   "t": "ОБСЄ узгодила порядок головувань на 2027–2030 роки",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069642/",
+   "d": "2026-12-27T17:15:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Росія запустила по Україні 161 дрон: скільки цілей збила ППО",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/rosiya-zapustila-po-ukrayini-161-dron-skilki-tsiley-zbila-ppo_n3233985",
+   "x": "Російські війська продовжили атакувати Україну ударними безпілотниками 27 грудня. Від ранку до вечора сили протиповітряної оборони знешкодили більшість з них.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233985.jpg?v=1798391923000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T17:15:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Українські футзалісти потрапили до двох номінацій престижної премії Futsal Planet",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1470562-ukrainski-futzalisti-potrapili-do-dvoh-nominacij-prestiznoi-premii-futsal-planet/",
+   "x": "Олександр Сухов та Оксана Шевчук: українські футзалісти, голосування за звання найкращих гравців у 2026 році, що відомо про суперників",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T17:12:50+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Британія хоче долучитися до другого кредиту Україні коштом російських активів",
    "s": "24 Канал",
@@ -505,6 +582,18 @@
     "vazhlyve",
     "viyna"
    ]
+  },
+  {
+   "t": "🤯Такого Путин точно НЕ ЖДАЛ! От ЭТОЙ УТЕЧКИ из Кремля ПРОЗРЕЛИ ВСЕ. КОЛЛАПС по всей РФ @МирВранья",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=ckRyd8481y4",
+   "x": "Журналист Алексей Душка @МирВранья собрал все самые горячие новости по состоянию на 27 декабря. Коммунальная система России трещит по швам: по всей стране продолжаются масштабные аварии, оставляя целые города без тепла…",
+   "i": "https://i4.ytimg.com/vi/ckRyd8481y4/hqdefault.jpg",
+   "d": "2026-12-27T17:00:16+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
   },
   {
    "t": "⚡️ПРЯМО ЗАРАЗ! 💣АТАКА на КИЇВ. ДРОН ВЛУЧИВ у БАГАТОПОВЕРХІВКУ.🙏Є ЗАГИБЛІ |Час новин 18:00 27.12",
@@ -1154,19 +1243,6 @@
    ]
   },
   {
-   "t": "У Києві поступово відновлюють рух електротранспорту",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/infrastruktura/u-kiyevi-postupovo-vidnovlyuyut-ruh-elektrotransportu-kmda-829132/",
-   "x": "У столиці поступово відновлюють рух електротранспорту, трамваї та тролейбуси виходять на свої постійні маршрути.",
-   "d": "2026-12-27T16:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
    "t": "😱FPV ДРОН ледь НЕ ВБИВ БІЙЦЯ. 17 ОПЕРАЦІЙ та МІСЯЦЬ у КОМІ.🙏 ЛІКАРІ ЗРОБИЛИ НЕЙМОВІРНЕ!",
    "s": "5 канал · відео",
    "u": "https://www.youtube.com/watch?v=RjXhUahBRsA",
@@ -1179,6 +1255,19 @@
    "v": 1,
    "r": [
     "donetsk"
+   ]
+  },
+  {
+   "t": "У Києві поступово відновлюють рух електротранспорту",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/infrastruktura/u-kiyevi-postupovo-vidnovlyuyut-ruh-elektrotransportu-kmda-829132/",
+   "x": "У столиці поступово відновлюють рух електротранспорту, трамваї та тролейбуси виходять на свої постійні маршрути.",
+   "d": "2026-12-27T16:00:00+00:00",
+   "c": [
+    "ekonomika"
+   ],
+   "r": [
+    "kyiv"
    ]
   },
   {
@@ -2559,7 +2648,7 @@
    ]
   },
   {
-   "t": "У Києві БпЛА влучив у 5-поверхівку, є загиблий і постраждалі",
+   "t": "У Києві БпЛА влучив у 5-поверхівку, є загиблий і постраждалі, серед них дитина",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/27/8069614/",
    "x": "У Дніпровському районі Києва дрон Росії влучив у житловий будинок: є загиблий і постраждалий, пошкоджені вікна, працюють екстрені служби.",
@@ -2791,9 +2880,9 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3233910.jpg?v=1798378105000&w=1200&h=675&fit=cover",
    "d": "2026-12-27T13:36:00+00:00",
    "c": [
-    "holovne",
     "vazhlyve",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -3336,8 +3425,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/b/985274/fbcd52c097cc833ec2c24a68eb887196.jpeg",
    "d": "2026-12-27T12:49:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -4101,19 +4190,6 @@
    ]
   },
   {
-   "t": "Дистриб’ютор польських світильників відсудив у РФ 50 мільйонів",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/vidshkoduvannya-zbitkiv-sud-zobov-yazav-rosiyu-splatiti-50-mln-grn-distrib-yutoru-nowodvorski-829126/",
-   "x": "Господарський суд Києва вирішив стягнути з Росії 50,03 млн грн на користь дистриб'ютора польського виробника освітлення Nowodvorski Lighting.",
-   "d": "2026-12-27T11:44:00+00:00",
-   "c": [
-    "ekonomika"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
    "t": "Окупанти вдарили по складах, автостоянці й приватних будинках на Одещині: спалахнули пожежі",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/war/okupanti-vdarili-po-skladakh-avtostojantsi-j-privatnikh-budinkakh-na-odeshchini-foto-naslidkiv-ataki.html",
@@ -4125,6 +4201,19 @@
    ],
    "r": [
     "odesa"
+   ]
+  },
+  {
+   "t": "Дистриб’ютор польських світильників відсудив у РФ 50 мільйонів",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/vidshkoduvannya-zbitkiv-sud-zobov-yazav-rosiyu-splatiti-50-mln-grn-distrib-yutoru-nowodvorski-829126/",
+   "x": "Господарський суд Києва вирішив стягнути з Росії 50,03 млн грн на користь дистриб'ютора польського виробника освітлення Nowodvorski Lighting.",
+   "d": "2026-12-27T11:44:00+00:00",
+   "c": [
+    "ekonomika"
+   ],
+   "r": [
+    "kyiv"
    ]
   },
   {
@@ -6593,6 +6682,16 @@
    "v": 1
   },
   {
+   "t": "Ближчі до фруктів чи цукерок? 9 фактів про користь і шкоду сухофруктів",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/health/suhofrukti-bilshe-koristi-chi-shkodi-319925/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/c/4/153954/c41b1059925c128d7748761e9be9d7cf.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-27T08:00:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
    "t": "У Кривому Розі – масштабний блекаут",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/energetika/ataka-na-kriviy-rig-27-grudnya-znachna-chastina-mista-bez-svitla-829121/",
@@ -6603,16 +6702,6 @@
    ],
    "r": [
     "dnipro"
-   ]
-  },
-  {
-   "t": "Ближчі до фруктів чи цукерок? 9 фактів про користь і шкоду сухофруктів",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/health/suhofrukti-bilshe-koristi-chi-shkodi-319925/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/c/4/153954/c41b1059925c128d7748761e9be9d7cf.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-27T08:00:00+00:00",
-   "c": [
-    "zhyttia"
    ]
   },
   {
@@ -15332,103 +15421,6 @@
    ],
    "r": [
     "ivanofrankivsk"
-   ]
-  },
-  {
-   "t": "Росія готує новий масований удар на останні дні цього року, – Зеленський",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/rosiya-gotuye-noviy-masovaniy-udar-ostanni-dni-tsogo-roku_n3233511",
-   "x": "Українська розвідка знає про підготовку Росії завдати масованого удару по Україні. Ворог накопичує ракети на останні дні цього року.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233511.jpg?v=1798289345000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T12:48:00+00:00",
-   "c": [
-    "vazhlyve",
-    "viyna",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Росія готує новий масований удар на останні дні цього року, – Зеленський",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/rossija-gotovit-novyj-massirovannyj-udar-v-poslednie-dni-jetogo-goda_n3233512",
-   "x": "Українська розвідка знає про підготовку Росії завдати масованого удару по Україні. Ворог накопичує ракети на останні дні цього року.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233511.jpg?v=1798289345000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T12:48:00+00:00",
-   "c": [
-    "vazhlyve"
-   ]
-  },
-  {
-   "t": "Вдарив знайомого ножем у живіт: у Львові затримали чоловіка",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lviv/1470265-vdariv-znajomogo-nozem-u-zivit-u-lvovi-zatrimali-colovika/",
-   "x": "У Львові правоохоронці затримали 67-річного чоловіка, який, за даними слідства, вдарив ножем у живіт знайомого, з яким розпивав алкоголь. Деталі.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T12:47:34+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "lviv"
-   ]
-  },
-  {
-   "t": "В аеропорту Дюссельдорфа через технічну несправність виникли затримки з реєстрацією багажу",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/26/8069516/",
-   "d": "2026-12-26T12:46:00+00:00",
-   "c": [
-    "holovne",
-    "polityka"
-   ]
-  },
-  {
-   "t": "⚡️НУ І \"ДВІЖУХА\" в Москві! Путін НЕГАЙНО ЗІБРАВ ВСІ ЕЛІТИ. ДИКИЙ КІПІШ у Кремлі: почалися РОЗБІРКИ",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=gggWl0iNROQ",
-   "x": "На тлі економічного спаду, дорогих кредитів і зростання тиску з боку влади, Путін провів зустріч з представниками російського бізнесу. Підприємці дедалі гостріше відчувають наслідки війни, санкцій та жорсткої…",
-   "i": "https://i4.ytimg.com/vi/gggWl0iNROQ/hqdefault.jpg",
-   "d": "2026-12-26T12:45:04+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "\"Убивство Джонбене Ремсі\" очолило рейтинг: 8 серіалів на Netflix, які підкорили українців",
-   "s": "24 Канал",
-   "u": "https://kino.24tv.ua/naypopulyarnishi-seriali-netflix-ukrayini-shho-divilisya-ukrayintsi_n3233507",
-   "x": "Зимові вечори – ідеальний час для серіального марафону, тож українські глядачі активно оновлюють свої списки переглядів. У новому тижневому рейтингу стримінгу поруч із гучними світовими прем'єрами несподівано опинилися…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233507.jpg?v=1798288565000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T12:45:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Ворог завдав авіаудару по багатоповерхівці у центрі Слов'янська: двоє людей загинули",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/rosiya-vdarila-aviabomboyu-po-bagatopoverhivtsi-slovyansku-ye_n3233506",
-   "x": "Російська авіація знову атакувала житлову забудову Донеччини. У центрі Слов'янська бомба влучила в багатоповерхівку, також під ударом опинився приватний сектор.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3233506.jpg?v=1798288365000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T12:44:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
-   ]
-  },
-  {
-   "t": "Підвищення тарифів на електроенергію: чому мільйони українців ризикують залишитися без субсидій",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/ECONOMICS/pidvishchennja-tarifiv-na-elektroenerhiju-chomu-miljoni-ukrajintsiv-rizikujut-zalishitisja-bez-subsidij.html",
-   "x": "Хто з українців ризикує опинитися за бортом державної допомоги.",
-   "i": "https://zn.ua/img/article/7133/23_main.webp",
-   "d": "2026-12-26T12:44:00+00:00",
-   "c": [
-    "statti"
    ]
   }
  ]
