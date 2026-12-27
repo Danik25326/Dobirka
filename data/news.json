@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:00:17+00:00",
+ "updated": "2026-12-27T00:01:14+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -334,7 +334,7 @@
   {
    "t": "У Львові внаслідок вибуху в квартирі загинув чоловік, поранено жінку – поліція",
    "u": "https://interfax.com.ua/news/general/1258287.html",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/3/985104/33be061b589250de0d24c6bafbb2dba5.jpeg",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
    "n": 3,
    "l": [
     {
@@ -342,12 +342,12 @@
      "u": "https://interfax.com.ua/news/general/1258287.html"
     },
     {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/26/8069563/"
-    },
-    {
      "s": "Суспільне",
      "u": "https://suspilne.media/lviv/1470374-u-lvovi-vnaslidok-vibuhu-v-kvartiri-zaginuv-colovik-zinka-otrimala-travmi/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/26/8069563/"
     }
    ],
    "d": "2026-12-26T22:06:30+00:00"
@@ -728,6 +728,20 @@
    ]
   },
   {
+   "t": "Ввечері 26 грудня війська РФ завдали авіаудару по будинку у Слов'янську — одну людину дістали з-під руїн, одна загинула",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1470378-vveceri-26-grudna-vijska-rf-zavdali-aviaudaru-po-budinku-u-slovansku-odnu-ludinu-distali-z-pid-ruin-odna-zaginula/",
+   "x": "26 грудня росіяни вдарили по п'ятиповерховому будинку у Слов'янську. Загинула жінка, чоловіка дістали з-під завалів, ще трьом людям надали домедичну допомогу. Рятувальні роботи завершені",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T21:59:25+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
+   ]
+  },
+  {
    "t": "Порятунок на Святвечір: робот вивіз чотирьох людей із села в Харківській області",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/war/porjatunok-na-svjatvechir-robot-viviz-chotirokh-ljudej-iz-sela-v-kharkivskij-oblasti.html",
@@ -739,6 +753,20 @@
    ],
    "r": [
     "kharkiv"
+   ]
+  },
+  {
+   "t": "У Львові внаслідок вибуху в квартирі загинув чоловік, жінка отримала травми",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lviv/1470374-u-lvovi-vnaslidok-vibuhu-v-kvartiri-zaginuv-colovik-zinka-otrimala-travmi/",
+   "x": "Пізно ввечері 26 грудня у квартирі багатоповерхівки на вулиці Виговського трапився вибух боєприпасу. Внаслідок події загинув власник квартири, а його співмешканка отримала поранення. Що відомо?",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T21:46:16+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "lviv"
    ]
   },
   {
@@ -1071,6 +1099,20 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "За другий день «різдвяного» перемир'я екіпажі «Проліски» евакуювали із прифронту Донеччини 183 людини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1470363-za-drugij-den-rizdvanogo-peremira-ekipazi-proliski-evakuuvali-iz-prifrontu-doneccini-183-ludini/",
+   "x": "25 грудня гуманітарна місія «Проліска» евакуювала з прифронтових міст і сіл Донеччини 183 людини, зокрема з Краматорська та Слов'янська. Про це повідомив Євген Ткачов",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T20:39:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
+   ]
   },
   {
    "t": "Росіяни атакували критичну інфраструктуру на Хмельниччині, пошкоджено будинки",
@@ -1466,20 +1508,6 @@
    ]
   },
   {
-   "t": "Ввечері 26 грудня війська РФ завдали авіаудару по будинку у Слов'янську — одну людину дістали з-під руїн, одна загинула",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1470378-vveceri-26-grudna-vijska-rf-zavdali-aviaudaru-po-budinku-u-slovansku-odnu-ludinu-distali-z-pid-ruin-odna-zaginula/",
-   "x": "26 грудня росіяни вдарили по п'ятиповерховому будинку у Слов'янську. Загинула жінка, чоловіка дістали з-під завалів, ще трьом людям надали домедичну допомогу. Рятувальні роботи завершені",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T19:59:25+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
-   ]
-  },
-  {
    "t": "Погодинні вимкнення світла в Запорізькій області: графік на 27 грудня",
    "s": "Суспільне",
    "u": "https://suspilne.media/zaporizhzhia/1470360-pogodinni-vimknenna-svitla-v-zaporizkij-oblasti-grafik-na-27-grudna/",
@@ -1645,20 +1673,6 @@
    ]
   },
   {
-   "t": "У Львові внаслідок вибуху в квартирі загинув чоловік, жінка отримала травми",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lviv/1470374-u-lvovi-vnaslidok-vibuhu-v-kvartiri-zaginuv-colovik-zinka-otrimala-travmi/",
-   "x": "Пізно ввечері 26 грудня у квартирі багатоповерхівки на вулиці Виговського трапився вибух боєприпасу. Внаслідок події загинув власник квартири, а його співмешканка отримала поранення. Що відомо?",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T19:46:16+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "lviv"
-   ]
-  },
-  {
    "t": "Родинам загиблих через війну цивільних виплачуватимуть 100 тисяч гривень: як отримати гроші",
    "s": "24 Канал",
    "u": "https://24tv.ua/economy/viplati-simyam-zagiblih-tsivilnih-ukrayini-hto-otrimaye-100-tisyach_n3233643",
@@ -1724,6 +1738,20 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "КАБи та FPV-дрон атакували Сумську громаду: згоріла приватна садиба, пошкоджена будівля",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1470361-kabi-ta-fpv-dron-atakuvali-sumsku-gromadu-zgorila-privatna-sadiba-poskodzena-budivla/",
+   "x": "Увечері російські військові завдали ударів двома КАБами по Великочернеччинському старостату Сумської громади. У Сумах дрон пошкодив будівлі. Про це написав начальник Сумської міської військової адміністрації Сергій…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T19:37:41+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
+   ]
   },
   {
    "t": "Графік відключень світла у Полтаві та області на 27 грудня",
@@ -2006,6 +2034,20 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Росіяни приписали американському журналу Foreign Affairs фейковий прогноз про «окупацію» Запоріжжя у 2027 році — ЦПД",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1470334-rosiani-pripisali-amerikanskomu-zurnalu-foreign-affairs-fejkovij-prognoz-pro-okupaciu-zaporizza-u-2027-roci-cpd/",
+   "x": "Росіяни поширюють фейкову карту України на 2027 рік із «прогнозом» окупації Запоріжжя Що насправді писали у Foreign Affairs та як підробили статтю",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-26T19:15:09+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
   },
   {
    "t": "В Олександрії на Кіровоградщині відбулися Всеукраїнські змагання з фігурного катання",
@@ -2417,20 +2459,6 @@
    ],
    "r": [
     "chernihiv"
-   ]
-  },
-  {
-   "t": "За другий день «різдвяного» перемир'я екіпажі «Проліски» евакуювали із прифронту Донеччини 183 людини",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1470363-za-drugij-den-rizdvanogo-peremira-ekipazi-proliski-evakuuvali-iz-prifrontu-doneccini-183-ludini/",
-   "x": "25 грудня гуманітарна місія «Проліска» евакуювала з прифронтових міст і сіл Донеччини 183 людини, зокрема з Краматорська та Слов'янська. Про це повідомив Євген Ткачов",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T18:39:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
    ]
   },
   {
@@ -3103,20 +3131,6 @@
    ]
   },
   {
-   "t": "КАБи та FPV-дрон атакували Сумську громаду: згоріла приватна садиба, пошкоджена будівля",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1470361-kabi-ta-fpv-dron-atakuvali-sumsku-gromadu-zgorila-privatna-sadiba-poskodzena-budivla/",
-   "x": "Увечері російські військові завдали ударів двома КАБами по Великочернеччинському старостату Сумської громади. У Сумах дрон пошкодив будівлі. Про це написав начальник Сумської міської військової адміністрації Сергій…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T17:37:41+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
-   ]
-  },
-  {
    "t": "Керівник OpenAI витратив 30 мільйонів доларів на маєток: чи будує Сем Альтман бункер",
    "s": "24 Канал",
    "u": "https://24tv.ua/realestate24/mayetok-sema-altmana-kaliforniyi-buduye-kerivnik-openai-bunker_n3233605",
@@ -3399,20 +3413,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Росіяни приписали американському журналу Foreign Affairs фейковий прогноз про «окупацію» Запоріжжя у 2027 році — ЦПД",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1470334-rosiani-pripisali-amerikanskomu-zurnalu-foreign-affairs-fejkovij-prognoz-pro-okupaciu-zaporizza-u-2027-roci-cpd/",
-   "x": "Росіяни поширюють фейкову карту України на 2027 рік із «прогнозом» окупації Запоріжжя Що насправді писали у Foreign Affairs та як підробили статтю",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T17:15:09+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
   },
   {
    "t": "🤯ВСКРЫЛИСЬ СКАНДАЛЬНЫЕ ДЕТАЛИ! Маску ПРИПОМНЯТ выходку со Starlink. Ну и ПОВОРОТ в США. РАШКИН",
@@ -5133,15 +5133,6 @@
    "v": 1
   },
   {
-   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
-   "d": "2026-12-26T15:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Від запорожця з люлькою до Діда Мороза на ракеті: історія України в різдвяних листівках",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/CULTURE/vid-zaporozhtsja-z-ljulkoju-do-dida-moroza-na-raketi-istorija-ukrajini-v-rizdvjanikh-listivkakh.html",
@@ -5149,6 +5140,15 @@
    "d": "2026-12-26T15:00:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "АЗС помітно скинули ціни на бензин, дизель і газ",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
+   "d": "2026-12-26T15:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -6011,15 +6011,6 @@
    ]
   },
   {
-   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
-   "d": "2026-12-26T14:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Хатинка, яку можна з’їсти: історія пряникових будиночків і рецепт для початківців",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/food/budinok-z-pryanikiv-na-rizdvo-istoriya-tradiciji-ta-recept-319917/",
@@ -6037,6 +6028,15 @@
    "d": "2026-12-26T14:00:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "Уряд розглядає викуп зерна через загрозу зриву посівної",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
+   "d": "2026-12-26T14:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -7497,15 +7497,6 @@
    ]
   },
   {
-   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
-   "d": "2026-12-26T11:40:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Від мацьківської до донецьких: якими бувають українські різдвяні звізди",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/culture/yakimi-buvayut-ukrajinski-rizdvyani-zvizdi-foto-320006/",
@@ -7516,6 +7507,15 @@
    ],
    "r": [
     "donetsk"
+   ]
+  },
+  {
+   "t": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
+   "d": "2026-12-26T11:40:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -12063,16 +12063,6 @@
    "v": 1
   },
   {
-   "t": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
-   "x": "Володимир Біленький уже вклав у господарство понад 16 млн грн, облаштував 12 басейнів і зібрав перший урожай. Однак тепер йому доводиться долати дві проблеми: втрати поголів'я та збитковий збут.",
-   "d": "2026-12-26T04:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Пари за графіком, світло – ні: як київські студенти пережили семестр тривог та відключень",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/yak-prohodit-navchannya-v-kijivskih-vishah-319997/",
@@ -12080,6 +12070,16 @@
    "d": "2026-12-26T04:00:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
+   "x": "Володимир Біленький уже вклав у господарство понад 16 млн грн, облаштував 12 басейнів і зібрав перший урожай. Однак тепер йому доводиться долати дві проблеми: втрати поголів'я та збитковий збут.",
+   "d": "2026-12-26T04:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
