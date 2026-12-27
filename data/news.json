@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:31:00+00:00",
+ "updated": "2026-12-27T13:40:46+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -322,7 +322,7 @@
   {
    "t": "Сили оборони вперше вразили ціль на території РФ українськими балістичними ракетами – Зеленський",
    "u": "https://interfax.com.ua/news/general/1258361.html",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/b/985274/fbcd52c097cc833ec2c24a68eb887196.jpeg",
+   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
    "n": 3,
    "l": [
     {
@@ -330,15 +330,36 @@
      "u": "https://interfax.com.ua/news/general/1258361.html"
     },
     {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/27/8069607/"
-    },
-    {
      "s": "Суспільне",
      "u": "https://suspilne.media/1470513-zelenskij-ukrainska-balistika-vperse-urazila-cil-na-teritorii-rf/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/27/8069607/"
     }
    ],
    "d": "2026-12-27T13:29:51+00:00"
+  },
+  {
+   "t": "Зеленський: за тиждень РФ випустила по Україні понад 1750 дронів, майже тисячу КАБів та 87 ракет",
+   "u": "https://suspilne.media/1470497-zelenskij-za-tizden-rf-vipustila-po-ukraini-ponad-1750-droniv-majze-tisacu-kabiv-ta-87-raket/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1470497-zelenskij-za-tizden-rf-vipustila-po-ukraini-ponad-1750-droniv-majze-tisacu-kabiv-ta-87-raket/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/majzhe-1000-kabiv-i-87-raket-zelenskij-rozpoviv-pro-masshtabi-atak-rf-za-tizhden.html"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1258335.html"
+    }
+   ],
+   "d": "2026-12-27T12:46:29+00:00"
   },
   {
    "t": "​​​​​​​ З початку повномасштабної війни зірвано понад 400 диверсій і терактів, із них 153 – цьогоріч. ДКР СБУ відзначає 35-річчя",
@@ -360,27 +381,6 @@
     }
    ],
    "d": "2026-12-27T11:31:24+00:00"
-  },
-  {
-   "t": "Зеленський: за тиждень РФ випустила по Україні понад 1750 дронів, майже тисячу КАБів та 87 ракет",
-   "u": "https://suspilne.media/1470497-zelenskij-za-tizden-rf-vipustila-po-ukraini-ponad-1750-droniv-majze-tisacu-kabiv-ta-87-raket/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1470497-zelenskij-za-tizden-rf-vipustila-po-ukraini-ponad-1750-droniv-majze-tisacu-kabiv-ta-87-raket/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/majzhe-1000-kabiv-i-87-raket-zelenskij-rozpoviv-pro-masshtabi-atak-rf-za-tizhden.html"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1258335.html"
-    }
-   ],
-   "d": "2026-12-27T10:46:29+00:00"
   },
   {
    "t": "Захід і РФ потребують взаємних запевнень щодо безпеки в Балтійському морі — президент Фінляндії",
@@ -406,6 +406,84 @@
  ],
  "items": [
   {
+   "t": "У Херсоні роздаватимуть газові нагрівачі людям, які залишилися без тепла",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/u-khersoni-rozdavatimut-hazovi-nahrivachi-ljudjam-jaki-zalishilisja-bez-tepla.html",
+   "x": "Жителі обласного центру, які залишилися без централізованого опалення через пошкодження ТЕЦ, отримають тисячу наборів тепла, майже 600 газових нагрівачів та 1568 балонів до них.",
+   "i": "https://zn.ua/img/article/7134/69_main.webp",
+   "d": "2026-12-27T13:38:15+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
+   "t": "«Ми вирішили зробити невеличке свято»: волонтери «Жовтого фартуха» роздали потребуючим різдвяні обіди",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ternopil/1470510-mi-virisili-zrobiti-nevelicke-svato-volonteri-zovtogo-fartuha-rozdali-potrebuucim-rizdvani-obidi/",
+   "x": "У Тернополі 27 грудня волонтери проєкту «Жовтий фартух» благодійного фонду «Файне.ЮА» безкоштовно роздали кутю та гарячі обіди потребуючим людям",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T13:36:04+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "ternopil"
+   ]
+  },
+  {
+   "t": "Проблема не в США: \"Флеш\" пояснив причини збоїв в роботі Starshield",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/starshield-zboyi-roboti-problema-ne-ssha-diyi-rosiyskih-reb_n3233910",
+   "x": "Стало відомо про нові причини погіршення зв'язку Starshield на передовій в Україні. Чутки про нові ліміти з боку США не правдиві, а проблемою виявились ворожі засоби радіоелетронної боротьби.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233910.jpg?v=1798378105000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T13:36:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Сушіння білизни у квартирі: коли орендарям у Німеччині доведеться платити за ремонт",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/realestate24/mozhna-sushiti-biliznu-orendovaniy-kvartiri-nimechchini_n3233909",
+   "x": "Випрані речі часто сушать просто у квартирі, особливо в холодну пору року. Однак у Німеччині через це орендарям іноді доводиться відшкодовувати власникам житла витрати на ремонт.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233909.jpg?v=1798378029000&w=1200&h=675&fit=cover",
+   "d": "2026-12-27T13:33:28+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "З 51-річним військовим Юрієм Федорчуком попрощались у Рівному",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/rivne/1470452-z-51-ricnim-vijskovim-uriem-fedorcukom-poprosalis-u-rivnomu/",
+   "x": "З 51-річним капітаном Юрієм Федорчуком попрощалися 27 грудня у Рівному на майдані Незалежності. Воїн загинув 3 лютого 2025 року на Харківщині",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T13:32:15+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "rivne"
+   ]
+  },
+  {
+   "t": "У Бельгії пояснили причини затримок у ремонті винищувачів F-16 для України",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069611/",
+   "x": "Міністр оборони Бельгії Тео Франкен заявив, що Sabena Engineering не може прискорити ремонт через брак двигунів для F-16, виробництво яких завершено.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/6/985286/760200a8d01c6648eeddc648ca56dde1.jpeg",
+   "d": "2026-12-27T13:31:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ]
+  },
+  {
    "t": "Завод у Брянській області атакували відразу двома типами української балістики — Зеленський",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/war/zavod-u-brjanskij-oblasti-atakuvali-vidrazu-dvoma-tipami-ukrajinskoji-balistiki-zelenskij.html",
@@ -413,6 +491,50 @@
    "d": "2026-12-27T13:30:55+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "🔥Царьова ПОРВАЛО прямо в ефірі! Визнав ДИКУ КАТАСТРОФУ в Криму. Скабєєва такого не чекала",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=r6iMEzffdpM",
+   "x": "Володимир Путін в інтерв'ю російським пропагандистам зробив низку цинічних заяв щодо війни проти України та переговорів. Тим часом в ефірі Скабєєвої військовий оглядач Михайло Ходарьонок заговорив про удари по мостах…",
+   "i": "https://i3.ytimg.com/vi/r6iMEzffdpM/hqdefault.jpg",
+   "d": "2026-12-27T13:30:30+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1,
+   "r": [
+    "crimea"
+   ]
+  },
+  {
+   "t": "😡Омелян: це ЗЛОЧИННА недбалість! 🏛 Парламент ховає шлях до ЄС. Кабмін треба ЗМІНЮВАТИ!",
+   "s": "5 канал · відео",
+   "u": "https://www.youtube.com/watch?v=IPJL9iZGt_g",
+   "x": "\"Міністр мав бути в СІЗО того ж дня\"! Політик Володимир Омелян в етері 5 каналу розніс розслідування НАБУ щодо розкрадань на енергетиці Київщини та пояснив, чому держава зараз тримається виключно на імпровізації та…",
+   "i": "https://i2.ytimg.com/vi/IPJL9iZGt_g/hqdefault.jpg",
+   "d": "2026-12-27T13:30:29+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1,
+   "r": [
+    "kyivska"
+   ]
+  },
+  {
+   "t": "В Умані на Черкащині лунали вибухи: що відомо",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/cherkasy/1470511-v-umani-na-cerkasini-lunali-vibuhi-so-vidomo/",
+   "x": "В Умані під час повітряних тривог працювали сили протиповітряної оборони. У Повітряних силах повідомляли про загрозу застосування БпЛА",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T13:30:23+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "cherkasy"
    ]
   },
   {
@@ -434,8 +556,8 @@
    "d": "2026-12-27T13:23:00+00:00",
    "c": [
     "holovne",
-    "vazhlyve",
-    "viyna"
+    "viyna",
+    "vazhlyve"
    ],
    "r": [
     "poltava"
@@ -616,7 +738,6 @@
    "t": "Канцлер Австрії хоче, щоб країна була готовою до війни ЄС з Росією",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/27/8069609/",
-   "i": "https://img.eurointegration.com.ua/images/doc/7/2/723e57f-mikj25sknvk2vdoajrw3ff3ksa.jpg",
    "d": "2026-12-27T13:10:00+00:00",
    "c": [
     "holovne",
@@ -682,6 +803,17 @@
    "d": "2026-12-27T13:02:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "Зеленський: українська балістика вперше уразила ціль на території РФ",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470513-zelenskij-ukrainska-balistika-vperse-urazila-cil-na-teritorii-rf/",
+   "x": "Зеленський заявив про перше ураження цілі на території РФ виключно українською балістикою. За його словами, під удар потрапив завод «Електродеталь» у Брянській області, де виготовляли компоненти до «Іскандер» і «Кинджал»",
+   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
+   "d": "2026-12-27T13:01:05+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -872,6 +1004,17 @@
    ],
    "r": [
     "poltava"
+   ]
+  },
+  {
+   "t": "Зеленський: за тиждень РФ випустила по Україні понад 1750 дронів, майже тисячу КАБів та 87 ракет",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470497-zelenskij-za-tizden-rf-vipustila-po-ukraini-ponad-1750-droniv-majze-tisacu-kabiv-ta-87-raket/",
+   "x": "Зеленський заявив, що за тиждень Росія атакувала Україну понад 1750 дронами, майже 1000 керованими авіабомбами та 87 ракетами. Унаслідок ударів загинули четверо людей, пошкоджено житлові будинки й енергообʼєкти",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T12:46:29+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2056,17 +2199,6 @@
    ]
   },
   {
-   "t": "Зеленський: українська балістика вперше уразила ціль на території РФ",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470513-zelenskij-ukrainska-balistika-vperse-urazila-cil-na-teritorii-rf/",
-   "x": "Зеленський заявив про перше ураження цілі на території РФ виключно українською балістикою. За його словами, під удар потрапив завод «Електродеталь» у Брянській області, де виготовляли компоненти до «Іскандер» і «Кинджал»",
-   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
-   "d": "2026-12-27T11:01:05+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Був найближче до росіян. Як штурмовик з 79-ї ОДШБр на псевдо «Турбо» провів 75 днів на передовій під час операції «Кит»",
    "s": "Суспільне",
    "u": "https://suspilne.media/donbas/1470111-buv-najblizce-do-rosian-ak-sturmovik-z-79-i-odsbr-na-psevdo-turbo-proviv-75-dniv-na-peredovij-pid-cas-operacii-kit/",
@@ -2207,17 +2339,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Зеленський: за тиждень РФ випустила по Україні понад 1750 дронів, майже тисячу КАБів та 87 ракет",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470497-zelenskij-za-tizden-rf-vipustila-po-ukraini-ponad-1750-droniv-majze-tisacu-kabiv-ta-87-raket/",
-   "x": "Зеленський заявив, що за тиждень Росія атакувала Україну понад 1750 дронами, майже 1000 керованими авіабомбами та 87 ракетами. Унаслідок ударів загинули четверо людей, пошкоджено житлові будинки й енергообʼєкти",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-27T10:46:29+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -2469,8 +2590,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3233078.jpg?v=1798199235000&w=1200&h=675&fit=cover",
    "d": "2026-12-27T10:27:00+00:00",
    "c": [
-    "holovne",
-    "osvita"
+    "osvita",
+    "holovne"
    ]
   },
   {
@@ -5233,8 +5354,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/4/985162/34a913ce515e4d6751edb3ecb1003c9d.jpeg",
    "d": "2026-12-27T06:05:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -15319,124 +15440,6 @@
    ],
    "r": [
     "dnipro"
-   ]
-  },
-  {
-   "t": "Знеструмлена частина споживачів в м.Київ, у Волинській, Житомирській та Запорізькій областях – Міненерго",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1258163.html",
-   "x": "Протягом ночі 26 грудня та зранку ворог цілеспрямовано завдав ударів по українських об'єктах енергетичної інфраструктури, через що знеструмлена частина споживачів у Києві і ще трьох областях.",
-   "d": "2026-12-26T08:37:39+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv",
-    "volyn"
-   ]
-  },
-  {
-   "t": "«Людей попросили покинути будинок»: міський голова Тернополя розповів про наслідки повітряної атаки РФ",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1470194-ludej-poprosili-pokinuti-budinok-miskij-golova-ternopola-rozpoviv-pro-naslidki-povitranoi-ataki-rf/",
-   "x": "Зранку 26 грудня Росія атакувала Тернопільщину безпілотниками, внаслідок чого був пошкоджений об'єкт енергетичної інфраструктури та багатоквартирний житловий будинок в Тернополі",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T08:34:16+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "ternopil"
-   ]
-  },
-  {
-   "t": "Без світла, води та опалення: яка ситуація в Києві після чергової російської атаки",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/ECONOMICS/bez-svitla-vodi-ta-opalennja-jaka-situatsija-v-kijevi-pislja-cherhovoji-rosijskoji-ataki.html",
-   "x": "Київ знову без світла та води, а напередодні 2100 будинків залишилися без опалення.",
-   "i": "https://zn.ua/img/article/7132/93_main.webp",
-   "d": "2026-12-26T08:34:00+00:00",
-   "c": [
-    "statti"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "🚨МАЙЖЕ 8000 ПОРУШЕННЬ💥РФ ВГАТИЛА БАЛІСТИКОЮ по столиці. В Києві перебої з водою | НОВИНИ 26.12.26",
-   "s": "5 канал · відео",
-   "u": "https://www.youtube.com/watch?v=DEefBUOvdfg",
-   "x": "✅ Майже 8 тисяч порушень режиму припинення вогню з боку ворога. В Генштабі підсумували наслідки першого етапу оголошення тиші на різдвяно-новорічні свята. ✅ Балістична атака на Київ. Менше ніж за годину після завершення…",
-   "i": "https://i1.ytimg.com/vi/DEefBUOvdfg/hqdefault.jpg",
-   "d": "2026-12-26T08:33:31+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1,
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "В Одесі через різдвяний забіг змінять рух громадського транспорту",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1470189-v-odesi-cerez-rizdvanij-zabig-zminat-ruh-gromadskogo-transportu/",
-   "x": "В Одесі 27 грудня з 07:00 до 12:00 змінять роботу п'яти маршрутів транспорту через різдвяний забіг. Тролейбус № 2 тимчасово не курсуватиме",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T08:33:09+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "odesa"
-   ]
-  },
-  {
-   "t": "У Румунії за два дні зафіксували понад 10 землетрусів",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/26/7252837/",
-   "x": "У Румунії в сейсмічній зоні Вранча за день сталося дев’ять землетрусів.",
-   "i": "https://img.eurointegration.com.ua/images/doc/c/8/c8d2d63----------.jpg",
-   "d": "2026-12-26T08:33:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "Росіяни намагалися прорватися до Дружківки: в «Азові» розповіли, як відбили штурм у напрямку Добропілля",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1470197-rosiani-namagalisa-prorvatisa-do-druzkivki-v-azovi-rozpovili-ak-vidbili-sturm-u-napramku-dobropilla/",
-   "x": "21 грудня росіяни намагалися прорватися до Дружківки через Добропільський напрямок. «Азов» повідомив про 350 окупантів убитими й пораненими та 142 одиниці втраченої техніки",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T08:32:41+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Під час пожежі в будинку виявили тіло чоловіка на Рівненщині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/rivne/1470198-pid-cas-pozezi-v-budinku-viavili-tilo-colovika-na-rivnensini/",
-   "x": "Тіло 55-річного чоловіка виявили під час гасіння пожежі у селі Довгошиї на Рівненщині. Вогонь знищив житловий будинок. Причину встановлюють",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T08:32:02+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "rivne"
-   ]
-  },
-  {
-   "t": "Армія РФ щонайменше сім разів атакувала на Гуляйпільському та Оріхівському напрямках — Генштаб",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1470176-armia-rf-sonajmense-sim-raziv-atakuvala-na-gulajpilskomu-ta-orihivskomu-napramkah-genstab/",
-   "x": "Протягом 25 грудня Сили оборони України відбили шість російських атак на Гуляйпільському напрямку та одну на Оріхівському відтинку фронту",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T08:32:00+00:00",
-   "c": [
-    "holovne"
    ]
   }
  ]
