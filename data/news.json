@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:20:47+00:00",
+ "updated": "2026-12-28T00:31:00+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -401,6 +401,29 @@
   }
  ],
  "items": [
+  {
+   "t": "Росіяни поширюють черговий ШІ-фейк із \"бійцем ТрО\"",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/rosiyskiy-shi-feyk-iz-biytsem-tro-yak-propagandisti-namagayutsya_n3233911",
+   "x": "Російські пропагандистські ресурси поширюють відео, на якому нібито український військовий скаржиться на командування та нестачу забезпечення. Однак ролик створений за допомогою штучного інтелекту.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3233911.jpg?v=1798379497000&w=1200&h=675&fit=cover",
+   "d": "2026-12-28T00:31:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "У Кремлі оцінили \"різдвяне\" перемир'я і заявили, що готуються до \"новорічного\"",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/28/8069666/",
+   "x": "Прессекретар Кремля Дмитро Пєсков назвав \"різдвяне\" перемир'я \"таким, що відбулося\" і заявив, що Росія готується до \"новорічного перемир'я\".",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/0/985570/90362138914330ba1475f2681c5863e1.jpeg",
+   "d": "2026-12-28T00:18:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Після Ірану — Куба. Трамп заявляє про шанс «звільнити» острів",
    "s": "ZN.UA",
@@ -2291,20 +2314,6 @@
    ]
   },
   {
-   "t": "Друга багатоповерхівка за день: російський дрон поцілив у будинок у Києві",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/UKRAINE/druha-bahatopoverkhivka-za-den-rosijskij-dron-potsiliv-u-budinok-u-kijevi.html",
-   "x": "Удень під ударом був Дніпровський район, де загинула людина, а ввечері загорівся житловий будинок у Деснянському.",
-   "i": "https://zn.ua/img/article/7134/93_main.webp",
-   "d": "2026-12-27T18:01:00+00:00",
-   "c": [
-    "statti"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
    "t": "Перших дітей взяли у 2010 році. Як у Підгородному родина Чулічкових створила дитбудинок сімейного типу",
    "s": "Суспільне",
    "u": "https://suspilne.media/dnipro/1470581-persih-ditej-vzali-u-2010-roci-ak-u-pidgorodnomu-rodina-culickovih-stvorila-ditbudinok-simejnogo-tipu/",
@@ -2316,6 +2325,20 @@
    ],
    "r": [
     "dnipro"
+   ]
+  },
+  {
+   "t": "Друга багатоповерхівка за день: російський дрон поцілив у будинок у Києві",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/druha-bahatopoverkhivka-za-den-rosijskij-dron-potsiliv-u-budinok-u-kijevi.html",
+   "x": "Удень під ударом був Дніпровський район, де загинула людина, а ввечері загорівся житловий будинок у Деснянському.",
+   "i": "https://zn.ua/img/article/7134/93_main.webp",
+   "d": "2026-12-27T18:01:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kyiv"
    ]
   },
   {
@@ -3132,8 +3155,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/a/985415/eac90d8c36eba5698e2f36187539b4f9.jpeg",
    "d": "2026-12-27T16:54:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -15341,34 +15364,6 @@
    "c": [
     "holovne",
     "polityka"
-   ]
-  },
-  {
-   "t": "Посилення ППО та забезпечення озброєнням: міністр оборони Євгеній Хмара відвідав Запорізький напрямок",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1470295-posilenna-ppo-ta-zabezpecenna-ozbroennam-ministr-oboroni-evgenij-hmara-vidvidav-zaporizkij-napramok/",
-   "x": "Міністр оборони Євгеній Хмара відвідав Запорізький напрямок, де обговорив із командирами корпусів потреби в озброєнні та протидію російським дронам",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T16:42:36+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Суд у справі про розкрадання гуманітарної допомоги експосадовцями на Буковині: на якому етапі розгляд",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernivtsi/1470282-na-akomu-etapi-rozglad-spravi-pro-jmovirne-rozkradanna-gumanitarnoi-dopomogi-kolisnimi-posadovcami-cerniveckoi-oblasti/",
-   "x": "23 грудня у Чернівецькому райсуді продовжили розгляд справи щодо Мунтяна, Чорного та Бродовського. Які позиції озвучили фігуранти та коли наступне засідання",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T16:42:04+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernivtsi"
    ]
   }
  ]
