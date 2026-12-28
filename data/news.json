@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:10:44+00:00",
+ "updated": "2026-12-28T01:20:43+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -168,12 +168,12 @@
      "u": "https://www.pravda.com.ua/news/2026/12/28/8069667/"
     },
     {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/vibori-serbiyi-27-grudnya-shho-vidomo-pro-poperedni-rezultati_n3234044"
-    },
-    {
      "s": "Суспільне",
      "u": "https://suspilne.media/1470605-na-prezidentskih-viborah-u-serbii-peremig-radomir-saicic-poperedni-rezultati/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/vibori-serbiyi-27-grudnya-shho-vidomo-pro-poperedni-rezultati_n3234044"
     },
     {
      "s": "ZN.UA",
@@ -989,6 +989,17 @@
    "v": 1
   },
   {
+   "t": "На президентських виборах у Сербії переміг Радомир Саїчич — попередні результати",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470605-na-prezidentskih-viborah-u-serbii-peremig-radomir-saicic-poperedni-rezultati/",
+   "x": "Радомир Саїчич переміг у першому турі дострокових президентських виборів у Сербії. За попередніми даними, він набрав 83,7% голосів",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T21:01:41+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "⚡\"ФЛЕШ\" все пояснив про Starlink #shorts",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/shorts/piCMw0WQHe0",
@@ -1083,6 +1094,17 @@
    "c": [
     "holovne",
     "viyna"
+   ]
+  },
+  {
+   "t": "Клименко пояснив, чому НАБУ та САП досі не повідомили про підозру «Мексиканцю» Буркіну",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470604-klimenko-poasniv-comu-nabu-ta-sap-dosi-ne-povidomili-pro-pidozru-meksikancu-burkinu/",
+   "x": "НАБУ та САП готують повідомлення про підозру ймовірному керівнику «Хімпрому» Єгору Буркіну та очікують на відповідь Офісу генпрокурора",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T20:36:32+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1783,17 +1805,6 @@
    ]
   },
   {
-   "t": "На президентських виборах у Сербії переміг Радомир Саїчич — попередні результати",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470605-na-prezidentskih-viborah-u-serbii-peremig-radomir-saicic-poperedni-rezultati/",
-   "x": "Радомир Саїчич переміг у першому турі дострокових президентських виборів у Сербії. За попередніми даними, він набрав 83,7% голосів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-27T19:01:41+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "⚡️Путін РОЗПОВІВ про стосунки з Трампом #shorts",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/shorts/N7CI4I-j6aw",
@@ -2074,17 +2085,6 @@
    ]
   },
   {
-   "t": "Клименко пояснив, чому НАБУ та САП досі не повідомили про підозру «Мексиканцю» Буркіну",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470604-klimenko-poasniv-comu-nabu-ta-sap-dosi-ne-povidomili-pro-pidozru-meksikancu-burkinu/",
-   "x": "НАБУ та САП готують повідомлення про підозру ймовірному керівнику «Хімпрому» Єгору Буркіну та очікують на відповідь Офісу генпрокурора",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-27T18:36:32+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Чи зустрінеться Фіцо з Путіним: що відомо про політ до Москви",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/POLITICS/chi-zustrinetsja-fitso-z-putinim-shcho-vidomo-pro-polit-do-moskvi.html",
@@ -2156,6 +2156,20 @@
    "d": "2026-12-27T18:28:13+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Росіяни атакували Грем'яч, що на прикордонні Чернігівщини: зайнявся будинок",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernihiv/1470588-rosiani-atakuvali-gremac-so-na-prikordonni-cernigivsini-zajnavsa-budinok/",
+   "x": "Війська РФ 27 грудня близько 12:00 атакували (тип озброєння уточнюється) село Грем'яч Новгород-Сіверської громади . Унаслідок удару зайнявся приватний житловий будинок",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T18:27:14+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "chernihiv"
    ]
   },
   {
@@ -3498,20 +3512,6 @@
    "d": "2026-12-27T16:28:39+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "Росіяни атакували Грем'яч, що на прикордонні Чернігівщини: зайнявся будинок",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1470588-rosiani-atakuvali-gremac-so-na-prikordonni-cernigivsini-zajnavsa-budinok/",
-   "x": "Війська РФ 27 грудня близько 12:00 атакували (тип озброєння уточнюється) село Грем'яч Новгород-Сіверської громади . Унаслідок удару зайнявся приватний житловий будинок",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-27T16:27:14+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernihiv"
    ]
   },
   {
