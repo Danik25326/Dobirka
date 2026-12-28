@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:40:45+00:00",
+ "updated": "2026-12-28T03:50:48+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -168,12 +168,12 @@
      "u": "https://www.pravda.com.ua/news/2026/12/28/8069667/"
     },
     {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1470605-na-prezidentskih-viborah-u-serbii-peremig-radomir-saicic-poperedni-rezultati/"
-    },
-    {
      "s": "24 Канал",
      "u": "https://24tv.ua/vibori-serbiyi-27-grudnya-shho-vidomo-pro-poperedni-rezultati_n3234044"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1470605-na-prezidentskih-viborah-u-serbii-peremig-radomir-saicic-poperedni-rezultati/"
     },
     {
      "s": "ZN.UA",
@@ -343,7 +343,7 @@
   {
    "t": "Одна людина загинула та ще одна постраждала внаслідок падіння ворожого БпЛА в Ковельській громаді на Волині – ОВА",
    "u": "https://interfax.com.ua/news/general/1258402.html",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/8/7/985491/877dbe9fb78c58655d89dc049b7b38d3.jpeg",
    "n": 3,
    "l": [
     {
@@ -351,12 +351,12 @@
      "u": "https://interfax.com.ua/news/general/1258402.html"
     },
     {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/lutsk/1470593-u-koveli-na-volini-vnaslidok-ataki-rosijskogo-bpla-zaginula-ludina/"
-    },
-    {
      "s": "Українська правда",
      "u": "https://www.pravda.com.ua/news/2026/12/27/8069650/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/lutsk/1470593-u-koveli-na-volini-vnaslidok-ataki-rosijskogo-bpla-zaginula-ludina/"
     }
    ],
    "d": "2026-12-27T21:24:41+00:00"
@@ -437,14 +437,15 @@
    ]
   },
   {
-   "t": "Без домовленостей росіяни продовжуватимуть війну \"незалежно від переговорів\" – Лавров",
+   "t": "Без \"домовленостей\" росіяни продовжуватимуть війну \"незалежно від переговорів\" – Лавров",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/28/8069672/",
-   "x": "Міністр закордонних справ Росії Сергій Лавров заявив, що поки не буде домовленостей між сторонами, російські військові будуть продовжувати війну \"незалежно від переговорів\".",
+   "x": "Лавров озвучив низку пропагандистських заяв з приводу переговорів і закінчення війни в Україні.",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/b/985589/fb791ce85042c0748c304f3abad07b89.jpeg",
    "d": "2026-12-28T03:28:00+00:00",
    "c": [
-    "holovne"
+    "holovne",
+    "vazhlyve"
    ]
   },
   {
@@ -531,12 +532,23 @@
    ]
   },
   {
-   "t": "США запропонували Ірану переговори без посередників – Axios",
+   "t": "США пропонували Ірану переговори без посередників – Axios",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/28/8069670/",
    "x": "Видання Axios пише про нову пропозицію США Ірану.",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/3/985574/e36307ebe90052480a5e91a0f4ef389a.jpeg",
    "d": "2026-12-28T01:58:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "У тисняві на концерті репера в Камеруні загинула щонайменше 21 людина, понад 30 постраждали",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470618-u-tisnavi-na-koncerti-repera-v-kameruni-zaginula-sonajmense-21-ludina-ponad-30-postrazdali/",
+   "x": "Свідки тисняви в Яунде розповіли, що тисячі шанувальників репера Тіаколи намагалися протиснутися крізь невеликі входи. Постраждала ще 31 людина",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-28T01:48:14+00:00",
    "c": [
     "holovne"
    ]
@@ -800,17 +812,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Україна проводить таємні операції проти Росії в Африці та на Близькому Сході — NYT",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470609-ukraina-provodit-taemni-operacii-proti-rosii-v-africi-ta-na-blizkomu-shodi-nyt/",
-   "x": "За даними газети, українські підрозділи діяли разом із повстанцями, які повалили Асада, а в Африці завдавали ударів по Вагнеру. Першими місіями нібито керував Буданов",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-27T22:59:41+00:00",
-   "c": [
-    "holovne"
-   ]
   },
   {
    "t": "Астронавт NASA присоромив США та Європу за умови, в яких воюють українські пілоти F-16",
@@ -1172,17 +1173,6 @@
    "v": 1
   },
   {
-   "t": "На президентських виборах у Сербії переміг Радомир Саїчич — попередні результати",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470605-na-prezidentskih-viborah-u-serbii-peremig-radomir-saicic-poperedni-rezultati/",
-   "x": "Радомир Саїчич переміг у першому турі дострокових президентських виборів у Сербії. За попередніми даними, він набрав 83,7% голосів",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-27T21:01:41+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "⚡\"ФЛЕШ\" все пояснив про Starlink #shorts",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/shorts/piCMw0WQHe0",
@@ -1219,6 +1209,17 @@
    "v": 1,
    "r": [
     "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Україна проводить таємні операції проти Росії в Африці та на Близькому Сході — NYT",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470609-ukraina-provodit-taemni-operacii-proti-rosii-v-africi-ta-na-blizkomu-shodi-nyt/",
+   "x": "За даними газети, українські підрозділи діяли разом із повстанцями, які повалили Асада, а в Африці завдавали ударів по Вагнеру. Першими місіями нібито керував Буданов",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T20:59:41+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -1306,6 +1307,7 @@
    "t": "Британія вважає, що для проведення референдуму щодо возз’єднання Ірландії немає підстав",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/27/8069655/",
+   "i": "https://img.eurointegration.com.ua/images/doc/8/1/8195d98-b6rsgrbcra-v4-ax-w800h450.jpeg",
    "d": "2026-12-27T20:35:00+00:00",
    "c": [
     "holovne",
@@ -1652,6 +1654,7 @@
    "t": "Бельгійські банки відключили додатки через зростання кіберзагроз",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/27/8069652/",
+   "i": "https://img.eurointegration.com.ua/images/doc/0/2/0278908-cq5dam.web.680.9999.jpeg",
    "d": "2026-12-27T19:40:00+00:00",
    "c": [
     "holovne",
@@ -1870,23 +1873,10 @@
    ]
   },
   {
-   "t": "У Ковелі на Волині внаслідок атаки російського БпЛА загинула людина",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1470593-u-koveli-na-volini-vnaslidok-ataki-rosijskogo-bpla-zaginula-ludina/",
-   "x": "Увечері 27 грудня у Ковельській громаді на Волині внаслідок падіння російського безпілотника загинула людина, ще одна отримала травми",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-27T19:14:10+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "volyn"
-   ]
-  },
-  {
    "t": "У Польщі повідомили про кібератаку на ресурси мерії Кракова",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/27/8069651/",
+   "i": "https://img.eurointegration.com.ua/images/doc/4/1/417c63c-rynek-glowny-w-krakowie-966x643-7f268ad6.jpg",
    "d": "2026-12-27T19:11:00+00:00",
    "c": [
     "holovne",
@@ -1982,6 +1972,17 @@
    ],
    "r": [
     "chernivtsi"
+   ]
+  },
+  {
+   "t": "На президентських виборах у Сербії переміг Радомир Саїчич — попередні результати",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470605-na-prezidentskih-viborah-u-serbii-peremig-radomir-saicic-poperedni-rezultati/",
+   "x": "Радомир Саїчич переміг у першому турі дострокових президентських виборів у Сербії. За попередніми даними, він набрав 83,7% голосів",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T19:01:41+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -3197,6 +3198,20 @@
    "d": "2026-12-27T17:15:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "У Ковелі на Волині внаслідок атаки російського БпЛА загинула людина",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1470593-u-koveli-na-volini-vnaslidok-ataki-rosijskogo-bpla-zaginula-ludina/",
+   "x": "Увечері 27 грудня у Ковельській громаді на Волині внаслідок падіння російського безпілотника загинула людина, ще одна отримала травми",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T17:14:10+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
    ]
   },
   {
@@ -15349,17 +15364,6 @@
    "t": "Скільки платять у McDonald's в Україні: зарплати працівників у 2026 році",
    "s": "24 Канал",
    "u": "https://24tv.ua/business/ru/zarplata-v-mcdonalds-v-2026-godu-skolko-mozhno-zarabotat-v-mesjac_n3232466",
-   "x": "Робота в McDonald's може приносити близько 30 тисяч гривень на місяць за повної зайнятості. А якщо працювати вночі, сума зростає майже до 40 тисяч гривень. Водночас на дохід впливають графік, кількість змін і податки.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3232461.jpg?v=1798109359000&w=1200&h=675&fit=cover",
-   "d": "2026-12-26T17:05:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Скільки платять у McDonald's в Україні: зарплати працівників у 2026 році",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/business/zarplata-mcdonalds-2026-skilki-mozhna-zarobiti-za-misyats_n3232461",
    "x": "Робота в McDonald's може приносити близько 30 тисяч гривень на місяць за повної зайнятості. А якщо працювати вночі, сума зростає майже до 40 тисяч гривень. Водночас на дохід впливають графік, кількість змін і податки.",
    "i": "https://24tv.ua/resources/photos/news/202612/3232461.jpg?v=1798109359000&w=1200&h=675&fit=cover",
    "d": "2026-12-26T17:05:00+00:00",
