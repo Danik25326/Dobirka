@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:31:00+00:00",
+ "updated": "2026-12-28T00:40:43+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -402,6 +402,33 @@
  ],
  "items": [
   {
+   "t": "Вибухи прогриміли у Києві під час атаки БпЛА: вже відомо про наслідки у місті",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/vibuhi-kiyevi-pid-chas-ataki-bpla-progimili-28-grudnya-vnochi_n3234076",
+   "x": "Російська армія атакувала Київ ударними безпілотниками вночі 28 грудня. У столиці чули серію вибухів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3234076.jpg?v=1798417698000&w=1200&h=675&fit=cover",
+   "d": "2026-12-28T00:34:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Не підпише, але й не заблокує: Трамп обрав компроміс щодо експорту ШІ-чипів",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/usa/ne-pidpishe-ale-j-ne-zablokuje-tramp-obrav-kompromis-shchodo-eksportu-shi-chipiv.html",
+   "x": "Трамп назвав закон небезпечним для США, але дозволить йому набути чинності.",
+   "i": "https://zn.ua/img/article/7135/45_main.webp",
+   "d": "2026-12-28T00:31:06+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Росіяни поширюють черговий ШІ-фейк із \"бійцем ТрО\"",
    "s": "24 Канал",
    "u": "https://24tv.ua/rosiyskiy-shi-feyk-iz-biytsem-tro-yak-propagandisti-namagayutsya_n3233911",
@@ -604,7 +631,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/b/985538/db3263f6d887e1563723e5b5f9d69136.jpeg",
    "d": "2026-12-27T22:18:00+00:00",
    "c": [
-    "holovne"
+    "holovne",
+    "vazhlyve"
    ]
   },
   {
@@ -993,17 +1021,6 @@
    "c": [
     "holovne",
     "viyna"
-   ]
-  },
-  {
-   "t": "Клименко пояснив, чому НАБУ та САП досі не повідомили про підозру «Мексиканцю» Буркіну",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470604-klimenko-poasniv-comu-nabu-ta-sap-dosi-ne-povidomili-pro-pidozru-meksikancu-burkinu/",
-   "x": "НАБУ та САП готують повідомлення про підозру ймовірному керівнику «Хімпрому» Єгору Буркіну та очікують на відповідь Офісу генпрокурора",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-27T20:36:32+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -1978,6 +1995,17 @@
    ],
    "r": [
     "ternopil"
+   ]
+  },
+  {
+   "t": "Клименко пояснив, чому НАБУ та САП досі не повідомили про підозру «Мексиканцю» Буркіну",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470604-klimenko-poasniv-comu-nabu-ta-sap-dosi-ne-povidomili-pro-pidozru-meksikancu-burkinu/",
+   "x": "НАБУ та САП готують повідомлення про підозру ймовірному керівнику «Хімпрому» Єгору Буркіну та очікують на відповідь Офісу генпрокурора",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-27T18:36:32+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -15341,30 +15369,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Купила довідку про інвалідність за 6500 доларів: на Одещині засудили жінку",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1470331-kupila-dovidku-pro-invalidnist-za-6500-dolariv-na-odesini-zasudili-zinku/",
-   "x": "На Одещині засудили жінку, яка за 6500 доларів придбала підроблену довідку про інвалідність першої групи для відстрочки чоловіка від мобілізації. Суд призначив рік позбавлення волі з випробуванням",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-26T16:45:20+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "odesa"
-   ]
-  },
-  {
-   "t": "Прихильники возз’єднання Кіпру домовилися сформувати уряд в його окупованій частині",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/26/8069541/",
-   "d": "2026-12-26T16:43:00+00:00",
-   "c": [
-    "holovne",
-    "polityka"
-   ]
   }
  ]
 }
