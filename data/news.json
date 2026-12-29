@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:40:43+00:00",
+ "updated": "2026-12-29T22:50:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -374,27 +374,6 @@
    "d": "2026-12-29T08:46:00+00:00"
   },
   {
-   "t": "Вибухи в Києві: Росія атакує столицю балістикою",
-   "u": "https://zn.ua/ukr/UKRAINE/vibukhi-v-kijevi-rosija-atakuje-stolitsju-balistikoju.html",
-   "i": "https://zn.ua/img/article/7142/21_main.webp",
-   "n": 3,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/UKRAINE/vibukhi-v-kijevi-rosija-atakuje-stolitsju-balistikoju.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/30/8069999/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/vibuhi-kiyevi-3012-vorog-atakuye-stolitsyu-balistikoyu-shho-vidomo_n3235569"
-    }
-   ],
-   "d": "2026-12-29T22:22:00+00:00"
-  },
-  {
    "t": "ДТЕК: В Одесі масові відключення світла",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069991/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/d/986657/6de5ff83f4819a8e8d8dde3ec02fee5b.jpeg",
@@ -414,15 +393,50 @@
     }
    ],
    "d": "2026-12-29T21:45:00+00:00"
+  },
+  {
+   "t": "У центрі Дніпра у дворі багатоповерхівки пролунали вибухи, загинув чоловік, п'ятеро людей травмовані – поліція",
+   "u": "https://interfax.com.ua/news/general/1259552.html",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/e/986627/6ef018e58bfa13cdd9010d61f64cc19d.jpeg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1259552.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/29/8069986/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/dnipro/1471462-u-dvori-bagatopoverhivki-v-dnipri-prolunali-vibuhi-zaginuv-colovik-patero-ludej-distali-travmi/"
+    }
+   ],
+   "d": "2026-12-29T20:16:38+00:00"
   }
  ],
  "items": [
   {
-   "t": "Буданов: Політичний діалог України з Китаєм залишається мінімальним",
+   "t": "У Києві внаслідок атаки є влучання в будівлю закладу соцсфери – мер",
    "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1259564.html",
-   "x": "Україна має з Китаєм \"мінімальні політичні і дипломатичні відносини\", хоча він є її найбільшим торговельним партнером, заявив керівник Офісу президента Кирило Буданов.",
-   "d": "2026-12-29T22:27:25+00:00",
+   "u": "https://interfax.com.ua/news/general/1259566.html",
+   "x": "Наслідки нічної російської атаки зафіксовано у двох районах Києва, повідомив міський голова Віталій Кличко.",
+   "d": "2026-12-29T22:48:51+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Ручне керування зв'язком: у ГУР розповіли, як Росія створює цифрове гетто в окупації",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/gur-rozpovili-pro-obmezhennya-internetu-okupovanih-teritoriyah_n3235047",
+   "x": "Російські окупанти послідовно ізолюють жителів тимчасово захоплених українських територій від вільного інтернету. У ГУР повідомили, що загарбники запускають систему так званих білих списків і посилюють стеження…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235047.jpg?v=1798538696000&w=1200&h=675&fit=cover",
+   "d": "2026-12-29T22:47:00+00:00",
    "c": [
     "holovne"
    ]
@@ -433,7 +447,7 @@
    "u": "https://zn.ua/ukr/UKRAINE/vibukhi-v-kijevi-rosija-atakuje-stolitsju-balistikoju.html",
    "x": "Генштаб попереджав, що перед святами Москва готує удар приблизно 70 ракетами.",
    "i": "https://zn.ua/img/article/7142/21_main.webp",
-   "d": "2026-12-29T22:22:00+00:00",
+   "d": "2026-12-29T22:43:00+00:00",
    "c": [
     "statti"
    ],
@@ -442,18 +456,28 @@
    ]
   },
   {
-   "t": "Росія атакує Київ балістикою: лунають вибухи",
+   "t": "Росія атакувала Київ балістикою: влучили в заклад соцсфери",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/30/8069999/",
-   "x": "У ніч на 30 грудня Повітряні сили повідомили про загрозу та застосування балістичних ракет по Києву.",
+   "x": "У Києві вночі пролунали вибухи через атаку балістичними ракетами. Є влучання у заклад соцсфери та падіння уламків у різних районах міста.",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/9/986687/19d4776ac5625644a604458231639c83.jpeg",
-   "d": "2026-12-29T22:17:00+00:00",
+   "d": "2026-12-29T22:40:00+00:00",
    "c": [
     "holovne",
     "vazhlyve"
    ],
    "r": [
     "kyiv"
+   ]
+  },
+  {
+   "t": "Буданов: Політичний діалог України з Китаєм залишається мінімальним",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1259564.html",
+   "x": "Україна має з Китаєм \"мінімальні політичні і дипломатичні відносини\", хоча він є її найбільшим торговельним партнером, заявив керівник Офісу президента Кирило Буданов.",
+   "d": "2026-12-29T22:27:25+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -626,7 +650,6 @@
    "t": "США підвищили рівень попередження щодо поїздок на Кубу",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069995/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/3/333b0cc-fw.jpg",
    "d": "2026-12-29T21:48:00+00:00",
    "c": [
     "holovne",
@@ -739,7 +762,6 @@
    "t": "У Трампа заявили, що Росія та Китай мають мережу шпигунських об’єктів на Кубі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069990/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/8/381bfde----.jpg",
    "d": "2026-12-29T21:32:00+00:00",
    "c": [
     "holovne",
@@ -1425,7 +1447,6 @@
    "t": "В Україну прибули 6 електровозів від Чехії",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069987/",
-   "i": "https://img.eurointegration.com.ua/images/doc/f/5/f5ec982-----.jpg",
    "d": "2026-12-29T20:00:00+00:00",
    "c": [
     "holovne",
@@ -1989,7 +2010,6 @@
    "t": "Конгрес США проголосує за обмеження повноважень Трампа щодо Куби 5 січня",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069982/",
-   "i": "https://img.eurointegration.com.ua/images/doc/9/8/98932a9-fews.jpg",
    "d": "2026-12-29T19:09:00+00:00",
    "c": [
     "holovne",
@@ -2113,8 +2133,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3235511.jpg?v=1798570198000&w=1200&h=675&fit=cover",
    "d": "2026-12-29T18:59:00+00:00",
    "c": [
-    "holovne",
-    "sport"
+    "sport",
+    "holovne"
    ]
   },
   {
@@ -2458,7 +2478,6 @@
    "t": "Сенатори-демократи вимагають від Трампа обгрунтування ударів по Кубі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069976/",
-   "i": "https://img.eurointegration.com.ua/images/doc/8/7/87c3a7c----.jpg",
    "d": "2026-12-29T18:25:00+00:00",
    "c": [
     "holovne",
@@ -2671,7 +2690,6 @@
    "t": "Будівлю Європарламенту в Брюсселі реконструюють до 2031 року",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069974/",
-   "i": "https://img.eurointegration.com.ua/images/doc/e/e/ee9a470------.jpg",
    "d": "2026-12-29T18:07:00+00:00",
    "c": [
     "holovne",
@@ -3067,7 +3085,6 @@
    "t": "Україна підтримує позицію країн ЄС стосовно зниження напруги навколо Куби",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069970/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/5/45b3a03----.jpg",
    "d": "2026-12-29T17:47:00+00:00",
    "c": [
     "holovne",
@@ -7378,20 +7395,20 @@
    ]
   },
   {
-   "t": "П’ять свобод і друга курка: чому любові до тварин уже замало",
+   "t": "Ностальгія, стримінг і страх ризику: чому Голлівуду знову потрібен Гаррі Поттер",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/columns/92-ukrajinciv-vvazhayut-tvarin-chlenami-rodini-doslidzhennya-320052/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/3/e/154636/3ea07e00e8f91225d8e87008f56e1a66.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/chomu-gollivud-povertaye-garri-pottera-nostalgiya-chi-noviy-sens-320050/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/7/4/154624/7461e2c8aeff6e7dafa9f0d18b824a0b.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-29T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Ностальгія, стримінг і страх ризику: чому Голлівуду знову потрібен Гаррі Поттер",
+   "t": "П’ять свобод і друга курка: чому любові до тварин уже замало",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/chomu-gollivud-povertaye-garri-pottera-nostalgiya-chi-noviy-sens-320050/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/7/4/154624/7461e2c8aeff6e7dafa9f0d18b824a0b.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/columns/92-ukrajinciv-vvazhayut-tvarin-chlenami-rodini-doslidzhennya-320052/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/3/e/154636/3ea07e00e8f91225d8e87008f56e1a66.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-29T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15072,31 +15089,6 @@
    "d": "2026-12-29T07:21:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Японія зафіксувала активність флотів Китаю та Росії біля своїх островів",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/japonija-podnjala-istrebiteli-iz-za-kitajskogo-drona-vblizi-byli-zamecheny-korabli-rossii-i-kitaja_n3234899",
-   "x": "Японські військові зафіксували поблизу своїх островів китайські та російські військові кораблі, а також ймовірний китайський безпілотник. Він пролетів між островом Йонаґуні та Тайванем у напрямку Тихого океану. У…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3234896.jpg?v=1798528443000&w=1200&h=675&fit=cover",
-   "d": "2026-12-29T07:21:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Обстріли РФ на Запоріжжя та область 29 грудня: є загибла та поранені",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1471085-obstrili-rf-na-zaporizza-ta-oblast-29-grudna-so-vidomo/",
-   "x": "Головні новини Запоріжжя та області 27 грудня 2026 року. Обстріли та події, що відбуваються сьогодні в регіоні та на фронті, в одному матеріалі від редакції Суспільного",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-29T07:20:09+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
    ]
   }
  ]
