@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:10:57+00:00",
+ "updated": "2026-12-30T00:20:45+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -418,6 +418,22 @@
  ],
  "items": [
   {
+   "t": "У Києві знову прогриміли вибухи: ворог атакував балістикою",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/vibuhi-kiyevi-3012-vorog-atakuye-stolitsyu-balistikoyu-shho-vidomo_n3235569",
+   "x": "Знову російська армія вдарила по Києву балістикою вночі 30 грудня. У столиці пролунала серія потужних вибухів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235569.jpg?v=1798582422000&w=1200&h=675&fit=cover",
+   "d": "2026-12-30T00:16:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
    "t": "У Києві вдруге за ніч оголосили загрозу балістики",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/30/8070004/",
@@ -668,17 +684,6 @@
    ]
   },
   {
-   "t": "Путін заявив, що російські військові просто «не встигли» зупинити ракету на території Фінляндії",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1471490-putin-zaaviv-so-rosijski-vijskovi-prosto-ne-vstigli-zupiniti-raketu-na-teritorii-finlandii/",
-   "x": "Президент Фінляндії Александр Стубб розповів деталі розмови з головою Кремля Володимиром Путіним: той заявив, що російські військові просто «не встигли» зупинити ракету, яка порушила повітряний простір Фінляндії",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-29T22:45:15+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Росія атакувала Київ балістикою: влучили в заклад соцсфери",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/30/8069999/",
@@ -715,22 +720,6 @@
    ],
    "r": [
     "crimea"
-   ]
-  },
-  {
-   "t": "У Києві прогриміли вибухи: ворог атакував балістикою",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/vibuhi-kiyevi-3012-vorog-atakuye-stolitsyu-balistikoyu-shho-vidomo_n3235569",
-   "x": "Знову російська армія вдарила по Києву балістикою вночі 30 грудня. У столиці пролунала серія потужних вибухів.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235569.jpg?v=1798582422000&w=1200&h=675&fit=cover",
-   "d": "2026-12-29T22:16:00+00:00",
-   "c": [
-    "holovne",
-    "vazhlyve",
-    "viyna"
-   ],
-   "r": [
-    "kyiv"
    ]
   },
   {
@@ -1077,17 +1066,6 @@
    ]
   },
   {
-   "t": "Проєкт Lunarlink: SpaceX подала заявку до уряду США на запуск мережі супутників зв'язку навколо Місяця",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1471479-proekt-lunarlink-spacex-podala-zaavku-do-uradu-ssa-na-zapusk-merezi-suputnikiv-zvazku-navkolo-misaca/",
-   "x": "SpaceX звернулася до американського уряду за дозволом на розгортання нової мережі супутників навколо Місяця для надання послуг зв'язку під час операцій, що відбуватимуться на поверхні та поблизу супутника Землі",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-29T21:03:06+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Удруге за день: Одеса залишилася без світла під час повітряної тривоги",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/energetics/udruhe-za-den-odesa-zalishilasja-bez-svitla-pid-chas-povitrjanoji-trivohi.html",
@@ -1265,6 +1243,17 @@
    ],
    "r": [
     "odesa"
+   ]
+  },
+  {
+   "t": "Путін заявив, що російські військові просто «не встигли» зупинити ракету на території Фінляндії",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1471490-putin-zaaviv-so-rosijski-vijskovi-prosto-ne-vstigli-zupiniti-raketu-na-teritorii-finlandii/",
+   "x": "Президент Фінляндії Александр Стубб розповів деталі розмови з головою Кремля Володимиром Путіним: той заявив, що російські військові просто «не встигли» зупинити ракету, яка порушила повітряний простір Фінляндії",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-29T20:45:15+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2264,6 +2253,17 @@
    "c": [
     "holovne",
     "viyna"
+   ]
+  },
+  {
+   "t": "Проєкт Lunarlink: SpaceX подала заявку до уряду США на запуск мережі супутників зв'язку навколо Місяця",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1471479-proekt-lunarlink-spacex-podala-zaavku-do-uradu-ssa-na-zapusk-merezi-suputnikiv-zvazku-navkolo-misaca/",
+   "x": "SpaceX звернулася до американського уряду за дозволом на розгортання нової мережі супутників навколо Місяця для надання послуг зв'язку під час операцій, що відбуватимуться на поверхні та поблизу супутника Землі",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-29T19:03:06+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -4755,6 +4755,15 @@
    ]
   },
   {
+   "t": "Замість розваг – довгий список завдань? Як спростити підготовку до свята",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/zamist-rozvag-dovgiy-spisok-zavdan-yak-sprostiti-pidgotovku-do-svyata-320060/",
+   "d": "2026-12-29T16:15:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
    "t": "Інфляція у Росії вдвічі перевищила прогнози, зроблені на початку року – ЗМІ",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/biznes/inflyaciya-u-rosiji-vdvichi-perevishchila-prognozi-zrobleni-na-pochatku-roku-829217/",
@@ -4762,15 +4771,6 @@
    "d": "2026-12-29T16:15:00+00:00",
    "c": [
     "ekonomika"
-   ]
-  },
-  {
-   "t": "Замість розваг – довгий список завдань? Як спростити підготовку до свята",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/zamist-rozvag-dovgiy-spisok-zavdan-yak-sprostiti-pidgotovku-do-svyata-320060/",
-   "d": "2026-12-29T16:15:00+00:00",
-   "c": [
-    "zhyttia"
    ]
   },
   {
