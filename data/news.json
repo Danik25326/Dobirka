@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:01:13+00:00",
+ "updated": "2026-12-30T02:10:44+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -349,6 +349,27 @@
    "d": "2026-12-29T11:54:41+00:00"
   },
   {
+   "t": "У Борисполі через російську атаку загинула людина, ще одна травмована – ОВА",
+   "u": "https://www.pravda.com.ua/news/2026/12/30/8070006/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/9/986759/d979633d9714b4a4bcbe4c62168cf697.jpeg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/30/8070006/"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/kyiv/1471496-u-borispoli-cerez-rosijskij-udar-zaginula-ludina/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1259578.html"
+    }
+   ],
+   "d": "2026-12-30T02:04:00+00:00"
+  },
+  {
    "t": "ДТЕК: В Одесі масові відключення світла",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069991/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/d/986657/6de5ff83f4819a8e8d8dde3ec02fee5b.jpeg",
@@ -389,30 +410,32 @@
     }
    ],
    "d": "2026-12-29T20:16:38+00:00"
-  },
-  {
-   "t": "Різдвяний злам Google: хакер викрав код двох моделей Gemini",
-   "u": "https://zn.ua/ukr/TECHNOLOGIES/rizdvjanij-zlam-google-khaker-vikrav-kod-dvokh-modelej-gemini.html",
-   "i": "https://zn.ua/img/article/7142/5_main.webp",
-   "n": 3,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/TECHNOLOGIES/rizdvjanij-zlam-google-khaker-vikrav-kod-dvokh-modelej-gemini.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1471425-haker-zlamav-sistemu-google-i-vikrav-kod-si-modelej-gemini-4-hydrogen-ta-gemini-4-carbon/"
-    },
-    {
-     "s": "Економічна правда",
-     "u": "https://epravda.com.ua/svit/hakeri-vikrali-kod-dvoh-modeley-gemini-829219/"
-    }
-   ],
-   "d": "2026-12-29T20:11:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "У Борисполі через російську атаку загинула людина, ще одна травмована – ОВА",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/30/8070006/",
+   "x": "У Борисполі після російської атаки загинула людина, є поранений, пошкоджено склад, житлові будинки та інфраструктуру. Деталі від Київської ОВА.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/9/986759/d979633d9714b4a4bcbe4c62168cf697.jpeg",
+   "d": "2026-12-30T02:04:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ]
+  },
+  {
+   "t": "Керівник Microsoft AI Мустафа Сулейман виклав 15 прогнозів щодо ШІ на 2027 рік: що очікує людство",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/TECHNOLOGIES/kerivnik-microsoft-ai-mustafa-sulejman-viklav-15-prohnoziv-shchodo-shi-na-2027-rik-shcho-ochikuje-ljudstvo.html",
+   "x": "Підприємець закликав лабораторії та уряди спільно виробити правила безпеки для нових моделей.",
+   "i": "https://zn.ua/img/article/7142/35_main.webp",
+   "d": "2026-12-30T02:04:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
   {
    "t": "Ворог вдарив по Київській області: є жертва, пошкоджено будинки та підприємство",
    "s": "24 Канал",
@@ -829,6 +852,17 @@
    "v": 1
   },
   {
+   "t": "З Новим роком: привітання у віршах до свята",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/z-novim-rokom-privitannja-u-virshakh-do-svjata.html",
+   "x": "В цей день вітають рідних та близьких.",
+   "i": "https://zn.ua/img/article/7133/39_main.webp",
+   "d": "2026-12-29T23:00:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Росія вдарила балістичними ракетами по Києву: є влучання",
    "s": "Суспільне",
    "u": "https://suspilne.media/kyiv/1471491-rosia-vdarila-balisticnimi-raketami-po-kievu-e-vlucanna/",
@@ -840,17 +874,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "З Новим роком: привітання у віршах до свята",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/UKRAINE/z-novim-rokom-privitannja-u-virshakh-do-svjata.html",
-   "x": "В цей день вітають рідних та близьких.",
-   "i": "https://zn.ua/img/article/7133/39_main.webp",
-   "d": "2026-12-29T23:00:00+00:00",
-   "c": [
-    "statti"
    ]
   },
   {
@@ -1174,6 +1197,7 @@
    "t": "США підвищили рівень попередження щодо поїздок на Кубу",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069995/",
+   "i": "https://img.eurointegration.com.ua/images/doc/3/3/333b0cc-fw.jpg",
    "d": "2026-12-29T21:48:00+00:00",
    "c": [
     "holovne",
@@ -1341,6 +1365,7 @@
    "t": "У Трампа заявили, що Росія та Китай мають мережу шпигунських об’єктів на Кубі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069990/",
+   "i": "https://img.eurointegration.com.ua/images/doc/3/8/381bfde----.jpg",
    "d": "2026-12-29T21:32:00+00:00",
    "c": [
     "holovne",
@@ -2145,6 +2170,7 @@
    "t": "В Україну прибули 6 електровозів від Чехії",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069987/",
+   "i": "https://img.eurointegration.com.ua/images/doc/f/5/f5ec982-----.jpg",
    "d": "2026-12-29T20:00:00+00:00",
    "c": [
     "holovne",
@@ -2839,6 +2865,7 @@
    "t": "Конгрес США проголосує за обмеження повноважень Трампа щодо Куби 5 січня",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069982/",
+   "i": "https://img.eurointegration.com.ua/images/doc/9/8/98932a9-fews.jpg",
    "d": "2026-12-29T19:09:00+00:00",
    "c": [
     "holovne",
@@ -3865,7 +3892,8 @@
    "s": "Європейська правда",
    "u": "https://www.eurointegration.com.ua/news/2026/12/29/7253022/",
    "x": "Брюссель видав дозвіл Європейському парламенту на проведення реконструкції будівлі імені Поля-Анрі Спаака, що відкриває шлях до початку робіт у новому році.",
-   "d": "2026-12-29T17:52:55+00:00",
+   "i": "https://img.eurointegration.com.ua/images/doc/e/e/ee9a470------.jpg",
+   "d": "2026-12-29T17:52:00+00:00",
    "c": [
     "polityka"
    ]
@@ -4968,17 +4996,6 @@
    ]
   },
   {
-   "t": "У Латвії за спробу дати прикордоннику хабар у 50 євро німця оштрафували на 7800 євро",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/29/7253018/",
-   "x": "У Латвії 25 грудня на контрольно-пропускному пункті \"Терехово\" було затримано громадянина Німеччини, який намагався підкупити прикордонника, запропонувавши йому 50 євро за можливість перетнути кордон поза чергою.",
-   "i": "https://img.eurointegration.com.ua/images/doc/5/1/5164102----.jpg",
-   "d": "2026-12-29T16:37:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
    "t": "Командувач СБС пояснив, чому не варто сподіватися на завершення війни наступного року",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/war/komanduvach-sbs-pojasniv-chomu-ne-varto-spodivatisja-za-zavershennja-vijni-nastupnoho-roku-.html",
@@ -4987,6 +5004,17 @@
    "d": "2026-12-29T16:37:00+00:00",
    "c": [
     "statti"
+   ]
+  },
+  {
+   "t": "У Латвії за спробу дати прикордоннику хабар у 50 євро німця оштрафували на 7800 євро",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/29/7253018/",
+   "x": "У Латвії 25 грудня на контрольно-пропускному пункті \"Терехово\" було затримано громадянина Німеччини, який намагався підкупити прикордонника, запропонувавши йому 50 євро за можливість перетнути кордон поза чергою.",
+   "i": "https://img.eurointegration.com.ua/images/doc/5/1/5164102----.jpg",
+   "d": "2026-12-29T16:37:00+00:00",
+   "c": [
+    "polityka"
    ]
   },
   {
@@ -15048,31 +15076,6 @@
    "d": "2026-12-29T08:13:00+00:00",
    "c": [
     "polityka"
-   ]
-  },
-  {
-   "t": "Кабмін виділив 100 млн грн на реалізацію безоплатного проїзду в приватних маршрутках Києва",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/economic/1259107.html",
-   "x": "Кабінет міністрів виділив Міністерству розвитку громад та територій (для Київської міської державної адміністрації) 100 млн грн на заходи, пов'язані з наданням державної допомоги для перевезень пасажирів у Києві…",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/rcjyq/v_FYrUJE2qGH.jpg",
-   "d": "2026-12-29T08:12:12+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Який вигляд має наймолодший онук Віктора Ющенка – невістка експрезидента показала фото",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/show24/yakiy-viglyad-maye-naymolodshiy-onuk-viktora-yushhenka-nevistka_n3234931",
-   "x": "Чотирирічний онук третього президента України Віктора Ющенка потрапив у кадр біля святкової ялинки. Мама зняла Андрійка, коли той узявся розпаковувати подарунок від українського бренду.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3234931.jpg?v=1798531610000&w=1200&h=675&fit=cover",
-   "d": "2026-12-29T08:11:00+00:00",
-   "c": [
-    "holovne"
    ]
   }
  ]
