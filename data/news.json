@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:50:44+00:00",
+ "updated": "2026-12-30T06:01:27+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -414,6 +414,57 @@
  ],
  "items": [
   {
+   "t": "Новий рік почнеться з +12 градусів: де синоптики прогнозують мокрий сніг",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/pogoda-noviy-rik-de-doshhitime-prigriye-do-12-gradusiv-prognoz_n3235513",
+   "x": "В Україні з 30 грудня до 1 січня переважатиме додатна температура повітря, а подекуди пройдуть дощі з мокрим снігом. У перший день нового 2027 року стовпчики термометрів на Півдні країни можуть сягнути +12 градусів.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235513.jpg?v=1798570540000&w=1200&h=675&fit=cover",
+   "d": "2026-12-30T06:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "\"Руку руку миє\": Лавров звинуватив європейський ВПК у заробітку на війні",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/lavrov-zayaviv-pro-komertsiyniy-interes-yevropi-viyni-proti-ukrayini_n3235609",
+   "x": "Міністр закордонних справ Росії Сергій Лавров заявив, що не бачить позитивних сигналів щодо врегулювання війни проти України. Він також розкритикував позицію європейських лідерів, які підтримують Київ, і звинуватив їх у…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235609.jpg?v=1798609480000&w=1200&h=675&fit=cover",
+   "d": "2026-12-30T05:57:01+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "За прикладом Олешків: Буданов розповів про підготовку нової евакуації з окупації",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/gumanitarna-operatsiya-budanov-rozkriv-domovlenist-rosiyanami_n3235610",
+   "x": "Україна працює над вивезенням людей ще з однієї ділянки окупованої території за прикладом Олешків. Таку гуманітарну практику погодили під час переговорів в Абу-Дабі.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235610.jpg?v=1798609712000&w=1200&h=675&fit=cover",
+   "d": "2026-12-30T05:53:28+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Якою буде погода на Закарпатті 30 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1471493-akou-bude-pogoda-na-zakarpatti-30-grudna-2/",
+   "x": "Опади прогнозують синоптики на Закарпатті 30 грудня. На низовині переважно буде дощ, а в горах — мокрий сніг і сніг. Температура повітря вдень становитиме 2–7° тепла, у горах місцями — до 1° морозу.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-30T05:52:59+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zakarpattia"
+   ]
+  },
+  {
    "t": "Обмін 1400 полоненими відбудеться 30 та 31 грудня, загроза нових ударів РФ до початку перемир'я: новини ранку 30 грудня",
    "s": "Суспільне",
    "u": "https://suspilne.media/1471502-obmin-1400-polonenimi-vidbudetsa-30-ta-31-grudna-zagroza-novih-udariv-rf-do-pocatku-peremira-novini-ranku-30-grudna/",
@@ -547,7 +598,6 @@
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/30/8070018/",
    "x": "Україна і Молдова 29 грудня підписали протоколи щодо організації спільного прикордонного та митного контролю на кордоні у двох автомобільних пунктах пропуску.",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/9/49cf0db--.jpg",
    "d": "2026-12-30T05:31:00+00:00",
    "c": [
     "holovne",
@@ -605,7 +655,7 @@
    ]
   },
   {
-   "t": "У Харкові та області повний блекаут через відключення світла: як працює транспорт",
+   "t": "У Харкові та області був повний блекаут через удари РФ по Україні: як працює транспорт",
    "s": "Суспільне",
    "u": "https://suspilne.media/kharkiv/1471504-u-harkovi-ta-oblasti-povnij-blkaut-cerez-vidklucenna-svitla-ak-pracue-transport/",
    "x": "Через відключення електроенергії внаслідок російських атак по Україні 30 грудня у Харкові не курсують трамваї та тролейбуси. У місті запровадили тимчасові автобусні маршрути. Перелік напрямків",
@@ -623,7 +673,7 @@
    "s": "24 Канал",
    "u": "https://24tv.ua/vibuhi-kiyevi-3012-vorog-atakuye-stolitsyu-balistikoyu-shho-vidomo_n3235569",
    "x": "Знову російська армія вдарила по Києву балістикою вночі 30 грудня. У столиці пролунала серія потужних вибухів.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235569.jpg?v=1798582422000&w=1200&h=675&fit=cover",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235569.jpg?v=1798610122000&w=1200&h=675&fit=cover",
    "d": "2026-12-30T05:23:00+00:00",
    "c": [
     "holovne",
@@ -865,7 +915,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/c/a/986782/ca3130134fdf8c9d9e7985a7016beadb.jpeg",
    "d": "2026-12-30T04:57:00+00:00",
    "c": [
-    "holovne"
+    "holovne",
+    "vazhlyve"
    ],
    "r": [
     "kharkiv"
@@ -1068,16 +1119,6 @@
    "v": 1
   },
   {
-   "t": "Дід загинув у бою з більшовиками, внук – з їхніми нащадками. Пам'яті добровольця та фотографа Володимира Миронюка",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/projects/recviyem/pam-yati-dobrovolcya-ta-fotografa-volodimira-mironyuka-320043/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/a/2/154585/a2355b51a40fd68d22a8f1c5c50dfa11.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-30T04:00:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "Оренда – не більше 30% зарплати. Що таке соціальне житло і де його будують в Україні",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/infrastruktura/zhitlova-politika-ukrajini-programi-socialnogo-zhitla-ta-finansuvannya-829221/",
@@ -1085,6 +1126,16 @@
    "d": "2026-12-30T04:00:00+00:00",
    "c": [
     "ekonomika"
+   ]
+  },
+  {
+   "t": "Дід загинув у бою з більшовиками, внук – з їхніми нащадками. Пам'яті добровольця та фотографа Володимира Миронюка",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/projects/recviyem/pam-yati-dobrovolcya-ta-fotografa-volodimira-mironyuka-320043/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/a/2/154585/a2355b51a40fd68d22a8f1c5c50dfa11.jpeg?w=390&q=90&f=jpeg",
+   "d": "2026-12-30T04:00:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
@@ -2014,7 +2065,6 @@
    "t": "США підвищили рівень попередження щодо поїздок на Кубу",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069995/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/3/333b0cc-fw.jpg",
    "d": "2026-12-29T21:48:00+00:00",
    "c": [
     "holovne",
@@ -2182,7 +2232,6 @@
    "t": "У Трампа заявили, що Росія та Китай мають мережу шпигунських об’єктів на Кубі",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069990/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/8/381bfde----.jpg",
    "d": "2026-12-29T21:32:00+00:00",
    "c": [
     "holovne",
@@ -2984,7 +3033,6 @@
    "t": "В Україну прибули 6 електровозів від Чехії",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/29/8069987/",
-   "i": "https://img.eurointegration.com.ua/images/doc/f/5/f5ec982-----.jpg",
    "d": "2026-12-29T20:00:00+00:00",
    "c": [
     "holovne",
@@ -6239,15 +6287,6 @@
    ]
   },
   {
-   "t": "Замість розваг – довгий список завдань? Як спростити підготовку до свята",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/zamist-rozvag-dovgiy-spisok-zavdan-yak-sprostiti-pidgotovku-do-svyata-320060/",
-   "d": "2026-12-29T16:15:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
    "t": "Інфляція у Росії вдвічі перевищила прогнози, зроблені на початку року – ЗМІ",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/biznes/inflyaciya-u-rosiji-vdvichi-perevishchila-prognozi-zrobleni-na-pochatku-roku-829217/",
@@ -6255,6 +6294,15 @@
    "d": "2026-12-29T16:15:00+00:00",
    "c": [
     "ekonomika"
+   ]
+  },
+  {
+   "t": "Замість розваг – довгий список завдань? Як спростити підготовку до свята",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/zamist-rozvag-dovgiy-spisok-zavdan-yak-sprostiti-pidgotovku-do-svyata-320060/",
+   "d": "2026-12-29T16:15:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
@@ -9078,20 +9126,20 @@
    ]
   },
   {
-   "t": "Ностальгія, стримінг і страх ризику: чому Голлівуду знову потрібен Гаррі Поттер",
+   "t": "П’ять свобод і друга курка: чому любові до тварин уже замало",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/chomu-gollivud-povertaye-garri-pottera-nostalgiya-chi-noviy-sens-320050/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/7/4/154624/7461e2c8aeff6e7dafa9f0d18b824a0b.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/columns/92-ukrajinciv-vvazhayut-tvarin-chlenami-rodini-doslidzhennya-320052/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/3/e/154636/3ea07e00e8f91225d8e87008f56e1a66.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-29T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "П’ять свобод і друга курка: чому любові до тварин уже замало",
+   "t": "Ностальгія, стримінг і страх ризику: чому Голлівуду знову потрібен Гаррі Поттер",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/columns/92-ukrajinciv-vvazhayut-tvarin-chlenami-rodini-doslidzhennya-320052/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/3/e/154636/3ea07e00e8f91225d8e87008f56e1a66.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/chomu-gollivud-povertaye-garri-pottera-nostalgiya-chi-noviy-sens-320050/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/7/4/154624/7461e2c8aeff6e7dafa9f0d18b824a0b.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-29T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15029,63 +15077,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Відключення світла у Києві та області: чого чекати споживачам 29 грудня",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/ru/otkljuchenie-jelektrichestva-29-dekabrja-kak-budut-dejstvovat-grafiki-v-kieve-i-oblasti_n3234989",
-   "x": "Енергетична система столичного регіону продовжує тримати удар після чергових руйнівних атак ворога по ключових вузлах передачі струму. Для жителів головного мегаполіса країни та довколишніх міст це означає повернення до…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3234973.jpg?v=1798533891000&w=1200&h=675&fit=cover",
-   "d": "2026-12-29T08:59:00+00:00",
-   "c": [
-    "ekonomika",
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "У Житомирі судитимуть агентку ФСБ та її куратора, які готували вбивство ексвійськового",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zhytomyr/1471127-u-zitomiri-suditimut-agentku-fsb-ta-ii-kuratora-aki-gotuvali-vbivstvo-eksvijskovogo/",
-   "x": "Агентка ФСБ приїхала в Україну через Білорусь, спочатку до Житомира, а потім вирушила до Києва, де стежила за колишнім військовим. Її та куратора судитимуть",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-29T08:58:23+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zhytomyr"
-   ]
-  },
-  {
-   "t": "«Вперше святкуємо не вдома». Як родини переселенців зустрічатимуть Новий рік в одному з шелтерів Дніпра",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1471062-vperse-svatkuemo-ne-vdoma-ak-rodini-pereselenciv-zustricatimut-novij-rik-v-odnomu-z-selteriv-dnipra/",
-   "x": "До одного з прихистків Дніпра прийняли Ганну з 6-річним сином Арсенієм, які виїхали з території бойових дій на Донеччині. В цьому ж шелтері й Юлія з двома дітьми — переселенці зі Словʼянська",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-29T08:56:25+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
-   ]
-  },
-  {
-   "t": "Росія пошкодила історичний парк \"Софіївка\" в Умані, під загрозою збереження унікальних рослинних колекцій – Мінкультури",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/culture/1259143.html",
-   "x": "Внаслідок російської атаки безпілотниками на Черкащину 27 грудня пошкоджено науково-дослідну інфраструктуру Національного дендрологічного парку \"Софіївка\" НАН України в Умані, повідомляє Міністерство культури України.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/pgmek/Rvzo5M-LaIh2.jpg",
-   "d": "2026-12-29T08:56:14+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "cherkasy"
    ]
   }
  ]
