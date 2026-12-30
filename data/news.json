@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:31:02+00:00",
+ "updated": "2026-12-30T05:40:45+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -678,20 +678,6 @@
    ]
   },
   {
-   "t": "Якою буде погода у Миколаєві та області 30 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1471489-akou-bude-pogoda-u-mikolaevi-ta-oblasti-30-grudna/",
-   "x": "У Миколаївській області протягом 30 грудня очікується мінлива хмарність, без істотних опадів, зранку можливий туман. Температура повітря становитиме до +8°C",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-30T05:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "mykolaiv"
-   ]
-  },
-  {
    "t": "У Росії, ймовірно, ракети атакували аеродром \"Ханська\": там могли уразити літак і ППО",
    "s": "24 Канал",
    "u": "https://24tv.ua/aerodrom-hanska-znovu-mig-opinitisya-pid-udarom-30-grudnya-shho_n3235597",
@@ -713,6 +699,20 @@
    "c": [
     "holovne",
     "viyna"
+   ]
+  },
+  {
+   "t": "Якою буде погода у Миколаєві та області 30 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1471489-akou-bude-pogoda-u-mikolaevi-ta-oblasti-30-grudna/",
+   "x": "У Миколаївській області протягом 30 грудня очікується мінлива хмарність, без істотних опадів, зранку можливий туман. Температура повітря становитиме до +8°C",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-30T05:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "mykolaiv"
    ]
   },
   {
@@ -1538,6 +1538,17 @@
    "v": 1
   },
   {
+   "t": "З Новим роком: привітання у віршах до свята",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/UKRAINE/z-novim-rokom-privitannja-u-virshakh-do-svjata.html",
+   "x": "В цей день вітають рідних та близьких.",
+   "i": "https://zn.ua/img/article/7133/39_main.webp",
+   "d": "2026-12-29T23:00:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
    "t": "Росія вдарила балістичними ракетами по Києву: є влучання",
    "s": "Суспільне",
    "u": "https://suspilne.media/kyiv/1471491-rosia-vdarila-balisticnimi-raketami-po-kievu-e-vlucanna/",
@@ -1549,17 +1560,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "З Новим роком: привітання у віршах до свята",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/UKRAINE/z-novim-rokom-privitannja-u-virshakh-do-svjata.html",
-   "x": "В цей день вітають рідних та близьких.",
-   "i": "https://zn.ua/img/article/7133/39_main.webp",
-   "d": "2026-12-29T23:00:00+00:00",
-   "c": [
-    "statti"
    ]
   },
   {
