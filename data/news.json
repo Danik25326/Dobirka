@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:01:27+00:00",
+ "updated": "2026-12-30T06:10:48+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -349,6 +349,48 @@
    "d": "2026-12-29T11:54:41+00:00"
   },
   {
+   "t": "Через російську атаку частина Дніпропетровщини залишилася без світла",
+   "u": "https://suspilne.media/dnipro/1471514-cerez-rosijsku-ataku-castina-dnipropetrovsini-zalisilasa-bez-svitla/",
+   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/dnipro/1471514-cerez-rosijsku-ataku-castina-dnipropetrovsini-zalisilasa-bez-svitla/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/30/8070021/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1259586.html"
+    }
+   ],
+   "d": "2026-12-30T06:09:32+00:00"
+  },
+  {
+   "t": "Reuters: Трамп отримував розвіддані Ізраїлю про загрозу від іранських дронів на Кубі",
+   "u": "https://www.pravda.com.ua/news/2026/12/30/8070023/",
+   "i": "https://img.eurointegration.com.ua/images/doc/f/e/fe6e9d2---.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/30/8070023/"
+    },
+    {
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2026/12/30/7253030/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/usa/tramp-otrimav-dani-pro-iranski-droni-na-kubi-vid-rozvidki-izrajilju-reuters.html"
+    }
+   ],
+   "d": "2026-12-30T06:03:00+00:00"
+  },
+  {
    "t": "У Борисполі через російську атаку загинула людина, ще одна травмована – ОВА",
    "u": "https://www.pravda.com.ua/news/2026/12/30/8070006/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/9/986759/d979633d9714b4a4bcbe4c62168cf697.jpeg",
@@ -368,51 +410,100 @@
     }
    ],
    "d": "2026-12-30T02:04:00+00:00"
-  },
-  {
-   "t": "ДТЕК: В Одесі масові відключення світла",
-   "u": "https://www.pravda.com.ua/news/2026/12/29/8069991/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/6/d/986657/6de5ff83f4819a8e8d8dde3ec02fee5b.jpeg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/29/8069991/"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/odesa/1471480-v-odesi-ta-oblasti-stalisa-masovi-vidklucenna-elektroenergii-so-vidomo/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1259554.html"
-    }
-   ],
-   "d": "2026-12-29T21:45:00+00:00"
-  },
-  {
-   "t": "Палата представників США 5 січня готується голосувати за обмеження повноважень Трампа щодо війни проти Куби – ЗМІ",
-   "u": "https://interfax.com.ua/news/general/1259556.html",
-   "i": "https://img.eurointegration.com.ua/images/doc/9/8/98932a9-fews.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1259556.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/29/8069982/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2026/12/29/7253025/"
-    }
-   ],
-   "d": "2026-12-29T21:14:34+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Через російську атаку частина Дніпропетровщини залишилася без світла",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1471514-cerez-rosijsku-ataku-castina-dnipropetrovsini-zalisilasa-bez-svitla/",
+   "x": "Унаслідок російської атаки на енергосистему України в частині Дніпра та Дніпропетровської області сталися аварійні відключення електроенергії. Повністю без світла залишився Кривий Ріг",
+   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
+   "d": "2026-12-30T06:09:32+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
+   "t": "У Зеленського оцінили відносини України та Китаю",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/POLITICS/u-zelenskoho-otsinili-vidnosini-ukrajini-ta-kitaju.html",
+   "x": "За словами Буданова, статистика свідчить про те, що КНР є основним торговим партнером нашої держави.",
+   "i": "https://zn.ua/img/article/7142/47_main.webp",
+   "d": "2026-12-30T06:09:17+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Російські війська обстріляли 27 населених пунктів Херсонщини: двоє поранених",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1471508-rosijski-vijska-obstrilali-27-naselenih-punktiv-hersonsini-dvoe-poranenih/",
+   "x": "На Херсонщині впродовж минулої доби внаслідок російських атак поранені двоє людей. Під ударами перебували 27 населених пунктів області",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-30T06:08:41+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
+   "t": "На Івано-Франківщині є шість могил військових, які не мають рідних: як за ними доглядатимуть",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ivano-frankivsk/1471143-na-ivano-frankivsini-e-sist-mogil-vijskovih-aki-ne-maut-ridnih-ak-za-nimi-dogladatimut/",
+   "x": "У трьох громадах Івано-Франківщини є шість поховань військових без рідних. В області розробляють механізм догляду за такими могилами",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-30T06:08:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "ivanofrankivsk"
+   ]
+  },
+  {
+   "t": "Як вимикають світло на Сумщині у грудні",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1459649-ak-vimikaut-svitlo-na-sumsini-u-grudni-3/",
+   "x": "Суспільне збирає в одному матеріалі актуальні дані про відключення електроенергії для Сум та області й оперативно оновлює інформацію про ситуацію в енергосистемі регіону",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-30T06:06:44+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "sumy"
+   ]
+  },
+  {
+   "t": "Reuters: Трамп отримував розвіддані Ізраїлю про загрозу від іранських дронів на Кубі",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/30/8070023/",
+   "x": "Президент США Дональд Трамп минулого року отримав від ізраїльської розвідки інформацію про те, що Іран передав Кубі безпілотники, які країна могла б використати для атак на Сполучені Штати.",
+   "d": "2026-12-30T06:03:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Більша частина Одеси після атаки залишилась без світла, тепла і води – МВА",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/30/8070021/",
+   "x": "Більша частина Одеси знеструмлена після атак РФ. Також немає опалення і води. Комунальники та енергетики працюють над відновленням послуг.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/a/986803/3aeeb550754567af11c3ce572ed2e94f.jpeg",
+   "d": "2026-12-30T06:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "odesa"
+   ]
+  },
   {
    "t": "Новий рік почнеться з +12 градусів: де синоптики прогнозують мокрий сніг",
    "s": "24 Канал",
@@ -448,20 +539,6 @@
    "d": "2026-12-30T05:53:28+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Якою буде погода на Закарпатті 30 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/uzhhorod/1471493-akou-bude-pogoda-na-zakarpatti-30-grudna-2/",
-   "x": "Опади прогнозують синоптики на Закарпатті 30 грудня. На низовині переважно буде дощ, а в горах — мокрий сніг і сніг. Температура повітря вдень становитиме 2–7° тепла, у горах місцями — до 1° морозу.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-30T05:52:59+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zakarpattia"
    ]
   },
   {
@@ -1119,16 +1196,6 @@
    "v": 1
   },
   {
-   "t": "Оренда – не більше 30% зарплати. Що таке соціальне житло і де його будують в Україні",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/infrastruktura/zhitlova-politika-ukrajini-programi-socialnogo-zhitla-ta-finansuvannya-829221/",
-   "x": "Держава запускає ринок соціальної оренди житла. Хто зможе знімати квартиру за пільговою вартістю?",
-   "d": "2026-12-30T04:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Дід загинув у бою з більшовиками, внук – з їхніми нащадками. Пам'яті добровольця та фотографа Володимира Миронюка",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/projects/recviyem/pam-yati-dobrovolcya-ta-fotografa-volodimira-mironyuka-320043/",
@@ -1136,6 +1203,16 @@
    "d": "2026-12-30T04:00:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "Оренда – не більше 30% зарплати. Що таке соціальне житло і де його будують в Україні",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/infrastruktura/zhitlova-politika-ukrajini-programi-socialnogo-zhitla-ta-finansuvannya-829221/",
+   "x": "Держава запускає ринок соціальної оренди житла. Хто зможе знімати квартиру за пільговою вартістю?",
+   "d": "2026-12-30T04:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -1147,6 +1224,20 @@
    "d": "2026-12-30T03:57:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Якою буде погода на Закарпатті 30 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1471493-akou-bude-pogoda-na-zakarpatti-30-grudna-2/",
+   "x": "Опади прогнозують синоптики на Закарпатті 30 грудня. На низовині переважно буде дощ, а в горах — мокрий сніг і сніг. Температура повітря вдень становитиме 2–7° тепла, у горах місцями — до 1° морозу.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-30T03:52:59+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zakarpattia"
    ]
   },
   {
@@ -6287,6 +6378,15 @@
    ]
   },
   {
+   "t": "Замість розваг – довгий список завдань? Як спростити підготовку до свята",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/zamist-rozvag-dovgiy-spisok-zavdan-yak-sprostiti-pidgotovku-do-svyata-320060/",
+   "d": "2026-12-29T16:15:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
    "t": "Інфляція у Росії вдвічі перевищила прогнози, зроблені на початку року – ЗМІ",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/biznes/inflyaciya-u-rosiji-vdvichi-perevishchila-prognozi-zrobleni-na-pochatku-roku-829217/",
@@ -6294,15 +6394,6 @@
    "d": "2026-12-29T16:15:00+00:00",
    "c": [
     "ekonomika"
-   ]
-  },
-  {
-   "t": "Замість розваг – довгий список завдань? Як спростити підготовку до свята",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/zamist-rozvag-dovgiy-spisok-zavdan-yak-sprostiti-pidgotovku-do-svyata-320060/",
-   "d": "2026-12-29T16:15:00+00:00",
-   "c": [
-    "zhyttia"
    ]
   },
   {
@@ -6469,20 +6560,6 @@
    "d": "2026-12-29T16:05:17+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Як вимикають світло на Сумщині у грудні",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1459649-ak-vimikaut-svitlo-na-sumsini-u-grudni-3/",
-   "x": "Суспільне збирає в одному матеріалі актуальні дані про відключення електроенергії для Сум та області й оперативно оновлює інформацію про ситуацію в енергосистемі регіону",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-29T16:04:43+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "sumy"
    ]
   },
   {
@@ -9126,20 +9203,20 @@
    ]
   },
   {
-   "t": "П’ять свобод і друга курка: чому любові до тварин уже замало",
+   "t": "Ностальгія, стримінг і страх ризику: чому Голлівуду знову потрібен Гаррі Поттер",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/columns/92-ukrajinciv-vvazhayut-tvarin-chlenami-rodini-doslidzhennya-320052/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/3/e/154636/3ea07e00e8f91225d8e87008f56e1a66.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/chomu-gollivud-povertaye-garri-pottera-nostalgiya-chi-noviy-sens-320050/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/7/4/154624/7461e2c8aeff6e7dafa9f0d18b824a0b.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-29T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Ностальгія, стримінг і страх ризику: чому Голлівуду знову потрібен Гаррі Поттер",
+   "t": "П’ять свобод і друга курка: чому любові до тварин уже замало",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/chomu-gollivud-povertaye-garri-pottera-nostalgiya-chi-noviy-sens-320050/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/7/4/154624/7461e2c8aeff6e7dafa9f0d18b824a0b.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/columns/92-ukrajinciv-vvazhayut-tvarin-chlenami-rodini-doslidzhennya-320052/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/3/e/154636/3ea07e00e8f91225d8e87008f56e1a66.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-29T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -14998,85 +15075,6 @@
    "c": [
     "viyna",
     "holovne"
-   ]
-  },
-  {
-   "t": "\"Ще вісім голів\": Джорджина Родрігес сказала, коли Роналду варто завершити кар'єру",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/krishtianu-ronaldu-futbolist-pochuv-zaklik-do-zavershennya-karyeri_n3234980",
-   "x": "Кріштіану Роналду висловився про те, скільки ще часу залишатиметься у професійному футболі. До важливого рішення легендарного португальця підштовхує родина.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3234980.jpg?v=1798534235000&w=1200&h=675&fit=cover",
-   "d": "2026-12-29T09:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "«Бринзи кожен хоче, а пасти ніхто не хоче»: чи вигідно займатися вівчарством у Буковинських Карпатах",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernivtsi/1451173-brinzi-kozen-hoce-a-pasti-nihto-ne-hoce-ci-vigidno-zajmatisa-vivcarstvom-u-bukovinskih-karpatah/",
-   "x": "Скільки заробляють вівчарі на полонинах Буковинських Карпат і скільки сиру отримують господарі за сезон? Про витрати, прибутки та перспективи традиційного вівчарства — у документальному проєкті «Доки горить ватра»",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-29T09:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "chernivtsi"
-   ]
-  },
-  {
-   "t": "\"Ще вісім голів\": Джорджина Родрігес сказала, коли Роналду варто завершити кар'єру",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/ru/krishtianu-ronaldu-futbolist-uslyshal-prizyv-zavershit-kareru_n3234985",
-   "x": "Кріштіану Роналду висловився про те, скільки ще часу залишатиметься у професійному футболі. До важливого рішення легендарного португальця підштовхує родина.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3234980.jpg?v=1798534235000&w=1200&h=675&fit=cover",
-   "d": "2026-12-29T09:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "«Завдав удару ножем»: чоловікові повідомили про підозру на Хмельниччині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/khmelnytskiy/1471132-zavdav-udaru-nozem-colovikovi-povidomili-pro-pidozru-na-hmelniccini/",
-   "x": "54-річному жителю Нетішина, який, за версією слідства, завдав ножового поранення чоловікові, з яким перебував в одному магазині, повідомили про підозру на Хмельниччині. Йому загрожує до семи років позбавлення волі",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-29T09:00:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "khmelnytskyi"
-   ]
-  },
-  {
-   "t": "Захищав Україну в роки АТО: стало відомо про загибель оборонця Антона Алімова із Луганщини",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1471123-zahisav-ukrainu-v-roki-ato-stalo-vidomo-pro-zagibel-oboronca-antona-alimova-iz-lugansini/",
-   "x": "В Харківській області поховали оборонця Антона Алімова, родом із Луганщини. Чоловік вперше захищав Україну в роки АТО, а після початку повномасштабного вторгнення знову повернувся до війська. Воював у складі 92 ОМБр",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-29T08:59:29+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "luhansk"
-   ]
-  },
-  {
-   "t": "Відключення світла у Києві та області: чого чекати споживачам 29 грудня",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/vidklyuchennya-svitla-29-grudnya-yak-pratsyuvatimut-grafiki-kiyevi_n3234973",
-   "x": "Енергетична система столичного регіону продовжує тримати удар після чергових руйнівних атак ворога по ключових вузлах передачі струму. Для жителів головного мегаполіса країни та довколишніх міст це означає повернення до…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3234973.jpg?v=1798533891000&w=1200&h=675&fit=cover",
-   "d": "2026-12-29T08:59:00+00:00",
-   "c": [
-    "ekonomika",
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
    ]
   }
  ]
