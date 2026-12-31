@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:01:14+00:00",
+ "updated": "2026-12-31T07:10:47+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -245,6 +245,31 @@
    "d": "2026-12-30T12:18:00+00:00"
   },
   {
+   "t": "Відключення світла на Новий рік 2027: як діятимуть графіки відключень в Україні 31 грудня",
+   "u": "https://24tv.ua/avariyni-vidklyuchennya-svitla-v-ukrayini-grafiki-ta-perelik-mist_n2175821",
+   "i": "https://24tv.ua/resources/photos/news/202210/2175821.jpg?v=1765370703000&w=1200&h=675&fit=cover",
+   "n": 4,
+   "l": [
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/avariyni-vidklyuchennya-svitla-v-ukrayini-grafiki-ta-perelik-mist_n2175821"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/zhytomyr/1471996-grafik-vidklucen-svitla-na-zitomirsini-31-grudna/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1260216.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/31/8070167/"
+    }
+   ],
+   "d": "2026-12-31T07:02:00+00:00"
+  },
+  {
    "t": "Кім Чен Ин підтвердив повну політичну та військову підтримку Росії у війні проти України",
    "u": "https://interfax.com.ua/news/general/1260264.html",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -337,25 +362,25 @@
    "d": "2026-12-31T06:24:18+00:00"
   },
   {
-   "t": "Графік відключень світла на Житомирщині 31 грудня",
-   "u": "https://suspilne.media/zhytomyr/1471996-grafik-vidklucen-svitla-na-zitomirsini-31-grudna/",
+   "t": "Відбувся третій етап великого обміну, Зеленський погодив збільшення зарплат медикам: новини ранку 31 грудня",
+   "u": "https://suspilne.media/1472016-vidbuvsa-tretij-etap-velikogo-obminu-zelenskij-pogodiv-zbilsenna-zarplat-medikam-novini-ranku-31-grudna/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "n": 3,
    "l": [
     {
      "s": "Суспільне",
-     "u": "https://suspilne.media/zhytomyr/1471996-grafik-vidklucen-svitla-na-zitomirsini-31-grudna/"
+     "u": "https://suspilne.media/1472016-vidbuvsa-tretij-etap-velikogo-obminu-zelenskij-pogodiv-zbilsenna-zarplat-medikam-novini-ranku-31-grudna/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/ru/masshtabnyj-obmen-plennymi-16-dekabrja-2026-zajavlenija-sobytija_n3227330"
     },
     {
      "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1260216.html"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/31/8070167/"
+     "u": "https://interfax.com.ua/news/general/1260010.html"
     }
    ],
-   "d": "2026-12-31T06:10:34+00:00"
+   "d": "2026-12-31T06:02:24+00:00"
   },
   {
    "t": "Командування армії США в Європі заявило про сприяння моніторингу режиму припинення вогню між Україною та РФ",
@@ -377,30 +402,98 @@
     }
    ],
    "d": "2026-12-31T05:59:00+00:00"
-  },
-  {
-   "t": "Відбувся третій етап великого обміну, Зеленський погодив збільшення зарплат медикам: новини ранку 31 грудня",
-   "u": "https://suspilne.media/1472016-vidbuvsa-tretij-etap-velikogo-obminu-zelenskij-pogodiv-zbilsenna-zarplat-medikam-novini-ranku-31-grudna/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1472016-vidbuvsa-tretij-etap-velikogo-obminu-zelenskij-pogodiv-zbilsenna-zarplat-medikam-novini-ranku-31-grudna/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/ru/masshtabnyj-obmen-plennymi-16-dekabrja-2026-zajavlenija-sobytija_n3227330"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1260010.html"
-    }
-   ],
-   "d": "2026-12-31T04:02:24+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Сім поранених за добу у громаді. Росіяни атакували у Слов'янську бус, який возив на роботу медиків та комунальників",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1472044-sim-poranenih-za-dobu-u-gromadi-rosiani-atakuvali-u-slovansku-bus-akij-voziv-na-robotu-medikiv-ta-komunalnikiv/",
+   "x": "30 грудня росіяни атакували дронами Слов'янськ і Билбасівку. Пошкоджений бус, який возив медиків і комунальників, та ще 5 авто. Семеро людей поранені",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T07:09:10+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk"
+   ]
+  },
+  {
+   "t": "Майже 70% німців не вірять, що війна в Україні закінчиться у 2027 році",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/31/8070182/",
+   "x": "Переважна більшість німців вважає, що війна в Україні триватиме і протягом 2027 року.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/6/987521/464c2767f24d343e14a3991a60e7ac1f.jpeg",
+   "d": "2026-12-31T07:09:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "1772-й день війни. Хроніка подій в Одесі та на Одещині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/odesa/1472045-1772-j-den-vijni-hronika-podij-v-odesi-ta-na-odesini/",
+   "x": "Що відбулося в Одесі та Одеській області 31 грудня 2026 року. Хроніка подій. Як минув 1772-й день повномасштабного вторгнення РФ в Україну",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T07:04:58+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "odesa"
+   ]
+  },
+  {
+   "t": "«За ними стоїть історія болю і травми»: як у ТМО на Волині допомагають відновлюватися військовим і цивільним",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1471714-za-nimi-stoit-istoria-bolu-i-travmi-ak-u-tmo-na-volini-dopomagaut-vidnovluvatisa-vijskovim-i-civilnim/",
+   "x": "У Любомльському ТМО у 2026 році реабілітацію пройшли 442 пацієнти, серед них 84 військових. Як допомагають відновлюватися після травм та інсультів",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T07:02:13+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "volyn"
+   ]
+  },
+  {
+   "t": "Щонайменше 63 українських політв’язня не отримали медичної допомоги в російській неволі — КПГ",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/crimea/1472033-sonajmense-63-ukrainskih-politvazna-ne-otrimali-medicnoi-dopomogi-v-rosijskij-nevoli-kpg/",
+   "x": "Щонайменше 63 українських політв'язня станом на кінець 2026 року не отримали необхідної медичної допомоги в російській неволі або отримали її із запізненням. Серед них — люди з тяжкими захворюваннями",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T07:02:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Відключення світла на Новий рік 2027: як діятимуть графіки відключень в Україні 31 грудня",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/avariyni-vidklyuchennya-svitla-v-ukrayini-grafiki-ta-perelik-mist_n2175821",
+   "x": "Українці зустрічатимуть Новий 2027 рік в умовах воєнного стану та нестабільної ситуації в енергосистемі. Через наслідки російських атак у деяких регіонах можуть застосовувати обмеження електропостачання.",
+   "i": "https://24tv.ua/resources/photos/news/202210/2175821.jpg?v=1765370703000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T07:02:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "До десяти градусів тепла: погода на Кіровоградщині 31 грудня та у перший день нового року",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kropyvnytskiy/1471722-do-desati-gradusiv-tepla-pogoda-na-kirovogradsini-31-grudna-ta-u-persij-den-novogo-roku/",
+   "x": "В останній день 2026 року — 31 грудня — на Кіровоградщині синоптики прогнозують хмарне небо з проясненнями, без опадів. 1 січня температура сягне десяти градусів тепла",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T07:01:38+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kirovohrad"
+   ]
+  },
   {
    "t": "Газ для Німеччини: коли поставки з Азербайджану вийдуть на максимум",
    "s": "24 Канал",
@@ -470,7 +563,6 @@
    "t": "У Туреччині автобус з туристами впав в ущелину: 23 загиблих",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/31/8070181/",
-   "i": "https://img.eurointegration.com.ua/images/doc/e/c/ec3afa4-477470.jpg",
    "d": "2026-12-31T06:54:00+00:00",
    "c": [
     "holovne",
@@ -677,6 +769,20 @@
    ],
    "r": [
     "sumy"
+   ]
+  },
+  {
+   "t": "Пошкоджено будинок і заклад освіти: армія РФ атакувала громаду на Миколаївщині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1472038-poskodzeno-budinok-i-zaklad-osviti-armia-rf-atakuvala-gromadu-na-mikolaivsini/",
+   "x": "Пошкоджено приватний будинок та заклад освіти: армія РФ 30 грудня атакувала Куцурубську громаду, повідомили у Миколаївській обласній військовій адміністрації",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T06:30:33+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "mykolaiv"
    ]
   },
   {
@@ -970,6 +1076,20 @@
    ]
   },
   {
+   "t": "Відбувся третій етап великого обміну, Зеленський погодив збільшення зарплат медикам: новини ранку 31 грудня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472016-vidbuvsa-tretij-etap-velikogo-obminu-zelenskij-pogodiv-zbilsenna-zarplat-medikam-novini-ranku-31-grudna/",
+   "x": "У Києві в офісному центрі пролунав вибух: є поранені; Україна та РФ домовилися про додатковий етап обміну на початку січня; Між Україною та РФ 30 грудня о 23:01 за київським часом розпочався другий період режиму…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T06:02:24+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
    "t": "Чому одна бринза може зберігатися роками, а інша псуватися за кілька тижнів: досвід вівчарів з Буковинських Карпат",
    "s": "Суспільне",
    "u": "https://suspilne.media/chernivtsi/1443583-comu-odna-brinza-moze-zberigatisa-rokami-a-insa-psuvatisa-za-kilka-tizniv-dosvid-vivcariv-z-bukovinskih-karpat/",
@@ -1020,17 +1140,14 @@
    ]
   },
   {
-   "t": "Без опадів, хмарно та туман: якою буде погода в Запоріжжі та області 31 грудня",
+   "t": "Кім пообіцяв РФ подальшу військову підтримку у війні проти України",
    "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1472027-bez-opadiv-hmarno-ta-tuman-akou-bude-pogoda-v-zaporizzi-ta-oblasti-31-grudna/",
-   "x": "Вночі та вранці 31 грудня у Запоріжжі та області очікується туман видимістю 100-500 метрів (І рівень небезпечності, жовтий). Синоптики прогнозують хмарну погоду та без опадів",
+   "u": "https://suspilne.media/1472023-kim-poobicav-rf-podalsu-vijskovu-pidtrimku-u-vijni-proti-ukraini/",
+   "x": "Кім Чен Ин наголосив, що КНДР надалі виконуватиме зобов'язання у межах договору про всеосяжне стратегічне партнерство між Пхеньяном та Москвою, підписаного у червні 2024 року",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T05:54:54+00:00",
+   "d": "2026-12-31T05:57:53+00:00",
    "c": [
     "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
    ]
   },
   {
@@ -1186,6 +1303,21 @@
     "video"
    ],
    "v": 1
+  },
+  {
+   "t": "Через розбиті переправи та з домашніми тваринами: як евакуюються жителі Черкаської громади на Донеччині (відео)",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1471786-cerez-rozbiti-perepravi-ta-z-domasnimi-tvarinami-ak-evakuuutsa-ziteli-cerkaskoi-gromadi-na-doneccini-video/",
+   "x": "Через посилення обстрілів Черкаську громаду за тиждень залишили близько трьох тисяч людей. Як жителі Донеччини виїжджають та шукають прихисток",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T05:30:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "cherkasy",
+    "donetsk"
+   ]
   },
   {
    "t": "Пальне продовжує дешевшати перед святом: що відбувається на АЗС України",
@@ -1353,6 +1485,32 @@
    "v": 1
   },
   {
+   "t": "Триватиме 48 годин: США стежать за новорічним перемир'ям в Україні",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ssha-stezhat-za-novorichnim-peremiryam-ukrayini-podrobitsi_n3236357",
+   "x": "Між Україною та Росією о 23:01 30 грудня набрав чинності другий період припинення вогню. Сполучені Штати забезпечують моніторинг новорічного перемир'я, яке триватиме дві доби.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236357.jpg?v=1798693108000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T05:00:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Пальне готує водіям сюрприз у Новому році: до яких цін готуватися українцям",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/economy/bude-benzin-po-70-grn-2027-rotsi-prognoz-tsin-palne-nastupniy_n3234734",
+   "x": "У 2027 році ціни на пальне в Україні можуть рухатися в різних напрямках: бензин і дизель мають потенціал для подальшого здешевлення, тоді як автогаз залишатиметься під тиском міжнародного попиту, логістичних витрат і…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3234734.jpg?v=1798656094000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T05:00:00+00:00",
+   "c": [
+    "holovne",
+    "ekonomika",
+    "vazhlyve"
+   ]
+  },
+  {
    "t": "Прогноз погоди у Миколаєві та області на 31 грудня",
    "s": "Суспільне",
    "u": "https://suspilne.media/mykolaiv/1471895-prognoz-pogodi-u-mikolaevi-ta-oblasti-na-31-grudna/",
@@ -1378,32 +1536,6 @@
    ],
    "r": [
     "vinnytsia"
-   ]
-  },
-  {
-   "t": "Триватиме 48 годин: США стежать за новорічним перемир'ям в Україні",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ssha-stezhat-za-novorichnim-peremiryam-ukrayini-podrobitsi_n3236357",
-   "x": "Між Україною та Росією о 23:01 30 грудня набрав чинності другий період припинення вогню. Сполучені Штати забезпечують моніторинг новорічного перемир'я, яке триватиме дві доби.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236357.jpg?v=1798693108000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T05:00:00+00:00",
-   "c": [
-    "holovne",
-    "vazhlyve",
-    "viyna"
-   ]
-  },
-  {
-   "t": "Пальне готує водіям сюрприз у Новому році: до яких цін готуватися українцям",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/bude-benzin-po-70-grn-2027-rotsi-prognoz-tsin-palne-nastupniy_n3234734",
-   "x": "У 2027 році ціни на пальне в Україні можуть рухатися в різних напрямках: бензин і дизель мають потенціал для подальшого здешевлення, тоді як автогаз залишатиметься під тиском міжнародного попиту, логістичних витрат і…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3234734.jpg?v=1798656094000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T05:00:00+00:00",
-   "c": [
-    "holovne",
-    "ekonomika",
-    "vazhlyve"
    ]
   },
   {
@@ -1496,20 +1628,6 @@
     "holovne",
     "vazhlyve",
     "viyna"
-   ]
-  },
-  {
-   "t": "Пошкоджено будинок і заклад освіти: армія РФ атакувала громаду на Миколаївщині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1472038-poskodzeno-budinok-i-zaklad-osviti-armia-rf-atakuvala-gromadu-na-mikolaivsini/",
-   "x": "Пошкоджено приватний будинок та заклад освіти: армія РФ 30 грудня атакувала Куцурубську громаду, повідомили у Миколаївській обласній військовій адміністрації",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T04:30:33+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "mykolaiv"
    ]
   },
   {
@@ -1614,20 +1732,6 @@
    ]
   },
   {
-   "t": "Відбувся третій етап великого обміну, Зеленський погодив збільшення зарплат медикам: новини ранку 31 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472016-vidbuvsa-tretij-etap-velikogo-obminu-zelenskij-pogodiv-zbilsenna-zarplat-medikam-novini-ranku-31-grudna/",
-   "x": "У Києві в офісному центрі пролунав вибух: є поранені; Україна та РФ домовилися про додатковий етап обміну на початку січня; Між Україною та РФ 30 грудня о 23:01 за київським часом розпочався другий період режиму…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T04:02:24+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
    "t": "😱Скабеева ЗАТКНУЛА Ходаренка прямо В ЭФИРЕ! Царев ВЗОРВАЛ ЭФИР признанием про КРЫМ. ЛУЧШЕЕ",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=DRsntHqcQo0",
@@ -1660,14 +1764,17 @@
    ]
   },
   {
-   "t": "Кім пообіцяв РФ подальшу військову підтримку у війні проти України",
+   "t": "Без опадів, хмарно та туман: якою буде погода в Запоріжжі та області 31 грудня",
    "s": "Суспільне",
-   "u": "https://suspilne.media/1472023-kim-poobicav-rf-podalsu-vijskovu-pidtrimku-u-vijni-proti-ukraini/",
-   "x": "Кім Чен Ин наголосив, що КНДР надалі виконуватиме зобов'язання у межах договору про всеосяжне стратегічне партнерство між Пхеньяном та Москвою, підписаного у червні 2024 року",
+   "u": "https://suspilne.media/zaporizhzhia/1472027-bez-opadiv-hmarno-ta-tuman-akou-bude-pogoda-v-zaporizzi-ta-oblasti-31-grudna/",
+   "x": "Вночі та вранці 31 грудня у Запоріжжі та області очікується туман видимістю 100-500 метрів (І рівень небезпечності, жовтий). Синоптики прогнозують хмарну погоду та без опадів",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T03:57:53+00:00",
+   "d": "2026-12-31T03:54:54+00:00",
    "c": [
     "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
    ]
   },
   {
@@ -1703,21 +1810,6 @@
    "d": "2026-12-31T03:45:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Через розбиті переправи та з домашніми тваринами: як евакуюються жителі Черкаської громади на Донеччині (відео)",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1471786-cerez-rozbiti-perepravi-ta-z-domasnimi-tvarinami-ak-evakuuutsa-ziteli-cerkaskoi-gromadi-na-doneccini-video/",
-   "x": "Через посилення обстрілів Черкаську громаду за тиждень залишили близько трьох тисяч людей. Як жителі Донеччини виїжджають та шукають прихисток",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T03:30:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "cherkasy",
-    "donetsk"
    ]
   },
   {
@@ -2333,7 +2425,6 @@
    "t": "ЗМІ: Хакери отримали доступ до даних користувачів десятків фінансових компаній та банків Італії",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/30/8070166/",
-   "i": "https://img.eurointegration.com.ua/images/doc/8/1/81b2fab-eu-money-resize.png",
    "d": "2026-12-30T21:50:00+00:00",
    "c": [
     "holovne",
@@ -2585,7 +2676,6 @@
    "t": "У Німеччині пообіцяли посилювати тиск на РФ на тлі її атак на українську інфраструктуру",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/30/8070163/",
-   "i": "https://img.eurointegration.com.ua/images/doc/5/0/502bd49-germany-resize.png",
    "d": "2026-12-30T21:00:00+00:00",
    "c": [
     "holovne",
@@ -15061,95 +15151,6 @@
    "d": "2026-12-30T09:22:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Їхали на самокатах по трубі: кореспондент розкрив деталі феєричного провалу Росії на Запоріжжі",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/rosiyani-samokatah-polizli-gazogonom-zaporizhzhi-potrapili-polon_n3235716",
-   "x": "Запорізька область потерпає від постійних ворожих ударів по інфраструктурі та енергетиці. Водночас чергова авантюра росіян із підземними комунікаціями на фронті обернулася для них полоном, а в тилу загарбників панує…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235716.jpg?v=1798620121000&w=1200&h=675&fit=cover",
-   "d": "2026-12-30T09:21:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Німецька збірна перехопила в України найсильнішого нападника покоління",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/elias-miroshnichenko-zbirna-nimechchini-perehopila-ukrayini-perspektivnogo_n3235733",
-   "x": "У Німеччині можуть перетягнути на свій бік перспективного українського футболіста. Його називають найкращим нападником покоління.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235733.jpg?v=1798621758000&w=1200&h=675&fit=cover",
-   "d": "2026-12-30T09:21:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У Львові 29-річний чоловік переніс інсульт: лікарі допомогли йому відновити рухливість",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lviv/1471580-u-lvovi-29-ricnij-colovik-perenis-insult-likari-dopomogli-jomu-vidnoviti-ruhlivist/",
-   "x": "У Львові 29-річний чоловік переніс ішемічний інсульт через майже повне перекриття артерії мозку. Після лікування він проходить реабілітацію.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-30T09:20:31+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "lviv"
-   ]
-  },
-  {
-   "t": "🔥МОСКВА ЛЯЖЕ! Мадяр ПОПЕРЕДИВ Путіна – не повірите, ЩО НАЗРІВАЄ в Криму уже скоро",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=Plcs-XMo52M",
-   "x": "Повне відео дивіться тут: https://www.youtube.com/watch?v=19eQqD6wm5o Операція \"МоЛоЧКа\" в межах кампанії \"Кігті грифона\" спрямована на порушення російської логістики та обмеження перевезень до окупованого Криму. За…",
-   "i": "https://i1.ytimg.com/vi/Plcs-XMo52M/hqdefault.jpg",
-   "d": "2026-12-30T09:20:18+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1,
-   "r": [
-    "crimea"
-   ]
-  },
-  {
-   "t": "У Житомирі військового, який самовільно залишив частину майже на два місяці, звільнили від кримінальної відповідальності",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zhytomyr/1471361-u-zitomiri-vijskovogo-akij-samovilno-zalisiv-castinu-majze-na-dva-misaci-zvilnili-vid-kriminalnoi-vidpovidalnosti/",
-   "x": "Богунський райсуд Житомира звільнив військовослужбовця від кримінальної відповідальності за самовільне залишення військової частини в умовах воєнного стану. Чоловік погодився продовжити службу в іншій військовій частині",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-30T09:20:13+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zhytomyr"
-   ]
-  },
-  {
-   "t": "У Монголії 11-річного хлопчика обрали новим духовним лідером країни. Китай не схвалив",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/u-mongoliji-hlopchika-obrali-novim-duhovnim-liderom-krajini-320063/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/2/c/154682/2c7ddaa39f5df538e9d5309e382a100d.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-30T09:20:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
-   "t": "Курс валют на 30 грудня: скільки коштують долар та євро",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/kursi-valyut-gotivkoviy-dolar-i-yevro-v-bankah-zrosli-na-tli-oficiynih-pokaznikiv-829237/",
-   "x": "У середу, 30 грудня, готівкові долар та євро в банках подорожчали на тлі зростання офіційних курсів.",
-   "d": "2026-12-30T09:20:00+00:00",
-   "c": [
-    "ekonomika"
    ]
   }
  ]
