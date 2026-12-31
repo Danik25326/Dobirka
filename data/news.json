@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:10:52+00:00",
+ "updated": "2026-12-31T01:20:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -293,7 +293,7 @@
   {
    "t": "Київ повертається до графіків відключень електроенергії, ситуація залишається складною – ДТЕК",
    "u": "https://interfax.com.ua/news/general/1260216.html",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/6/987469/4631bfb1d2f9a7510ec5a1c408eb9356.jpeg",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
    "n": 3,
    "l": [
     {
@@ -301,12 +301,12 @@
      "u": "https://interfax.com.ua/news/general/1260216.html"
     },
     {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/31/8070167/"
-    },
-    {
      "s": "Суспільне",
      "u": "https://suspilne.media/kyiv/1472002-dtek-kiiv-povertaetsa-do-grafikiv-vidklucenna-svitla/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/31/8070167/"
     }
    ],
    "d": "2026-12-30T23:45:39+00:00"
@@ -677,6 +677,21 @@
    ]
   },
   {
+   "t": "ДТЕК: Київ та Київщина повертаються до графіків відключення світла",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kyiv/1472002-dtek-kiiv-povertaetsa-do-grafikiv-vidklucenna-svitla/",
+   "x": "Енергетикам напередодні свят вдалося стабалазувати енергосистему столиці, тож Київ повертається до графіків відключення світла замість екстренних відключень",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-30T22:28:42+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kyiv",
+    "kyivska"
+   ]
+  },
+  {
    "t": "Як вимикають світло на Сумщині у грудні",
    "s": "Суспільне",
    "u": "https://suspilne.media/sumy/1459649-ak-vimikaut-svitlo-na-sumsini-u-grudni-3/",
@@ -817,6 +832,7 @@
    "t": "ЗМІ: Хакери отримали доступ до даних користувачів десятків фінансових компаній та банків Італії",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/30/8070166/",
+   "i": "https://img.eurointegration.com.ua/images/doc/8/1/81b2fab-eu-money-resize.png",
    "d": "2026-12-30T21:50:00+00:00",
    "c": [
     "holovne",
@@ -1068,6 +1084,7 @@
    "t": "У Німеччині пообіцяли посилювати тиск на РФ на тлі її атак на українську інфраструктуру",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/30/8070163/",
+   "i": "https://img.eurointegration.com.ua/images/doc/5/0/502bd49-germany-resize.png",
    "d": "2026-12-30T21:00:00+00:00",
    "c": [
     "holovne",
@@ -1245,21 +1262,6 @@
    "d": "2026-12-30T20:29:08+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "ДТЕК: Київ та Київщина повертаються до графіків відключення світла",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1472002-dtek-kiiv-povertaetsa-do-grafikiv-vidklucenna-svitla/",
-   "x": "Енергетикам напередодні свят вдалося стабалазувати енергосистему столиці, тож Київ повертається до графіків відключення світла замість екстренних відключень",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-30T20:28:42+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv",
-    "kyivska"
    ]
   },
   {
@@ -3858,6 +3860,7 @@
    "t": "У Бельгії обговорили зі США постачання двигунів для ремонту F-16 для України",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/30/8070139/",
+   "i": "https://img.eurointegration.com.ua/images/doc/8/c/8cb12f7-f-16.png",
    "d": "2026-12-30T17:12:00+00:00",
    "c": [
     "holovne",
