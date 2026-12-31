@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:50:43+00:00",
+ "updated": "2026-12-31T13:01:28+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -177,7 +177,7 @@
     },
     {
      "s": "24 Канал",
-     "u": "https://24tv.ua/ru/merc-ob-ukraine-pochemu-germanija-prodolzhit-okazyvat-pomoshh-i-chto-on-skazal-o-rossii_n3236376"
+     "u": "https://24tv.ua/merts-pro-ukrayinu-chomu-nimechchina-prodovzhit-dopomogu-shho_n3236371"
     },
     {
      "s": "Українська правда",
@@ -249,6 +249,31 @@
    "d": "2026-12-31T05:31:54+00:00"
   },
   {
+   "t": "Внаслідок удару російського дрона по автівці у Харкові загинула дитина",
+   "u": "https://www.pravda.com.ua/news/2026/12/31/8070235/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/a/987746/1acaf979b48697b768b916daca7210e0.jpeg",
+   "n": 4,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/31/8070235/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/rosija-porushila-novorichne-peremirja-udarom-drona-po-kharkovu.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/kharkiv/1472239-pid-cas-ogolosenogo-peremira-rosijskij-dron-u-harkovi-vbiv-colovika/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/rosiya-porushila-novorichne-peremirya-harkovi-dron-ubiv-vodiya_n3236665"
+    }
+   ],
+   "d": "2026-12-31T12:50:00+00:00"
+  },
+  {
    "t": "Трамп розглядає можливість нових ударів по Ірану — ЗМІ",
    "u": "https://zn.ua/ukr/usa/tramp-rozhljadaje-mozhlivist-novikh-udariv-po-iranu-zmi.html",
    "i": "https://zn.ua/img/article/7144/55_main.webp",
@@ -275,13 +300,13 @@
   },
   {
    "t": "Були непотрібними з часів Другої світової: Росія відновлює аеродром біля Естонії під ударні БпЛА",
-   "u": "https://24tv.ua/ru/rossija-vosstanavlivaet-ajerodromy-vblizi-jestonii-dlja-udarnyh-dronov-zajavlenie-minoborony-jestonii_n3236560",
+   "u": "https://24tv.ua/rosiya-vidnovlyuye-aerodromi-bilya-estoniyi-dlya-udarnih-droniv_n3236546",
    "i": "https://24tv.ua/resources/photos/news/202612/3236546.jpg?v=1798710947000&w=1200&h=675&fit=cover",
    "n": 4,
    "l": [
     {
      "s": "24 Канал",
-     "u": "https://24tv.ua/ru/rossija-vosstanavlivaet-ajerodromy-vblizi-jestonii-dlja-udarnyh-dronov-zajavlenie-minoborony-jestonii_n3236560"
+     "u": "https://24tv.ua/rosiya-vidnovlyuye-aerodromi-bilya-estoniyi-dlya-udarnih-droniv_n3236546"
     },
     {
      "s": "Українська правда",
@@ -349,27 +374,6 @@
    "d": "2026-12-31T06:23:37+00:00"
   },
   {
-   "t": "Росія порушила новорічне перемир’я ударом дрона по Харкову",
-   "u": "https://zn.ua/ukr/war/rosija-porushila-novorichne-peremirja-udarom-drona-po-kharkovu.html",
-   "i": "https://zn.ua/img/article/7144/67_main.webp",
-   "n": 3,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/rosija-porushila-novorichne-peremirja-udarom-drona-po-kharkovu.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/kharkiv/1472239-pid-cas-ogolosenogo-peremira-rosijskij-dron-u-harkovi-vbiv-colovika/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/rosiya-porushila-novorichne-peremirya-harkovi-dron-ubiv-vodiya_n3236665"
-    }
-   ],
-   "d": "2026-12-31T12:05:19+00:00"
-  },
-  {
    "t": "Вибух в офісному центрі в Києві: триває розбір завалів",
    "u": "https://suspilne.media/kyiv/1471787-vibuh-v-ofisnomu-centri-v-kievi-trivae-rozbir-zavaliv/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
@@ -413,6 +417,155 @@
   }
  ],
  "items": [
+  {
+   "t": "Більше не той Гаррі: як зараз виглядає 83-річний \"мокрий бандит\" із \"Сам удома\"",
+   "s": "24 Канал",
+   "u": "https://kino.24tv.ua/yak-zaraz-viglyadaye-gari-iz-sam-udoma-aktor-dzho-peshi_n3236635",
+   "x": "Поки мільйони глядачів щороку спостерігають, як маленький Кевін Маккалістер вкотре руйнує кримінальні плани двох невдах, виконавці культових ролей давно живуть зовсім іншим життям. Зокрема, Джо Пеші, який зіграв…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236635.jpg?v=1798716348000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T13:01:00+00:00",
+   "c": [
+    "holovne",
+    "kino"
+   ]
+  },
+  {
+   "t": "Росіянин очолив збірну, з якою Україна зіграє у відборі на Євро-2028",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/SPORT/rosijanin-ocholiv-zbirnu-z-jakoju-ukrajina-zihraje-u-vidbori-do-jevro-2028.html",
+   "x": "Українські футболісти проведуть кваліфікацію.",
+   "i": "https://zn.ua/img/article/7144/77_main.webp",
+   "d": "2026-12-31T13:00:29+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Зеленський вручив сертифікат на квартиру Герою України з Луганщини, який самостійно вибрався з «Азовсталі»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1472200-zelenskij-vruciv-sertifikat-na-kvartiru-gerou-ukraini-z-lugansini-akij-samostijno-vibravsa-z-azovstali/",
+   "x": "Президент Зеленський вручив сертифікат на квартиру Олександру Іванцову з Луганська, який у 2022 році самостійно вибрався з оточеної «Азовсталі»",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T13:00:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "luhansk"
+   ]
+  },
+  {
+   "t": "\"Миром може бути лише перемога України\": інтерв'ю Безсмертного про переговори з Москвою та перспективи завершення війни у 2027 році",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/zavershennya-viyni-2027-rotsi-dopomoga-vid-ssha-yevropi-intervyu_n3236442",
+   "x": "Історик, політик і дипломат Роман Безсмертний в ексклюзивному інтерв'ю для 24 Каналу на YouTube проаналізував геополітичні загрози, переговори з Москвою та ізоляціонізм США",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236442.jpg?v=1798712352000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T13:00:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Андре Тан назвав 5 модних звичок, які варто залишити у 2026 році",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/lady24/golovni-pomilki-garderobi-2027-andre-tan-skazav-shho-ne-brati_n3236394",
+   "x": "Кінець року – це гарний час переглянути не лише плани, а й власний гардероб. Іноді нам заважають не невдалі речі, а застарілі правила, які ми роками переносимо з сезону в сезон.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236394.jpg?v=1798701762000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T13:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "На війні загинув український призер Європейського юнацького олімпійського фестивалю з дзюдо",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1472240-na-vijni-zaginuv-ukrainskij-prizer-evropejskogo-unackogo-olimpijskogo-festivalu-z-dzudo/",
+   "x": "23 грудня 2026 року на війні проти Росії загинув український дзюдоїст, майстер спорту України Олексій Бабенко. Спортсмену було 28 років",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T12:58:26+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Програма медичних гарантій 2027: які послуги та ліки стануть безплатними",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/economy/medichni-garantiyi-2027-yaki-bezoplatni-poslugi-zatverdiv-uryad_n3236715",
+   "x": "Держава кардинально змінює правила фінансування медичної системи та розширює перелік гарантованої допомоги. Українцям обіцяють суттєво полегшити фінансовий тягар під час лікування найскладніших захворювань.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236715.jpg?v=1798721708000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T12:57:00+00:00",
+   "c": [
+    "holovne",
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "У новорічну ніч курсуватимуть додаткові тролейбуси та трамваї у Миколаєві",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1472257-u-novoricnu-nic-kursuvatimut-dodatkovi-trolejbusi-ta-tramvai-u-mikolaevi/",
+   "x": "У ніч із 31 грудня на 1 січня в Миколаєві запустять додаткові рейси тролейбусів №2, №6, №10 та трамвая №3. Графік руху електротранспорту.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T12:56:49+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "mykolaiv"
+   ]
+  },
+  {
+   "t": "Які перешкоди для запуску Спецтрибуналу щодо агресії Росії проти України необхідно подолати у 2027 році",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/blog/1260554.html",
+   "x": "Дмитро Левусь, експерт-міжнародник аналітичного центру \"Об'єднана Україна\"",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/higzv/IpluIFxOTDX_.jpg",
+   "d": "2026-12-31T12:55:54+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Внаслідок удару російського дрона по автівці у Харкові загинула дитина",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/31/8070235/",
+   "x": "У Немишлянському районі Харкова дрон типу \"Молнія\" потрапив у приватне авто. Внаслідок атаки водій загинув.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/a/987746/1acaf979b48697b768b916daca7210e0.jpeg",
+   "d": "2026-12-31T12:50:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
+   "t": "Доплати за відновлення отримали 2,5 тисячі залізничників і комунальників",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/doplati-za-vidnovlennya-otrimali-2-5-tisyachi-zaliznichnikiv-i-komunalnikiv-829285/",
+   "x": "У грудні 2 511 залізничників і працівників комунальних служб отримали по 30 тисяч гривень за відновлення інфраструктури після обстрілів.",
+   "d": "2026-12-31T12:50:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "⚡️ВСЕ! РОСІЯ ЗІРВАЛА ПЕРЕМИР'Я!💥Дрон \"Молнія\" ВБUВ людину.🚀НОВИЙ ОБМІН полоненими | НОВИНИ 31.12.26",
+   "s": "5 канал · відео",
+   "u": "https://www.youtube.com/watch?v=Q8iQW-awXeY",
+   "x": "⚡РФ знову порушила перемир'я: Посеред дня вдарили по автівці у Харкові. Що скажуть у США, які мають моніторити дотримання режиму тиші? ⚡Ще 350 українських захисників повернулися з полону і зустрінуть Новий рік вдома. Є…",
+   "i": "https://i2.ytimg.com/vi/Q8iQW-awXeY/hqdefault.jpg",
+   "d": "2026-12-31T12:47:37+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1,
+   "r": [
+    "kharkiv"
+   ]
+  },
   {
    "t": "Встановила рекорд: школярка з Волині стала наймолодшою випускницею в Україні",
    "s": "24 Канал",
@@ -562,6 +715,20 @@
    ]
   },
   {
+   "t": "Росія порушила новорічне перемир’я ударом дрона по Харкову, загинула дитина",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/rosija-porushila-novorichne-peremirja-udarom-drona-po-kharkovu.html",
+   "x": "Також вибухи пролунали у Запоріжжі.",
+   "i": "https://zn.ua/img/article/7144/67_main.webp",
+   "d": "2026-12-31T12:40:00+00:00",
+   "c": [
+    "statti"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
    "t": "Пішов до лісу та не повернувся. На Прикарпатті шукають 92-річного чоловіка",
    "s": "Суспільне",
    "u": "https://suspilne.media/ivano-frankivsk/1472250-pisov-do-lisu-ta-ne-povernuvsa-na-prikarpatti-sukaut-92-ricnogo-colovika/",
@@ -634,7 +801,7 @@
    ]
   },
   {
-   "t": "Рекордний урожай і збитки: яким був 2026 рік для аграріїв Миколаївщини",
+   "t": "Великий урожай і збитки: яким був 2026 рік для аграріїв Миколаївщини",
    "s": "Суспільне",
    "u": "https://suspilne.media/mykolaiv/1471822-rekordnij-urozaj-i-zbitki-akim-buv-2026-rik-dla-agrariiv-mikolaivsini/",
    "x": "У 2026 році аграрії Миколаївщини зібрали два мільйони 800 тисяч тонн зернових культур, сплатили понад два мільярди 200 мільйонів гривень податків і зборів, півтора мільярда гривень орендної плати за землю",
@@ -783,7 +950,7 @@
    ]
   },
   {
-   "t": "З хабів Міненерго до регіонів України доставили майже 800 тонн енергообладнання",
+   "t": "З хабів Міненерго в регіони України доправили майже 800 тонн енергообладнання",
    "s": "Суспільне",
    "u": "https://suspilne.media/1472237-z-habiv-minenergo-do-regioniv-ukraini-dostavili-majze-800-tonn-energoobladnanna/",
    "x": "Відповідні поставки надійшли від девʼятьох країн-партнерів. Мова йде про Швецію, Швейцарію, Литву, Нідерланди, Німеччину, Ірландію, Республіку Корея та Чехію",
@@ -868,6 +1035,26 @@
    "d": "2026-12-31T12:21:00+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Уряд затвердив Програму медгарантій на 2027 рік: що передбачає",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/uryad-zatverdiv-programu-medgarantiy-na-2027-rik-shcho-peredbachaye-829292/",
+   "x": "Уряд затвердив Програму медичних гарантій на 2027 рік: на лікування та ліки для українців передбачили понад 225 млрд грн – на 33,5 млрд грн більше, ніж цьогоріч.",
+   "d": "2026-12-31T12:20:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
+   "t": "Що варто знати про новий Митний кодекс",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/power/mitna-reforma-noviy-mitniy-kodeks-umovi-dlya-biznesu-ta-termini-vprovadzhennya-829289/",
+   "x": "Новий Митний кодекс змінює правила для імпортерів і експортерів. Імпортерам варто переглянути, як вони підтверджують митну вартість, експортерам — налагодити подання даних про безпеку ще до вивезення товару. Обидві…",
+   "d": "2026-12-31T12:20:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -1065,24 +1252,11 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/4/987756/44569411f40b5d41c0c9794d7a3d0dbf.jpeg",
    "d": "2026-12-31T12:07:00+00:00",
    "c": [
-    "vazhlyve"
+    "vazhlyve",
+    "ekonomika"
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Росія порушила новорічне перемир’я ударом дрона по Харкову",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/war/rosija-porushila-novorichne-peremirja-udarom-drona-po-kharkovu.html",
-   "x": "Внаслідок атаки загинув чоловік.",
-   "i": "https://zn.ua/img/article/7144/67_main.webp",
-   "d": "2026-12-31T12:05:19+00:00",
-   "c": [
-    "statti"
-   ],
-   "r": [
-    "kharkiv"
    ]
   },
   {
@@ -1320,21 +1494,6 @@
    ]
   },
   {
-   "t": "Російський дрон атакував автівку у Харкові: водій загинув",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/31/8070235/",
-   "x": "У Немишлянському районі Харкова дрон типу \"Молнія\" потрапив у приватне авто. Внаслідок атаки водій загинув.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/1/a/987746/1acaf979b48697b768b916daca7210e0.jpeg",
-   "d": "2026-12-31T11:58:00+00:00",
-   "c": [
-    "holovne",
-    "vazhlyve"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
    "t": "Більше українців зможуть отримати пільги на комуналку: з 1 січня змінюються умови",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/ECONOMICS/bilshe-ukrajintsiv-zmozhut-otrimati-pilhi-na-komunalku-z-1-sichnja-zminjujutsja-umovi.html",
@@ -1394,6 +1553,28 @@
    "d": "2026-12-31T11:57:12+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "У Києві дозволили рух проспектом Європейського Союзу",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/u-kiyevi-dozvolili-ruh-prospektom-yevropeyskogo-soyuzu-829291/",
+   "x": "У Подільському районі Києва відновлюють рух транспорту проспектом Європейського Союзу – раніше там діяли обмеження через будівництво метро на Виноградар.",
+   "d": "2026-12-31T11:57:00+00:00",
+   "c": [
+    "ekonomika"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
+  {
+   "t": "Як співвласникам ЗПЕК вдалося побудувати успішний бізнес на воєнному ринку пального",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/projects/yak-spivvlasnikam-zpek-vdalosya-pobuduvati-uspishniy-biznes-na-voyennomu-rinku-palnogo-829287/",
+   "d": "2026-12-31T11:56:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -1938,6 +2119,16 @@
    ]
   },
   {
+   "t": "Чехія та Словаччина передали Україні дев’ять електровозів",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/biznes/chehiya-ta-slovachchina-peredali-ukrajini-dev-yat-elektrovoziv-829288/",
+   "x": "До України прибули дев'ять електровозів — шість із Чехії та три зі Словаччини. П'ять чеських електровозів надав уряд Чехії, ще один — приватна компанія.",
+   "d": "2026-12-31T11:23:00+00:00",
+   "c": [
+    "ekonomika"
+   ]
+  },
+  {
    "t": "Обмін 31 грудня: з полону звільнили вісьмох військових з Рівненщини",
    "s": "Суспільне",
    "u": "https://suspilne.media/rivne/1472155-obmin-31-grudna-z-polonu-zvilnili-vismoh-vijskovih-z-rivnensini/",
@@ -2259,8 +2450,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3233927.jpg?v=1798381529000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T11:04:00+00:00",
    "c": [
-    "holovne",
-    "ekonomika"
+    "ekonomika",
+    "holovne"
    ]
   },
   {
@@ -2424,17 +2615,6 @@
   {
    "t": "Двом наймолодшим повернутим з полону захисникам виповнився лише 21 рік, – Коордштаб",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/samomu-molodomu-vsego-21-god-iz-rossijskogo-plena-vernulis-eshhe-350-ukrainskih-voinov_n3236619",
-   "x": "Україна 31 грудня повернула з російського полону 350 військовослужбовців у межах масштабного обміну. Серед визволених є солдати, сержанти й матроси, а двом наймолодшим захисникам виповнився лише 21 рік.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236614.jpg?v=1798714551000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T10:58:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "Двом наймолодшим повернутим з полону захисникам виповнився лише 21 рік, – Коордштаб",
-   "s": "24 Канал",
    "u": "https://24tv.ua/naymolodshim-lishe-21-rik-polonu-rosiyi-povernulisya-shhe-350_n3236614",
    "x": "Україна 31 грудня повернула з російського полону 350 військовослужбовців у межах масштабного обміну. Серед визволених є солдати, сержанти й матроси, а двом наймолодшим захисникам виповнився лише 21 рік.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236614.jpg?v=1798714551000&w=1200&h=675&fit=cover",
@@ -2442,6 +2622,17 @@
    "c": [
     "viyna",
     "holovne"
+   ]
+  },
+  {
+   "t": "Двом наймолодшим повернутим з полону захисникам виповнився лише 21 рік, – Коордштаб",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/samomu-molodomu-vsego-21-god-iz-rossijskogo-plena-vernulis-eshhe-350-ukrainskih-voinov_n3236619",
+   "x": "Україна 31 грудня повернула з російського полону 350 військовослужбовців у межах масштабного обміну. Серед визволених є солдати, сержанти й матроси, а двом наймолодшим захисникам виповнився лише 21 рік.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236614.jpg?v=1798714551000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T10:58:00+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -2547,12 +2738,13 @@
   {
    "t": "Україна передала перших цивільних громадян Росії, – Буданов",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/ukraina-peredala-rossii-pervyh-grazhdanskih-lic-chto-izvestno_n3236611",
+   "u": "https://24tv.ua/ukrayina-peredala-pershih-tsivilnih-gromadyan-rosiyi-shho-vidomo_n3236606",
    "x": "Україна 31 грудня повернула з російського полону 350 військових. Захисники зустрінуть новий рік удома, а держава паралельно ухвалила важливе рішення щодо цивільних росіян.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236606.jpg?v=1798714158000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:52:00+00:00",
    "c": [
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -2569,13 +2761,12 @@
   {
    "t": "Україна передала перших цивільних громадян Росії, – Буданов",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ukrayina-peredala-pershih-tsivilnih-gromadyan-rosiyi-shho-vidomo_n3236606",
+   "u": "https://24tv.ua/ru/ukraina-peredala-rossii-pervyh-grazhdanskih-lic-chto-izvestno_n3236611",
    "x": "Україна 31 грудня повернула з російського полону 350 військових. Захисники зустрінуть новий рік удома, а держава паралельно ухвалила важливе рішення щодо цивільних росіян.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236606.jpg?v=1798714158000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:52:00+00:00",
    "c": [
-    "viyna",
-    "holovne"
+    "viyna"
    ]
   },
   {
@@ -2618,17 +2809,6 @@
   {
    "t": "На початку січня може відбутися новий обмін: Буданов натякнув, хто повернеться додому",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/janvare-2027-goda-mozhet-sostojatsja-novyj-obmen-plennymi-podrobnosti_n3236608",
-   "x": "Третій етап великого обміну полоненими між Україною та Росією завершився 31 грудня. Додому повернулися ще 350 українських захисників.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236588.jpg?v=1798712816000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T10:49:07+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "На початку січня може відбутися новий обмін: Буданов натякнув, хто повернеться додому",
-   "s": "24 Канал",
    "u": "https://24tv.ua/sichni-2027-mozhe-vidbutisya-noviy-obmin-polonenimi-detali-vid_n3236588",
    "x": "Третій етап великого обміну полоненими між Україною та Росією завершився 31 грудня. Додому повернулися ще 350 українських захисників.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236588.jpg?v=1798712816000&w=1200&h=675&fit=cover",
@@ -2636,6 +2816,17 @@
    "c": [
     "viyna",
     "holovne"
+   ]
+  },
+  {
+   "t": "На початку січня може відбутися новий обмін: Буданов натякнув, хто повернеться додому",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/janvare-2027-goda-mozhet-sostojatsja-novyj-obmen-plennymi-podrobnosti_n3236608",
+   "x": "Третій етап великого обміну полоненими між Україною та Росією завершився 31 грудня. Додому повернулися ще 350 українських захисників.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236588.jpg?v=1798712816000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T10:49:07+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -2816,12 +3007,13 @@
   {
    "t": "\"Є оборонці Маріуполя\": в Україну в межах четвертого етапу обміну повернулися 350 воїнів",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/v-ukrainu-vernulis-eshhe-350-voennosluzhashhih-sostojalsja-chetvertyj-jetap-bolshogo-obmena_n3236595",
+   "u": "https://24tv.ua/ukrayinu-povernulisya-shhe-350-viyskovih-vidbuvsya-chetvertiy_n3236592",
    "x": "31 грудня в Україну повернулися 350 військовослужбовців Збройних Сил та Національної гвардії. Серед визволених у межах четвертого етапу великого обміну є оборонці Маріуполя, наймолодшим захисникам виповнився лише 21 рік.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236592.jpg?v=1798713109000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:35:46+00:00",
    "c": [
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "donetsk"
@@ -2830,13 +3022,12 @@
   {
    "t": "\"Є оборонці Маріуполя\": в Україну в межах четвертого етапу обміну повернулися 350 воїнів",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ukrayinu-povernulisya-shhe-350-viyskovih-vidbuvsya-chetvertiy_n3236592",
+   "u": "https://24tv.ua/ru/v-ukrainu-vernulis-eshhe-350-voennosluzhashhih-sostojalsja-chetvertyj-jetap-bolshogo-obmena_n3236595",
    "x": "31 грудня в Україну повернулися 350 військовослужбовців Збройних Сил та Національної гвардії. Серед визволених у межах четвертого етапу великого обміну є оборонці Маріуполя, наймолодшим захисникам виповнився лише 21 рік.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236592.jpg?v=1798713109000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:35:46+00:00",
    "c": [
-    "viyna",
-    "holovne"
+    "viyna"
    ],
    "r": [
     "donetsk"
@@ -3140,12 +3331,13 @@
   {
    "t": "Давай поділимо світ: Олещук про цинічну гру Кремля і Китаю навколо виборів на Заході",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/vlijanie-sobytij-ssha-evrope-kitae-vojnu-ukraine-petr-olejshhuk_n3236579",
+   "u": "https://24tv.ua/vpliv-podiy-ssha-yevropi-kitayi-viynu-ukrayini-petro-oleishhuk_n3236570",
    "x": "Політичні зміни у країнах-партнерах та загострення ситуації в інших регіонах світу суттєво позначаються на геополітичній підтримці України. Виникають нові виклики, однак не всі фактори однаково визначають наближення…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236570.jpg?v=1798711859000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:20:00+00:00",
    "c": [
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -3161,13 +3353,12 @@
   {
    "t": "Давай поділимо світ: Олещук про цинічну гру Кремля і Китаю навколо виборів на Заході",
    "s": "24 Канал",
-   "u": "https://24tv.ua/vpliv-podiy-ssha-yevropi-kitayi-viynu-ukrayini-petro-oleishhuk_n3236570",
+   "u": "https://24tv.ua/ru/vlijanie-sobytij-ssha-evrope-kitae-vojnu-ukraine-petr-olejshhuk_n3236579",
    "x": "Політичні зміни у країнах-партнерах та загострення ситуації в інших регіонах світу суттєво позначаються на геополітичній підтримці України. Виникають нові виклики, однак не всі фактори однаково визначають наближення…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236570.jpg?v=1798711859000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:20:00+00:00",
    "c": [
-    "viyna",
-    "holovne"
+    "viyna"
    ]
   },
   {
@@ -3280,12 +3471,13 @@
   {
    "t": "Росія посилила обстріли Запоріжжя: яка ситуація у самому місті й області",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/rossijane-zajavljajut-chto-podoshli-k-zaporozhju-kakova-voennaja_n3223290",
+   "u": "https://24tv.ua/rosiyani-zayavlyayut-shho-pidiyshli-do-zaporizhzhya-yaka-voyenna_n3223284",
    "x": "Російське командування поширило неправдиві заяви про захоплення Оріхова та вихід до меж Запоріжжя. В ОВА та Генштабі ЗСУ офіційно спростували ці твердження, наголосивши, що українські військові міцно тримають оборону.",
    "i": "https://24tv.ua/resources/photos/news/202612/3223284.jpg?v=1796833992000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:15:00+00:00",
    "c": [
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "zaporizhzhia"
@@ -3294,13 +3486,12 @@
   {
    "t": "Росія посилила обстріли Запоріжжя: яка ситуація у самому місті й області",
    "s": "24 Канал",
-   "u": "https://24tv.ua/rosiyani-zayavlyayut-shho-pidiyshli-do-zaporizhzhya-yaka-voyenna_n3223284",
+   "u": "https://24tv.ua/ru/rossijane-zajavljajut-chto-podoshli-k-zaporozhju-kakova-voennaja_n3223290",
    "x": "Російське командування поширило неправдиві заяви про захоплення Оріхова та вихід до меж Запоріжжя. В ОВА та Генштабі ЗСУ офіційно спростували ці твердження, наголосивши, що українські військові міцно тримають оборону.",
    "i": "https://24tv.ua/resources/photos/news/202612/3223284.jpg?v=1796833992000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:15:00+00:00",
    "c": [
-    "viyna",
-    "holovne"
+    "viyna"
    ],
    "r": [
     "zaporizhzhia"
@@ -3610,12 +3801,13 @@
   {
    "t": "Сьогодні відбувається ще один обмін полоненими: останні новини",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/masshtabnyj-obmen-plennymi-16-dekabrja-2026-zajavlenija-sobytija_n3227330",
+   "u": "https://24tv.ua/masshtabniy-obmin-polonenimi-16-grudnya-2026-zayavi-podiyi-skilki_n3227303",
    "x": "У грудні Україна та Росія проводять масштабний обмін полоненими. Під час перших етапів додому повернулася більш як 1 тисяча українських захисників. 30 – 31 грудня відбувається ще один обмін.",
    "i": "https://24tv.ua/resources/photos/news/202612/3227303.jpg?v=1798714464000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:03:00+00:00",
    "c": [
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -3633,13 +3825,12 @@
   {
    "t": "Сьогодні відбувається ще один обмін полоненими: останні новини",
    "s": "24 Канал",
-   "u": "https://24tv.ua/masshtabniy-obmin-polonenimi-16-grudnya-2026-zayavi-podiyi-skilki_n3227303",
+   "u": "https://24tv.ua/ru/masshtabnyj-obmen-plennymi-16-dekabrja-2026-zajavlenija-sobytija_n3227330",
    "x": "У грудні Україна та Росія проводять масштабний обмін полоненими. Під час перших етапів додому повернулася більш як 1 тисяча українських захисників. 30 – 31 грудня відбувається ще один обмін.",
    "i": "https://24tv.ua/resources/photos/news/202612/3227303.jpg?v=1798714464000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:03:00+00:00",
    "c": [
-    "viyna",
-    "holovne"
+    "viyna"
    ]
   },
   {
@@ -3693,12 +3884,14 @@
   {
    "t": "\"Це може стати переломним моментом\": полковник Британії відповів, що Україна готує для Росії та чого боїться Кремль",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/ukrainskaja-ballistika-izvinenija-putina-novye-plany-trampa-chto_n3236490",
+   "u": "https://24tv.ua/geopolitics/ukrayinska-balistika-vibachennya-putina-novi-plani-trampa-shho_n3236472",
    "x": "Росія дедалі частіше стикається з наслідками війни, яку сама розв'язала, а Україна отримує можливості завдавати ударів по ворогу зброєю власного виробництва. Водночас Кремль не відмовляється від тиску на НАТО, а…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236472.jpg?v=1798706469000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:00:00+00:00",
    "c": [
-    "viyna"
+    "viyna",
+    "vazhlyve",
+    "holovne"
    ]
   },
   {
@@ -3714,14 +3907,12 @@
   {
    "t": "\"Це може стати переломним моментом\": полковник Британії відповів, що Україна готує для Росії та чого боїться Кремль",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ukrayinska-balistika-vibachennya-putina-novi-plani-trampa-shho_n3236472",
+   "u": "https://24tv.ua/geopolitics/ru/ukrainskaja-ballistika-izvinenija-putina-novye-plany-trampa-chto_n3236490",
    "x": "Росія дедалі частіше стикається з наслідками війни, яку сама розв'язала, а Україна отримує можливості завдавати ударів по ворогу зброєю власного виробництва. Водночас Кремль не відмовляється від тиску на НАТО, а…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236472.jpg?v=1798706469000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:00:00+00:00",
    "c": [
-    "viyna",
-    "vazhlyve",
-    "holovne"
+    "viyna"
    ]
   },
   {
@@ -3824,12 +4015,13 @@
   {
    "t": "Були непотрібними з часів Другої світової: Росія відновлює аеродром біля Естонії під ударні БпЛА",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/rossija-vosstanavlivaet-ajerodromy-vblizi-jestonii-dlja-udarnyh-dronov-zajavlenie-minoborony-jestonii_n3236560",
+   "u": "https://24tv.ua/rosiya-vidnovlyuye-aerodromi-bilya-estoniyi-dlya-udarnih-droniv_n3236546",
    "x": "Росія почала відновлювати аеродроми часів Другої світової війни поблизу кордону з Естонією. Ворогу може знадобитися менше ніж місяць, щоб розгорнути там базу для ударних безпілотників.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236546.jpg?v=1798710947000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T09:56:00+00:00",
    "c": [
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -3851,13 +4043,12 @@
   {
    "t": "Були непотрібними з часів Другої світової: Росія відновлює аеродром біля Естонії під ударні БпЛА",
    "s": "24 Канал",
-   "u": "https://24tv.ua/rosiya-vidnovlyuye-aerodromi-bilya-estoniyi-dlya-udarnih-droniv_n3236546",
+   "u": "https://24tv.ua/ru/rossija-vosstanavlivaet-ajerodromy-vblizi-jestonii-dlja-udarnyh-dronov-zajavlenie-minoborony-jestonii_n3236560",
    "x": "Росія почала відновлювати аеродроми часів Другої світової війни поблизу кордону з Естонією. Ворогу може знадобитися менше ніж місяць, щоб розгорнути там базу для ударних безпілотників.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236546.jpg?v=1798710947000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T09:56:00+00:00",
    "c": [
-    "viyna",
-    "holovne"
+    "viyna"
    ]
   },
   {
@@ -3903,12 +4094,13 @@
   {
    "t": "Росія посилює атаки перед перемир'ям: в ISW пояснили, якої мети хоче досягти Кремль",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/ataka-rossii-pered-peremiriem-v-isw-objasnili-cel-massirovannyh-udarov_n3236550",
+   "u": "https://24tv.ua/ataka-rosiyi-pered-peremiryam-isw-poyasnili-metu-masovanih-udariv_n3236542",
    "x": "Росія використовує масовані ракетні та дронові атаки, щоб позбавити українців можливості нормально жити навіть під час святкових перемир'їв. Таким чином Кремль намагається змусити Україну капітулювати та погодитися на…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236542.jpg?v=1798710437000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T09:53:00+00:00",
    "c": [
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -3929,13 +4121,12 @@
   {
    "t": "Росія посилює атаки перед перемир'ям: в ISW пояснили, якої мети хоче досягти Кремль",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ataka-rosiyi-pered-peremiryam-isw-poyasnili-metu-masovanih-udariv_n3236542",
+   "u": "https://24tv.ua/ru/ataka-rossii-pered-peremiriem-v-isw-objasnili-cel-massirovannyh-udarov_n3236550",
    "x": "Росія використовує масовані ракетні та дронові атаки, щоб позбавити українців можливості нормально жити навіть під час святкових перемир'їв. Таким чином Кремль намагається змусити Україну капітулювати та погодитися на…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236542.jpg?v=1798710437000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T09:53:00+00:00",
    "c": [
-    "viyna",
-    "holovne"
+    "viyna"
    ]
   },
   {
@@ -4129,17 +4320,6 @@
   {
    "t": "На війні загинув дзюдоїст Олексій Бабенко: був чемпіоном України та став на захист Батьківщини",
    "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/ru/aleksej-babenko-titulovannyj-dzjudoist-pogib-na-vojne-protiv-rossii_n3236537",
-   "x": "На війні загинув майстер спорту України з дзюдо Олексій Бабенко. Захисник віддав життя у боротьбі з російськими окупантами 23 грудня.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236528.jpg?v=1798709644000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T09:42:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "На війні загинув дзюдоїст Олексій Бабенко: був чемпіоном України та став на захист Батьківщини",
-   "s": "24 Канал",
    "u": "https://sportnews.24tv.ua/oleksiy-babenko-viyni-proti-rosiyi-zaginuv-titulovaniy-dzyudoyist_n3236528",
    "x": "На війні загинув майстер спорту України з дзюдо Олексій Бабенко. Захисник віддав життя у боротьбі з російськими окупантами 23 грудня.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236528.jpg?v=1798709644000&w=1200&h=675&fit=cover",
@@ -4147,6 +4327,17 @@
    "c": [
     "viyna",
     "holovne"
+   ]
+  },
+  {
+   "t": "На війні загинув дзюдоїст Олексій Бабенко: був чемпіоном України та став на захист Батьківщини",
+   "s": "24 Канал",
+   "u": "https://sportnews.24tv.ua/ru/aleksej-babenko-titulovannyj-dzjudoist-pogib-na-vojne-protiv-rossii_n3236537",
+   "x": "На війні загинув майстер спорту України з дзюдо Олексій Бабенко. Захисник віддав життя у боротьбі з російськими окупантами 23 грудня.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236528.jpg?v=1798709644000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T09:42:00+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -4265,17 +4456,6 @@
   {
    "t": "Путін вагається в муках: Романенко про масштабування ракет України та провали ворога",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/ukrainskaja-ballistika-problemy-mobilizacii-rossii-romanenko_n3236524",
-   "x": "Бойові дії потребують від сторін постійного пошуку ресурсів та нових рішень. Поки агресор намагається поповнити армію та приховати наслідки ударів по своїй території, Україна нарощує власний оборонний потенціал.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236522.jpg?v=1798709165000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T09:33:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "Путін вагається в муках: Романенко про масштабування ракет України та провали ворога",
-   "s": "24 Канал",
    "u": "https://24tv.ua/ukrayinska-balistika-problemi-mobilizatsiyi-rosiyi-romanenko_n3236522",
    "x": "Бойові дії потребують від сторін постійного пошуку ресурсів та нових рішень. Поки агресор намагається поповнити армію та приховати наслідки ударів по своїй території, Україна нарощує власний оборонний потенціал.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236522.jpg?v=1798709165000&w=1200&h=675&fit=cover",
@@ -4283,6 +4463,17 @@
    "c": [
     "viyna",
     "holovne"
+   ]
+  },
+  {
+   "t": "Путін вагається в муках: Романенко про масштабування ракет України та провали ворога",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/ukrainskaja-ballistika-problemy-mobilizacii-rossii-romanenko_n3236524",
+   "x": "Бойові дії потребують від сторін постійного пошуку ресурсів та нових рішень. Поки агресор намагається поповнити армію та приховати наслідки ударів по своїй території, Україна нарощує власний оборонний потенціал.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236522.jpg?v=1798709165000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T09:33:00+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -4463,17 +4654,6 @@
    ]
   },
   {
-   "t": "Мерц у новорічному зверненні: війна в Україні відчувається й у Німеччині",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/31/7253099/",
-   "x": "Канцлер Німеччини Фрідріх Мерц у новорічному зверненні закличе німців проявити єдність і терпіння з огляду на ситуацію в країні та світі.",
-   "i": "https://img.eurointegration.com.ua/images/doc/5/6/569c774-merz-neujahrsansprache.jpg",
-   "d": "2026-12-31T09:28:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
    "t": "3 учні на 1 вчителя і відсутність ліцензії: перевірять київський ліцей, директор якого побив пішохода",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/kijivskiy-licey-direktor-yakogo-pobiv-pishohoda-pereviryat-320089/",
@@ -4484,14 +4664,14 @@
    ]
   },
   {
-   "t": "Мирні переговори щодо війни в Україні: що зараз відомо",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/mirnye-peregovory-mezhdu-ukrainoj-rossiej-poslednie-zajavlenija_n3170728",
-   "x": "У листопаді заплановані тристоронні переговори України, Росії та США. Крім того, можуть відбутися зустрічі Путіна та Трампа. На цьому тлі з'являються нові заяви та інформація зі ЗМІ щодо війни в Україні.",
-   "i": "https://24tv.ua/resources/photos/news/202610/3170603.jpg?v=1793361690000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T09:25:00+00:00",
+   "t": "Мерц у новорічному зверненні: війна в Україні відчувається й у Німеччині",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/31/7253099/",
+   "x": "Канцлер Німеччини Фрідріх Мерц у новорічному зверненні закличе німців проявити єдність і терпіння з огляду на ситуацію в країні та світі.",
+   "i": "https://img.eurointegration.com.ua/images/doc/5/6/569c774-merz-neujahrsansprache.jpg",
+   "d": "2026-12-31T09:28:00+00:00",
    "c": [
-    "viyna"
+    "polityka"
    ]
   },
   {
@@ -4504,6 +4684,17 @@
    "c": [
     "viyna",
     "holovne"
+   ]
+  },
+  {
+   "t": "Мирні переговори щодо війни в Україні: що зараз відомо",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/mirnye-peregovory-mezhdu-ukrainoj-rossiej-poslednie-zajavlenija_n3170728",
+   "x": "У листопаді заплановані тристоронні переговори України, Росії та США. Крім того, можуть відбутися зустрічі Путіна та Трампа. На цьому тлі з'являються нові заяви та інформація зі ЗМІ щодо війни в Україні.",
+   "i": "https://24tv.ua/resources/photos/news/202610/3170603.jpg?v=1793361690000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T09:25:00+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -4584,17 +4775,6 @@
   {
    "t": "ЗСУ повернули понад 1200 квадратних кілометрів території у 2026 році, – Драпатий",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/v-2026-godu-vsu-osvobodili-bolee-1200-kvadratnyh-kilometrov-kakie-operacii-izmenili-situaciju-na-fronte_n3236505",
-   "x": "За підсумками 2026 року українські Сили оборони повернули під контроль більше територій, ніж за три попередні роки. Також вдалося завдати Росії значних втрат, зокрема уразити об'єкти нафтової промисловості та…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236495.jpg?v=1798707887000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T09:17:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "ЗСУ повернули понад 1200 квадратних кілометрів території у 2026 році, – Драпатий",
-   "s": "24 Канал",
    "u": "https://24tv.ua/zsu-zvilnili-ponad-1200-kvadratnih-kilometriv-2026-rotsi-yaki_n3236495",
    "x": "За підсумками 2026 року українські Сили оборони повернули під контроль більше територій, ніж за три попередні роки. Також вдалося завдати Росії значних втрат, зокрема уразити об'єкти нафтової промисловості та…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236495.jpg?v=1798707887000&w=1200&h=675&fit=cover",
@@ -4612,6 +4792,17 @@
    "d": "2026-12-31T09:17:00+00:00",
    "c": [
     "ekonomika"
+   ]
+  },
+  {
+   "t": "ЗСУ повернули понад 1200 квадратних кілометрів території у 2026 році, – Драпатий",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/v-2026-godu-vsu-osvobodili-bolee-1200-kvadratnyh-kilometrov-kakie-operacii-izmenili-situaciju-na-fronte_n3236505",
+   "x": "За підсумками 2026 року українські Сили оборони повернули під контроль більше територій, ніж за три попередні роки. Також вдалося завдати Росії значних втрат, зокрема уразити об'єкти нафтової промисловості та…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236495.jpg?v=1798707887000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T09:17:00+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -4679,12 +4870,13 @@
   {
    "t": "\"Зливав\" маршрути дронів у тил Росії: у бригаді \"Ахіллес\" викрили офіцера-крота",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/sbu-zaderzhala-informatora-rf-v-brigade-ahill-oficer-peredaval-marshruty-dronov_n3236507",
+   "u": "https://24tv.ua/sbu-zatrimala-informatora-rf-brigadi-ahilles-ofitser-zdavav-marshruti_n3236502",
    "x": "Військова контррозвідка СБУ викрила офіцера розвідки 429-ї окремої бригади безпілотних систем \"Ахіллес\", який працював на ворога. Зловмисник передавав спецслужбам Росії дані про маршрути українських дронів і позиції…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236502.jpg?v=1798708353000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T09:15:00+00:00",
    "c": [
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -4702,13 +4894,12 @@
   {
    "t": "\"Зливав\" маршрути дронів у тил Росії: у бригаді \"Ахіллес\" викрили офіцера-крота",
    "s": "24 Канал",
-   "u": "https://24tv.ua/sbu-zatrimala-informatora-rf-brigadi-ahilles-ofitser-zdavav-marshruti_n3236502",
+   "u": "https://24tv.ua/ru/sbu-zaderzhala-informatora-rf-v-brigade-ahill-oficer-peredaval-marshruty-dronov_n3236507",
    "x": "Військова контррозвідка СБУ викрила офіцера розвідки 429-ї окремої бригади безпілотних систем \"Ахіллес\", який працював на ворога. Зловмисник передавав спецслужбам Росії дані про маршрути українських дронів і позиції…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236502.jpg?v=1798708353000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T09:15:00+00:00",
    "c": [
-    "viyna",
-    "holovne"
+    "viyna"
    ]
   },
   {
@@ -4761,17 +4952,6 @@
   {
    "t": "В Україні триває новорічне перемир'я: чи є порушення з боку Росії",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/peremirie-ukraine-novyj-god-rozhdestvo-2026-2027-chto-govorjat_n3224919",
-   "x": "Президент США Дональд Трамп 11 грудня повідомив, що господар Кремля Володимир Путін під час телефонної розмови погодився на припинення вогню на новорічні й різдвяні свята. Згодом Володимир Зеленський підтримав цю…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224909.jpg?v=1798669049000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T09:10:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "В Україні триває новорічне перемир'я: чи є порушення з боку Росії",
-   "s": "24 Канал",
    "u": "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909",
    "x": "Президент США Дональд Трамп 11 грудня повідомив, що господар Кремля Володимир Путін під час телефонної розмови погодився на припинення вогню на новорічні й різдвяні свята. Згодом Володимир Зеленський підтримав цю…",
    "i": "https://24tv.ua/resources/photos/news/202612/3224909.jpg?v=1798669049000&w=1200&h=675&fit=cover",
@@ -4779,6 +4959,17 @@
    "c": [
     "viyna",
     "holovne"
+   ]
+  },
+  {
+   "t": "В Україні триває новорічне перемир'я: чи є порушення з боку Росії",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/peremirie-ukraine-novyj-god-rozhdestvo-2026-2027-chto-govorjat_n3224919",
+   "x": "Президент США Дональд Трамп 11 грудня повідомив, що господар Кремля Володимир Путін під час телефонної розмови погодився на припинення вогню на новорічні й різдвяні свята. Згодом Володимир Зеленський підтримав цю…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3224909.jpg?v=1798669049000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T09:10:00+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -4824,17 +5015,6 @@
   {
    "t": "Кремль затягує мирні переговори: Арахамія розкрив задум Росії",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/arahamija-objasnil-pochemu-kreml-mozhet-zatjagivat-peregovory_n3236498",
-   "x": "Росія може затягувати мирні переговори до завершення президентських виборів у Франції. На думку Давида Арахамії, Москва сподівається на прихід нового французького лідера з поглядами Віктора Орбана.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236486.jpg?v=1798707921000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T09:05:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "Кремль затягує мирні переговори: Арахамія розкрив задум Росії",
-   "s": "24 Канал",
    "u": "https://24tv.ua/arahamiya-poyasniv-chomu-kreml-mozhe-zatyaguvati-peregovori_n3236486",
    "x": "Росія може затягувати мирні переговори до завершення президентських виборів у Франції. На думку Давида Арахамії, Москва сподівається на прихід нового французького лідера з поглядами Віктора Орбана.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236486.jpg?v=1798707921000&w=1200&h=675&fit=cover",
@@ -4842,6 +5022,17 @@
    "c": [
     "viyna",
     "holovne"
+   ]
+  },
+  {
+   "t": "Кремль затягує мирні переговори: Арахамія розкрив задум Росії",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/arahamija-objasnil-pochemu-kreml-mozhet-zatjagivat-peregovory_n3236498",
+   "x": "Росія може затягувати мирні переговори до завершення президентських виборів у Франції. На думку Давида Арахамії, Москва сподівається на прихід нового французького лідера з поглядами Віктора Орбана.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236486.jpg?v=1798707921000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T09:05:00+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -5001,22 +5192,10 @@
    "t": "Президент Куби обіцяє ніколи \"не ставати на коліна\" перед США",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/31/8070212/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/0/4086c21-ha2iwbvbeaiafdp.jpg",
    "d": "2026-12-31T09:00:00+00:00",
    "c": [
     "holovne",
     "polityka"
-   ]
-  },
-  {
-   "t": "Скандали 2026 року в Україні: Єрмак, Тимошенко, Кім та історії, що підірвали соцмережі",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/gromkie-skandaly-2026-goda-ukraine-politika-korrupcija-socialnye_n3236452",
-   "x": "Гучні заяви посадовців, суперечки навколо відомих компаній, конфлікти з ветеранами та історії, які за лічені години ставали вірусними в соцмережах, – упродовж 2026 року українці не раз опинялися в центрі суспільних…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235791.jpg?v=1798624523000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T09:00:00+00:00",
-   "c": [
-    "viyna"
    ]
   },
   {
@@ -5030,6 +5209,17 @@
     "viyna",
     "holovne",
     "vazhlyve"
+   ]
+  },
+  {
+   "t": "Скандали 2026 року в Україні: Єрмак, Тимошенко, Кім та історії, що підірвали соцмережі",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/gromkie-skandaly-2026-goda-ukraine-politika-korrupcija-socialnye_n3236452",
+   "x": "Гучні заяви посадовців, суперечки навколо відомих компаній, конфлікти з ветеранами та історії, які за лічені години ставали вірусними в соцмережах, – упродовж 2026 року українці не раз опинялися в центрі суспільних…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235791.jpg?v=1798624523000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T09:00:00+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -6567,7 +6757,7 @@
   {
    "t": "\"Без Європи не буде миру\": Арахамія повідомив про план долучити ЄС до переговорів у 2027 році",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/arahamija-zajavil-o-privlechenii-es-k-peregovoram-v-2027-godu-podrobnosti_n3236395",
+   "u": "https://24tv.ua/arahamiya-zayaviv-pro-zaluchennya-yes-do-peregovoriv-2027-rotsi_n3236392",
    "x": "Україна розраховує залучити європейських партнерів до багатосторонніх мирних переговорів у першому кварталі 2027 року. До спільних зустрічей зі США, Україною та Росією прагнуть офіційно долучити вісім представників…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236392.jpg?v=1798701803000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T07:24:18+00:00",
@@ -6579,7 +6769,7 @@
   {
    "t": "\"Без Європи не буде миру\": Арахамія повідомив про план долучити ЄС до переговорів у 2027 році",
    "s": "24 Канал",
-   "u": "https://24tv.ua/arahamiya-zayaviv-pro-zaluchennya-yes-do-peregovoriv-2027-rotsi_n3236392",
+   "u": "https://24tv.ua/ru/arahamija-zajavil-o-privlechenii-es-k-peregovoram-v-2027-godu-podrobnosti_n3236395",
    "x": "Україна розраховує залучити європейських партнерів до багатосторонніх мирних переговорів у першому кварталі 2027 року. До спільних зустрічей зі США, Україною та Росією прагнуть офіційно долучити вісім представників…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236392.jpg?v=1798701803000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T07:24:18+00:00",
@@ -7174,7 +7364,7 @@
   {
    "t": "Мерц у новорічному зверненні пояснив, чому Німеччина продовжує допомагати Україні",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/merc-ob-ukraine-pochemu-germanija-prodolzhit-okazyvat-pomoshh-i-chto-on-skazal-o-rossii_n3236376",
+   "u": "https://24tv.ua/merts-pro-ukrayinu-chomu-nimechchina-prodovzhit-dopomogu-shho_n3236371",
    "x": "Канцлер Німеччини Фрідріх Мерц заявив, що наслідки російської війни проти України німці відчувають уже тривалий час. Він наголосив, що Берлін робить усе можливе для якнайшвидшого завершення війни та збереження…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236371.jpg?v=1798698258000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T06:43:00+00:00",
@@ -7186,7 +7376,7 @@
   {
    "t": "Мерц у новорічному зверненні пояснив, чому Німеччина продовжує допомагати Україні",
    "s": "24 Канал",
-   "u": "https://24tv.ua/merts-pro-ukrayinu-chomu-nimechchina-prodovzhit-dopomogu-shho_n3236371",
+   "u": "https://24tv.ua/ru/merc-ob-ukraine-pochemu-germanija-prodolzhit-okazyvat-pomoshh-i-chto-on-skazal-o-rossii_n3236376",
    "x": "Канцлер Німеччини Фрідріх Мерц заявив, що наслідки російської війни проти України німці відчувають уже тривалий час. Він наголосив, що Берлін робить усе можливе для якнайшвидшого завершення війни та збереження…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236371.jpg?v=1798698258000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T06:43:00+00:00",
@@ -7814,7 +8004,7 @@
   {
    "t": "У Європі покажуть новорічний концерт з російським диригентом: хто бойкотуватиме трансляцію",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/strany-baltii-bojkotirujut-novogodnij-koncert-v-vene-iz-za-dirizhera-iz-rossii_n3236364",
+   "u": "https://24tv.ua/krayini-baltiyi-boykotuyut-novorichniy-kontsert-vidni-cherez_n3236363",
    "x": "Мовники Латвії, Литви та Естонії відмовилися транслювати традиційний концерт Віденської філармонії 1 січня. Країни оголосили бойкот на знак солідарності з Україною через участь російського диригента Тугана Сохієва.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236363.jpg?v=1798696139000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T05:52:48+00:00",
@@ -7826,7 +8016,7 @@
   {
    "t": "У Європі покажуть новорічний концерт з російським диригентом: хто бойкотуватиме трансляцію",
    "s": "24 Канал",
-   "u": "https://24tv.ua/krayini-baltiyi-boykotuyut-novorichniy-kontsert-vidni-cherez_n3236363",
+   "u": "https://24tv.ua/ru/strany-baltii-bojkotirujut-novogodnij-koncert-v-vene-iz-za-dirizhera-iz-rossii_n3236364",
    "x": "Мовники Латвії, Литви та Естонії відмовилися транслювати традиційний концерт Віденської філармонії 1 січня. Країни оголосили бойкот на знак солідарності з Україною через участь російського диригента Тугана Сохієва.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236363.jpg?v=1798696139000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T05:52:48+00:00",
@@ -8317,9 +8507,9 @@
    ]
   },
   {
-   "t": "Стартував другий день обміну: перший борт із українськими полоненими приземлився у Гомелі",
+   "t": "Стартував другий день обміну: перший борт з українськими полоненими приземлився у Гомелі",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/v-gomel-pribyl-samolet-dlja-vtorogo-dnja-bolshogo-obmena-plennymi-350-na-350_n3236356",
+   "u": "https://24tv.ua/do-gomelya-pribuv-litak-dlya-drugogo-dnya-velikogo-obminu-polonenimi_n3236355",
    "x": "Вранці 31 грудня стартував другий день масштабного передноворічного обміну військовополоненими між Україною та Росією. До аеропорту білоруського Гомеля прибув перший борт з українськими захисниками.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236355.jpg?v=1798692367000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T04:46:00+00:00",
@@ -8342,7 +8532,7 @@
   {
    "t": "Стартував другий день обміну: перший борт із українськими полоненими приземлився у Гомелі",
    "s": "24 Канал",
-   "u": "https://24tv.ua/do-gomelya-pribuv-litak-dlya-drugogo-dnya-velikogo-obminu-polonenimi_n3236355",
+   "u": "https://24tv.ua/ru/v-gomel-pribyl-samolet-dlja-vtorogo-dnja-bolshogo-obmena-plennymi-350-na-350_n3236356",
    "x": "Вранці 31 грудня стартував другий день масштабного передноворічного обміну військовополоненими між Україною та Росією. До аеропорту білоруського Гомеля прибув перший борт з українськими захисниками.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236355.jpg?v=1798692367000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T04:46:00+00:00",
@@ -8410,7 +8600,7 @@
   {
    "t": "Серед втрат – літак: скільки росіян ліквідували Сили оборони станом на останній день 2026 року",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/poteri-rossii-v-vojne-po-sostojaniju-na-31-dekabrja-2026-goda-chto-govorjat-v-genshtabe_n3236354",
+   "u": "https://24tv.ua/vtrati-rosiyi-viyni-stanom-31-grudnya-2026-shho-kazhut-genshtabi_n3236351",
    "x": "Протистояння на фронті російсько-української війни триває. Втрати країни-агресорки продовжують зростати.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236351.jpg?v=1798690221000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T04:36:00+00:00",
@@ -8422,7 +8612,7 @@
   {
    "t": "Серед втрат – літак: скільки росіян ліквідували Сили оборони станом на останній день 2026 року",
    "s": "24 Канал",
-   "u": "https://24tv.ua/vtrati-rosiyi-viyni-stanom-31-grudnya-2026-shho-kazhut-genshtabi_n3236351",
+   "u": "https://24tv.ua/ru/poteri-rossii-v-vojne-po-sostojaniju-na-31-dekabrja-2026-goda-chto-govorjat-v-genshtabe_n3236354",
    "x": "Протистояння на фронті російсько-української війни триває. Втрати країни-агресорки продовжують зростати.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236351.jpg?v=1798690221000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T04:36:00+00:00",
@@ -8705,12 +8895,13 @@
   {
    "t": "300 тисяч росіян можуть опинитися в котлі: Світан назвав сценарій звільнення Криму",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/osvobozhdenie-kryma-2027-godu-svitan-ob-okruzhenii-rossijan_n3236318",
+   "u": "https://24tv.ua/zvilnennya-krimu-2027-rotsi-svitan-pro-otochennya-rosiyan_n3236315",
    "x": "Українські удари по російській логістиці на окупованому півдні можуть створити передумови для звільнення Криму у 2027 році. Для цього необхідно остаточно порушити сполучення через Кримський міст і розсікти сухопутний…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236315.jpg?v=1798664207000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T03:02:00+00:00",
    "c": [
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "crimea"
@@ -8719,13 +8910,12 @@
   {
    "t": "300 тисяч росіян можуть опинитися в котлі: Світан назвав сценарій звільнення Криму",
    "s": "24 Канал",
-   "u": "https://24tv.ua/zvilnennya-krimu-2027-rotsi-svitan-pro-otochennya-rosiyan_n3236315",
+   "u": "https://24tv.ua/ru/osvobozhdenie-kryma-2027-godu-svitan-ob-okruzhenii-rossijan_n3236318",
    "x": "Українські удари по російській логістиці на окупованому півдні можуть створити передумови для звільнення Криму у 2027 році. Для цього необхідно остаточно порушити сполучення через Кримський міст і розсікти сухопутний…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236315.jpg?v=1798664207000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T03:02:00+00:00",
    "c": [
-    "viyna",
-    "holovne"
+    "viyna"
    ],
    "r": [
     "crimea"
@@ -8756,17 +8946,6 @@
   {
    "t": "Путін ризикує втратити головне: який переломний момент може відбутись у 2027 році",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/deokkupacija-kryma-vozmozhna-li-ona-v-2027-godu_n3235738",
-   "x": "Подальший розвиток бойових дій здатний перекреслити єдиний стратегічний здобуток Кремля від початку повномасштабного вторгнення в Україну. Посилення українських спроможностей завдавати ударів углиб території ворога…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235723.jpg?v=1798620553000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T02:49:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "Путін ризикує втратити головне: який переломний момент може відбутись у 2027 році",
-   "s": "24 Канал",
    "u": "https://24tv.ua/deokupatsiya-krimu-mozhliva-vona-2027-rotsi_n3235723",
    "x": "Подальший розвиток бойових дій здатний перекреслити єдиний стратегічний здобуток Кремля від початку повномасштабного вторгнення в Україну. Посилення українських спроможностей завдавати ударів углиб території ворога…",
    "i": "https://24tv.ua/resources/photos/news/202612/3235723.jpg?v=1798620553000&w=1200&h=675&fit=cover",
@@ -8774,6 +8953,17 @@
    "c": [
     "viyna",
     "holovne"
+   ]
+  },
+  {
+   "t": "Путін ризикує втратити головне: який переломний момент може відбутись у 2027 році",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/deokkupacija-kryma-vozmozhna-li-ona-v-2027-godu_n3235738",
+   "x": "Подальший розвиток бойових дій здатний перекреслити єдиний стратегічний здобуток Кремля від початку повномасштабного вторгнення в Україну. Посилення українських спроможностей завдавати ударів углиб території ворога…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235723.jpg?v=1798620553000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T02:49:00+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -8900,12 +9090,13 @@
   {
    "t": "Морпіхи вдруге евакуювали людину дроном з окупованих Олешок: що відомо про порятунок",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/morpehi-vtoroj-raz-jevakuirovali-cheloveka-pomoshhju-drona-iz_n3236342",
+   "u": "https://24tv.ua/morpihi-vdruge-evakuyuvali-lyudinu-dronom-oleshok-shho-vidomo_n3235793",
    "x": "Українські морські піхотинці вдруге евакуювали людину за допомогою безпілотника з тимчасово окупованих Олешків на Херсонщині. Цього разу військові врятували цивільного чоловіка, який тривалий час перебував в окупації.",
    "i": "https://24tv.ua/resources/photos/news/202612/3235793.jpg?v=1798625575000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T00:37:00+00:00",
    "c": [
-    "viyna"
+    "viyna",
+    "holovne"
    ],
    "r": [
     "kherson"
@@ -8914,13 +9105,12 @@
   {
    "t": "Морпіхи вдруге евакуювали людину дроном з окупованих Олешок: що відомо про порятунок",
    "s": "24 Канал",
-   "u": "https://24tv.ua/morpihi-vdruge-evakuyuvali-lyudinu-dronom-oleshok-shho-vidomo_n3235793",
+   "u": "https://24tv.ua/ru/morpehi-vtoroj-raz-jevakuirovali-cheloveka-pomoshhju-drona-iz_n3236342",
    "x": "Українські морські піхотинці вдруге евакуювали людину за допомогою безпілотника з тимчасово окупованих Олешків на Херсонщині. Цього разу військові врятували цивільного чоловіка, який тривалий час перебував в окупації.",
    "i": "https://24tv.ua/resources/photos/news/202612/3235793.jpg?v=1798625575000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T00:37:00+00:00",
    "c": [
-    "viyna",
-    "holovne"
+    "viyna"
    ],
    "r": [
     "kherson"
@@ -8985,17 +9175,6 @@
   {
    "t": "Війна в Україні йде під землю: у Reuters розповіли про підземні комплекси ЗСУ",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/podzemnye-kompleksy-vsu-reuters-rasskazali-vojna-idet-pod-zemlju_n3235863",
-   "x": "Через масове застосування дронів українські та російські військові змушені облаштовувати позиції на глибині до 15 метрів. Там розміщують артилерію, польові шпиталі та навіть навчальні центри.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235847.jpg?v=1798630684000&w=1200&h=675&fit=cover",
-   "d": "2026-12-30T23:35:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "Війна в Україні йде під землю: у Reuters розповіли про підземні комплекси ЗСУ",
-   "s": "24 Канал",
    "u": "https://24tv.ua/pidzemni-kompleksi-zsu-reuters-rozpovili-yak-viyna-yde-pid-zemlyu_n3235847",
    "x": "Через масове застосування дронів українські та російські військові змушені облаштовувати позиції на глибині до 15 метрів. Там розміщують артилерію, польові шпиталі та навіть навчальні центри.",
    "i": "https://24tv.ua/resources/photos/news/202612/3235847.jpg?v=1798630684000&w=1200&h=675&fit=cover",
@@ -9003,6 +9182,17 @@
    "c": [
     "viyna",
     "holovne"
+   ]
+  },
+  {
+   "t": "Війна в Україні йде під землю: у Reuters розповіли про підземні комплекси ЗСУ",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/podzemnye-kompleksy-vsu-reuters-rasskazali-vojna-idet-pod-zemlju_n3235863",
+   "x": "Через масове застосування дронів українські та російські військові змушені облаштовувати позиції на глибині до 15 метрів. Там розміщують артилерію, польові шпиталі та навіть навчальні центри.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235847.jpg?v=1798630684000&w=1200&h=675&fit=cover",
+   "d": "2026-12-30T23:35:00+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -9123,17 +9313,6 @@
   {
    "t": "Росіяни залишилися без пального на Південному фронті: партизани провели диверсію в Ростові",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/partizany-atesh-sorvali-perebrosku-gsm-dlja-juzhnogo-fronta-podrobnosti_n3236337",
-   "x": "Агенти партизанського руху \"Атеш\" заявили про диверсію на залізниці в районі Ростова-на-Дону. За їхніми даними, знищена цистерна з дизельним пальним призначалася для забезпечення російських військ на південному напрямку.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235730.jpg?v=1798622417000&w=1200&h=675&fit=cover",
-   "d": "2026-12-30T22:49:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "Росіяни залишилися без пального на Південному фронті: партизани провели диверсію в Ростові",
-   "s": "24 Канал",
    "u": "https://24tv.ua/partizani-atesh-zirvali-perekidannya-pmm-dlya-pivdennogo-frontu_n3235730",
    "x": "Агенти партизанського руху \"Атеш\" заявили про диверсію на залізниці в районі Ростова-на-Дону. За їхніми даними, знищена цистерна з дизельним пальним призначалася для забезпечення російських військ на південному напрямку.",
    "i": "https://24tv.ua/resources/photos/news/202612/3235730.jpg?v=1798622417000&w=1200&h=675&fit=cover",
@@ -9141,6 +9320,17 @@
    "c": [
     "viyna",
     "holovne"
+   ]
+  },
+  {
+   "t": "Росіяни залишилися без пального на Південному фронті: партизани провели диверсію в Ростові",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/partizany-atesh-sorvali-perebrosku-gsm-dlja-juzhnogo-fronta-podrobnosti_n3236337",
+   "x": "Агенти партизанського руху \"Атеш\" заявили про диверсію на залізниці в районі Ростова-на-Дону. За їхніми даними, знищена цистерна з дизельним пальним призначалася для забезпечення російських військ на південному напрямку.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235730.jpg?v=1798622417000&w=1200&h=675&fit=cover",
+   "d": "2026-12-30T22:49:00+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -9186,17 +9376,6 @@
   {
    "t": "Знищили \"Муром-М\" і склад пального: прикордонники завдали влучних ударів по окупантах",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/pogranichniki-unichtozhili-kompleks-murom-m-i-sklad-topliva-rossijan-podrobnosti-udarov_n3235687",
-   "x": "Українські прикордонники завдали серії ударів безпілотниками по позиціях росіян на Придніпровському напрямку. Захисники ліквідували комплекс спостереження \"Муром-М\", засоби РЕБ і склад пального.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235654.jpg?v=1798618202000&w=1200&h=675&fit=cover",
-   "d": "2026-12-30T22:17:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "Знищили \"Муром-М\" і склад пального: прикордонники завдали влучних ударів по окупантах",
-   "s": "24 Канал",
    "u": "https://24tv.ua/prikordonniki-znishhili-kompleks-murom-m-sklad-palnogo-rosiyan_n3235654",
    "x": "Українські прикордонники завдали серії ударів безпілотниками по позиціях росіян на Придніпровському напрямку. Захисники ліквідували комплекс спостереження \"Муром-М\", засоби РЕБ і склад пального.",
    "i": "https://24tv.ua/resources/photos/news/202612/3235654.jpg?v=1798618202000&w=1200&h=675&fit=cover",
@@ -9204,6 +9383,17 @@
    "c": [
     "viyna",
     "holovne"
+   ]
+  },
+  {
+   "t": "Знищили \"Муром-М\" і склад пального: прикордонники завдали влучних ударів по окупантах",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/pogranichniki-unichtozhili-kompleks-murom-m-i-sklad-topliva-rossijan-podrobnosti-udarov_n3235687",
+   "x": "Українські прикордонники завдали серії ударів безпілотниками по позиціях росіян на Придніпровському напрямку. Захисники ліквідували комплекс спостереження \"Муром-М\", засоби РЕБ і склад пального.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235654.jpg?v=1798618202000&w=1200&h=675&fit=cover",
+   "d": "2026-12-30T22:17:00+00:00",
+   "c": [
+    "viyna"
    ]
   },
   {
@@ -14909,200 +15099,6 @@
    "d": "2026-12-30T15:24:39+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "В УНР були свої лінкори й крейсери: як нащадок гетьмана рятував флот у Севастополі",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/people/unr-buli-svoyi-linkori-kreyseri-yak-nashhadok-getmana-ryatuvav_n3236129",
-   "x": "У 1918 році над кораблями Чорноморського флоту в Севастополі підняли українські прапори. Одним із тих, хто боровся за флот для України, був контрадмірал Михайло Остроградський – нащадок козацького роду та гетьмана…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236129.jpg?v=1798643876000&w=1200&h=675&fit=cover",
-   "d": "2026-12-30T15:24:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "crimea"
-   ]
-  },
-  {
-   "t": "Серед звільнених з полону українців є тяжкопоранені та тяжкохворі, – Лубінець",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/obmin-polonenimi-30-grudnya-yakomu-stani-povernulisya-ukrayintsi_n3236114",
-   "x": "Сьогодні відбувся черговий обмін полоненими, у межах якого українці повернулися додому з російського полону. Водночас не всі звільнені перебувають у задовільному стані – серед них є поранені та тяжкохворі.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236114.jpg?v=1798643140000&w=1200&h=675&fit=cover",
-   "d": "2026-12-30T15:21:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Невідкладні й термінові справи. Як працюють суди Дніпропетровщини в умовах відключення світла і чи мають генератори",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1471861-nevidkladni-j-terminovi-spravi-ak-pracuut-sudi-dnipropetrovsini-v-umovah-vidklucenna-svitla-i-ci-maut-generatori/",
-   "x": "Як працюють суди Дніпропетровщини в умовах відключення світла, чи є першочерговість розгляду справ та чи забезпечені суди альтернативними джерелами живлення",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-30T15:21:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
-   ]
-  },
-  {
-   "t": "Україна розраховує на повноцінну інтеграцію запущеного в \"Дії\" e-Wallet з EUDI Wallet наприкінці 2027 – початку 2028 р – Мінцифри",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/telecom/1260051.html",
-   "x": "Запущений у застосунку \"Дія\" цифровий гаманець e-Wallet, зможе забезпечити взаємне визнання цифрових документів з Європейським цифровим гаманцем (EUDI Wallet) орієнтовно наприкінці 2027-го – на початку 2028 року…",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/pzvpe/3JOHDiysPJsV.jpg",
-   "d": "2026-12-30T15:20:24+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Стало відомо, скількох військових з Франківщини повернули з полону РФ",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ivano-frankivsk/1471876-stalo-vidomo-skilkoh-vijskovih-z-frankivsini-povernuli-z-polonu-rf/",
-   "x": "Під час обміну полоненими 30 грудня 2026 року повернулися дев'ятеро військових з Франківщини: Віталій Кулик, Петро Римик, Юрій Скавінський, Михайло Дутка, Іван Савич, Артем Книш, Андрій Фірман, Василь Лящук, Володимир…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-30T15:20:11+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "\"Не заслужив розділяти сором\": Притула заявив, чому Ярмоленко має завершити кар'єру",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/andriy-yarmolenko-sergiy-pritula-do-chogo-volonter-zaklikav-futbolista_n3235909",
-   "x": "Шоумен та волонтер Сергій Притула поділився сподіваннями щодо майбутнього Андрія Ярмоленка. Він пояснив, чому очікує побачити завершення кар’єри вінгера Динамо.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235909.jpg?v=1798631846000&w=1200&h=675&fit=cover",
-   "d": "2026-12-30T15:20:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Україна розраховує на визнання КЕП та двох інших сервісів у всіх 27 країнах ЄС у першій половині 2027 р – Мінцифри",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/telecom/1260042.html",
-   "x": "Україна працює над визнанням у всіх 27 країнах Європейського Союзу українського кваліфікованого електронного підпису (КЕП), електронної печатки та позначки часу, що підтверджує момент підписання документа, яке, за…",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/ulvvp/QcL9xUGPiNhl.jpg",
-   "d": "2026-12-30T15:18:59+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Аграрні та виробничі підприємства лідирують у бізнес-сегменті щодо запитів на сонячну енергетику – iSolar",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/economic/1260048.html",
-   "x": "За підсумками 2026 року найбільше запитів у бізнес-сегменті на встановлення енергетичного обладнання надходило від аграрних та виробничих підприємств, повідомила операційна директорка компанії iSolar Оксана Комарницька…",
-   "d": "2026-12-30T15:18:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Причиною вибуху у Святошинському районі Києва стала пожежа акумуляторів, четверо постраждалих – поліція",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1260050.html",
-   "x": "Попередньою причиною вибуху в офісному центрі у Святошинському районі Києва в середу стала пожежа акумуляторів у підвальному складському приміщенні; внаслідок інциденту постраждали четверо чоловіків, їх госпіталізували…",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/sgkqy/bRkYoDxs4eDg.jpg",
-   "d": "2026-12-30T15:17:51+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Третій етап 78-ого обміну між Україною та РФ: з російського полону повернулися десять захисників із Запорізької області",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1470872-tretij-etap-78-ogo-obminu-miz-ukrainou-ta-rf-z-rosijskogo-polonu-povernulisa-desat-zahisnikiv-iz-zaporizkoi-oblasti/",
-   "x": "Під час третього етапу 78-го обміну полоненими між Україною та РФ додому повернулися десять захисників із Запорізької області: загалом звільнили 350 військових",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-30T15:17:08+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Очевидці розповіли про побиття Єрещенка",
-   "s": "Суспільне Новини · відео",
-   "u": "https://www.youtube.com/shorts/_PRSjWnBvZM",
-   "x": "24 грудня 44-ний Володимир Єрещенко повертався з прогулянки з собаками, дійшов до пішохідного переходу. Як розповіли Суспільному очевидці, світлофори і камери спостереження не працювали. На острівці безпеки посередині…",
-   "i": "https://i4.ytimg.com/vi/_PRSjWnBvZM/hqdefault.jpg",
-   "d": "2026-12-30T15:15:32+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "🔥”Нептуни” ВИНЕСЛИ авіацію РФ! ЗСУ пішли В НАСТУП. Мадяр ПРИГОЛОМШИВ ЗАЯВОЮ. Карта БОЙОВИХ ДІЙ 30.12",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=_7YeGqJT9Mo",
-   "x": "Ведучий 24 Каналу Андрій Дрозда зробив огляд карти бойових дій станом на 30 грудня та показав останні зміни на фронті, а також розповів головні новини дня. Так, українські ракети “Нептун” атакували російський аеродром…",
-   "i": "https://i4.ytimg.com/vi/_7YeGqJT9Mo/hqdefault.jpg",
-   "d": "2026-12-30T15:15:13+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "Водія, який до смерті побив пішохода в Києві, з 2017 року 9 разів штрафували за порушення ПДР",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/v-yacheslava-skakuna-9-raziv-shtrafuvali-za-porushennya-pdr-320082/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/e/a/154768/ea4c0b900db62d7d7dc5e21418b1beed.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-30T15:15:00+00:00",
-   "c": [
-    "zhyttia"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "Двоє пішоходів потрапили до лікарні після ДТП на Вінниччині",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/vinnytsia/1471817-dvoe-pisohodiv-potrapili-do-likarni-pisla-dtp-na-vinniccini/",
-   "x": "29 грудня на Вінниччині сталися дві ДТП із пішоходами. Аварії трапилися на дорозі Бар — Жмеринка та у Вінниці на вулиці Коцюбинського. Двох чоловіків госпіталізували, поліція розслідує обставини пригод",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-30T15:15:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "vinnytsia"
-   ]
-  },
-  {
-   "t": "Держстат покращив оцінку зростання ВВП у 2025р до 2,0%",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/economic/1260053.html",
-   "x": "Реальний валовий внутрішній продукт України у 2025 році виріс на 2,0%, таку оновлену оцінку оприлюднила у вівторок Державна служба статистики, яка попередньо оцінювала зростання економіки торік у 1,8%.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2022/10/Xevjpl9nQ01b.jpg",
-   "d": "2026-12-30T15:14:40+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Перебої зі світлом майже одночасно порушили роботу метро у трьох містах України",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/30/8070120/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/5/987264/d5cd14c8e698edff18726649a1e7c594.jpeg",
-   "d": "2026-12-30T15:14:00+00:00",
-   "c": [
-    "vazhlyve",
-    "ekonomika"
    ]
   }
  ]
