@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:10:40+00:00",
+ "updated": "2026-12-31T19:20:42+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -382,6 +382,27 @@
    "d": "2026-12-31T15:31:08+00:00"
   },
   {
+   "t": "В Україні затвердили стандарт української мови як іноземної для дітей шкільного віку",
+   "u": "https://suspilne.media/1472374-v-ukraini-zatverdili-standart-ukrainskoi-movi-ak-inozemnoi-dla-ditej-skilnogo-viku/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1472374-v-ukraini-zatverdili-standart-ukrainskoi-movi-ak-inozemnoi-dla-ditej-skilnogo-viku/"
+    },
+    {
+     "s": "Українська правда. Життя",
+     "u": "https://life.pravda.com.ua/society/zatverdili-standart-ukrajinskoji-movi-yak-inozemnoji-dlya-shkolyariv-320102/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/education/vivchennya-ukrayinskoyi-movi-yak-inozemnoyi-dlya-uchniv-zaprovadyat_n3236564"
+    }
+   ],
+   "d": "2026-12-31T19:08:33+00:00"
+  },
+  {
    "t": "Зеленський хоче взимку підписати Drone Deal з Ірландією",
    "u": "https://www.pravda.com.ua/news/2026/12/31/8070296/",
    "i": "https://img.eurointegration.com.ua/images/doc/9/6/964a034---.jpg",
@@ -401,30 +422,65 @@
     }
    ],
    "d": "2026-12-31T18:43:00+00:00"
-  },
-  {
-   "t": "В Україну з російського полону повернувся один військовий з «Азову»",
-   "u": "https://zn.ua/ukr/war/v-ukrajinu-z-rosijskoho-polonu-povernuvsja-odin-vijskovij-z-azovu.html",
-   "i": "https://zn.ua/img/article/7145/37_main.webp",
-   "n": 3,
-   "l": [
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/v-ukrajinu-z-rosijskoho-polonu-povernuvsja-odin-vijskovij-z-azovu.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/donbas/1472321-z-rosijskogo-polonu-povernulis-tri-vijskovosluzbovca-1-go-korpusu-ngu-azov-odin-iz-nih-boec-ozsp-azov/"
-    },
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1260610.html"
-    }
-   ],
-   "d": "2026-12-31T18:41:00+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Буданов: Робимо все, щоб поворот до \"чесного завершення\" війни настав у 2027 році",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1260660.html",
+   "x": "Україна робить усе для того, щоб досягти чесного завершення війни у 2027 році, поєднуючи дипломатичні зусилля, військову силу та власну стійкість, заявив керівник Офісу президента України Кирило Буданов.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/dqxwi/WI_bQr_rWZcr.jpg",
+   "d": "2026-12-31T19:20:14+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Президент Баварії у в'язниці отримав захист російського клану",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/sporttopnews/uli-geness-prezident-bavariyi-buv-pid-zahistom-rosiyan-pid-chas_n3236804",
+   "x": "Два роки свого життя почесний президент Баварії Улі Генесс провів у в'язниці через ухиляння від сплати податків. Як виявилося, під час перебування за ґратами власник найуспішнішої команди Німеччини встиг привернути…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236804.jpg?v=1798728199000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T19:16:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "«Кидайте все — виходьте, люди»: як житель Дружківки евакуювався до Лозової",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1472370-kidajte-vse-vihodte-ludi-ak-zitel-druzkivki-evakuuvavsa-do-lozovoi/",
+   "x": "Житель Дружківки В'ячеслав Дорошенко дев'ять годин виходив із міста під дронами, а 31 грудня евакуювався до Лозової. Його будинок згорів, залишилися лише капці та светр",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T19:14:53+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "За час другого етапу перемир'я росіяни вбили трьох людей, ще 11 — поранили",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/za-chas-druhoho-etapu-peremirja-rosijani-vbili-trokh-ljudej-shche-11-poranili.html",
+   "x": "У Генштабі ЗСУ повідомили, скільки разів росіяни порушили режим припинення вогню.",
+   "i": "https://zn.ua/img/article/7145/41_main.webp",
+   "d": "2026-12-31T19:14:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "🚨ГНЕВНОЕ обращение россиян к Путину РВЁТ СЕТЬ! БУНТ уже НЕ ОСТАНОВИТЬ: послушайте ЧТО ТРЕБУЮТ",
+   "s": "24 Канал · відео",
+   "u": "https://www.youtube.com/watch?v=nBPo4kJbkrk",
+   "x": "В России нарастает волна недовольства: граждане и представители малого бизнеса всё чаще записывают гневные видеообращения к диктатору Владимиру Путину. Из-за резкого роста налогов и новых поборов предприниматели…",
+   "i": "https://i3.ytimg.com/vi/nBPo4kJbkrk/hqdefault.jpg",
+   "d": "2026-12-31T19:10:19+00:00",
+   "c": [
+    "video"
+   ],
+   "v": 1
+  },
   {
    "t": "Удень невеликі дощі: погода на Тернопільщині 1 січня",
    "s": "Суспільне",
@@ -437,6 +493,17 @@
    ],
    "r": [
     "ternopil"
+   ]
+  },
+  {
+   "t": "В Україні затвердили стандарт української мови як іноземної для дітей шкільного віку",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472374-v-ukraini-zatverdili-standart-ukrainskoi-movi-ak-inozemnoi-dla-ditej-skilnogo-viku/",
+   "x": "В Україні затвердили стандарт української мови як іноземної для школярів. Документ передбачає п'ять рівнів володіння мовою та враховує вік дітей",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T19:08:33+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -509,8 +576,8 @@
    "d": "2026-12-31T19:00:00+00:00",
    "c": [
     "holovne",
-    "vazhlyve",
-    "viyna"
+    "viyna",
+    "vazhlyve"
    ],
    "r": [
     "kyiv"
@@ -727,6 +794,7 @@
    "t": "Зеленський хоче взимку підписати Drone Deal з Ірландією",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/31/8070296/",
+   "i": "https://img.eurointegration.com.ua/images/doc/9/6/964a034---.jpg",
    "d": "2026-12-31T18:43:00+00:00",
    "c": [
     "holovne",
@@ -742,6 +810,20 @@
    "d": "2026-12-31T18:42:50+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "У Рівненському розвідбатальйоні повідомили про повернення з полону бійця Михайла Кравчука",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/rivne/1472366-u-rivnenskomu-rozvidbataljoni-povidomili-pro-povernenna-z-polonu-bijca-mihajla-kravcuka/",
+   "x": "Про повернення з неволі старшого солдата Михайла Кравчука під час чергового обміну військовополоненими повідомили у Рівненському розвідувальному батальйоні",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T18:41:57+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "rivne"
    ]
   },
   {
@@ -1780,6 +1862,17 @@
    ]
   },
   {
+   "t": "На техніці за кошти від антикорупційних справ українські підрозділи збили 716 російських БпЛА — САП",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472343-na-tehnici-za-kosti-vid-antikorupcijnih-sprav-ukrainski-pidrozdili-zbili-716-rosijskih-bpla-sap/",
+   "x": "За даними фонду, у 2026 році понад 40 підрозділів Сил оборони України отримали дрони, транспорт та інше обладнання. На цю підтримку спрямували понад 180 мільйонів гривень",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T17:24:34+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Зеленський вивів зі складу РБНО Андрія Пишного – указ",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1260638.html",
@@ -1980,17 +2073,6 @@
    "x": "Президент України Володимир Зеленський звільнив Валерія Залужного з посад з посад Надзвичайного і Повноважного посла України у Сполученому Королівстві Великої Британії і Північної Ірландії та постійного представника…",
    "i": "https://media.interfax.com.ua/media/thumbs/images/2018/11/Y_kODDM_2qlg.jpg",
    "d": "2026-12-31T17:08:39+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "В Україні затвердили стандарт української мови як іноземної для дітей шкільного віку",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472374-v-ukraini-zatverdili-standart-ukrainskoi-movi-ak-inozemnoi-dla-ditej-skilnogo-viku/",
-   "x": "В Україні затвердили стандарт української мови як іноземної для школярів. Документ передбачає п'ять рівнів володіння мовою та враховує вік дітей",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T17:08:33+00:00",
    "c": [
     "holovne"
    ]
@@ -2507,20 +2589,6 @@
    "r": [
     "kharkiv",
     "ivanofrankivsk"
-   ]
-  },
-  {
-   "t": "У Рівненському розвідбатальйоні повідомили про повернення з полону бійця Михайла Кравчука",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/rivne/1472366-u-rivnenskomu-rozvidbataljoni-povidomili-pro-povernenna-z-polonu-bijca-mihajla-kravcuka/",
-   "x": "Про повернення з неволі старшого солдата Михайла Кравчука під час чергового обміну військовополоненими повідомили у Рівненському розвідувальному батальйоні",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T16:41:57+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "rivne"
    ]
   },
   {
@@ -4133,17 +4201,6 @@
    ]
   },
   {
-   "t": "На техніці за кошти від антикорупційних справ українські підрозділи збили 716 російських БпЛА — САП",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472343-na-tehnici-za-kosti-vid-antikorupcijnih-sprav-ukrainski-pidrozdili-zbili-716-rosijskih-bpla-sap/",
-   "x": "За даними фонду, у 2026 році понад 40 підрозділів Сил оборони України отримали дрони, транспорт та інше обладнання. На цю підтримку спрямували понад 180 мільйонів гривень",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T15:24:34+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Повернулися з полону напередодні Нового року",
    "s": "Суспільне Новини · відео",
    "u": "https://www.youtube.com/shorts/jnA9W4PX7IE",
@@ -5547,20 +5604,20 @@
    "v": 1
   },
   {
-   "t": "Запах зимових свят: чому аромат ялинки повертає нас у дитинство?",
+   "t": "Тисячорік подій культури: чим запам'ятався 2026",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/health/aromat-yalinki-320057/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/6/5/154662/65e7a0277ffd50b778917491f567dced.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/golovni-podiji-ta-vikliki-ukrajinskoji-kulturi-2026-roku-320071/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/1/4/154718/14f2a1d6586737b38fb4f436c6e91d4a.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-31T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Тисячорік подій культури: чим запам'ятався 2026",
+   "t": "Запах зимових свят: чому аромат ялинки повертає нас у дитинство?",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/golovni-podiji-ta-vikliki-ukrajinskoji-kulturi-2026-roku-320071/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/1/4/154718/14f2a1d6586737b38fb4f436c6e91d4a.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/health/aromat-yalinki-320057/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/6/5/154662/65e7a0277ffd50b778917491f567dced.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-31T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15005,61 +15062,6 @@
    "d": "2026-12-31T03:30:00+00:00",
    "c": [
     "statti"
-   ]
-  },
-  {
-   "t": "Забудьте про \"Іронію долі\": 3 старі новорічні фільми, які треба побачити хоч раз у житті",
-   "s": "24 Канал",
-   "u": "https://kino.24tv.ua/ironiya-doli-ne-varta-vashoyi-uvagi-shho-podivitis-zamist-tsogo_n2975573",
-   "x": "Наближається час Нового року, коли всім хоча б на трішки хочеться повірити в диво. Інколи ми шукаємо це диво у святкових фільмах, на яких виросли. Однак не варто забувати про те, що чимало популярних фільмів, які ми…",
-   "i": "https://24tv.ua/resources/photos/news/202512/2975573.jpg?v=1766434550000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T03:30:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "З Днем ангела Меланії 2026 – гарні листівки, вірші та проза для іменинниці",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/traditions24/privitannya-dnem-angela-melaniyi-2026-kartinki-virshi-ukrayinskoyu_n3235248",
-   "x": "Меланія – красиве й витончене ім'я, яке має давньогрецьке походження та означає \"темна\" або \"чорна\". Щоправда, попри таке загадкове значення, його звучання асоціюється з ніжністю та елегантністю.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235248.jpg?v=1798549346000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T03:20:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Початок перемирʼя, відбудеться ще один етап великого обміну полоненими. 1772 день війни",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1471986-pocatok-peremira-vidbudetsa-se-odin-etap-velikogo-obminu-polonenimi-1772-den-vijni/",
-   "x": "31 грудня має відбутися четвертий етап обміну полоненими, де з російської сторони мають повернути ще понад 300 людей. Розпочалось перемирʼя перед Новим роком",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T03:15:25+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Скільки мільйонів Усик заробив у 2026 році",
-   "s": "24 Канал",
-   "u": "https://fight.24tv.ua/oleksandr-usik-zarobitok-skilki-zarobiv-ukrayinskiy-bokser-2026_n3235210",
-   "x": "Український боксер Олександр Усик посів четверте місце в рейтингу найбільш високооплачуваних боксерів 2026 року за версією видання GiveMeSport. Його річний заробіток оцінили приблизно у 40 мільйонів доларів, хоча…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235210.jpg?v=1798546580000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T03:15:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Зі святом Маланки 2026 – листівки, вірші та привітання своїми словами",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/traditions24/privitannya-zi-svyatom-malanki-2026-kartinki-virshi-ukrayinskoyu_n3235129",
-   "x": "Маланка – одне з найколоритніших українських свят, яке поєднує давні народні традиції, щедрування, переодягання та гучні веселощі. Це той день, коли можна приміряти на себе найнесподіваніший образ і навіть не шукати…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235129.jpg?v=1798542628000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T03:12:00+00:00",
-   "c": [
-    "holovne"
    ]
   }
  ]
