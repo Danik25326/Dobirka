@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:50:39+00:00",
+ "updated": "2027-01-01T01:01:09+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -353,6 +353,27 @@
    "d": "2026-12-31T10:03:46+00:00"
   },
   {
+   "t": "Україна домовляється з США про 100 нових F-16, а в лютому отримає Gripen – Зеленський",
+   "u": "https://www.pravda.com.ua/news/2027/01/01/8070307/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/a/988059/dae6bb5348beff82ab5678f9670709b4.jpeg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2027/01/01/8070307/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1260674.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1472385-ukraina-domovlaetsa-z-amerikancami-pro-100-novih-f-16-zelenskij/"
+    }
+   ],
+   "d": "2026-12-31T23:34:00+00:00"
+  },
+  {
    "t": "Новорічне звернення президента Зеленського напередодні 2027 року: онлайн-трансляція",
    "u": "https://zn.ua/ukr/UKRAINE/novorichne-zvernennja-prezidenta-zelenskoho-naperedodni-2027-roku-onlajn-transljatsija.html",
    "i": "https://zn.ua/img/article/7145/23_main.webp",
@@ -393,30 +414,25 @@
     }
    ],
    "d": "2026-12-31T20:35:00+00:00"
-  },
-  {
-   "t": "В Україні затвердили стандарт української мови як іноземної для дітей шкільного віку",
-   "u": "https://suspilne.media/1472374-v-ukraini-zatverdili-standart-ukrainskoi-movi-ak-inozemnoi-dla-ditej-skilnogo-viku/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1472374-v-ukraini-zatverdili-standart-ukrainskoi-movi-ak-inozemnoi-dla-ditej-skilnogo-viku/"
-    },
-    {
-     "s": "Українська правда. Життя",
-     "u": "https://life.pravda.com.ua/society/zatverdili-standart-ukrajinskoji-movi-yak-inozemnoji-dlya-shkolyariv-320102/"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/education/vivchennya-ukrayinskoyi-movi-yak-inozemnoyi-dlya-uchniv-zaprovadyat_n3236564"
-    }
-   ],
-   "d": "2026-12-31T19:08:33+00:00"
   }
  ],
  "items": [
+  {
+   "t": "Зеленський назвав Путіна ленінградським м’ясником, а Росію \"куркою\"",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/leningradskiy-myasnik-kurka-zelenskiy-novorichnomu-zvernenni_n3236981",
+   "x": "Володимир Зеленський 31 грудня виголосив новорічне звернення до українців біля Будинку з химерами в Києві. Президент влучно схарактеризував Володимира Путіна як ленінградського м'ясника, а саму Росію назвав \"куркою\".",
+   "i": "https://24tv.ua/resources/photos/news/202701/3236981.jpg?v=1798764008000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T00:57:03+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ],
+   "r": [
+    "kyiv"
+   ]
+  },
   {
    "t": "На 1899 полонених більше: Україна рекордно поповнила обмінний фонд у 2026 році",
    "s": "24 Канал",
@@ -469,6 +485,17 @@
    "u": "https://interfax.com.ua/news/general/1260688.html",
    "x": "Президент США Дональд Трамп призначив виконувачем обов'язків посла при ООН главу Агентства з охорони довкілля (EPA) Лі Зелдіна.",
    "d": "2026-12-31T23:54:29+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Україна домовляється з США про 100 нових F-16, а в лютому отримає Gripen – Зеленський",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2027/01/01/8070307/",
+   "x": "Володимир Зеленський заявив: з США обговорюють поставки 100 F-16, а у лютому українці отримають шведські Gripen. Деталі у зверненні президента.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/a/988059/dae6bb5348beff82ab5678f9670709b4.jpeg",
+   "d": "2026-12-31T23:34:00+00:00",
    "c": [
     "holovne"
    ]
@@ -2443,8 +2470,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3236925.jpg?v=1798742509000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T18:45:00+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -12028,18 +12055,6 @@
    ]
   },
   {
-   "t": "Росія посилює атаки перед перемир'ям: в ISW пояснили, якої мети хоче досягти Кремль",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ataka-rosiyi-pered-peremiryam-isw-poyasnili-metu-masovanih-udariv_n3236542",
-   "x": "Росія використовує масовані ракетні та дронові атаки, щоб позбавити українців можливості нормально жити навіть під час святкових перемир'їв. Таким чином Кремль намагається змусити Україну капітулювати та погодитися на…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236542.jpg?v=1798710437000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T09:53:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ]
-  },
-  {
    "t": "Україна хоче ефективно використати час перемир'я: Шмигаль розповів подробиці",
    "s": "24 Канал",
    "u": "https://24tv.ua/economy/energetichna-situatsiya-ukrayini-shho-rozpoviv-shmigal_n3236517",
@@ -12052,6 +12067,18 @@
    ],
    "r": [
     "kyivska"
+   ]
+  },
+  {
+   "t": "Росія посилює атаки перед перемир'ям: в ISW пояснили, якої мети хоче досягти Кремль",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ataka-rosiyi-pered-peremiryam-isw-poyasnili-metu-masovanih-udariv_n3236542",
+   "x": "Росія використовує масовані ракетні та дронові атаки, щоб позбавити українців можливості нормально жити навіть під час святкових перемир'їв. Таким чином Кремль намагається змусити Україну капітулювати та погодитися на…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236542.jpg?v=1798710437000&w=1200&h=675&fit=cover",
+   "d": "2026-12-31T09:53:00+00:00",
+   "c": [
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -15025,31 +15052,6 @@
    "d": "2026-12-31T07:00:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Їх може вивчити кожен: добірка красивих старовинних щедрівок",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/traditions24/ru/starinnye-shhedrivki-luchshie-teksty-ukrainskih-pesen-shhedryj_n3234251",
-   "x": "Перед початком нового року наші предки вірили в особливу силу слова та пісні, якими можна було запросити удачу в кожну оселю.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3234244.jpg?v=1798449638000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T07:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Більше двох років неволі: з російського полону повернувся воїн Андрій Хлус із Гребінківської ТГ",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/poltava/1472040-bilse-dvoh-rokiv-nevoli-z-rosijskogo-polonu-povernuvsa-voin-andrij-hlus-iz-grebinkivskoi-tg/",
-   "x": "Під час обміну військовополоненими 30 грудня з російського полону повернувся 37-річний військовослужбовець із Гребінківської громади Андрій Хлус. У неволю воїн потрапив 2024 року, коли захищав Україну на Донеччині",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T06:58:29+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
    ]
   }
  ]
