@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:10:39+00:00",
+ "updated": "2027-01-01T10:20:41+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -158,6 +158,39 @@
  ],
  "top": [
   {
+   "t": "У Харкові під час перемир'я російський дрон убив 16-річного сина військового",
+   "u": "https://life.pravda.com.ua/society/u-harkovi-unaslidok-udaru-drona-rf-po-avto-zaginuv-16-richniy-yunak-320105/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/7/6/154908/76c3635fd2240c262b26a8903aaa5501.jpeg?w=390&q=90&f=jpeg",
+   "n": 6,
+   "l": [
+    {
+     "s": "Українська правда. Життя",
+     "u": "https://life.pravda.com.ua/society/u-harkovi-unaslidok-udaru-drona-rf-po-avto-zaginuv-16-richniy-yunak-320105/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1260668.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/kharkiv/1472358-u-harkovi-vnaslidok-udaru-drona-rf-zaginuv-16-ricnij-igor-gadackij/"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/31/8070235/"
+    },
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/rosija-porushila-novorichne-peremirja-udarom-drona-po-kharkovu.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/rosiya-porushila-novorichne-peremirya-harkovi-dron-ubiv-vodiya_n3236665"
+    }
+   ],
+   "d": "2027-01-01T10:07:00+00:00"
+  },
+  {
    "t": "Зеленський звільнив Сухачова з посади директора ДБР",
    "u": "https://www.pravda.com.ua/news/2026/12/31/8070285/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/3/987951/d30d5dbde655f32acfc9fe6c9b15e3b6.jpeg",
@@ -251,35 +284,6 @@
     }
    ],
    "d": "2027-01-01T07:02:41+00:00"
-  },
-  {
-   "t": "У Харкові внаслідок удару дрона по авто під час перемир'я загинув 16-річний хлопець, ще двоє поранені – прокуратура",
-   "u": "https://interfax.com.ua/news/general/1260668.html",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 5,
-   "l": [
-    {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1260668.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/kharkiv/1472358-u-harkovi-vnaslidok-udaru-drona-rf-zaginuv-16-ricnij-igor-gadackij/"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2026/12/31/8070235/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/war/rosija-porushila-novorichne-peremirja-udarom-drona-po-kharkovu.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/rosiya-porushila-novorichne-peremirya-harkovi-dron-ubiv-vodiya_n3236665"
-    }
-   ],
-   "d": "2026-12-31T20:15:52+00:00"
   },
   {
    "t": "Україна, Туреччина, Румунія та Болгарія проведуть нараду щодо безпеки в Чорному морі",
@@ -430,6 +434,160 @@
  ],
  "items": [
   {
+   "t": "На вихідних в Україні буде тепло, але дощитиме, сніг випаде лише в Карпатах",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1260819.html",
+   "x": "Помірні дощі очікуються в Україні в суботу, 2 січня, вдень у Закарпатській та Івано-Франківській областях значний дощ та мокрий сніг, в Карпатах значний сніг, хуртовина, на дорогах ожеледиця.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2025/11/lswgn/h_cksnxmdsNM.jpg",
+   "d": "2027-01-01T10:18:31+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zakarpattia",
+    "ivanofrankivsk"
+   ]
+  },
+  {
+   "t": "У Миколаєві затримали 19-річну баристу. СБУ каже, що РФ доручила їй отруювати українських військових в кав'ярні",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1472478-u-mikolaevi-zatrimali-19-ricnu-baristu-sbu-kaze-so-rf-dorucila-ij-otruuvati-ukrainskih-vijskovih-v-kavarni/",
+   "x": "СБУ та Нацполіція затримали 19-річну баристу в Миколаєві. За даними слідства, вона підпалила авто бійця ССО та отримала завдання підсипати отруту в напої військовим",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T10:17:12+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "mykolaiv"
+   ]
+  },
+  {
+   "t": "На Вінниччині в пожежі загинули двоє людей: горів приватний будинок",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/vinnytsia/1472479-na-vinniccini-v-pozezi-zaginuli-dvoe-ludej-goriv-privatnij-budinok/",
+   "x": "У селі Никифорівці Немирівської громади Вінницької області в пожежі загинули двоє людей. Займання сталося 1 січня у приватному житловому будинку",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T10:17:12+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "vinnytsia"
+   ]
+  },
+  {
+   "t": "Житель Олексіївської громади Олексій Грабовський повернувся з полону",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1472456-zitel-oleksiivskoi-gromadi-oleksij-grabovskij-povernuvsa-z-polonu/",
+   "x": "Жителя Олексіївської громади Олексія Грабовського звільнили з російського полону. Військового включили до списку обміну полоненими й він повернувся напередодні 1 січня 2027 року, повідомили в громаді",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T10:15:58+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "«Вишеньки» Лесі Українки та інші стародруки: які найдавніші українські книги зберігають у Житомирі",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zhytomyr/1471485-visenki-lesi-ukrainki-ta-insi-starodruki-aki-najdavnisi-ukrainski-knigi-zberigaut-u-zitomiri/",
+   "x": "Збірка дитячих віршів Лесі Українки «Вишеньки», видана у 1949 році, — найстаріше україномовне видання, яке зберігають у фондах Житомирської обласної бібліотеки для дітей та юнацтва. Загалом там є понад 100 найменувань…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T10:15:39+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zhytomyr"
+   ]
+  },
+  {
+   "t": "Штучний інтелект чи жива людина – як косплей дівчини на Вікі з GTA 6 заплутав усіх",
+   "s": "24 Канал",
+   "u": "https://games.24tv.ua/kospley-viki-gta-6-spantelichiv-fanativ-moderatoriv-merezhi_n3236552",
+   "x": "Індійська косплеєрка відтворила образ Вікі з Grand Theft Auto 6 настільки точно, що геймери та алгоритми мережі сплутали її світлини з реальними скриншотами.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236552.jpg?v=1798713118000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T10:15:10+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Майже 10 000 злотих штрафу: у Польщі з 1 січня зросли покарання за прострочену страховку",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/zakordon24/shtrafi-za-vidsutnist-avtostrahuvannya-pidvishhili-polshhi-novi_n3237056",
+   "x": "У Польщі з 1 січня 2027 року підвищуються штрафи за відсутність обов'язкового страхування цивільної відповідальності власників транспортних засобів (OC). За прострочення поліса більш ніж на 14 днів власникам легкових…",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237056.jpg?v=1798797288000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T10:15:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Вступ України до ЄС не повинен залежати від завершення війни — посол",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/POLITICS/vstup-ukrajini-do-jes-ne-povinen-zalezhati-vid-zavershennja-vijni-posol.html",
+   "x": "При цьому Європа має зрозуміти, скільки їй може обійтись відсутність України в Союзі.",
+   "i": "https://zn.ua/img/article/7145/83_main.webp",
+   "d": "2027-01-01T10:14:58+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "У львівській лікарні першою у новорічну ніч народилася дівчинка",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lviv/1472459-u-lvivskij-likarni-persou-u-novoricnu-nic-narodilasa-divcinka/",
+   "x": "У двох львівських медзакладах у новорічну ніч народилися шестеро дітей: п'ятеро у Лікарні Святого Миколая та хлопчик у Перинатальному центрі.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T10:14:48+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "lviv"
+   ]
+  },
+  {
+   "t": "Споживання е/е в Україні у 2026р. знизилося на 8%, ТЕС та ТЕЦ знизили виробництво на 37% – ексміністерка енергетики",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/economic/1260815.html",
+   "x": "Споживання електроенергії в Україні у 2026 році скоротилося приблизно на 8% порівняно з 2025 роком, повідомила ексміністерка енергетики Ольга Буславець.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2021/05/rCjcQRe598Su.jpg",
+   "d": "2027-01-01T10:12:40+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Творчість, яка дарує настрій: як херсонки вчились виготовляти ялинкові прикраси та обереги для ЗСУ",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1470663-tvorcist-aka-darue-nastrij-ak-hersonki-vcilis-vigotovlati-alinkovi-prikrasi-ta-oberegi-dla-zsu/",
+   "x": "Жительки Херсона вчилися власноруч виготовляти іграшковий будинок. Ялинкові прикраси вони створювали для своїх осель. На заняттях також робили обереги для військовослужбовців",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T10:12:13+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
+   ]
+  },
+  {
+   "t": "Помер військовослужбовець Ігор Мамчук з Івано-Франківщини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ivano-frankivsk/1472465-pomer-vijskovosluzbovec-igor-mamcuk-z-ivano-frankivsini/",
+   "x": "25 грудня 2026 року помер воїн Ігор Мамчук з Рогатинської громади, що на Івано-Франківщині. Він служив у 21 окремій механізованій бригаді ЗСУ",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T10:10:40+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "ivanofrankivsk"
+   ]
+  },
+  {
    "t": "Аліша Кіз стане ведучою церемонії «Ґреммі» 2027 року",
    "s": "Суспільне",
    "u": "https://suspilne.media/culture/1472455-alisa-kiz-stane-veducou-ceremonii-gremmi-2027-roku/",
@@ -455,21 +613,6 @@
    ]
   },
   {
-   "t": "Одного із поранених через обстріл Словʼянська під час «перемирʼя» планують евакуювати в лікарню у Дніпрі — начальник МВА",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1472438-odnogo-iz-poranenih-cerez-obstril-slovanska-pid-cas-peremira-planuut-evakuuvati-v-likarnu-u-dnipri-nacalnik-mva/",
-   "x": "Троє людей загинули та четверо поранені через атаки армії РФ по Словʼянській громаді на Донеччині у перший день новорічного «перемирʼя». Одного із травмованих відправлять до лікарні у Дніпрі",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T10:07:34+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk",
-    "dnipro"
-   ]
-  },
-  {
    "t": "З російського полону звільнили військових Івана Куца та Сергія Касидюка з Рівненщини",
    "s": "Суспільне",
    "u": "https://suspilne.media/rivne/1472431-z-rosijskogo-polonu-zvilnili-vijskovih-ivana-kuca-ta-sergia-kasiduka-z-rivnensini/",
@@ -481,6 +624,19 @@
    ],
    "r": [
     "rivne"
+   ]
+  },
+  {
+   "t": "У Харкові під час перемир'я російський дрон убив 16-річного сина військового",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/society/u-harkovi-unaslidok-udaru-drona-rf-po-avto-zaginuv-16-richniy-yunak-320105/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/7/6/154908/76c3635fd2240c262b26a8903aaa5501.jpeg?w=390&q=90&f=jpeg",
+   "d": "2027-01-01T10:07:00+00:00",
+   "c": [
+    "zhyttia"
+   ],
+   "r": [
+    "kharkiv"
    ]
   },
   {
@@ -512,7 +668,7 @@
    "t": "Майк Тайсон несподівано виклав зворушливий допис про Олександра Усика",
    "s": "24 Канал",
    "u": "https://24tv.ua/sporttopnews/mayk-tayson-rozpoviv-zvorushlivu-istoriyu-pro-oleksandra-usika_n3237049",
-   "x": "У боксі часто трапляється, що за історією приголомшливого успіху та здобуття чемпіонських поясів стоять особиста драма, важка праця і подолання важких життєвих обставин. Усе це стосується і українця Олександра Усика.",
+   "x": "У боксі часто трапляється, що за історією приголомшливого успіху та здобуття чемпіонських поясів стоять особиста драма, важка праця і подолання складних життєвих обставин. Усе це стосується і українця Олександра Усика.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237049.jpg?v=1798795774000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T10:05:00+00:00",
    "c": [
@@ -816,17 +972,6 @@
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2027/01/01/8070332/",
    "d": "2027-01-01T09:49:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Українські тенісистки відкрили змагальний рік на турнірах WTA: результати перших матчів",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1472444-ukrainski-tenisistki-vidkrili-zmagalnij-rik-na-turnirah-wta-rezultati-persih-matciv/",
-   "x": "Олександра Олійникова та Анастасія Соболєва поразкою відкрили для себе виступи у 2027 році: у першому раунді кваліфікації до турніру WTA в Брисбені",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T09:47:12+00:00",
    "c": [
     "holovne"
    ]
@@ -1425,7 +1570,6 @@
    "t": "Карні назвав нові мита США необґрунтованими і пообіцяв вжити заходів для захисту канадців",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2027/01/01/8070327/",
-   "i": "https://img.eurointegration.com.ua/images/doc/4/a/4a6c4f7-carney.png",
    "d": "2027-01-01T08:51:00+00:00",
    "c": [
     "holovne",
@@ -1538,6 +1682,20 @@
    ],
    "r": [
     "lviv"
+   ]
+  },
+  {
+   "t": "У Вінниці під час пожежі в багатоповерхівці врятували 10 людей, серед них дитину",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/vinnytsia/1472434-u-vinnici-pid-cas-pozezi-v-bagatopoverhivci-vratuvali-10-ludej-sered-nih-ditinu/",
+   "x": "У Вінниці в новорічну ніч сталася пожежа в багатоповерховому будинку на вулиці Богдана Ступки. Загорілася квартира на дев'ятому поверсі",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T08:43:11+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "vinnytsia"
    ]
   },
   {
@@ -1988,6 +2146,21 @@
    ]
   },
   {
+   "t": "Одного із поранених через обстріл Словʼянська під час «перемирʼя» планують евакуювати в лікарню у Дніпрі — начальник МВА",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1472438-odnogo-iz-poranenih-cerez-obstril-slovanska-pid-cas-peremira-planuut-evakuuvati-v-likarnu-u-dnipri-nacalnik-mva/",
+   "x": "Троє людей загинули та четверо поранені через атаки армії РФ по Словʼянській громаді на Донеччині у перший день новорічного «перемирʼя». Одного із травмованих відправлять до лікарні у Дніпрі",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T08:07:34+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "dnipro"
+   ]
+  },
+  {
    "t": "Через негоду на Київщині та Сумщині знеструмлено 230 населених пунктів — Міненерго",
    "s": "Суспільне",
    "u": "https://suspilne.media/1472416-cerez-negodu-na-kiivsini-ta-sumsini-znestrumleno-230-naselenih-punktiv-minenergo/",
@@ -2284,6 +2457,17 @@
    ]
   },
   {
+   "t": "Українські тенісистки відкрили змагальний рік на турнірах WTA: результати перших матчів",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1472444-ukrainski-tenisistki-vidkrili-zmagalnij-rik-na-turnirah-wta-rezultati-persih-matciv/",
+   "x": "Олександра Олійникова та Анастасія Соболєва поразкою відкрили для себе виступи у 2027 році: у першому раунді кваліфікації до турніру WTA в Брисбені",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T07:47:12+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Мінімальний розмір пенсії за віком зріс на 283 грн з 1 січня",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/economic/1260726.html",
@@ -2397,8 +2581,8 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3236599.jpg?v=1798724571000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T07:38:00+00:00",
    "c": [
-    "holovne",
-    "osvita"
+    "osvita",
+    "holovne"
    ]
   },
   {
@@ -2646,7 +2830,6 @@
    "t": "Норвегія розпочала річне головування в ОБСЄ",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2027/01/01/8070321/",
-   "i": "https://img.eurointegration.com.ua/images/doc/b/e/beb31ad-norway-flag-resize.png",
    "d": "2027-01-01T07:14:00+00:00",
    "c": [
     "holovne",
@@ -2755,7 +2938,6 @@
    "t": "Литва розпочала головування у Раді ЄС",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2027/01/01/8070320/",
-   "i": "https://img.eurointegration.com.ua/images/doc/b/8/b84fcee-lithuania-flag.png",
    "d": "2027-01-01T07:00:00+00:00",
    "c": [
     "holovne",
@@ -2920,20 +3102,6 @@
    ],
    "r": [
     "donetsk"
-   ]
-  },
-  {
-   "t": "У Вінниці під час пожежі в багатоповерхівці врятували 10 людей, серед них дитину",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/vinnytsia/1472434-u-vinnici-pid-cas-pozezi-v-bagatopoverhivci-vratuvali-10-ludej-sered-nih-ditinu/",
-   "x": "У Вінниці в новорічну ніч сталася пожежа в багатоповерховому будинку на вулиці Богдана Ступки. Загорілася квартира на дев'ятому поверсі",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T06:43:11+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "vinnytsia"
    ]
   },
   {
@@ -14898,164 +15066,6 @@
    "x": "Напередодні Нового року хочеться привітати не лише рідних, а й друзів, сусідів та колег, з якими нас звело життя за кордоном. Для українців у Польщі кілька теплих слів польською можуть стати особливо приємним знаком…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236466.jpg?v=1798711810000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T10:26:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Воював під Хотином і врятував Софію Київську: як Петро Могила змінив Україну",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/people/petro-mogila-yak-knyaz-moldavskogo-pohodzhennya-stav-mitropolitom_n3236548",
-   "x": "Його могли чекати військова слава, влада та багатство, адже він народився в родині молдавських господарів. Проте Петро Могила обрав зовсім інший шлях: став церковним діячем, відроджував зруйновані святині Києва та…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236548.jpg?v=1798712157000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T10:25:29+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
-  },
-  {
-   "t": "У США чоловік, який у дитинстві зазнав секс-насильства в таборі, отримав компенсацію через 50 років",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/u-ssha-cholovik-otrimav-kompensaciyu-cherez-50-rokiv-pislya-seks-nasilstva-320093/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/0/d/154832/0df8bdaa6220e91a8b2244e799cec29c.jpeg?w=390&q=90&f=jpeg",
-   "d": "2026-12-31T10:25:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
-   "t": "З лози, соломи чи бурштину: виставку різдвяних шопок презентували у Рівному",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/rivne/1471819-z-lozi-solomi-ci-burstinu-vistavku-rizdvanih-sopok-prezentuvali-u-rivnomu/",
-   "x": "Різдвяні шопки з лози, соломи, бурштину та інших матеріалів презентували в обласному центрі народної творчості у Рівному напередодні Нового Року",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T10:24:23+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "rivne"
-   ]
-  },
-  {
-   "t": "ЗМІ: у ЦРУ дійшли висновку, що виявлені на Кубі дрони не загрожували США",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/31/7253102/",
-   "x": "ЦРУ дійшло висновку, що безпілотники кубинського виробництва не здатні досягти території США.",
-   "i": "https://img.eurointegration.com.ua/images/doc/8/c/8cc4ed3-uu2cqco7.jpg",
-   "d": "2026-12-31T10:24:00+00:00",
-   "c": [
-    "polityka"
-   ]
-  },
-  {
-   "t": "В Україну повернулися 22 оборонці із Вінниччини під час обміну полоненими 31 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/vinnytsia/1472178-v-ukrainu-povernulisa-22-oboronci-iz-vinniccini-pid-cas-obminu-polonenimi-31-grudna/",
-   "x": "Під час обміну полоненими 31 грудня 2026 року в Україну повернулися 22 оборонці із Вінниччини. Їх звільнили серед 350 захисників у межах другого етапу обміну",
-   "i": "https://cdn4.suspilne.media/images/23dca5c79aa74f93.jpg",
-   "d": "2026-12-31T10:22:36+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "vinnytsia"
-   ]
-  },
-  {
-   "t": "SkyFall представила QUATTRO v6 – навігаційний модуль нового покоління для безпілотників із посиленим захистом від РЕБ",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1260431.html",
-   "x": "Технологічно-оборонна компанія SkyFall представила QUATTRO v6 – навігаційний модуль, що підвищує стійкість безпілотників до глушіння супутникових сигналів (джамінгу) та підміни координат (спуфінгу) ворожими засобами…",
-   "d": "2026-12-31T10:22:10+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Четверта частина великого обміну: в Україну повернулися ще 350 захисників",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/31/8070223/",
-   "x": "Внаслідок обміну з Росією 31 грудня в Україну повернулися 350 солдатів і матросів із різних військ. Є визволені з Донецького, Харківського напрямків.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/a/987693/fa0008d3cd7511e5a6e4e85a44dd252f.jpeg",
-   "d": "2026-12-31T10:22:00+00:00",
-   "c": [
-    "vazhlyve",
-    "holovne"
-   ],
-   "r": [
-    "donetsk",
-    "kharkiv"
-   ]
-  },
-  {
-   "t": "Давай поділимо світ: Олещук про цинічну гру Кремля та Китаю навколо виборів на Заході",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/vpliv-podiy-ssha-yevropi-kitayi-viynu-ukrayini-petro-oleishhuk_n3236570",
-   "x": "Політичні зміни у країнах-партнерах та загострення ситуації в інших регіонах світу суттєво позначаються на геополітичній підтримці України. Виникають нові виклики, однак не всі фактори однаково визначають наближення…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236570.jpg?v=1798711859000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T10:20:00+00:00",
-   "c": [
-    "viyna",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Давай поділимо світ: Олещук про цинічну гру Кремля та Китаю навколо виборів на Заході",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/vlijanie-sobytij-ssha-evrope-kitae-vojnu-ukraine-petr-olejshhuk_n3236579",
-   "x": "Політичні зміни у країнах-партнерах та загострення ситуації в інших регіонах світу суттєво позначаються на геополітичній підтримці України. Виникають нові виклики, однак не всі фактори однаково визначають наближення…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236570.jpg?v=1798711859000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T10:20:00+00:00",
-   "c": [
-    "viyna"
-   ]
-  },
-  {
-   "t": "В останній день року додому з російського полону повернули ще 350 захисників",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/UKRAINE/v-ostannij-den-roku-dodomu-z-rosijskoho-polonu-povernuli-shche-350-zakhisnikiv.html",
-   "i": "https://zn.ua/img/article/7144/49_main.webp",
-   "d": "2026-12-31T10:20:00+00:00",
-   "c": [
-    "statti"
-   ]
-  },
-  {
-   "t": "Андрій Лунін має шанс зіграти у першому матчі «Реала» у 2027 році: як це можливо",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1472167-andrij-lunin-mae-sans-zigrati-u-persomu-matci-reala-u-2027-roci-ak-ce-mozlivo/",
-   "x": "Футбол: Андрій Лунін має шанс зіграти у першому матчі «Реала» у 2027 році, Тібо Куртуа отримав травму на останньому тренуванні «Реала» 2026 року, Куртуа покинув поле у супроводі, що травма Куртуа означає для Андрія…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T10:19:24+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "У Львові колишнього державного виконавця підозрюють у шахрайстві",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lviv/1472141-u-lvovi-kolisnogo-derzavnogo-vikonavca-pidozruut-u-sahrajstvi/",
-   "x": "У Львові розслідують шахрайство за участю колишнього держвиконавця. За даними слідства, він переконав 19-річного знайомого, що той фігурує у кримінальній справі й запропонував «вирішити питання» за гроші",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T10:19:12+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "lviv"
-   ]
-  },
-  {
-   "t": "Поставте аукубу японську в темний куток: вона привертає в дім багатство",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/lifehacks24/aukuba-yaponska-yak-doglyadati-za-zolotim-derevom-udoma-sadu_n3236443",
-   "x": "У зимовий період кімнатним квітам часто не вистачає світла, через що вони починають марніти й скидати листя. Проте існує невибагливий вічнозелений кущ, який чудово приживеться в затінку та наповнить дім затишком.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236443.jpg?v=1798712080000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T10:19:00+00:00",
    "c": [
     "holovne"
    ]
