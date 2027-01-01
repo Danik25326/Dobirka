@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:20:43+00:00",
+ "updated": "2027-01-01T05:30:55+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -253,18 +253,18 @@
    "d": "2026-12-31T20:15:52+00:00"
   },
   {
-   "t": "США продовжили тимчасовий захист для українців до 19 квітня 2027 року",
-   "u": "https://interfax.com.ua/news/general/1260702.html",
+   "t": "США автоматично продовжили тимчасовий захист для українців до 19 квітня 2027 року",
+   "u": "https://suspilne.media/1472389-ssa-avtomaticno-prodovzili-timcasovij-zahist-dla-ukrainciv-do-19-kvitna-2027-roku/",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "n": 4,
    "l": [
     {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1260702.html"
-    },
-    {
      "s": "Суспільне",
      "u": "https://suspilne.media/1472389-ssa-avtomaticno-prodovzili-timcasovij-zahist-dla-ukrainciv-do-19-kvitna-2027-roku/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1260702.html"
     },
     {
      "s": "ZN.UA",
@@ -275,7 +275,7 @@
      "u": "https://www.pravda.com.ua/news/2026/12/31/8070299/"
     }
    ],
-   "d": "2027-01-01T03:21:47+00:00"
+   "d": "2027-01-01T05:16:00+00:00"
   },
   {
    "t": "На фронті загинув громадський діяч, співорганізатором Євромайдану в Одесі Віталій Устименко",
@@ -417,6 +417,59 @@
   }
  ],
  "items": [
+  {
+   "t": "«Пора вже його тіло перевезти». Що пам'ятають про Бандеру в його рідному селі на Франківщині",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ivano-frankivsk/1472153-pora-vze-jogo-tilo-perevezti-so-pamataut-pro-banderu-v-jogo-ridnomu-seli-na-frankivsini/",
+   "x": "Степан Бандера зростав у Старому Угринові на Івано-Франківщині. За що жителі села люблять Бандеру й чи очікують на перепоховання в Україні — читайте на Суспільному",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T05:30:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "ivanofrankivsk"
+   ]
+  },
+  {
+   "t": "Погода на Новий рік у Вінниці: чого чекати 1 січня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/vinnytsia/1472354-pogoda-na-novij-rik-u-vinnici-cogo-cekati-1-sicna/",
+   "x": "Якою буде погода у Вінниці та області 1 січня 2027 року: прогнозують невеликий дощ, температуру до +9° та пориви південного вітру до 20 м/с. Оголосили жовтий рівень небезпечності через сильний вітер. Подбайте про…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T05:30:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "vinnytsia"
+   ]
+  },
+  {
+   "t": "На Дніпропетровщині 1 січня діятимуть погодинні графіки відключень світла",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1472359-na-dnipropetrovsini-1-sicna-diatimut-pogodinni-grafiki-vidklucen-svitla/",
+   "x": "На Дніпропетровщині та у частині регіонів України 1 січня діятимуть обмеження споживання електроенергії. Графіки для всіх категорій споживачів застосовуються протягом доби. Ситуація може змінюватися, повідомили в…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T05:29:44+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "dnipro"
+   ]
+  },
+  {
+   "t": "США автоматично продовжили тимчасовий захист для українців до 19 квітня 2027 року",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472389-ssa-avtomaticno-prodovzili-timcasovij-zahist-dla-ukrainciv-do-19-kvitna-2027-roku/",
+   "x": "Автоматичне продовження пов'язане з тим, що влада США не встигла своєчасно оцінити ситуацію в Україні та своєчасно ухвалити рішення стосовно подальшої дії TPS для України",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T05:16:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "1 січня: яке сьогодні свято, все про цей день",
    "s": "Інтерфакс-Україна",
@@ -732,17 +785,6 @@
    "x": "Видання BoxingScene назвало Олександра Усика одним із претендентів на звання найкращого боксера 2027 року. Вирішальним для українського чемпіона може стати повернення до першої важкої ваги та боротьба за статус…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236022.jpg?v=1798636925000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T03:20:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "США автоматично продовжили тимчасовий захист для українців до 19 квітня 2027 року",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472389-ssa-avtomaticno-prodovzili-timcasovij-zahist-dla-ukrainciv-do-19-kvitna-2027-roku/",
-   "x": "Автоматичне продовження пов'язане з тим, що влада США не встигла своєчасно оцінити ситуацію в Україні та своєчасно ухвалити рішення стосовно подальшої дії TPS для України",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T03:16:00+00:00",
    "c": [
     "holovne"
    ]
@@ -2925,17 +2967,6 @@
    ]
   },
   {
-   "t": "Звільнили 1200 км² української території, нанесли втрати росіянам на 506 тисяч військових: Генштаб підсумував 2026 рік",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472361-zvilnili-1200-km-ukrainskoi-teritorii-nanesli-vtrati-rosianam-na-506-tisac-vijskovih-genstab-pidsumuvav-2026-rik/",
-   "x": "В українському Генштабі наголосили, що показник повернення українських територій став одним із найвищих за роки повномасштабної війни",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T18:42:50+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "У Рівненському розвідбатальйоні повідомили про повернення з полону бійця Михайла Кравчука",
    "s": "Суспільне",
    "u": "https://suspilne.media/rivne/1472366-u-rivnenskomu-rozvidbataljoni-povidomili-pro-povernenna-z-polonu-bijca-mihajla-kravcuka/",
@@ -3580,20 +3611,6 @@
    ],
    "r": [
     "rivne"
-   ]
-  },
-  {
-   "t": "На Дніпропетровщині 1 січня діятимуть погодинні графіки відключень світла",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1472359-na-dnipropetrovsini-1-sicna-diatimut-pogodinni-grafiki-vidklucen-svitla/",
-   "x": "На Дніпропетровщині та у частині регіонів України 1 січня діятимуть обмеження споживання електроенергії. Графіки для всіх категорій споживачів застосовуються протягом доби. Ситуація може змінюватися, повідомили в…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T17:56:31+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
    ]
   },
   {
@@ -4698,6 +4715,17 @@
    "r": [
     "kharkiv",
     "ivanofrankivsk"
+   ]
+  },
+  {
+   "t": "Звільнили 1200 км² української території, нанесли втрати росіянам на 506 тисяч військових: Генштаб підсумував 2026 рік",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472361-zvilnili-1200-km-ukrainskoi-teritorii-nanesli-vtrati-rosianam-na-506-tisac-vijskovih-genstab-pidsumuvav-2026-rik/",
+   "x": "В українському Генштабі наголосили, що показник повернення українських територій став одним із найвищих за роки повномасштабної війни",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2026-12-31T16:42:50+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -7715,20 +7743,20 @@
    ]
   },
   {
-   "t": "Запах зимових свят: чому аромат ялинки повертає нас у дитинство?",
+   "t": "Розмарин, заморожені ягоди та цитрусові: як ефектно прикрасити святкові коктейлі",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/health/aromat-yalinki-320057/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/6/5/154662/65e7a0277ffd50b778917491f567dced.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/food/yak-zrobiti-napoji-svyatkovimi-prosti-ideji-dlya-dekoru-ta-recepti-320062/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/c/b/154781/cb2c0d165c451fad489a8c578eefaea6.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-31T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Розмарин, заморожені ягоди та цитрусові: як ефектно прикрасити святкові коктейлі",
+   "t": "Запах зимових свят: чому аромат ялинки повертає нас у дитинство?",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/food/yak-zrobiti-napoji-svyatkovimi-prosti-ideji-dlya-dekoru-ta-recepti-320062/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/c/b/154781/cb2c0d165c451fad489a8c578eefaea6.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/health/aromat-yalinki-320057/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/6/5/154662/65e7a0277ffd50b778917491f567dced.jpeg?w=390&q=90&f=jpeg",
    "d": "2026-12-31T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -14988,28 +15016,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Маланка забороняє: що не можна робити на свято Меланії 31 грудня",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/traditions24/prepodobnoyi-melaniyi-rimlyanki-shho-ne-mozhna-robiti-malanku_n3227599",
-   "x": "День преподобної Меланії Римлянки в українському народному календарі відомий як Маланка, або Щедрий вечір. Із ним пов'язані гучні переодягання, щедрування, ворожіння та повір'я про те, як зустріти Новий рік, щоб не…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3227599.jpg?v=1797433732000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T07:30:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Маланка забороняє: що не можна робити на свято Меланії 31 грудня",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/traditions24/ru/prepodobnoj-melanii-rimljanki-chto-nelzja-delat-malanku-tradicii_n3227604",
-   "x": "День преподобної Меланії Римлянки в українському народному календарі відомий як Маланка, або Щедрий вечір. Із ним пов'язані гучні переодягання, щедрування, ворожіння та повір'я про те, як зустріти Новий рік, щоб не…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3227599.jpg?v=1797433732000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T07:30:00+00:00",
-   "c": [
-    "holovne"
-   ]
   }
  ]
 }
