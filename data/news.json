@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:10:38+00:00",
+ "updated": "2027-01-01T23:20:38+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -426,6 +426,28 @@
  ],
  "items": [
   {
+   "t": "США та Ізраїль завдали ударів по Ірану – ЗМІ",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1260966.html",
+   "x": "Сполучені Штати та Ізраїль у п'ятницю відновили масштабні бойові дії проти Ірану, повідомляє видання Axios.",
+   "d": "2027-01-01T23:13:04+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Почалися нові масовані удари по Ірану: ЗМІ пишуть і про спробу ліквідації верховного лідера",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/geopolitics/po-iranu-zavdali-novih-masshtabnih-aviaudariv-shho-vidomo-novini_n3237389",
+   "x": "Уночі 2 січня в іранських містах Мешхед, Тегеран, Карадж та інших прогриміли кілька потужних вибухів. Авіаудар на північному сході країни міг бути спробою ліквідувати верховного лідера Муджтабу Хаменеї.",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237389.jpg?v=1798844291000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T23:13:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve"
+   ]
+  },
+  {
    "t": "Біатлон: онлайн-трансляція Кубка світу в Поклюці",
    "s": "24 Канал",
    "u": "https://24tv.ua/sporttopnews/kubok-svitu-biatlonu-2026-poklyutsi-divitsya-onlayn-pryamu-translyatsiyu_n3235165",
@@ -463,10 +485,10 @@
    ]
   },
   {
-   "t": "Іранські медіа повідомили про три вибухи в місті Мешхеді",
+   "t": "Іранські медіа повідомили про вибухи в Тегерані, Мешхеді та інших містах",
    "s": "Суспільне",
    "u": "https://suspilne.media/1472666-iranski-media-povidomili-pro-tri-vibuhi-v-misti-meshedi/",
-   "x": "За даними агенції Fars, характер вибухів у Мешхеді поки невідомий. У соцмережах з'явилися кадри диму над місцем події, подробиці з'ясовують",
+   "x": "За даними мовника IRIB, у Тегерані запрацювала протиповітряна оборона. Агенція Tasnim пише про постраждалих у Мешхеді, вибухи чули й в інших містах (147) Facebook: заголовок без змін",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2027-01-01T22:57:20+00:00",
    "c": [
@@ -782,6 +804,17 @@
    ]
   },
   {
+   "t": "«Аль-Наср» Кріштіану Роналду перервав рекордну світову серію: команда вперше за 104 матчі не забила в чемпіонаті",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1472658-al-nasr-kristianu-ronaldu-perervav-rekordnu-svitovu-seriu-komanda-vperse-za-104-matci-ne-zabila-v-cempionati/",
+   "x": "«Аль-Наср» вперше за понад три роки не зміг забити гол у матчі чемпіонату Саудівської Аравії, команда Кріштіану Роналду перервала рекордну світову серію з 104 поєдинків поспіль із забитими м'ячами, поступившись…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T21:01:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "\"Нашкодив скрізь, де міг\": військовий пояснив, як новий Конгрес обмежить вплив Трампа",
    "s": "24 Канал",
    "u": "https://24tv.ua/nashkodiv-skriz-de-mig-viyskoviy-poyasniv-yak-noviy-kongres-obmezhit_n3237327",
@@ -803,17 +836,6 @@
    "c": [
     "holovne",
     "viyna"
-   ]
-  },
-  {
-   "t": "«Аль-Наср» Кріштіану Роналду перервав рекордну світову серію: команда вперше за 104 матчі не забила в чемпіонаті",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1472658-al-nasr-kristianu-ronaldu-perervav-rekordnu-svitovu-seriu-komanda-vperse-za-104-matci-ne-zabila-v-cempionati/",
-   "x": "«Аль-Наср» вперше за понад три роки не зміг забити гол у матчі чемпіонату Саудівської Аравії, команда Кріштіану Роналду перервала рекордну світову серію з 104 поєдинків поспіль із забитими м'ячами, поступившись…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T21:01:00+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -1650,17 +1672,6 @@
    "v": 1
   },
   {
-   "t": "МЗС Британії тимчасово відкликає своїх співробітників з Ірану",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472649-mzs-britanii-timcasovo-vidklikae-svoih-spivrobitnikiv-z-iranu/",
-   "x": "Міністерство закордонних справ Великої Британії тимчасово відкликає своїх британських співробітників з Ірану «через поточну ситуацію з безпекою»",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T18:53:40+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Зеленський поговорив з прем’єром Норвегії, яка почала головувати в ОБСЄ",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2027/01/01/8070394/",
@@ -2034,6 +2045,20 @@
    ]
   },
   {
+   "t": "Сімейні зустрічі, народження дітей та феєрверки: як відсвяткували Новий рік жителі Миколаївщини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1472606-simejni-zustrici-narodzenna-ditej-ta-feerverki-ak-vidsvatkuvali-novij-rik-ziteli-mikolaivsini/",
+   "x": "У новорічну ніч 2027 у Миколаєві народилося 7 немовлят, зокрема двійня дівчаток. Як жителі області зустріли свято, що відомо про 4 пожежі та пошук причетних до феєрверків — у матеріалі Суспільного.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T18:21:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "mykolaiv"
+   ]
+  },
+  {
    "t": "Росії знадобиться понад 60 років для захоплення решти Донеччини, – ISW",
    "s": "24 Канал",
    "u": "https://24tv.ua/znadobitsya-ponad-60-rokiv-isw-otsinili-tempi-prosuvannya-rosiyi_n3237299",
@@ -2047,20 +2072,6 @@
    ],
    "r": [
     "donetsk"
-   ]
-  },
-  {
-   "t": "Сімейні зустрічі, народження дітей та феєрверки: як відсвяткували Новий рік жителі Миколаївщини",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1472606-simejni-zustrici-narodzenna-ditej-ta-feerverki-ak-vidsvatkuvali-novij-rik-ziteli-mikolaivsini/",
-   "x": "У новорічну ніч 2027 у Миколаєві народилося 7 немовлят, зокрема двійня дівчаток. Як жителі області зустріли свято, що відомо про 4 пожежі та пошук причетних до феєрверків — у матеріалі Суспільного.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T18:21:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "mykolaiv"
    ]
   },
   {
@@ -2084,17 +2095,6 @@
    "c": [
     "holovne",
     "polityka"
-   ]
-  },
-  {
-   "t": "Розвідка США у листі до Конгресу заявила про розвиток сфери дронів на Кубі — Axios",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472642-rozvidka-ssa-u-listi-do-kongresu-zaavila-pro-rozvitok-sferi-droniv-na-kubi-axios/",
-   "x": "Керівники чотирьох розвідувальних служб США надіслали у Конгрес листа, у якому наголошували, що Куба розвиває безпілотники і зміцнює безпекові зв'язки з противниками США",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T18:15:46+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -3088,6 +3088,17 @@
    ]
   },
   {
+   "t": "МЗС Британії тимчасово відкликає своїх співробітників з Ірану",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472649-mzs-britanii-timcasovo-vidklikae-svoih-spivrobitnikiv-z-iranu/",
+   "x": "Міністерство закордонних справ Великої Британії тимчасово відкликає своїх британських співробітників з Ірану «через поточну ситуацію з безпекою»",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T16:53:40+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Зеленський обговорив з президентом Литви головування у ЄС",
    "s": "Суспільне",
    "u": "https://suspilne.media/1472627-zelenskij-obgovoriv-z-prezidentom-litvi-golovuvanna-u-es/",
@@ -3446,6 +3457,17 @@
    "x": "Головний тренер «Реала» Жозе Моурінью зазначив, що українець Андрій Лунін стане основним голкіпером команди: коментар, коли наступний матч",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2027-01-01T16:20:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Розвідка США у листі до Конгресу заявила про розвиток сфери дронів на Кубі — Axios",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472642-rozvidka-ssa-u-listi-do-kongresu-zaavila-pro-rozvitok-sferi-droniv-na-kubi-axios/",
+   "x": "Керівники чотирьох розвідувальних служб США надіслали у Конгрес листа, у якому наголошували, що Куба розвиває безпілотники і зміцнює безпекові зв'язки з противниками США",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T16:15:46+00:00",
    "c": [
     "holovne"
    ]
@@ -5265,20 +5287,20 @@
    ]
   },
   {
-   "t": "Як підготувати гостину і не втомитися: 8 порад для господарів і господинь",
+   "t": "Як світ обирає кіно на Різдво та Новий рік",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/food/yak-pidgotuvatisya-do-gostey-i-ne-vtomitisya-319906/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/e/2/153841/e2a84f5d265d40c5a8d03454a69781dd.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/yak-televizor-i-strimingi-formuyut-rizdvyani-kinotradiciji-u-sviti-320084/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/3/c/154794/3ccc9703f13e09b7f43c3472a384a7f9.jpeg?w=390&q=90&f=jpeg",
    "d": "2027-01-01T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Як світ обирає кіно на Різдво та Новий рік",
+   "t": "Як підготувати гостину і не втомитися: 8 порад для господарів і господинь",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/yak-televizor-i-strimingi-formuyut-rizdvyani-kinotradiciji-u-sviti-320084/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/3/c/154794/3ccc9703f13e09b7f43c3472a384a7f9.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/food/yak-pidgotuvatisya-do-gostey-i-ne-vtomitisya-319906/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/e/2/153841/e2a84f5d265d40c5a8d03454a69781dd.jpeg?w=390&q=90&f=jpeg",
    "d": "2027-01-01T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15079,30 +15101,6 @@
    "i": "https://24tv.ua/resources/photos/news/202612/3236906.jpg?v=1798738797000&w=1200&h=675&fit=cover",
    "d": "2026-12-31T17:47:00+00:00",
    "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Стрибун з трампліна Марусяк вдруге поспіль не подолав кваліфікацію на Турне чотирьох трамплінів",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1472352-stribun-z-tramplina-marusak-vdruge-pospil-ne-podolav-kvalifikaciu-na-turne-cotiroh-trampliniv/",
-   "x": "Євген Марусяк: український стрибун з трампліна виступив на другому етапі Турне чотирьох трамплінів, результат Марусяка у кваліфікації у Гарміш-Партенкірхені",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T17:46:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Зеленський звільнив Сухачова з посади директора ДБР",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/31/8070285/",
-   "x": "Президент Володимир Зеленський звільнив Олексія Сухачова з посади директора Державного бюро розслідувань.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/3/987951/d30d5dbde655f32acfc9fe6c9b15e3b6.jpeg",
-   "d": "2026-12-31T17:43:00+00:00",
-   "c": [
-    "vazhlyve",
-    "statti",
     "holovne"
    ]
   }
