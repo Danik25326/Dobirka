@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:50:57+00:00",
+ "updated": "2027-01-02T06:01:07+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -426,6 +426,41 @@
  ],
  "items": [
   {
+   "t": "У Карпатах вируватимуть хуртовини: як дивуватиме погода найближчими днями",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/prognoz-pogodi-ukrayini-karpatah-budut-hurtovini-inshih-oblastyah_n3237175",
+   "x": "З 2 по 4 січня в Україні очікується відносно тепла, але дощова та вітряна погода. Подекуди повітря прогріється до 13 градусів тепла, однак у Карпатах вируватимуть хуртовини.",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237175.jpg?v=1798811438000&w=1200&h=675&fit=cover",
+   "d": "2027-01-02T06:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Україна може дістати до найважливіших цілей Росії, але є проблема: що стримує ЗСУ",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/udari-po-rosiyi-dalekobiyni-raketi-sharp-poyasniv-chogo-brakuye_n3236949",
+   "x": "Військовий оглядач Давид Шарп в ексклюзивному аналітичному розборі для 24 Каналу пояснив, чому успішні удари по російських НПЗ та логістиці все ще мають обмежений вплив на здатність ворога виробляти зброю.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236949.jpg?v=1798808668000&w=1200&h=675&fit=cover",
+   "d": "2027-01-02T06:00:00+00:00",
+   "c": [
+    "holovne",
+    "viyna",
+    "vazhlyve"
+   ]
+  },
+  {
+   "t": "Американська атака була спрямована на місце зустрічі лідера Ірану та голови КВІР, – Трамп",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/geopolitics/tramp-zayaviv-pro-ymovirnu-zagibel-lidera-iranu-golovi-kvir-pislya_n3237421",
+   "x": "Президент США Дональд Трамп заявив про удар по місцю зустрічі верховного лідера Ірану Моджтаби Хаменеї та голови КВІР Ахмада Вахіді. За його оцінкою, шанси на загибель обох посадовців становлять щонайменше 50 на 50.",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237421.jpg?v=1798869235000&w=1200&h=675&fit=cover",
+   "d": "2027-01-02T05:54:25+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "До 11 зросла кількість постраждалих у Сумах, 54 людини врятували з багатоповерхівки",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1260988.html",
@@ -497,6 +532,17 @@
    "x": "Іран здійснив ракетні атаки на Ізраїль у відповідь на відновлення військової операції США та Ізраїлю. Про ракетні загрози повідомили й інші країни регіону",
    "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2027-01-02T05:28:39+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "За минулу добу РФ втратила близько 700 військових – Генштаб",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2027/01/02/8070414/",
+   "x": "Генштаб ЗСУ повідомив, що загальні втрати особового складу РФ у війні досягли 1 716 529 осіб. Оновлені дані за 2 січня 2027 року.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/7/988587/f7635a75047458109a52a4ce6d6f60a8.jpeg",
+   "d": "2027-01-02T05:26:00+00:00",
    "c": [
     "holovne"
    ]
@@ -606,6 +652,17 @@
    ]
   },
   {
+   "t": "Верховний лідер Ірану Хаменеї, ймовірно, загинув внаслідок ударів Ізраїлю – ЗМІ",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2027/01/02/8070413/",
+   "x": "Ізраїль повідомив США, що верховний лідер Ірану Моджтаба Хаменеї міг загинути після удару в Мешхеді. Офіційного підтвердження наразі немає.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/9/988584/293a70b299b81be71384a97539f60d84.jpeg",
+   "d": "2027-01-02T05:03:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Туман та ожеледиця: погода 2 січня у Вінницькій області",
    "s": "Суспільне",
    "u": "https://suspilne.media/vinnytsia/1472659-tuman-ta-ozeledica-pogoda-2-sicna-u-vinnickij-oblasti/",
@@ -617,17 +674,6 @@
    ],
    "r": [
     "vinnytsia"
-   ]
-  },
-  {
-   "t": "Верховний лідер Ірану Хаменеї, ймовірно, загинув внаслідок ударів Ізраїлю – ЗМІ",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2027/01/02/8070413/",
-   "x": "Ізраїль повідомив США, що верховний лідер Ірану Моджтаба Хаменеї міг загинути після удару в Мешхеді. Офіційного підтвердження наразі немає.",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/9/988584/293a70b299b81be71384a97539f60d84.jpeg",
-   "d": "2027-01-02T05:03:00+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -704,22 +750,22 @@
    ]
   },
   {
-   "t": "США скинули на Іран авіабомбу, відому як «Мати всіх бомб»",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472681-ssa-skinuli-na-iran-aviabombu-vidomu-ak-mati-vsih-bomb/",
-   "x": "За даними CNN, GBU-43 — найпотужніша неядерна бомба США. У CENTCOM заявили, що КВІР загрожував з острова комерційним суднам в Ормузькій протоці",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "t": "2 січня: яке сьогодні свято, все про цей день",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1260984.html",
+   "x": "2 січня в Україні та світі відзначають День наукової фантастики, Всесвітній день інтроверта, День мотивації та натхнення, а також Котячий новий рік.",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2021/02/JEWUsoWLqB1S.jpg",
    "d": "2027-01-02T04:43:30+00:00",
    "c": [
     "holovne"
    ]
   },
   {
-   "t": "2 січня: яке сьогодні свято, все про цей день",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1260984.html",
-   "x": "2 січня в Україні та світі відзначають День наукової фантастики, Всесвітній день інтроверта, День мотивації та натхнення, а також Котячий новий рік.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2021/02/JEWUsoWLqB1S.jpg",
+   "t": "США скинули на Іран авіабомбу, відому як «Мати всіх бомб»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472681-ssa-skinuli-na-iran-aviabombu-vidomu-ak-mati-vsih-bomb/",
+   "x": "За даними CNN, GBU-43 — найпотужніша неядерна бомба США. У CENTCOM заявили, що КВІР загрожував з острова комерційним суднам в Ормузькій протоці",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
    "d": "2027-01-02T04:43:30+00:00",
    "c": [
     "holovne"
@@ -2101,17 +2147,6 @@
    ]
   },
   {
-   "t": "«Аль-Наср» Кріштіану Роналду перервав рекордну світову серію: команда вперше за 104 матчі не забила в чемпіонаті",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1472658-al-nasr-kristianu-ronaldu-perervav-rekordnu-svitovu-seriu-komanda-vperse-za-104-matci-ne-zabila-v-cempionati/",
-   "x": "«Аль-Наср» вперше за понад три роки не зміг забити гол у матчі чемпіонату Саудівської Аравії, команда Кріштіану Роналду перервала рекордну світову серію з 104 поєдинків поспіль із забитими м'ячами, поступившись…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T21:01:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "\"Нашкодив скрізь, де міг\": військовий пояснив, як новий Конгрес обмежить вплив Трампа",
    "s": "24 Канал",
    "u": "https://24tv.ua/nashkodiv-skriz-de-mig-viyskoviy-poyasniv-yak-noviy-kongres-obmezhit_n3237327",
@@ -2133,6 +2168,17 @@
    "c": [
     "holovne",
     "viyna"
+   ]
+  },
+  {
+   "t": "«Аль-Наср» Кріштіану Роналду перервав рекордну світову серію: команда вперше за 104 матчі не забила в чемпіонаті",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1472658-al-nasr-kristianu-ronaldu-perervav-rekordnu-svitovu-seriu-komanda-vperse-za-104-matci-ne-zabila-v-cempionati/",
+   "x": "«Аль-Наср» вперше за понад три роки не зміг забити гол у матчі чемпіонату Саудівської Аравії, команда Кріштіану Роналду перервала рекордну світову серію з 104 поєдинків поспіль із забитими м'ячами, поступившись…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T21:01:00+00:00",
+   "c": [
+    "holovne"
    ]
   },
   {
@@ -2290,8 +2336,8 @@
    "i": "https://24tv.ua/resources/photos/news/202701/3237364.jpg?v=1798835959000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T20:46:05+00:00",
    "c": [
-    "holovne",
-    "viyna"
+    "viyna",
+    "holovne"
    ]
   },
   {
@@ -3137,8 +3183,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/9/988461/595abb9252a4285933cbe6c3077fc1bf.jpeg",
    "d": "2027-01-01T18:51:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ],
    "r": [
     "kharkiv"
@@ -5230,6 +5276,16 @@
    "v": 1
   },
   {
+   "t": "Свіжі чи заморожені фрукти: чи є різниця в користі та скільки у них вітамінів",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/health/chi-spravdi-zamorozheni-frukti-mensh-korisni-za-svizhi-shcho-varto-znati-320104/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/1/3/154905/133b2ac7b7ddc9d4bb45a2a91077c225.jpeg?w=390&q=90&f=jpeg",
+   "d": "2027-01-01T16:00:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
    "t": "У Києві знову підвищили тарифи на воду, але не для населення",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/infrastruktura/u-kiyevi-z-1-sichnya-2027-roku-zrosli-tarifi-na-vodu-dlya-biznesu-829316/",
@@ -5240,16 +5296,6 @@
    ],
    "r": [
     "kyiv"
-   ]
-  },
-  {
-   "t": "Свіжі чи заморожені фрукти: чи є різниця в користі та скільки у них вітамінів",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/health/chi-spravdi-zamorozheni-frukti-mensh-korisni-za-svizhi-shcho-varto-znati-320104/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/1/3/154905/133b2ac7b7ddc9d4bb45a2a91077c225.jpeg?w=390&q=90&f=jpeg",
-   "d": "2027-01-01T16:00:00+00:00",
-   "c": [
-    "zhyttia"
    ]
   },
   {
@@ -6796,20 +6842,20 @@
    ]
   },
   {
-   "t": "Як світ обирає кіно на Різдво та Новий рік",
+   "t": "Як підготувати гостину і не втомитися: 8 порад для господарів і господинь",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/yak-televizor-i-strimingi-formuyut-rizdvyani-kinotradiciji-u-sviti-320084/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/3/c/154794/3ccc9703f13e09b7f43c3472a384a7f9.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/food/yak-pidgotuvatisya-do-gostey-i-ne-vtomitisya-319906/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/e/2/153841/e2a84f5d265d40c5a8d03454a69781dd.jpeg?w=390&q=90&f=jpeg",
    "d": "2027-01-01T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Як підготувати гостину і не втомитися: 8 порад для господарів і господинь",
+   "t": "Як світ обирає кіно на Різдво та Новий рік",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/food/yak-pidgotuvatisya-do-gostey-i-ne-vtomitisya-319906/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/e/2/153841/e2a84f5d265d40c5a8d03454a69781dd.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/yak-televizor-i-strimingi-formuyut-rizdvyani-kinotradiciji-u-sviti-320084/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/3/c/154794/3ccc9703f13e09b7f43c3472a384a7f9.jpeg?w=390&q=90&f=jpeg",
    "d": "2027-01-01T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -7512,19 +7558,6 @@
    "c": [
     "sport",
     "holovne"
-   ]
-  },
-  {
-   "t": "Україна може дістати до найважливіших цілей Росії, але є проблема: що стримує ЗСУ",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/udari-po-rosiyi-dalekobiyni-raketi-sharp-poyasniv-chogo-brakuye_n3236949",
-   "x": "Військовий оглядач Давид Шарп в ексклюзивному аналітичному розборі для 24 Каналу пояснив, чому успішні удари по російських НПЗ та логістиці все ще мають обмежений вплив на здатність ворога виробляти зброю.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236949.jpg?v=1798808668000&w=1200&h=675&fit=cover",
-   "d": "2027-01-01T13:05:00+00:00",
-   "c": [
-    "viyna",
-    "holovne",
-    "vazhlyve"
    ]
   },
   {
@@ -11773,6 +11806,16 @@
    ]
   },
   {
+   "t": "Вчені дослідили звички літніх людей із винятковою пам’яттю: що вирізняє \"суперстарців\" з-поміж інших",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/health/zvichki-yaki-dopomagayut-superstarcyam-zberigati-pam-yat-319885/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/1/0/153719/10e96e87e721e1b56a73897a0a9de72d.jpeg?w=390&q=90&f=jpeg",
+   "d": "2027-01-01T08:00:00+00:00",
+   "c": [
+    "zhyttia"
+   ]
+  },
+  {
    "t": "На Запоріжжі росіяни пошкодили інфраструктуру й будинки, є поранений",
    "s": "Економічна правда",
    "u": "https://epravda.com.ua/infrastruktura/vpliv-rosiyskih-atak-na-zaporizkiy-rayon-poshkodzhennya-infrastrukturi-829307/",
@@ -11783,16 +11826,6 @@
    ],
    "r": [
     "zaporizhzhia"
-   ]
-  },
-  {
-   "t": "Вчені дослідили звички літніх людей із винятковою пам’яттю: що вирізняє \"суперстарців\" з-поміж інших",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/health/zvichki-yaki-dopomagayut-superstarcyam-zberigati-pam-yat-319885/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/1/0/153719/10e96e87e721e1b56a73897a0a9de72d.jpeg?w=390&q=90&f=jpeg",
-   "d": "2027-01-01T08:00:00+00:00",
-   "c": [
-    "zhyttia"
    ]
   },
   {
@@ -13641,15 +13674,6 @@
    ]
   },
   {
-   "t": "В новий рік з новими податками: що у 2027-му зміниться для ФОПів, власників авто та продавців на OLX",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/podatki-ta-opodatkuvannya-fop-dohodiv-i-mayna-v-ukrajini-z-2027-roku-829304/",
-   "d": "2027-01-01T04:00:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
    "t": "Зоолог-аматор чи мисливець на міфи: перевірте, наскільки ви всезнайко! ТЕСТИ від УП. Життя",
    "s": "Українська правда. Життя",
    "u": "https://life.pravda.com.ua/society/zoolog-istorik-chi-vseznayko-dobirka-naykrashchih-testiv-2026-320088/",
@@ -13657,6 +13681,15 @@
    "d": "2027-01-01T04:00:00+00:00",
    "c": [
     "zhyttia"
+   ]
+  },
+  {
+   "t": "В новий рік з новими податками: що у 2027-му зміниться для ФОПів, власників авто та продавців на OLX",
+   "s": "Економічна правда",
+   "u": "https://epravda.com.ua/finances/podatki-ta-opodatkuvannya-fop-dohodiv-i-mayna-v-ukrajini-z-2027-roku-829304/",
+   "d": "2027-01-01T04:00:00+00:00",
+   "c": [
+    "ekonomika"
    ]
   },
   {
@@ -15054,42 +15087,6 @@
    ],
    "r": [
     "sumy"
-   ]
-  },
-  {
-   "t": "Чи близько завершення війни: Буданов назвав найбільше досягнення",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/blizko-zavershennya-viyni-ukrayini-budanov-nazvav-naybilshe-dosyagnennya_n3236952",
-   "x": "Україна продовжує працювати над завершенням війни з Росією, а переговори зосереджені на пошуку конкретного алгоритму подальших кроків. Водночас Кирило Буданов назвав напрямки, у яких уже вдалося досягти прогресу, та…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236952.jpg?v=1798747130000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T20:06:28+00:00",
-   "c": [
-    "vazhlyve",
-    "viyna",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Чи близько завершення війни: Буданов назвав найбільше досягнення",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/blizitsja-li-konec-vojny-ukraine-budanov-nazval-glavnoe-dostizhenie_n3236953",
-   "x": "Україна продовжує працювати над завершенням війни з Росією, а переговори зосереджені на пошуку конкретного алгоритму подальших кроків. Водночас Кирило Буданов назвав напрямки, у яких уже вдалося досягти прогресу, та…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236952.jpg?v=1798747130000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T20:06:28+00:00",
-   "c": [
-    "vazhlyve",
-    "viyna",
-    "holovne"
-   ]
-  },
-  {
-   "t": "Звільнені території та ліквідовані росіяни: Генштаб ЗСУ підбив підсумки 2026 року",
-   "s": "ZN.UA",
-   "u": "https://zn.ua/ukr/war/zvilneni-teritoriji-ta-likvidovani-rosijani-henshtab-zsu-pidbiv-pidsumki-2026-roku.html",
-   "i": "https://zn.ua/img/article/7145/43_main.webp",
-   "d": "2026-12-31T20:03:00+00:00",
-   "c": [
-    "statti"
    ]
   }
  ]
