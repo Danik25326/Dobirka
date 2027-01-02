@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:40:41+00:00",
+ "updated": "2027-01-02T14:50:39+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -245,6 +245,31 @@
    "d": "2027-01-01T16:59:00+00:00"
   },
   {
+   "t": "Зеленський обговорив із Трампом третій етап припинення вогню",
+   "u": "https://zn.ua/ukr/POLITICS/zelenskij-obhovoriv-iz-trampom-tretij-etap-pripinennja-vohnju.html",
+   "i": "https://zn.ua/img/article/7147/59_main.webp",
+   "n": 4,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/POLITICS/zelenskij-obhovoriv-iz-trampom-tretij-etap-pripinennja-vohnju.html"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1261099.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1472842-zelenskij-obgovoriv-z-trampom-pripinenna-vognu-ta-peredacu-ukraini-zasobiv-ppo/"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/pripinennya-vognyu-obmini-ppo-zelenskiy-rozpoviv-pro-rozmovu_n3237608"
+    }
+   ],
+   "d": "2027-01-02T14:45:00+00:00"
+  },
+  {
    "t": "США показали, як скинули \"матір всіх бомб\" на іранський острів",
    "u": "https://www.pravda.com.ua/news/2027/01/02/8070422/",
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/7/988611/5789c457432b4610c080047669aba1d9.jpeg",
@@ -295,25 +320,46 @@
    "d": "2027-01-01T13:46:00+00:00"
   },
   {
-   "t": "Зеленський повідомив, що провів розмову із Трампом",
-   "u": "https://interfax.com.ua/news/general/1261099.html",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/mdyqx/CYX5aFtuJv5V.jpg",
+   "t": "Українця, ув’язненого за підпал будинків експрем’єра Британії, депортували до Угорщини",
+   "u": "https://www.pravda.com.ua/news/2027/01/02/8070469/",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
    "n": 3,
    "l": [
     {
-     "s": "Інтерфакс-Україна",
-     "u": "https://interfax.com.ua/news/general/1261099.html"
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2027/01/02/8070469/"
     },
     {
      "s": "Суспільне",
-     "u": "https://suspilne.media/1472842-zelenskij-obgovoriv-z-trampom-pripinenna-vognu-ta-peredacu-ukraini-zasobiv-ppo/"
+     "u": "https://suspilne.media/1472827-britania-deportuvala-do-ugorsini-ukrainca-zasudzenogo-za-pidpal-budinku-starmera/"
     },
     {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/pripinennya-vognyu-obmini-ppo-zelenskiy-rozpoviv-pro-rozmovu_n3237608"
+     "s": "Європейська правда",
+     "u": "https://www.eurointegration.com.ua/news/2027/01/2/7253182/"
     }
    ],
-   "d": "2027-01-02T14:18:13+00:00"
+   "d": "2027-01-02T14:46:00+00:00"
+  },
+  {
+   "t": "На Харківщині через російську атаку загинули двоє людей",
+   "u": "https://www.pravda.com.ua/news/2027/01/02/8070468/",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/6/988896/56548c6469abff0832dd853b6417ab55.jpeg",
+   "n": 3,
+   "l": [
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2027/01/02/8070468/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1261056.html"
+    },
+    {
+     "s": "Суспільне",
+     "u": "https://suspilne.media/kharkiv/1472764-rosijskij-bpla-vluciv-u-budinok-u-barvinkovomu-dvoe-ludej-zaginuli/"
+    }
+   ],
+   "d": "2027-01-02T14:40:00+00:00"
   },
   {
    "t": "Зеленський: РФ готує нові масовані удари з балістикою і крилатими ракетами",
@@ -356,51 +402,85 @@
     }
    ],
    "d": "2027-01-02T13:08:00+00:00"
-  },
-  {
-   "t": "На Кіпрі двічі оголошували повітряну тривогу через іранські ракети: Греція відправила фрегат",
-   "u": "https://24tv.ua/geopolitics/kipri-ogoloshuvali-trivogu-cherez-iranski-raketi-gretsiya-napravila_n3237532",
-   "i": "https://24tv.ua/resources/photos/news/202701/3237532.jpg?v=1798886831000&w=1200&h=675&fit=cover",
-   "n": 3,
-   "l": [
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/geopolitics/kipri-ogoloshuvali-trivogu-cherez-iranski-raketi-gretsiya-napravila_n3237532"
-    },
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2027/01/02/8070433/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2027/01/2/7253164/"
-    }
-   ],
-   "d": "2027-01-02T10:53:05+00:00"
-  },
-  {
-   "t": "Укриття для бізнесу, бронювання працівників і пенсії: що зміниться у 2027 році",
-   "u": "https://suspilne.media/zhytomyr/1472415-ukritta-dla-biznesu-bronuvanna-pracivnikiv-i-pensii-so-zminitsa-u-2027-roci/",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "n": 3,
-   "l": [
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/zhytomyr/1472415-ukritta-dla-biznesu-bronuvanna-pracivnikiv-i-pensii-so-zminitsa-u-2027-roci/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/UKRAINE/minimalna-pensija-jak-zminilasja-u-2027-rotsi.html"
-    },
-    {
-     "s": "24 Канал",
-     "u": "https://24tv.ua/economy/pensiya-po-invalidnosti-yak-zminyatsya-viplati-dlya-2-grupi-1_n3235566"
-    }
-   ],
-   "d": "2027-01-02T09:57:59+00:00"
   }
  ],
  "items": [
+  {
+   "t": "З'явилися нові супутникові знімки заводу з виробництва \"Кинджалів\" після удару",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/military/udar-po-zavodu-elektrodetal-rosiyi-suputnikovi-znimki_n3237618",
+   "x": "У російському Карачеві внаслідок ракетного удару в ніч проти 27 грудня знищено критично важливий цех заводу \"Електродеталь\". Без цього об'єкта агресор не зможе виробляти компоненти для ракет.",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237618.jpg?v=1798901254000&w=1200&h=675&fit=cover",
+   "d": "2027-01-02T14:49:57+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Айзенкот заявив, що операція проти Ірану має обмежений характер, основний удар припаде на ядерну програму",
+   "s": "Інтерфакс-Україна",
+   "u": "https://interfax.com.ua/news/general/1261110.html",
+   "x": "Операція Ізраїлю та США проти Ірану буде енергійною, але обмеженою за масштабами й спрямованою головним чином проти іранської ядерної програми, заявив у суботу на початку засідання кабміну ізраїльський прем'єр Гаді…",
+   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/ushry/ws5lixg4oLyO.jpg",
+   "d": "2027-01-02T14:49:37+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Не поспішайте на смітник: скільки можна заробити на старій пральній машині",
+   "s": "24 Канал",
+   "u": "https://financy.24tv.ua/skilki-groshey-dadut-za-staru-pralnu-mashinu-metalobruhti_n3235932",
+   "x": "Стара несправна пральна машина може принести власнику до 1 000 гривень і навіть більше, якщо здати її на металобрухт окремими деталями. Якщо ж віддати техніку приймальникам цілою, виплата складе лише скромні 100–200…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235932.jpg?v=1798632535000&w=1200&h=675&fit=cover",
+   "d": "2027-01-02T14:47:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Українця, ув’язненого за підпал будинків експрем’єра Британії, депортували до Угорщини",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2027/01/02/8070469/",
+   "d": "2027-01-02T14:46:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Зеленський обговорив із Трампом третій етап припинення вогню",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/POLITICS/zelenskij-obhovoriv-iz-trampom-tretij-etap-pripinennja-vohnju.html",
+   "x": "Президент подякував США за посередництво у взаємному звільненні полонених.",
+   "i": "https://zn.ua/img/article/7147/59_main.webp",
+   "d": "2027-01-02T14:45:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Україна та Росія домовилися про обмін військовополоненими у форматі \"500 на 500\", – Арахамія",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ukrayina-rosiya-domovilisya-pro-obmin-viyskovopolonenimi-formati_n3237624",
+   "x": "Україна отримала фінальне підтвердження щодо додаткового обміну військовополоненими. Він відбудеться у форматі 500 на 500.",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237624.jpg?v=1798901145000&w=1200&h=675&fit=cover",
+   "d": "2027-01-02T14:44:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Біатлон: розклад і результати Кубка світу в Поклюці",
+   "s": "24 Канал",
+   "u": "https://sportnews.24tv.ua/kubok-svitu-poklyuka-2026-rozklad-gonok-rezultati_n3235156",
+   "x": "У суботу, 2 січня, у словенській Поклюці розпочнеться четвертий етап Кубка світу з біатлону сезону 2026/2027.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235156.jpg?v=1798543855000&w=1200&h=675&fit=cover",
+   "d": "2027-01-02T14:41:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
   {
    "t": "Трамп заявив, що атакував Іран через «прагнення отримати ядерну зброю» та «змови вбивства» членів його уряду",
    "s": "Суспільне",
@@ -410,6 +490,20 @@
    "d": "2027-01-02T14:40:20+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "На Харківщині через російську атаку загинули двоє людей",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2027/01/02/8070468/",
+   "x": "Внаслідок атаки дронами в Барвінковому загинули чоловік і жінка, пошкоджено кілька будинків, триває ліквідація наслідків.",
+   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/6/988896/56548c6469abff0832dd853b6417ab55.jpeg",
+   "d": "2027-01-02T14:40:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
    ]
   },
   {
@@ -795,7 +889,7 @@
    ]
   },
   {
-   "t": "⚡️А ВОТ ТЕПЕРЬ НАЧАЛОСЬ! Война в Иране вспыхнула С НОВОЙ СИЛОЙ. Израиль ПОД УДАРОМ @i_gryanul_grem",
+   "t": "💥Иран ЗАГНАЛИ В УГОЛ! АДСКИЕ БОМБЁЖКИ каждый час. Теперь возможно САМОЕ СТРАШНОЕ @i_gryanul_grem",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/watch?v=1noTeRe2xis",
    "x": "США и Израиль начали масштабную операцию True Alliance против ядерной и химической программ Ирана. Удары нанесены по Тегерану и другим городам, в Израиле объявлена тревога и закрыты аэропорты. О роли Трампа, покушении…",
@@ -1247,20 +1341,6 @@
    ]
   },
   {
-   "t": "Оператори дронів 41-ї бригади збили російський прапор із вежі в Куп'янську",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1472828-operatori-droniv-41-i-brigadi-zbili-rosijskij-prapor-iz-vezi-v-kupansku/",
-   "x": "Оператори дронів 41 окремої механізованої бригади збили російський прапор, який окупанти повісили на вежі в Куп'янську, повідомили у пресслужбі бригади",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-02T13:31:01+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
    "t": "🔥ВІД КРЕЙСЕРА «МОСКВА» ДО КРИМСЬКОГО МОСТУ! 🧨Як розвивалася УКРАЇНСЬКА РАКЕТНА ПРОГРАМИ?",
    "s": "5 канал · відео",
    "u": "https://www.youtube.com/watch?v=bRofIXrhcmk",
@@ -1341,6 +1421,20 @@
    "d": "2027-01-02T13:27:01+00:00",
    "c": [
     "holovne"
+   ]
+  },
+  {
+   "t": "Через аварії у сусідніх областях правобережжя Херсонщини залишилось без світла",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1472826-cerez-avarii-u-susidnih-oblastah-pravoberezza-hersonsini-zalisilos-bez-svitla/",
+   "x": "2 січня 2027 року через аварійні ситуації в сусідніх областях правобережна частина Херсонщини залишилась без електропостачання. Що відомо",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-02T13:24:56+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kherson"
    ]
   },
   {
@@ -1593,7 +1687,7 @@
    ]
   },
   {
-   "t": "Через дефіцит потужностей на Кіровоградщині ввели аварійний графік відключення електрики",
+   "t": "Через дефіцит потужностей на Кіровоградщині вводили аварійні графіки відключення електрики",
    "s": "Суспільне",
    "u": "https://suspilne.media/kropyvnytskiy/1472823-cerez-deficit-potuznostej-na-kirovogradsini-vveli-avarijnij-grafik-vidklucenna-elektriki/",
    "x": "січня о 14:40 на Кіровоградщині ввели графік аварійних відключень електрики в Олександрійській, Олександрівській, Світловодській, Знам'янській та Онуфріївській мережах. Причина — дефіцит потужностей",
@@ -2511,9 +2605,19 @@
    "i": "https://24tv.ua/resources/photos/news/202701/3237356.jpg?v=1798834603000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T12:00:00+00:00",
    "c": [
-    "holovne",
     "vazhlyve",
-    "viyna"
+    "viyna",
+    "holovne"
+   ]
+  },
+  {
+   "t": "Швидкий десерт із дитинства: готуємо чорнослив із волоськими горіхами та кремом",
+   "s": "Українська правда. Життя",
+   "u": "https://life.pravda.com.ua/food/yak-prigotuvati-chornosliv-z-gorihami-ta-smetanoyu-320099/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/2/9/154877/2938f6719cfaea8867515e15bfed1d72.jpeg?w=390&q=90&f=jpeg",
+   "d": "2027-01-02T12:00:00+00:00",
+   "c": [
+    "zhyttia"
    ]
   },
   {
@@ -2533,27 +2637,6 @@
    "u": "https://24tv.ua/show24/yaki-ukrayinski-zirki-pishut-knizhki-kuzma-skryabin-olga-freymut_n3236704",
    "x": "Українські знаменитості звикли привертати увагу на телебаченні, сцені та в соцмережах. Однак дехто з них вирішив спробувати себе ще й у літературі. Причому серед їхніх робіт є не лише автобіографічні історії, а й дитячі…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236704.jpg?v=1798720998000&w=1200&h=675&fit=cover",
-   "d": "2027-01-02T12:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Швидкий десерт із дитинства: готуємо чорнослив із волоськими горіхами та кремом",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/food/yak-prigotuvati-chornosliv-z-gorihami-ta-smetanoyu-320099/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/2/9/154877/2938f6719cfaea8867515e15bfed1d72.jpeg?w=390&q=90&f=jpeg",
-   "d": "2027-01-02T12:00:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
-   "t": "Біатлон: розклад і результати Кубка світу в Поклюці",
-   "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/kubok-svitu-poklyuka-2026-rozklad-gonok-rezultati_n3235156",
-   "x": "У суботу, 2 січня, у словенській Поклюці розпочнеться четвертий етап Кубка світу з біатлону сезону 2026/2027.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235156.jpg?v=1798543855000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T12:00:00+00:00",
    "c": [
     "holovne"
@@ -2880,6 +2963,20 @@
    ]
   },
   {
+   "t": "Оператори дронів 41-ї бригади збили російський прапор із вежі в Куп'янську",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1472828-operatori-droniv-41-i-brigadi-zbili-rosijskij-prapor-iz-vezi-v-kupansku/",
+   "x": "Оператори дронів 41 окремої механізованої бригади збили російський прапор, який окупанти повісили на вежі в Куп'янську, повідомили у пресслужбі бригади",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-02T11:31:01+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
    "t": "💥СІ ЦЗІНЬПІН ГОТУЄ УДАР!? ⚡️Трамп ЗЛИВАЄ союзників. 💣СПЛИВ сценарій ВЕЛИКОЇ війни та краху РФ у 2027",
    "s": "5 канал · відео",
    "u": "https://www.youtube.com/watch?v=AeZEX6N89Us",
@@ -2967,20 +3064,6 @@
    "c": [
     "holovne",
     "polityka"
-   ]
-  },
-  {
-   "t": "Через аварії у сусідніх областях правобережжя Херсонщини залишилось без світла",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1472826-cerez-avarii-u-susidnih-oblastah-pravoberezza-hersonsini-zalisilos-bez-svitla/",
-   "x": "2 січня 2027 року через аварійні ситуації в сусідніх областях правобережна частина Херсонщини залишилась без електропостачання. Що відомо",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-02T11:24:56+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kherson"
    ]
   },
   {
@@ -5506,8 +5589,8 @@
    "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/2/988613/2293c53057b8bac0de1a8f25d94b4e52.jpeg",
    "d": "2027-01-02T08:16:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve"
+    "vazhlyve",
+    "holovne"
    ],
    "r": [
     "kyiv"
@@ -15051,88 +15134,6 @@
    ],
    "r": [
     "khmelnytskyi"
-   ]
-  },
-  {
-   "t": "Рятувальники евакуювали 17 осіб з двох громад Донецької області напередодні нового року, обстріляно евакомобіль",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1260865.html",
-   "x": "Рятувальники евакуаційної групи \"Фенікс\" ДСНС України напередодні Нового року евакуювали 17 осіб із населених пунктів Святогірської та Краматорської громад Донецької області, повідомила пресслужба відомства в дописі…",
-   "d": "2027-01-01T11:58:15+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "donetsk"
-   ]
-  },
-  {
-   "t": "У 2027 році в Україні відновлять програму \"Ветеранський спорт\", але зі змінами",
-   "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/society/v-ukrajini-onovlyat-format-programi-veteranskiy-sport-320109/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/3/c/154920/3cf5390b9f20e5403b3c97f8073e8316.jpeg?w=390&q=90&f=jpeg",
-   "d": "2027-01-01T11:56:00+00:00",
-   "c": [
-    "zhyttia"
-   ]
-  },
-  {
-   "t": "😳Калашніков ЗІРВАВ ефір ЗІЗНАННЯМ про ВІЙНУ! Злив УСЮ ПРАВДУ про \"СВО\" НА КАМЕРУ. Оце НЕСЕТЬСЯ",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=QxCQ7ed_YOg",
-   "x": "У новому випуску Інна Набок @InnaNabok розбирає, як руйнується кремлівська пропаганда. Монтян та Калашніков заговорили про серйозні проблеми Росії, величезні втрати армії РФ та виснаження російської економіки. Поки…",
-   "i": "https://i2.ytimg.com/vi/QxCQ7ed_YOg/hqdefault.jpg",
-   "d": "2027-01-01T11:55:08+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1
-  },
-  {
-   "t": "Польща скоротила кількість дозволів для українських автоперевізників",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/svit/polshcha-obmezhuye-dozvoli-yekmt-na-vantazhni-perevezennya-dlya-ukrajini-z-2027-829312/",
-   "x": "З 1 січня Польща обмежує кількість дозволів Європейської конференції міністрів транспорту на здійснення міжнародних автомобільних перевезень для компаній із третіх країн, зокрема України.",
-   "d": "2027-01-01T11:55:00+00:00",
-   "c": [
-    "ekonomika"
-   ]
-  },
-  {
-   "t": "У КМДА розповіли скільки дітей народилися у новорічну ніч у столиці",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1472520-u-kmda-rozpovili-skilki-ditej-narodilisa-u-novoricnu-nic-u-stolici/",
-   "x": "Загалом протягом останньої доби 2026 року, 31 грудня, народилися 24 немовляти. Серед них – 14 хлопчиків і 10 дівчаток, повідомили у Департаменті охорони здоров'я КМДА",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T11:54:23+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "«Повністю відновити зір не вдасться»: як лікують школяра з Кіровоградщини, якому однокласник проколов око",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kropyvnytskiy/1463775-povnistu-vidnoviti-zir-ne-vdastsa-ak-likuut-skolara-z-kirovogradsini-akomu-odnoklasnik-prokolov-oko/",
-   "x": "Зір на на травмованому оці, яке проколов однокласник 11-річному Нікіті Скляніченку з села Грузьке Кропивницького району, відновився з трьох до 60%. Нині хлопець спостерігається в обласній дитячій лікарні",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T11:52:38+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kirovohrad"
-   ]
-  },
-  {
-   "t": "Заборона російського СПГ запрацювала: чи витримає Європа першу зиму без нього",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/economy/zaborona-rosiyskogo-spg-yes-1-sichnya-2027-roku-yak-vona-pratsyuye_n3237100",
-   "x": "З початком 2027 року для російського скрапленого природного газу закрився ще один важливий ринок. Євросоюз завершив поетапну відмову від імпорту СПГ із Росії, хоча це створює нові виклики.",
-   "i": "https://24tv.ua/resources/photos/news/202701/3237100.jpg?v=1798802053000&w=1200&h=675&fit=cover",
-   "d": "2027-01-01T11:52:00+00:00",
-   "c": [
-    "ekonomika",
-    "holovne"
    ]
   }
  ]
