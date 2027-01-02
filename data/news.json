@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:10:39+00:00",
+ "updated": "2027-01-02T03:20:38+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -426,6 +426,40 @@
  ],
  "items": [
   {
+   "t": "Здатна переламати хід війни: як українська балістика може змусити Путіна до перемовин",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/zdatna-perelamati-hid-viyni-general-ssha-poyasniv-yak-balistika_n3237332",
+   "x": "Україна запустила власну балістичну ракету по військовому заводу в Брянській області на відстані 120 кілометрів. Така зброя здатна схилити Кремль до переговорів на вигідних умовах.",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237332.jpg?v=1798830700000&w=1200&h=675&fit=cover",
+   "d": "2027-01-02T03:19:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Трамп заявив, що перемогти Іран у війні простіше, ніж домовитися про мир",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/usa/tramp-zajaviv-shcho-peremohti-iran-u-vijni-prostishe-nizh-domovitisja-pro-mir.html",
+   "x": "Американський президент заявив про готовність до тривалої військової кампанії.",
+   "i": "https://zn.ua/img/article/7146/83_main.webp",
+   "d": "2027-01-02T03:17:33+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "У Литві хакери викрали дані 2,9 мільйона користувачів державного порталу",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472677-u-litvi-hakeri-vikrali-dani-29-miljona-koristuvaciv-derzavnogo-portalu/",
+   "x": "Хакери отримали особисті коди людей, а подекуди могли дістати й номери банківських рахунків. Фахівці підозрюють, що державний портал атакували за допомогою ШІ",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-02T03:05:47+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Колишній кандидат у президенти Ірану загинув унаслідок американсько-ізраїльських ударів",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/WORLD/kolishnij-kandidat-u-prezidenti-iranu-zahinuv-unaslidok-amerikansko-izrajilskikh-udariv.html",
@@ -565,7 +599,7 @@
    ]
   },
   {
-   "t": "\"Справжній союз\": Ізраїль оголосив про спільну з США військову операцію проти Ірану",
+   "t": "\"Справжній союз\": Ізраїль оголосив спільну з США військову операцію проти Ірану",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2027/01/02/8070405/",
    "x": "Армія оборони Ізраїлю і США завдали ударів по Ірану для послаблення його ядерної програми. Іран атакував Ізраїль ракетами, оголошено тривогу.",
@@ -1037,7 +1071,6 @@
    "t": "Кіт Ларрі з резиденції прем'єра Британії відзначає 20-річчя",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2027/01/01/8070403/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/2/329df60-----.jpg",
    "d": "2027-01-01T21:43:00+00:00",
    "c": [
     "holovne",
@@ -1202,6 +1235,17 @@
    ]
   },
   {
+   "t": "«Аль-Наср» Кріштіану Роналду перервав рекордну світову серію: команда вперше за 104 матчі не забила в чемпіонаті",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1472658-al-nasr-kristianu-ronaldu-perervav-rekordnu-svitovu-seriu-komanda-vperse-za-104-matci-ne-zabila-v-cempionati/",
+   "x": "«Аль-Наср» вперше за понад три роки не зміг забити гол у матчі чемпіонату Саудівської Аравії, команда Кріштіану Роналду перервала рекордну світову серію з 104 поєдинків поспіль із забитими м'ячами, поступившись…",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T21:01:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "\"Нашкодив скрізь, де міг\": військовий пояснив, як новий Конгрес обмежить вплив Трампа",
    "s": "24 Канал",
    "u": "https://24tv.ua/nashkodiv-skriz-de-mig-viyskoviy-poyasniv-yak-noviy-kongres-obmezhit_n3237327",
@@ -1223,17 +1267,6 @@
    "c": [
     "holovne",
     "viyna"
-   ]
-  },
-  {
-   "t": "«Аль-Наср» Кріштіану Роналду перервав рекордну світову серію: команда вперше за 104 матчі не забила в чемпіонаті",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1472658-al-nasr-kristianu-ronaldu-perervav-rekordnu-svitovu-seriu-komanda-vperse-za-104-matci-ne-zabila-v-cempionati/",
-   "x": "«Аль-Наср» вперше за понад три роки не зміг забити гол у матчі чемпіонату Саудівської Аравії, команда Кріштіану Роналду перервала рекордну світову серію з 104 поєдинків поспіль із забитими м'ячами, поступившись…",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T21:01:00+00:00",
-   "c": [
-    "holovne"
    ]
   },
   {
@@ -2084,7 +2117,6 @@
    "t": "Зеленський поговорив з прем’єром Норвегії, яка почала головувати в ОБСЄ",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2027/01/01/8070394/",
-   "i": "https://img.eurointegration.com.ua/images/doc/d/7/d71cd7c---.jpg",
    "d": "2027-01-01T18:53:00+00:00",
    "c": [
     "holovne",
@@ -2455,6 +2487,20 @@
    ]
   },
   {
+   "t": "Сімейні зустрічі, народження дітей та феєрверки: як відсвяткували Новий рік жителі Миколаївщини",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1472606-simejni-zustrici-narodzenna-ditej-ta-feerverki-ak-vidsvatkuvali-novij-rik-ziteli-mikolaivsini/",
+   "x": "У новорічну ніч 2027 у Миколаєві народилося 7 немовлят, зокрема двійня дівчаток. Як жителі області зустріли свято, що відомо про 4 пожежі та пошук причетних до феєрверків — у матеріалі Суспільного.",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-01T18:21:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "mykolaiv"
+   ]
+  },
+  {
    "t": "Росії знадобиться понад 60 років для захоплення решти Донеччини, – ISW",
    "s": "24 Канал",
    "u": "https://24tv.ua/znadobitsya-ponad-60-rokiv-isw-otsinili-tempi-prosuvannya-rosiyi_n3237299",
@@ -2468,20 +2514,6 @@
    ],
    "r": [
     "donetsk"
-   ]
-  },
-  {
-   "t": "Сімейні зустрічі, народження дітей та феєрверки: як відсвяткували Новий рік жителі Миколаївщини",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1472606-simejni-zustrici-narodzenna-ditej-ta-feerverki-ak-vidsvatkuvali-novij-rik-ziteli-mikolaivsini/",
-   "x": "У новорічну ніч 2027 у Миколаєві народилося 7 немовлят, зокрема двійня дівчаток. Як жителі області зустріли свято, що відомо про 4 пожежі та пошук причетних до феєрверків — у матеріалі Суспільного.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-01T18:21:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "mykolaiv"
    ]
   },
   {
@@ -5686,20 +5718,20 @@
    ]
   },
   {
-   "t": "Як світ обирає кіно на Різдво та Новий рік",
+   "t": "Як підготувати гостину і не втомитися: 8 порад для господарів і господинь",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/yak-televizor-i-strimingi-formuyut-rizdvyani-kinotradiciji-u-sviti-320084/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/3/c/154794/3ccc9703f13e09b7f43c3472a384a7f9.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/food/yak-pidgotuvatisya-do-gostey-i-ne-vtomitisya-319906/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/e/2/153841/e2a84f5d265d40c5a8d03454a69781dd.jpeg?w=390&q=90&f=jpeg",
    "d": "2027-01-01T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Як підготувати гостину і не втомитися: 8 порад для господарів і господинь",
+   "t": "Як світ обирає кіно на Різдво та Новий рік",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/food/yak-pidgotuvatisya-do-gostey-i-ne-vtomitisya-319906/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/e/2/153841/e2a84f5d265d40c5a8d03454a69781dd.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/yak-televizor-i-strimingi-formuyut-rizdvyani-kinotradiciji-u-sviti-320084/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/3/c/154794/3ccc9703f13e09b7f43c3472a384a7f9.jpeg?w=390&q=90&f=jpeg",
    "d": "2027-01-01T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -15051,45 +15083,6 @@
    "d": "2026-12-31T18:20:00+00:00",
    "c": [
     "holovne"
-   ]
-  },
-  {
-   "t": "Свято Маланки, підсумки року, Новий рік на прифронті. Головні новини Дніпра та області 31 грудня",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1472029-golovni-novini-dnipra-ta-oblasti-31-grudna-2/",
-   "x": "Оперативні новини Дніпра та Дніпропетровської області за 31 грудня 2026 року читайте в хроніці подій від редакції Суспільне Дніпро",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T18:19:54+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "dnipro"
-   ]
-  },
-  {
-   "t": "Порошенки привітали українців з Новим роком: нехай збудеться наше найбільше спільне бажання",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/press-release/1260649.html",
-   "x": "Петро і Марина Порошенки разом із командою «Євросолідарності» привітали українців із Новим 2027-м роком.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2026/12/ctsyk/I48xep6FQeCk.jpg",
-   "d": "2026-12-31T18:18:42+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Температурні рекорди: якою була погода на Львівщині у 2026 році",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lviv/1471685-temperaturni-rekordi-akou-bula-pogoda-na-lvivsini-u-2026-roci/",
-   "x": "У 2026 році на Львівщині зафіксували температурний рекорд 38,8° тепла. Якою була погода, скільки разів у Львові перекривали температурні максимуми та чому виникло маловоддя.",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T18:17:00+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "lviv"
    ]
   }
  ]
