@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:20:39+00:00",
+ "updated": "2027-01-02T05:30:57+00:00",
  "topics": [
   {
    "id": "holovne",
@@ -274,6 +274,31 @@
    "d": "2027-01-01T07:02:41+00:00"
   },
   {
+   "t": "РФ майже десять тисяч разів порушила новорічне перемир’я, є загиблі й поранені цивільні — Генштаб ЗСУ",
+   "u": "https://zn.ua/ukr/war/u-henshtabi-zsu-pidbili-pidsumki-novorichnoho-peremirja-majzhe-desjat-tisjach-porushen-z-boku-rf-je-zahibli-ta-poraneni-tsivilni.html",
+   "i": "https://zn.ua/img/article/7146/91_main.webp",
+   "n": 4,
+   "l": [
+    {
+     "s": "ZN.UA",
+     "u": "https://zn.ua/ukr/war/u-henshtabi-zsu-pidbili-pidsumki-novorichnoho-peremirja-majzhe-desjat-tisjach-porushen-z-boku-rf-je-zahibli-ta-poraneni-tsivilni.html"
+    },
+    {
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2027/01/02/8070411/"
+    },
+    {
+     "s": "Інтерфакс-Україна",
+     "u": "https://interfax.com.ua/news/general/1260718.html"
+    },
+    {
+     "s": "24 Канал",
+     "u": "https://24tv.ua/peremirya-ukrayini-rosiyi-zafiksovano-ponad-5700-porushen-boku_n3237001"
+    }
+   ],
+   "d": "2027-01-02T05:20:00+00:00"
+  },
+  {
    "t": "Зеленський заявив, що Україна допоможе країнам Балтії та Європі в разі нападу РФ",
    "u": "https://zn.ua/ukr/UKRAINE/zelenskij-zajaviv-shcho-ukrajina-dopomozhe-krajinam-baltiji-ta-jevropi-v-razi-napadu-rf.html",
    "i": "https://zn.ua/img/article/7146/41_main.webp",
@@ -397,38 +422,101 @@
     }
    ],
    "d": "2027-01-01T10:56:07+00:00"
-  },
-  {
-   "t": "Україна, Туреччина, Румунія та Болгарія проведуть нараду щодо безпеки в Чорному морі",
-   "u": "https://www.pravda.com.ua/news/2027/01/01/8070323/",
-   "i": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/8/988156/288ae6ad2df3323a68aa94a435775c96.jpeg",
-   "n": 4,
-   "l": [
-    {
-     "s": "Українська правда",
-     "u": "https://www.pravda.com.ua/news/2027/01/01/8070323/"
-    },
-    {
-     "s": "Європейська правда",
-     "u": "https://www.eurointegration.com.ua/news/2027/01/1/7253132/"
-    },
-    {
-     "s": "ZN.UA",
-     "u": "https://zn.ua/ukr/WORLD/bezpeka-chornoho-morja-turechchina-zbiraje-komanduvachiv-vms-ukrajini-bolhariji-ta-rumuniji.html"
-    },
-    {
-     "s": "Суспільне",
-     "u": "https://suspilne.media/1472397-bezpeka-u-cornomu-mori-u-stambuli-vidbudutsa-peregovori-za-ucasti-ukraini-tureccini-rumunii-ta-bolgarii/"
-    }
-   ],
-   "d": "2027-01-01T08:06:00+00:00"
   }
  ],
  "items": [
   {
+   "t": "Конфліктував з Ярмоленком та зі скандалом розлучився з дружиною: таємниці життя Шовковського",
+   "s": "24 Канал",
+   "u": "https://sportnews.24tv.ua/oleksandr-shovkovskiy-shho-vidomo-pro-legendarnogo-futbolista_n2981535",
+   "x": "Олександр Шовковський беззаперечно один з найкращих воротарів в історії Динамо та збірної України. Ба більше, він вписав своє ім'я в історію українського футболу не тільки, як гравець, а як і тренер.",
+   "i": "https://24tv.ua/resources/photos/news/202601/2981535.jpg?v=1767356546000&w=1200&h=675&fit=cover",
+   "d": "2027-01-02T05:30:00+00:00",
+   "c": [
+    "holovne",
+    "sport"
+   ]
+  },
+  {
+   "t": "Іран атакував Ізраїль у відповідь на удари США та Ізраїлю: що відомо",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472687-iran-atakuvav-izrail-u-vidpovid-na-udari-ssa-ta-izrailu-so-vidomo/",
+   "x": "Іран здійснив ракетні атаки на Ізраїль у відповідь на відновлення військової операції США та Ізраїлю. Про ракетні загрози повідомили й інші країни регіону",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-02T05:28:39+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Змінили графік відключення електрики для Кіровоградщини на 2 січня",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kropyvnytskiy/1472581-zminili-grafik-vidklucenna-elektriki-dla-kirovogradsini-na-2-sicna/",
+   "x": "У Кіровоградській області за розпорядженням Укренерго змінили графік погодинних відключень електрики на 2 січня. Як оновили графік та коли буде світло?",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-02T05:24:06+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "kirovohrad"
+   ]
+  },
+  {
+   "t": "Досвід мрійництва у нас чималий, – Садовий звернувся до українців щодо очікувань у 2027 році",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/andriy-sadoviy-zaklikav-ukrayintsiv-znyati-rozhevi-okulyari-novomu_n3237419",
+   "x": "Входячи у 2027 рік, українці не повинні покладатися на раптові дива у війні чи швидкі зміни всередині держави. Андрій Садовий закликав суспільство зняти рожеві окуляри та бути готовими до прагматичної роботи.",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237419.jpg?v=1798867207000&w=1200&h=675&fit=cover",
+   "d": "2027-01-02T05:20:56+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "РФ майже десять тисяч разів порушила новорічне перемир’я, є загиблі й поранені цивільні — Генштаб ЗСУ",
+   "s": "ZN.UA",
+   "u": "https://zn.ua/ukr/war/u-henshtabi-zsu-pidbili-pidsumki-novorichnoho-peremirja-majzhe-desjat-tisjach-porushen-z-boku-rf-je-zahibli-ta-poraneni-tsivilni.html",
+   "i": "https://zn.ua/img/article/7146/91_main.webp",
+   "d": "2027-01-02T05:20:00+00:00",
+   "c": [
+    "statti"
+   ]
+  },
+  {
+   "t": "Армія РФ за минулу добу завдала понад 650 ударів по Запорізькій області: чотири людини поранені",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1472684-armia-rf-za-minulu-dobu-zavdala-ponad-650-udariv-po-zaporizkij-oblasti-cotiri-ludini-poraneni/",
+   "x": "Впродовж доби, 1 січня, російські військові завдали 656 ударів по території 34 населених пунктів Запорізької області. Внаслідок обстрілів чотири людини дістали поранень",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-02T05:19:27+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "t": "Головні новини Донецької та Луганської областей 2 січня 2026 року",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1472643-golovni-novini-doneckoi-ta-luganskoi-oblastej-2-sicna-2026-roku/",
+   "x": "2 січня: що відбувається в Донецькій області, новини Луганської області. Новини, події, обстріли, загиблі, інформація з окупації 2.01.2027 — відео, фото",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-02T05:10:00+00:00",
+   "c": [
+    "holovne"
+   ],
+   "r": [
+    "donetsk",
+    "luhansk"
+   ]
+  },
+  {
    "t": "Сили оборони \"мінуснули\" кілька сотень окупантів і їхню техніку: втрати Росії на 2 січня",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/poteri-rossii-po-sostojaniju-na-2-janvarja-skolko-okkupantov-unichtozhili-sily-oborony_n3237418",
+   "u": "https://24tv.ua/vtrati-rosiyi-2-sichnya-skilki-okupantiv-znishhili-sili-oboroni_n3237413",
    "x": "Росіяни подекуди продовжували спроби штурму, попри домовленості про новорічне перемир'я. Так, армія країни-агресорки зазнала втрат і протягом цього періоду.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237413.jpg?v=1798866050000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T05:08:00+00:00",
@@ -440,7 +528,7 @@
   {
    "t": "Сили оборони \"мінуснули\" кілька сотень окупантів і їхню техніку: втрати Росії на 2 січня",
    "s": "24 Канал",
-   "u": "https://24tv.ua/vtrati-rosiyi-2-sichnya-skilki-okupantiv-znishhili-sili-oboroni_n3237413",
+   "u": "https://24tv.ua/ru/poteri-rossii-po-sostojaniju-na-2-janvarja-skolko-okkupantov-unichtozhili-sily-oborony_n3237418",
    "x": "Росіяни подекуди продовжували спроби штурму, попри домовленості про новорічне перемир'я. Так, армія країни-агресорки зазнала втрат і протягом цього періоду.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237413.jpg?v=1798866050000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T05:08:00+00:00",
@@ -508,7 +596,7 @@
   {
    "t": "Атакували Хайфу, Тель-Авів і Єрусалим: Іран відповів на атаки й запустив ракети по Ізраїлю",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/byla-provedena-ataka-na-hajfu-tel-aviv-i-ierusalim-iran-nanes-raketnyj-udar-po-izrailju_n3237417",
+   "u": "https://24tv.ua/geopolitics/atakuvali-hayfu-tel-aviv-yerusalim-iran-zapustiv-raketi-po-izrayilyu_n3237416",
    "x": "У ніч на 2 січня іранський режим випустив хвилю ракет у напрямку території Ізраїлю. Масована атака стала відповіддю Тегерана на спільні удари ізраїльської та американської армій.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237416.jpg?v=1798865437000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T04:53:13+00:00",
@@ -519,7 +607,7 @@
   {
    "t": "Атакували Хайфу, Тель-Авів і Єрусалим: Іран відповів на атаки й запустив ракети по Ізраїлю",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/atakuvali-hayfu-tel-aviv-yerusalim-iran-zapustiv-raketi-po-izrayilyu_n3237416",
+   "u": "https://24tv.ua/geopolitics/ru/byla-provedena-ataka-na-hajfu-tel-aviv-i-ierusalim-iran-nanes-raketnyj-udar-po-izrailju_n3237417",
    "x": "У ніч на 2 січня іранський режим випустив хвилю ракет у напрямку території Ізраїлю. Масована атака стала відповіддю Тегерана на спільні удари ізраїльської та американської армій.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237416.jpg?v=1798865437000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T04:53:13+00:00",
@@ -530,7 +618,7 @@
   {
    "t": "Кубок світу в Поклюці – де дивитися гонки з біатлону",
    "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/ru/kubok-mira-2026-pokljuka-gde-smotret-onlajn-gonki-po-biatlonu_n3235294",
+   "u": "https://sportnews.24tv.ua/kubok-svitu-poklyutsi-de-divitisya-gonki-biatlonu_n3235177",
    "x": "У суботу, 2 січня, поновиться біатлонний сезон 2026/2027. У словенській Поклюці відбудеться четвертий етап Кубка світу, участь в якому візьме і збірна України.",
    "i": "https://24tv.ua/resources/photos/news/202612/3235177.jpg?v=1798544979000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T04:49:00+00:00",
@@ -541,7 +629,7 @@
   {
    "t": "Кубок світу в Поклюці – де дивитися гонки з біатлону",
    "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/kubok-svitu-poklyutsi-de-divitisya-gonki-biatlonu_n3235177",
+   "u": "https://sportnews.24tv.ua/ru/kubok-mira-2026-pokljuka-gde-smotret-onlajn-gonki-po-biatlonu_n3235294",
    "x": "У суботу, 2 січня, поновиться біатлонний сезон 2026/2027. У словенській Поклюці відбудеться четвертий етап Кубка світу, участь в якому візьме і збірна України.",
    "i": "https://24tv.ua/resources/photos/news/202612/3235177.jpg?v=1798544979000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T04:49:00+00:00",
@@ -561,17 +649,6 @@
    ]
   },
   {
-   "t": "США скинули на Іран авіабомбу, відому як «Мати всіх бомб»",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472681-ssa-skinuli-na-iran-aviabombu-vidomu-ak-mati-vsih-bomb/",
-   "x": "За даними CNN, GBU-43 — найпотужніша неядерна бомба США. У CENTCOM заявили, що КВІР загрожував з острова комерційним суднам в Ормузькій протоці",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2027-01-02T04:43:30+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
    "t": "Мінімальна пенсія: як змінилася у 2027 році",
    "s": "ZN.UA",
    "u": "https://zn.ua/ukr/UKRAINE/minimalna-pensija-jak-zminilasja-u-2027-rotsi.html",
@@ -585,7 +662,7 @@
   {
    "t": "Скинули \"матір усіх бомб\": США та Ізраїль атакували об'єкт Фордо та базу КВІР в Ірані",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/ssha-sbrosili-mat-vseh-bomb-na-bazu-kvir-i-nanesli-udar-po-obektu-fordo-v-irane_n3237415",
+   "u": "https://24tv.ua/ssha-skinuli-matir-usih-bomb-bazu-kvir-vdarili-po-obyektu-fordo_n3237414",
    "x": "Під час ударів по Ірану американські військові скинули надпотужну авіабомбу GBU-43/B, відому як \"мати всіх бомб\". Водночас у Тегерані підтвердили ураження ядерного об'єкта у Фордо внаслідок американо-ізраїльської атаки.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237414.jpg?v=1798864438000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T04:34:55+00:00",
@@ -596,7 +673,7 @@
   {
    "t": "Скинули \"матір усіх бомб\": США та Ізраїль атакували об'єкт Фордо та базу КВІР в Ірані",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ssha-skinuli-matir-usih-bomb-bazu-kvir-vdarili-po-obyektu-fordo_n3237414",
+   "u": "https://24tv.ua/ru/ssha-sbrosili-mat-vseh-bomb-na-bazu-kvir-i-nanesli-udar-po-obektu-fordo-v-irane_n3237415",
    "x": "Під час ударів по Ірану американські військові скинули надпотужну авіабомбу GBU-43/B, відому як \"мати всіх бомб\". Водночас у Тегерані підтвердили ураження ядерного об'єкта у Фордо внаслідок американо-ізраїльської атаки.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237414.jpg?v=1798864438000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T04:34:55+00:00",
@@ -619,28 +696,6 @@
   {
    "t": "ШІ визначив найкрасивіших шоувумен України: хто опинився поруч із Тіною Кароль та Олею Поляковою",
    "s": "24 Канал",
-   "u": "https://24tv.ua/show24/ru/top-10-samyh-krasivyh-shouvumen-ukrainy-po-versii-iskusstvennogo_n3236752",
-   "x": "Український шоу-бізнес може похвалитися жінками, чия краса давно стала частиною їхнього публічного образу. Штучний інтелект склав власний рейтинг найкрасивіших шоувумен України – у списку опинилися як справжні…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236726.jpg?v=1798723262000&w=1200&h=675&fit=cover",
-   "d": "2027-01-02T04:30:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "2 січня – яке церковне свято: чию пам'ять сьогодні вшановують віряни",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/traditions24/ru/prazdnik-2-janvarja-kakoj-segodnja-cerkovnyj-prazdnik-u-kogo_n3235831",
-   "x": "У цей день наші предки багато молилися та ходили до храмів. А також святкували кілька Днів ангела.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235825.jpg?v=1798625896000&w=1200&h=675&fit=cover",
-   "d": "2027-01-02T04:30:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "ШІ визначив найкрасивіших шоувумен України: хто опинився поруч із Тіною Кароль та Олею Поляковою",
-   "s": "24 Канал",
    "u": "https://24tv.ua/show24/top-10-naykrasivishih-shouvumen-ukrayini-za-versiyeyu-shtuchnogo_n3236726",
    "x": "Український шоу-бізнес може похвалитися жінками, чия краса давно стала частиною їхнього публічного образу. Штучний інтелект склав власний рейтинг найкрасивіших шоувумен України – у списку опинилися як справжні…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236726.jpg?v=1798723262000&w=1200&h=675&fit=cover",
@@ -653,6 +708,28 @@
    "t": "2 січня – яке церковне свято: чию пам'ять сьогодні вшановують віряни",
    "s": "24 Канал",
    "u": "https://24tv.ua/traditions24/svyato-2-sichnya-yake-sogodni-tserkovne-svyato-kogo-den-angela_n3235825",
+   "x": "У цей день наші предки багато молилися та ходили до храмів. А також святкували кілька Днів ангела.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235825.jpg?v=1798625896000&w=1200&h=675&fit=cover",
+   "d": "2027-01-02T04:30:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "ШІ визначив найкрасивіших шоувумен України: хто опинився поруч із Тіною Кароль та Олею Поляковою",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/show24/ru/top-10-samyh-krasivyh-shouvumen-ukrainy-po-versii-iskusstvennogo_n3236752",
+   "x": "Український шоу-бізнес може похвалитися жінками, чия краса давно стала частиною їхнього публічного образу. Штучний інтелект склав власний рейтинг найкрасивіших шоувумен України – у списку опинилися як справжні…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236726.jpg?v=1798723262000&w=1200&h=675&fit=cover",
+   "d": "2027-01-02T04:30:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "2 січня – яке церковне свято: чию пам'ять сьогодні вшановують віряни",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/traditions24/ru/prazdnik-2-janvarja-kakoj-segodnja-cerkovnyj-prazdnik-u-kogo_n3235831",
    "x": "У цей день наші предки багато молилися та ходили до храмів. А також святкували кілька Днів ангела.",
    "i": "https://24tv.ua/resources/photos/news/202612/3235825.jpg?v=1798625896000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T04:30:00+00:00",
@@ -685,7 +762,7 @@
   {
    "t": "\"Усик уже не той\": відомий тренер спрогнозував першу поразку українця в кар'єрі",
    "s": "24 Канал",
-   "u": "https://fight.24tv.ua/ru/usiku-predskazali-pervoe-porazhenie-karere-boju-za-titul-absoljutnogo_n3237318",
+   "u": "https://fight.24tv.ua/usiku-sprognozuvali-pershu-porazku-karyeri-boyu-za-absolyutne_n3237309",
    "x": "Британський тренер Домінік Інгл поділився прогнозом на потенційний поєдинок між Олександром Усиком та непереможним чемпіоном Девідом Бенавідесом. На думку фахівця, американський боксер здатен завдати українцю першої…",
    "i": "https://24tv.ua/resources/photos/news/202701/3237309.jpg?v=1798827484000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T04:16:00+00:00",
@@ -696,7 +773,7 @@
   {
    "t": "\"Усик уже не той\": відомий тренер спрогнозував першу поразку українця в кар'єрі",
    "s": "24 Канал",
-   "u": "https://fight.24tv.ua/usiku-sprognozuvali-pershu-porazku-karyeri-boyu-za-absolyutne_n3237309",
+   "u": "https://fight.24tv.ua/ru/usiku-predskazali-pervoe-porazhenie-karere-boju-za-titul-absoljutnogo_n3237318",
    "x": "Британський тренер Домінік Інгл поділився прогнозом на потенційний поєдинок між Олександром Усиком та непереможним чемпіоном Девідом Бенавідесом. На думку фахівця, американський боксер здатен завдати українцю першої…",
    "i": "https://24tv.ua/resources/photos/news/202701/3237309.jpg?v=1798827484000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T04:16:00+00:00",
@@ -719,7 +796,7 @@
   {
    "t": "Майже 9800 порушень і 16 загиблих: у США та Україні підбили підсумки новорічного перемир'я",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/generalnyj-shtab-podvel-itogi-novogodnego-peremirija-byli-li-narushenija_n3237412",
+   "u": "https://24tv.ua/genshtab-pidbiv-pidsumki-novorichnogo-peremirya-buli-porushennya_n3237411",
    "x": "В Україні 1 січня о 23:01 завершився другий 48-годинний етап режиму припинення вогню, узгоджений на свята. Росія за цей час здійснила 9775 атак, унаслідок яких загинули 16 людей, ще 44 постраждали.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237411.jpg?v=1798863098000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T04:14:00+00:00",
@@ -732,7 +809,7 @@
   {
    "t": "Майже 9800 порушень і 16 загиблих: у США та Україні підбили підсумки новорічного перемир'я",
    "s": "24 Канал",
-   "u": "https://24tv.ua/genshtab-pidbiv-pidsumki-novorichnogo-peremirya-buli-porushennya_n3237411",
+   "u": "https://24tv.ua/ru/generalnyj-shtab-podvel-itogi-novogodnego-peremirija-byli-li-narushenija_n3237412",
    "x": "В Україні 1 січня о 23:01 завершився другий 48-годинний етап режиму припинення вогню, узгоджений на свята. Росія за цей час здійснила 9775 атак, унаслідок яких загинули 16 людей, ще 44 постраждали.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237411.jpg?v=1798863098000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T04:14:00+00:00",
@@ -801,7 +878,7 @@
   {
    "t": "США та Ізраїль атакували Іран: що відбувається на Близькому Сході просто зараз",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/ssha-izrail-atakovali-iran-podrobnosti-operacii-otvetnyh-udarov_n3237409",
+   "u": "https://24tv.ua/geopolitics/ssha-izrayil-atakuvali-iran-podrobitsi-operatsiyi-udariv-vidpovid_n3237408",
    "x": "США та Ізраїль проводять масштабну військову кампанію \"Справжній союз\" проти ядерного потенціалу й керівництва Ірану, вперше за 10 років скинувши бомбу MOAB. Тегеран відповідає ракетними ударами по Близькому Сходу.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237408.jpg?v=1798860349000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T03:40:00+00:00",
@@ -813,7 +890,7 @@
   {
    "t": "США та Ізраїль атакували Іран: що відбувається на Близькому Сході просто зараз",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ssha-izrayil-atakuvali-iran-podrobitsi-operatsiyi-udariv-vidpovid_n3237408",
+   "u": "https://24tv.ua/geopolitics/ru/ssha-izrail-atakovali-iran-podrobnosti-operacii-otvetnyh-udarov_n3237409",
    "x": "США та Ізраїль проводять масштабну військову кампанію \"Справжній союз\" проти ядерного потенціалу й керівництва Ірану, вперше за 10 років скинувши бомбу MOAB. Тегеран відповідає ракетними ударами по Близькому Сходу.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237408.jpg?v=1798860349000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T03:40:00+00:00",
@@ -862,7 +939,7 @@
   {
    "t": "Здатна переламати хід війни: як українська балістика може змусити Путіна до перемовин",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/sposobna-perelomit-hod-vojny-ballistika-zastavit-putina-sest_n3237343",
+   "u": "https://24tv.ua/zdatna-perelamati-hid-viyni-general-ssha-poyasniv-yak-balistika_n3237332",
    "x": "Україна запустила власну балістичну ракету по військовому заводу в Брянській області на відстані 120 кілометрів. Така зброя здатна схилити Кремль до переговорів на вигідних умовах.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237332.jpg?v=1798830700000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T03:19:00+00:00",
@@ -874,7 +951,7 @@
   {
    "t": "Здатна переламати хід війни: як українська балістика може змусити Путіна до перемовин",
    "s": "24 Канал",
-   "u": "https://24tv.ua/zdatna-perelamati-hid-viyni-general-ssha-poyasniv-yak-balistika_n3237332",
+   "u": "https://24tv.ua/ru/sposobna-perelomit-hod-vojny-ballistika-zastavit-putina-sest_n3237343",
    "x": "Україна запустила власну балістичну ракету по військовому заводу в Брянській області на відстані 120 кілометрів. Така зброя здатна схилити Кремль до переговорів на вигідних умовах.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237332.jpg?v=1798830700000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T03:19:00+00:00",
@@ -929,9 +1006,20 @@
    ]
   },
   {
+   "t": "США скинули на Іран авіабомбу, відому як «Мати всіх бомб»",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472681-ssa-skinuli-na-iran-aviabombu-vidomu-ak-mati-vsih-bomb/",
+   "x": "За даними CNN, GBU-43 — найпотужніша неядерна бомба США. У CENTCOM заявили, що КВІР загрожував з острова комерційним суднам в Ормузькій протоці",
+   "i": "https://cdn4.suspilne.media/images/default.jpg",
+   "d": "2027-01-02T02:43:30+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "У Києві пролунали вибухи: столицю атакували реактивні БпЛА",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/vzryvy-v-kieve-2-janvarja-chto-izvestno-o-atake-reaktivnyh-bpla-novosti-kieva_n3237407",
+   "u": "https://24tv.ua/vibuhi-kiyevi-2-sichnya-shho-vidomo-pro-ataku-reaktivnih-bpla_n3237406",
    "x": "Російська армія атакувала Київ реактивними дронами цієї ночі, 2 січня. У столиці пролунала серія вибухів.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237406.jpg?v=1798857500000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T02:43:00+00:00",
@@ -947,7 +1035,7 @@
   {
    "t": "У Києві пролунали вибухи: столицю атакували реактивні БпЛА",
    "s": "24 Канал",
-   "u": "https://24tv.ua/vibuhi-kiyevi-2-sichnya-shho-vidomo-pro-ataku-reaktivnih-bpla_n3237406",
+   "u": "https://24tv.ua/ru/vzryvy-v-kieve-2-janvarja-chto-izvestno-o-atake-reaktivnyh-bpla-novosti-kieva_n3237407",
    "x": "Російська армія атакувала Київ реактивними дронами цієї ночі, 2 січня. У столиці пролунала серія вибухів.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237406.jpg?v=1798857500000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T02:43:00+00:00",
@@ -974,7 +1062,7 @@
   {
    "t": "Прихована мобілізація та зникнення чоловіків: Братчук розкрив, звідки Росія поповнює армію",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/skrytaja-mobilizacija-v-rossii-bratchuk-rasskazal-kak-kreml-popolnjaet-armiju-bez-novogo-prizyva_n3236940",
+   "u": "https://24tv.ua/prihovana-mobilizatsiya-rosiyi-bratchuk-rozkriv-yak-kreml-popovnyuye_n3236938",
    "x": "Росія намагається поповнювати армію, не оголошуючи нової масштабної мобілізації. Для цього Кремль може використовувати різні механізми тиску на громадян – від примусу строковиків підписувати контракти до прихованого…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236938.jpg?v=1798744008000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T02:30:00+00:00",
@@ -986,7 +1074,7 @@
   {
    "t": "Прихована мобілізація та зникнення чоловіків: Братчук розкрив, звідки Росія поповнює армію",
    "s": "24 Канал",
-   "u": "https://24tv.ua/prihovana-mobilizatsiya-rosiyi-bratchuk-rozkriv-yak-kreml-popovnyuye_n3236938",
+   "u": "https://24tv.ua/ru/skrytaja-mobilizacija-v-rossii-bratchuk-rasskazal-kak-kreml-popolnjaet-armiju-bez-novogo-prizyva_n3236940",
    "x": "Росія намагається поповнювати армію, не оголошуючи нової масштабної мобілізації. Для цього Кремль може використовувати різні механізми тиску на громадян – від примусу строковиків підписувати контракти до прихованого…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236938.jpg?v=1798744008000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T02:30:00+00:00",
@@ -1025,7 +1113,7 @@
   {
    "t": "Удар по бункеру Хаменеї, гучна заява Айзенкота та імпічмент Трампу: про що пишуть світові ЗМІ",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/novaja-ataka-iran-chto-pishut-mirovye-smi-o-trampe-izraile-novosti_n3237405",
+   "u": "https://24tv.ua/geopolitics/nova-ataka-po-iranu-shho-pishut-svitovi-zmi-pro-trampa-izrayil_n3237404",
    "x": "Триває нова кампанія проти Ірану, що розпочалася вночі 2 січня. Тим часом уже з'явилася заява від демократів – вони збираються представити статті про імпічмент Дональда Трампа.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237404.jpg?v=1798854495000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T02:17:00+00:00",
@@ -1037,7 +1125,7 @@
   {
    "t": "Удар по бункеру Хаменеї, гучна заява Айзенкота та імпічмент Трампу: про що пишуть світові ЗМІ",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/nova-ataka-po-iranu-shho-pishut-svitovi-zmi-pro-trampa-izrayil_n3237404",
+   "u": "https://24tv.ua/geopolitics/ru/novaja-ataka-iran-chto-pishut-mirovye-smi-o-trampe-izraile-novosti_n3237405",
    "x": "Триває нова кампанія проти Ірану, що розпочалася вночі 2 січня. Тим часом уже з'явилася заява від демократів – вони збираються представити статті про імпічмент Дональда Трампа.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237404.jpg?v=1798854495000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T02:17:00+00:00",
@@ -1085,7 +1173,7 @@
   {
    "t": "\"Скрізь дістають наші пазурі\": Братчук пояснив, як Україна відрізає Крим від Росії",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/izoljacija-kryma-i-udary-po-logistike-rossii-bratchuk-objasnil-kak-ukraina-oslabljaet-okkupantov_n3236937",
+   "u": "https://24tv.ua/izolyatsiya-krimu-udari-po-logistitsi-rosiyi-bratchuk-poyasniv_n3236933",
    "x": "Російська армія дедалі більше залежить від логістики на окупованому Півдні. Українські удари по мостах, залізниці та енергетичній інфраструктурі поступово ускладнюють постачання російського угруповання й створюють…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236933.jpg?v=1798743373000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T01:33:00+00:00",
@@ -1099,7 +1187,7 @@
   {
    "t": "\"Скрізь дістають наші пазурі\": Братчук пояснив, як Україна відрізає Крим від Росії",
    "s": "24 Канал",
-   "u": "https://24tv.ua/izolyatsiya-krimu-udari-po-logistitsi-rosiyi-bratchuk-poyasniv_n3236933",
+   "u": "https://24tv.ua/ru/izoljacija-kryma-i-udary-po-logistike-rossii-bratchuk-objasnil-kak-ukraina-oslabljaet-okkupantov_n3236937",
    "x": "Російська армія дедалі більше залежить від логістики на окупованому Півдні. Українські удари по мостах, залізниці та енергетичній інфраструктурі поступово ускладнюють постачання російського угруповання й створюють…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236933.jpg?v=1798743373000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T01:33:00+00:00",
@@ -1158,7 +1246,7 @@
   {
    "t": "Влучання у дев'ятиповерхівку: ворог атакував житловий масив у Сумах",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/vzryvy-sumah-2-janvarja-vrag-atakoval-zhiloj-massiv-popal-mnogojetazhku_n3237402",
+   "u": "https://24tv.ua/vibuhi-sumah-201-vorog-atakuvav-zhitloviy-masiv-vluchiv-bagatopoverhivku_n3237401",
    "x": "Російські війська вночі 2 січня здійснили атаку на Сумську громаду. Удар припав по житловій дев'ятиповерхівці у Зарічному районі міста.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237401.jpg?v=1798850458000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T00:49:00+00:00",
@@ -1173,7 +1261,7 @@
   {
    "t": "Влучання у дев'ятиповерхівку: ворог атакував житловий масив у Сумах",
    "s": "24 Канал",
-   "u": "https://24tv.ua/vibuhi-sumah-201-vorog-atakuvav-zhitloviy-masiv-vluchiv-bagatopoverhivku_n3237401",
+   "u": "https://24tv.ua/ru/vzryvy-sumah-2-janvarja-vrag-atakoval-zhiloj-massiv-popal-mnogojetazhku_n3237402",
    "x": "Російські війська вночі 2 січня здійснили атаку на Сумську громаду. Удар припав по житловій дев'ятиповерхівці у Зарічному районі міста.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237401.jpg?v=1798850458000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T00:49:00+00:00",
@@ -1210,7 +1298,7 @@
   {
    "t": "\"Лідери якось домовляться\": росіяни у Москві бідкаються через війну та кризу",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/chto-nadejutsja-sdelat-rossijane-v-2027-godu-opros_n3237338",
+   "u": "https://24tv.ua/shho-spodivayutsya-rosiyani-2027-rotsi-opituvannya_n3237328",
    "x": "Жителі Москви на п'ятий рік повномасштабного вторгнення в Україну дедалі частіше визнають виснаження від війни та економічну кризу. Опитування показало зростання тривоги й апатії серед росіян.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237328.jpg?v=1798831332000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T00:39:00+00:00",
@@ -1222,7 +1310,7 @@
   {
    "t": "\"Лідери якось домовляться\": росіяни у Москві бідкаються через війну та кризу",
    "s": "24 Канал",
-   "u": "https://24tv.ua/shho-spodivayutsya-rosiyani-2027-rotsi-opituvannya_n3237328",
+   "u": "https://24tv.ua/ru/chto-nadejutsja-sdelat-rossijane-v-2027-godu-opros_n3237338",
    "x": "Жителі Москви на п'ятий рік повномасштабного вторгнення в Україну дедалі частіше визнають виснаження від війни та економічну кризу. Опитування показало зростання тривоги й апатії серед росіян.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237328.jpg?v=1798831332000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T00:39:00+00:00",
@@ -1254,7 +1342,7 @@
   {
    "t": "Росія атакує Україну з повітря, у Сумах є влучання у будинки: де зараз небезпечно",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/karta-trevog-v-ukraine-2-janvarja-2027-goda-gde-proizoshli-vzryvy-chto-izvestno-ob-ugroze-so-storony-shahedov_n3237375",
+   "u": "https://24tv.ua/karta-trivog-ukrayini-2-sichnya-2027-de-buli-vibuhi-shho-vidomo_n3237371",
    "x": "Увечері 1 січня закінчився другий етап \"перемир'я\". Росія заздалегідь підготувалася до нових обстрілів України.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237371.jpg?v=1798837258000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T00:04:00+00:00",
@@ -1269,7 +1357,7 @@
   {
    "t": "Росія атакує Україну з повітря, у Сумах є влучання у будинки: де зараз небезпечно",
    "s": "24 Канал",
-   "u": "https://24tv.ua/karta-trivog-ukrayini-2-sichnya-2027-de-buli-vibuhi-shho-vidomo_n3237371",
+   "u": "https://24tv.ua/ru/karta-trevog-v-ukraine-2-janvarja-2027-goda-gde-proizoshli-vzryvy-chto-izvestno-ob-ugroze-so-storony-shahedov_n3237375",
    "x": "Увечері 1 січня закінчився другий етап \"перемир'я\". Росія заздалегідь підготувалася до нових обстрілів України.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237371.jpg?v=1798837258000&w=1200&h=675&fit=cover",
    "d": "2027-01-02T00:04:00+00:00",
@@ -1347,7 +1435,7 @@
   {
    "t": "\"Дипломатії дали шанс, багато разів\": США й Ізраїль почали проти Ірану операцію True Alliance",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/operacija-true-alliance-tramp-cahal-nachali-novuju-kampaniju_n3237398",
+   "u": "https://24tv.ua/geopolitics/operatsiya-true-alliance-tramp-tsahal-pochali-novu-kampaniyu_n3237397",
    "x": "США та Ізраїль у ніч на 2 січня розпочали масштабну операцію проти Ірану. Дональд Трамп заявив, що Тегеран змарнував численні спроби домовитися.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237397.jpg?v=1798846776000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T23:59:00+00:00",
@@ -1359,7 +1447,7 @@
   {
    "t": "\"Дипломатії дали шанс, багато разів\": США й Ізраїль почали проти Ірану операцію True Alliance",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/operatsiya-true-alliance-tramp-tsahal-pochali-novu-kampaniyu_n3237397",
+   "u": "https://24tv.ua/geopolitics/ru/operacija-true-alliance-tramp-cahal-nachali-novuju-kampaniju_n3237398",
    "x": "США та Ізраїль у ніч на 2 січня розпочали масштабну операцію проти Ірану. Дональд Трамп заявив, що Тегеран змарнував численні спроби домовитися.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237397.jpg?v=1798846776000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T23:59:00+00:00",
@@ -1414,7 +1502,7 @@
   {
    "t": "Військові показали перший день нового року та поділилися, які прості речі їм дарують радість",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/voennye-pokazali-1-janvarja-2027-goda-na-fronte-chto-oni-govorjat_n3237221",
+   "u": "https://24tv.ua/viyskovi-pokazali-1-sichnya-2027-fronti-shho-voni-kazhut_n3237211",
    "x": "У п'ятницю, 1 січня, українські воїни знову зустріли новий рік на позиціях під постійною загрозою ворожих атак. Попри виснаження та штурми захисники знаходять час для чаю, короткого сну й теплих розмов із близькими.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237211.jpg?v=1798815407000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T23:30:00+00:00",
@@ -1426,7 +1514,7 @@
   {
    "t": "Військові показали перший день нового року та поділилися, які прості речі їм дарують радість",
    "s": "24 Канал",
-   "u": "https://24tv.ua/viyskovi-pokazali-1-sichnya-2027-fronti-shho-voni-kazhut_n3237211",
+   "u": "https://24tv.ua/ru/voennye-pokazali-1-janvarja-2027-goda-na-fronte-chto-oni-govorjat_n3237221",
    "x": "У п'ятницю, 1 січня, українські воїни знову зустріли новий рік на позиціях під постійною загрозою ворожих атак. Попри виснаження та штурми захисники знаходять час для чаю, короткого сну й теплих розмов із близькими.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237211.jpg?v=1798815407000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T23:30:00+00:00",
@@ -1448,7 +1536,7 @@
   {
    "t": "Почалися нові масовані удари по Ірану: ЗМІ пишуть і про спробу ліквідації верховного лідера",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/po-iranu-nanesli-novye-masshtabnye-aviaudary-chto-izvestno-novosti-blizhnego-vostoka_n3237396",
+   "u": "https://24tv.ua/geopolitics/po-iranu-zavdali-novih-masshtabnih-aviaudariv-shho-vidomo-novini_n3237389",
    "x": "Уночі 2 січня в іранських містах Мешхед, Тегеран, Карадж та інших прогриміли кілька потужних вибухів. Авіаудар на північному сході країни міг бути спробою ліквідувати верховного лідера Муджтабу Хаменеї.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237389.jpg?v=1798844291000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T23:13:00+00:00",
@@ -1460,7 +1548,7 @@
   {
    "t": "Почалися нові масовані удари по Ірану: ЗМІ пишуть і про спробу ліквідації верховного лідера",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/po-iranu-zavdali-novih-masshtabnih-aviaudariv-shho-vidomo-novini_n3237389",
+   "u": "https://24tv.ua/geopolitics/ru/po-iranu-nanesli-novye-masshtabnye-aviaudary-chto-izvestno-novosti-blizhnego-vostoka_n3237396",
    "x": "Уночі 2 січня в іранських містах Мешхед, Тегеран, Карадж та інших прогриміли кілька потужних вибухів. Авіаудар на північному сході країни міг бути спробою ліквідувати верховного лідера Муджтабу Хаменеї.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237389.jpg?v=1798844291000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T23:13:00+00:00",
@@ -1484,7 +1572,7 @@
   {
    "t": "Біатлон: онлайн-трансляція Кубка світу в Поклюці",
    "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/ru/kubok-mira-po-biatlonu-2026-v-pokljuke-smotrite-prjamuju-transljaciju-onlajn_n3235293",
+   "u": "https://24tv.ua/sporttopnews/kubok-svitu-biatlonu-2026-poklyutsi-divitsya-onlayn-pryamu-translyatsiyu_n3235165",
    "x": "У суботу, 2 січня, у словенській Поклюці розпочнеться четвертий етап Кубка світу, який триватиме всього два дні. У перших гонках 2027 року виступлять і представники України.",
    "i": "https://24tv.ua/resources/photos/news/202612/3235165.jpg?v=1798544429000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T23:02:00+00:00",
@@ -1495,7 +1583,7 @@
   {
    "t": "Біатлон: онлайн-трансляція Кубка світу в Поклюці",
    "s": "24 Канал",
-   "u": "https://24tv.ua/sporttopnews/kubok-svitu-biatlonu-2026-poklyutsi-divitsya-onlayn-pryamu-translyatsiyu_n3235165",
+   "u": "https://24tv.ua/sporttopnews/ru/kubok-mira-po-biatlonu-2026-v-pokljuke-smotrite-prjamuju-transljaciju-onlajn_n3235293",
    "x": "У суботу, 2 січня, у словенській Поклюці розпочнеться четвертий етап Кубка світу, який триватиме всього два дні. У перших гонках 2027 року виступлять і представники України.",
    "i": "https://24tv.ua/resources/photos/news/202612/3235165.jpg?v=1798544429000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T23:02:00+00:00",
@@ -1518,7 +1606,7 @@
   {
    "t": "\"Дуже важливий район\": як звільнення Гоптівки змінило ситуацію на Харківщині",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/osvobozhdenie-goptovki-i-blizlezhashhih-sel-obespechilo-bezopasnost-podstupy-k-harkovu-voennyj-ob-operacii_n3237154",
+   "u": "https://24tv.ua/zvilnennya-goptivki-sil-poruch-ubezpechilo-pidstupi-do-harkova_n3237139",
    "x": "Звільнення Гоптівки, Алісівки та Високої Яруги на Харківщині мало важливе значення для оборони регіону. Зокрема, операція дозволила покращити тактичне становище Сил оборони на цій ділянці фронту.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237139.jpg?v=1798808248000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T22:59:00+00:00",
@@ -1532,7 +1620,7 @@
   {
    "t": "\"Дуже важливий район\": як звільнення Гоптівки змінило ситуацію на Харківщині",
    "s": "24 Канал",
-   "u": "https://24tv.ua/zvilnennya-goptivki-sil-poruch-ubezpechilo-pidstupi-do-harkova_n3237139",
+   "u": "https://24tv.ua/ru/osvobozhdenie-goptovki-i-blizlezhashhih-sel-obespechilo-bezopasnost-podstupy-k-harkovu-voennyj-ob-operacii_n3237154",
    "x": "Звільнення Гоптівки, Алісівки та Високої Яруги на Харківщині мало важливе значення для оборони регіону. Зокрема, операція дозволила покращити тактичне становище Сил оборони на цій ділянці фронту.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237139.jpg?v=1798808248000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T22:59:00+00:00",
@@ -1578,7 +1666,7 @@
   {
    "t": "Ворог вербує українців через \"медові пастки\": що це таке і як їх розпізнати",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/specsluzhby-rossii-verbujut-ukraincev-pomoshhju-medovyh-lovushek_n3237112",
+   "u": "https://24tv.ua/spetssluzhbi-rosiyi-verbuyut-ukrayintsiv-cherez-medovi-pastki_n3237111",
    "x": "Російські спецслужби активно вербують українців у мережі за допомогою так званих \"медових пасток\". Спілкування починається зі звичайного знайомства, а закінчується шантажем і роботою на ворога.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237111.jpg?v=1798803381000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T22:19:00+00:00",
@@ -1590,7 +1678,7 @@
   {
    "t": "Ворог вербує українців через \"медові пастки\": що це таке і як їх розпізнати",
    "s": "24 Канал",
-   "u": "https://24tv.ua/spetssluzhbi-rosiyi-verbuyut-ukrayintsiv-cherez-medovi-pastki_n3237111",
+   "u": "https://24tv.ua/ru/specsluzhby-rossii-verbujut-ukraincev-pomoshhju-medovyh-lovushek_n3237112",
    "x": "Російські спецслужби активно вербують українців у мережі за допомогою так званих \"медових пасток\". Спілкування починається зі звичайного знайомства, а закінчується шантажем і роботою на ворога.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237111.jpg?v=1798803381000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T22:19:00+00:00",
@@ -1660,7 +1748,7 @@
   {
    "t": "Податок за \"зайві\" метри зріс: скільки доведеться платити у 2027 році",
    "s": "24 Канал",
-   "u": "https://24tv.ua/realestate24/ru/nalog-na-nedvizhimost-v-2027-godu-skolko-nuzhno-platit-za-zhile_n3237382",
+   "u": "https://24tv.ua/realestate24/podatok-neruhomist-2027-rotsi-skilki-platiti-za-zhitlo_n3237379",
    "x": "У 2027 році максимальна ставка податку на нерухомість в Україні зросла приблизно на 8%. За квартиру площею 100 квадратних метрів власнику доведеться сплатити до 5,2 тисячі гривень, а за будинок площею 200 квадратних…",
    "i": "https://24tv.ua/resources/photos/news/202701/3237379.jpg?v=1798840096000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T21:55:48+00:00",
@@ -1671,21 +1759,10 @@
   {
    "t": "Податок за \"зайві\" метри зріс: скільки доведеться платити у 2027 році",
    "s": "24 Канал",
-   "u": "https://24tv.ua/realestate24/podatok-neruhomist-2027-rotsi-skilki-platiti-za-zhitlo_n3237379",
+   "u": "https://24tv.ua/realestate24/ru/nalog-na-nedvizhimost-v-2027-godu-skolko-nuzhno-platit-za-zhile_n3237382",
    "x": "У 2027 році максимальна ставка податку на нерухомість в Україні зросла приблизно на 8%. За квартиру площею 100 квадратних метрів власнику доведеться сплатити до 5,2 тисячі гривень, а за будинок площею 200 квадратних…",
    "i": "https://24tv.ua/resources/photos/news/202701/3237379.jpg?v=1798840096000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T21:55:48+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "США завдали удару по військових об'єктах на Кубі: останні заяви Білого дому та світу",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/ssha-nanesli-udar-po-kube-28-dekabrja-2026-goda-chto-izvestno_n3234187",
-   "x": "Американські сили атакували порт Гавани, де кубинський режим виготовляв і тестував ударні безпілотники. Дональд Трамп заявив про повне знищення цілей і пригрозив ще жорсткішою відповіддю у разі ескалації.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3234167.jpg?v=1798445553000&w=1200&h=675&fit=cover",
-   "d": "2027-01-01T21:55:00+00:00",
    "c": [
     "holovne"
    ]
@@ -1702,19 +1779,14 @@
    ]
   },
   {
-   "t": "Військові розкрили деталі зачистки прикордонної Гоптівки",
+   "t": "США завдали удару по військових об'єктах на Кубі: останні заяви Білого дому та світу",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/goptovka-ne-byla-poterjana-v-58-j-brigade-rasskazali-o-zachistke-chasti-sela_n3237381",
-   "x": "Штурмовики батальйону \"Р.У.Г\" допомогли вибити російських окупантів із частини прикордонної Гоптівки на Харківщині. Бійці пояснили, що загарбники контролювали лише третину села, тому населений пункт не був втрачений.",
-   "i": "https://24tv.ua/resources/photos/news/202701/3237378.jpg?v=1798840316000&w=1200&h=675&fit=cover",
-   "d": "2027-01-01T21:53:00+00:00",
+   "u": "https://24tv.ua/geopolitics/ru/ssha-nanesli-udar-po-kube-28-dekabrja-2026-goda-chto-izvestno_n3234187",
+   "x": "Американські сили атакували порт Гавани, де кубинський режим виготовляв і тестував ударні безпілотники. Дональд Трамп заявив про повне знищення цілей і пригрозив ще жорсткішою відповіддю у разі ескалації.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3234167.jpg?v=1798445553000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T21:55:00+00:00",
    "c": [
-    "holovne",
-    "vazhlyve",
-    "viyna"
-   ],
-   "r": [
-    "kharkiv"
+    "holovne"
    ]
   },
   {
@@ -1734,10 +1806,25 @@
    ]
   },
   {
+   "t": "Військові розкрили деталі зачистки прикордонної Гоптівки",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/goptovka-ne-byla-poterjana-v-58-j-brigade-rasskazali-o-zachistke-chasti-sela_n3237381",
+   "x": "Штурмовики батальйону \"Р.У.Г\" допомогли вибити російських окупантів із частини прикордонної Гоптівки на Харківщині. Бійці пояснили, що загарбники контролювали лише третину села, тому населений пункт не був втрачений.",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237378.jpg?v=1798840316000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T21:53:00+00:00",
+   "c": [
+    "holovne",
+    "vazhlyve",
+    "viyna"
+   ],
+   "r": [
+    "kharkiv"
+   ]
+  },
+  {
    "t": "Кіт Ларрі з резиденції прем'єра Британії відзначає 20-річчя",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2027/01/01/8070403/",
-   "i": "https://img.eurointegration.com.ua/images/doc/3/2/329df60-----.jpg",
    "d": "2027-01-01T21:43:00+00:00",
    "c": [
     "holovne",
@@ -1747,7 +1834,7 @@
   {
    "t": "Нищівні втрати від дронів ЗСУ: у США заявили, що КНДР модернізує власні безпілотники",
    "s": "24 Канал",
-   "u": "https://24tv.ua/military/ru/sokrushitelnye-poteri-ot-dronov-vsu-v-ssha-zajavili-chto-kndr-moderniziruet-svoi-bpla_n3237377",
+   "u": "https://24tv.ua/military/nishhivni-vtrati-vid-droniv-zsu-ssha-zayavili-shho-kndr-modernizuye_n3237376",
    "x": "Військові КНДР зазнали відчутних втрат на війні в Україні. Після розгрому своїх сил Пхеньян вирішив негайно модернізувати власну програму безпілотників.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237376.jpg?v=1798839194000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T21:34:41+00:00",
@@ -1759,7 +1846,7 @@
   {
    "t": "Нищівні втрати від дронів ЗСУ: у США заявили, що КНДР модернізує власні безпілотники",
    "s": "24 Канал",
-   "u": "https://24tv.ua/military/nishhivni-vtrati-vid-droniv-zsu-ssha-zayavili-shho-kndr-modernizuye_n3237376",
+   "u": "https://24tv.ua/military/ru/sokrushitelnye-poteri-ot-dronov-vsu-v-ssha-zajavili-chto-kndr-moderniziruet-svoi-bpla_n3237377",
    "x": "Військові КНДР зазнали відчутних втрат на війні в Україні. Після розгрому своїх сил Пхеньян вирішив негайно модернізувати власну програму безпілотників.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237376.jpg?v=1798839194000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T21:34:41+00:00",
@@ -1834,7 +1921,7 @@
   {
    "t": "Риба \"на Шубу\" 15 років лякала шведський флот: неймовірні факти про оселедця",
    "s": "24 Канал",
-   "u": "https://24tv.ua/interesting24/ru/kak-seld-v-techenie-15-let-pugala-shvedskij-flot-vmesto-podvodnyh-lodok_n3237306",
+   "u": "https://24tv.ua/interesting24/yak-oseledets-15-rokiv-lyakav-shvedskiy-flot-zamist-pidvodnih_n3237297",
    "x": "Популярне прислів'я \"німий як риба\" точно придумали люди, які нічого не знали про звичайного оселедця.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237297.jpg?v=1798826541000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T21:23:00+00:00",
@@ -1845,7 +1932,7 @@
   {
    "t": "Риба \"на Шубу\" 15 років лякала шведський флот: неймовірні факти про оселедця",
    "s": "24 Канал",
-   "u": "https://24tv.ua/interesting24/yak-oseledets-15-rokiv-lyakav-shvedskiy-flot-zamist-pidvodnih_n3237297",
+   "u": "https://24tv.ua/interesting24/ru/kak-seld-v-techenie-15-let-pugala-shvedskij-flot-vmesto-podvodnyh-lodok_n3237306",
    "x": "Популярне прислів'я \"німий як риба\" точно придумали люди, які нічого не знали про звичайного оселедця.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237297.jpg?v=1798826541000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T21:23:00+00:00",
@@ -1868,7 +1955,7 @@
   {
    "t": "Двічі на \"Холостяку\" та невдалий шлюб: цікаві факти про Діану Зотову",
    "s": "24 Канал",
-   "u": "https://24tv.ua/show24/ru/diana-zotova-holostjak-biografija-devushki-i-otnoshenija-s-kravcovym_n3237373",
+   "u": "https://24tv.ua/show24/diana-zotova-holostyak-biografiya-divchini-stosunki-iz-kravtsovim_n3235674",
    "x": "Як виявилося, серце головного героя 15 сезону романтичного реаліті \"Холостяк\" В'ячеслава Кравцова вкрала 26-річна модель Діана Зотова. Дівчина вже вдруге випробувала долю на проєкті, однак цього разу їй вдалося…",
    "i": "https://24tv.ua/resources/photos/news/202612/3235674.jpg?v=1798617940000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T21:15:00+00:00",
@@ -1879,7 +1966,7 @@
   {
    "t": "Двічі на \"Холостяку\" та невдалий шлюб: цікаві факти про Діану Зотову",
    "s": "24 Канал",
-   "u": "https://24tv.ua/show24/diana-zotova-holostyak-biografiya-divchini-stosunki-iz-kravtsovim_n3235674",
+   "u": "https://24tv.ua/show24/ru/diana-zotova-holostjak-biografija-devushki-i-otnoshenija-s-kravcovym_n3237373",
    "x": "Як виявилося, серце головного героя 15 сезону романтичного реаліті \"Холостяк\" В'ячеслава Кравцова вкрала 26-річна модель Діана Зотова. Дівчина вже вдруге випробувала долю на проєкті, однак цього разу їй вдалося…",
    "i": "https://24tv.ua/resources/photos/news/202612/3235674.jpg?v=1798617940000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T21:15:00+00:00",
@@ -1890,7 +1977,7 @@
   {
    "t": "Бій, на який чекали фанати боксу: чому Кличко та Джошуа не провели реванш",
    "s": "24 Канал",
-   "u": "https://fight.24tv.ua/ru/klichko-dzhoshua-revansh-pochemu-ne-sostojalsja-vtoroj-boj_n3236300",
+   "u": "https://fight.24tv.ua/klichko-dzhoshua-revansh-chomu-ne-vidbuvsya-drugiy-biy_n3236270",
    "x": "Повторний поєдинок між Володимиром Кличком та Ентоні Джошуа так і не відбувся, хоча можливість реваншу була передбачена контрактом. Український боксер пояснив, чому після поразки британцю вирішив більше не виходити на…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236270.jpg?v=1798660409000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T21:12:00+00:00",
@@ -1901,7 +1988,7 @@
   {
    "t": "Бій, на який чекали фанати боксу: чому Кличко та Джошуа не провели реванш",
    "s": "24 Канал",
-   "u": "https://fight.24tv.ua/klichko-dzhoshua-revansh-chomu-ne-vidbuvsya-drugiy-biy_n3236270",
+   "u": "https://fight.24tv.ua/ru/klichko-dzhoshua-revansh-pochemu-ne-sostojalsja-vtoroj-boj_n3236300",
    "x": "Повторний поєдинок між Володимиром Кличком та Ентоні Джошуа так і не відбувся, хоча можливість реваншу була передбачена контрактом. Український боксер пояснив, чому після поразки британцю вирішив більше не виходити на…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236270.jpg?v=1798660409000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T21:12:00+00:00",
@@ -1947,30 +2034,6 @@
    ]
   },
   {
-   "t": "\"Нашкодив скрізь, де міг\": військовий пояснив, як новий Конгрес обмежить вплив Трампа",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/nadelal-vreda-gde-tolko-mog-voennyj-objasnil-kak-novyj-kongress-ogranichit-vlijanie-trampa_n3237369",
-   "x": "Критика Володимира Зеленського щодо спекуляцій розвідданими у новорічному зверненні була цілком виправданою. Дональд Трамп уже завдав максимальної шкоди, але з 3 січня новий Конгрес суттєво обмежить його одноосібний…",
-   "i": "https://24tv.ua/resources/photos/news/202701/3237327.jpg?v=1798836766000&w=1200&h=675&fit=cover",
-   "d": "2027-01-01T21:01:00+00:00",
-   "c": [
-    "holovne",
-    "viyna"
-   ]
-  },
-  {
-   "t": "Закінчилося новорічне перемир'я: як і де порушувала Росія",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/ru/peremirie-ukraine-novyj-god-rozhdestvo-2026-2027-chto-govorjat_n3224919",
-   "x": "Президент США Дональд Трамп 11 грудня повідомив, що господар Кремля Володимир Путін під час телефонної розмови погодився на припинення вогню на новорічні й різдвяні свята. Згодом Володимир Зеленський підтримав цю…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3224909.jpg?v=1798669049000&w=1200&h=675&fit=cover",
-   "d": "2027-01-01T21:01:00+00:00",
-   "c": [
-    "holovne",
-    "viyna"
-   ]
-  },
-  {
    "t": "«Аль-Наср» Кріштіану Роналду перервав рекордну світову серію: команда вперше за 104 матчі не забила в чемпіонаті",
    "s": "Суспільне",
    "u": "https://suspilne.media/sport/1472658-al-nasr-kristianu-ronaldu-perervav-rekordnu-svitovu-seriu-komanda-vperse-za-104-matci-ne-zabila-v-cempionati/",
@@ -2006,6 +2069,30 @@
    ]
   },
   {
+   "t": "\"Нашкодив скрізь, де міг\": військовий пояснив, як новий Конгрес обмежить вплив Трампа",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/nadelal-vreda-gde-tolko-mog-voennyj-objasnil-kak-novyj-kongress-ogranichit-vlijanie-trampa_n3237369",
+   "x": "Критика Володимира Зеленського щодо спекуляцій розвідданими у новорічному зверненні була цілком виправданою. Дональд Трамп уже завдав максимальної шкоди, але з 3 січня новий Конгрес суттєво обмежить його одноосібний…",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237327.jpg?v=1798836766000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T21:01:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
+   "t": "Закінчилося новорічне перемир'я: як і де порушувала Росія",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/ru/peremirie-ukraine-novyj-god-rozhdestvo-2026-2027-chto-govorjat_n3224919",
+   "x": "Президент США Дональд Трамп 11 грудня повідомив, що господар Кремля Володимир Путін під час телефонної розмови погодився на припинення вогню на новорічні й різдвяні свята. Згодом Володимир Зеленський підтримав цю…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3224909.jpg?v=1798669049000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T21:01:00+00:00",
+   "c": [
+    "holovne",
+    "viyna"
+   ]
+  },
+  {
    "t": "😮ТАКОГО Китай від США не чекав #shorts",
    "s": "24 Канал · відео",
    "u": "https://www.youtube.com/shorts/2tm3H5HA3Ds",
@@ -2032,28 +2119,6 @@
   {
    "t": "Не просто за книжкою: екранізації, які здивували навіть тих, хто знав історію напам'ять",
    "s": "24 Канал",
-   "u": "https://kino.24tv.ua/ru/jekranizacii-populjarnyh-knig-5-filmov-kotorye-udivili-zritelej_n3236812",
-   "x": "Деякі книжкові історії на екрані отримують зовсім інше звучання. Зібрали п'ять екранізацій, які здивували глядачів і змусили по-новому поглянути на знайомі твори.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236799.jpg?v=1798727931000&w=1200&h=675&fit=cover",
-   "d": "2027-01-01T21:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Кому насправді вдалося закохати в себе Кравцова: ім'я переможниці \"Холостяка-15\"",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/show24/ru/holostjak-15-j-sezon-kto-pobedil-v-sezone-s-vjacheslavom-kravcovym-imja-pobeditelnicy_n3237372",
-   "x": "15 сезон романтичного реаліті \"Холостяк\" з В'ячеславом Кравцовим виявився чи не найбільш непередбачуваним за всю історію проєкту.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235668.jpg?v=1798617321000&w=1200&h=675&fit=cover",
-   "d": "2027-01-01T21:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Не просто за книжкою: екранізації, які здивували навіть тих, хто знав історію напам'ять",
-   "s": "24 Канал",
    "u": "https://kino.24tv.ua/ekranizatsiyi-populyarnih-knizhok-5-filmiv-yaki-zdivuvali-glyadachiv_n3236799",
    "x": "Деякі книжкові історії на екрані отримують зовсім інше звучання. Зібрали п'ять екранізацій, які здивували глядачів і змусили по-новому поглянути на знайомі твори.",
    "i": "https://24tv.ua/resources/photos/news/202612/3236799.jpg?v=1798727931000&w=1200&h=675&fit=cover",
@@ -2074,6 +2139,28 @@
    ]
   },
   {
+   "t": "Не просто за книжкою: екранізації, які здивували навіть тих, хто знав історію напам'ять",
+   "s": "24 Канал",
+   "u": "https://kino.24tv.ua/ru/jekranizacii-populjarnyh-knig-5-filmov-kotorye-udivili-zritelej_n3236812",
+   "x": "Деякі книжкові історії на екрані отримують зовсім інше звучання. Зібрали п'ять екранізацій, які здивували глядачів і змусили по-новому поглянути на знайомі твори.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236799.jpg?v=1798727931000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T21:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Кому насправді вдалося закохати в себе Кравцова: ім'я переможниці \"Холостяка-15\"",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/show24/ru/holostjak-15-j-sezon-kto-pobedil-v-sezone-s-vjacheslavom-kravcovym-imja-pobeditelnicy_n3237372",
+   "x": "15 сезон романтичного реаліті \"Холостяк\" з В'ячеславом Кравцовим виявився чи не найбільш непередбачуваним за всю історію проєкту.",
+   "i": "https://24tv.ua/resources/photos/news/202612/3235668.jpg?v=1798617321000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T21:00:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
    "t": "Корецький: Уряд до 5 січня має отримати узгоджені з ЄК євроінтеграційні законопроєкти",
    "s": "Інтерфакс-Україна",
    "u": "https://interfax.com.ua/news/general/1260959.html",
@@ -2086,7 +2173,7 @@
   {
    "t": "Допомагали Китай і Росія: у NBC News дізналися, як Куба поспіхом озброювалася БпЛА",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ru/vooruzhenie-kuby-bespilotnikami-kakie-strany-okazyvali-pomoshh_n3237370",
+   "u": "https://24tv.ua/geopolitics/ozbroyennya-kubi-bezpilotnikami-yaki-krayini-dopomagali_n3237367",
    "x": "Куба на початку 2026 року терміново посилила спроби отримати дрони після викрадення лідера Венесуели Ніколаса Мадуро. Розвивати цю програму Гавані допомагали Китай і Росія.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237367.jpg?v=1798836490000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T20:57:00+00:00",
@@ -2097,7 +2184,7 @@
   {
    "t": "Допомагали Китай і Росія: у NBC News дізналися, як Куба поспіхом озброювалася БпЛА",
    "s": "24 Канал",
-   "u": "https://24tv.ua/geopolitics/ozbroyennya-kubi-bezpilotnikami-yaki-krayini-dopomagali_n3237367",
+   "u": "https://24tv.ua/geopolitics/ru/vooruzhenie-kuby-bespilotnikami-kakie-strany-okazyvali-pomoshh_n3237370",
    "x": "Куба на початку 2026 року терміново посилила спроби отримати дрони після викрадення лідера Венесуели Ніколаса Мадуро. Розвивати цю програму Гавані допомагали Китай і Росія.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237367.jpg?v=1798836490000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T20:57:00+00:00",
@@ -2131,7 +2218,7 @@
   {
    "t": "Другий день новорічного перемир'я: у Генштабі розповіли про порушення на фронті",
    "s": "24 Канал",
-   "u": "https://24tv.ua/ru/situacija-na-fronte-1-janvarja-2027-goda-v-genshtabe-rasskazali-o-bojah-i-obstrelah_n3237366",
+   "u": "https://24tv.ua/situatsiya-fronti-1-sichnya-2027-genshtabi-rozpovili-pro-boyi_n3237364",
    "x": "Упродовж п'ятниці, 1 січня, на фронті зафіксували 44 бойові зіткнення між українськими захисниками та окупантами. Водночас ворог цинічно застосував для ураження понад 4600 дронів-камікадзе та здійснив сотні обстрілів.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237364.jpg?v=1798835959000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T20:46:05+00:00",
@@ -2143,7 +2230,7 @@
   {
    "t": "Другий день новорічного перемир'я: у Генштабі розповіли про порушення на фронті",
    "s": "24 Канал",
-   "u": "https://24tv.ua/situatsiya-fronti-1-sichnya-2027-genshtabi-rozpovili-pro-boyi_n3237364",
+   "u": "https://24tv.ua/ru/situacija-na-fronte-1-janvarja-2027-goda-v-genshtabe-rasskazali-o-bojah-i-obstrelah_n3237366",
    "x": "Упродовж п'ятниці, 1 січня, на фронті зафіксували 44 бойові зіткнення між українськими захисниками та окупантами. Водночас ворог цинічно застосував для ураження понад 4600 дронів-камікадзе та здійснив сотні обстрілів.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237364.jpg?v=1798835959000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T20:46:05+00:00",
@@ -2194,28 +2281,6 @@
   {
    "t": "Постшоу \"Холостяка\": Кравцов зізнався, що його відштовхнуло у Конате та Бевс",
    "s": "24 Канал",
-   "u": "https://24tv.ua/show24/ru/holostjak-nakonec-objasnil-svoj-vybor-pochemu-konate-i-bevs-ostalis-bez-roz_n3237365",
-   "x": "Баскетболіст розповів, чому не побачив спільного майбутнього з Любов'ю Конате та Тетяною Бевс, попри пристрасть та романтичні моменти на проєкті.",
-   "i": "https://24tv.ua/resources/photos/news/202701/3237363.jpg?v=1798835527000&w=1200&h=675&fit=cover",
-   "d": "2027-01-01T20:36:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Ведмідь став зіркою інтернету через свою вагу: чому тисячі людей голосували за нього",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/trends24/ru/fat-bear-week-2026-medved-bjekpek-pobedil-v-konkurse-blagodarja-svoemu-vesu-trendy_n3236803",
-   "x": "У 2026 році один із найпопулярніших конкурсів в інтернеті знову довів, що для слави не обов'язково бути людиною. Головним героєм соцмереж став бурий ведмідь на прізвисько Бекпек (Backpack), який зібрав сотні тисяч…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236796.jpg?v=1798728040000&w=1200&h=675&fit=cover",
-   "d": "2027-01-01T20:36:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Постшоу \"Холостяка\": Кравцов зізнався, що його відштовхнуло у Конате та Бевс",
-   "s": "24 Канал",
    "u": "https://24tv.ua/show24/holostyak-nareshti-poyasniv-sviy-vibir-chomu-konate-bevs-zalishilisya_n3237363",
    "x": "Баскетболіст розповів, чому не побачив спільного майбутнього з Любов'ю Конате та Тетяною Бевс, попри пристрасть та романтичні моменти на проєкті.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237363.jpg?v=1798835527000&w=1200&h=675&fit=cover",
@@ -2228,6 +2293,28 @@
    "t": "Ведмідь став зіркою інтернету через свою вагу: чому тисячі людей голосували за нього",
    "s": "24 Канал",
    "u": "https://24tv.ua/trends24/fat-bear-week-2026-vedmid-bekpek-peremig-konkursi-zavdyaki-svoyiy_n3236796",
+   "x": "У 2026 році один із найпопулярніших конкурсів в інтернеті знову довів, що для слави не обов'язково бути людиною. Головним героєм соцмереж став бурий ведмідь на прізвисько Бекпек (Backpack), який зібрав сотні тисяч…",
+   "i": "https://24tv.ua/resources/photos/news/202612/3236796.jpg?v=1798728040000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T20:36:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Постшоу \"Холостяка\": Кравцов зізнався, що його відштовхнуло у Конате та Бевс",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/show24/ru/holostjak-nakonec-objasnil-svoj-vybor-pochemu-konate-i-bevs-ostalis-bez-roz_n3237365",
+   "x": "Баскетболіст розповів, чому не побачив спільного майбутнього з Любов'ю Конате та Тетяною Бевс, попри пристрасть та романтичні моменти на проєкті.",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237363.jpg?v=1798835527000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T20:36:00+00:00",
+   "c": [
+    "holovne"
+   ]
+  },
+  {
+   "t": "Ведмідь став зіркою інтернету через свою вагу: чому тисячі людей голосували за нього",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/trends24/ru/fat-bear-week-2026-medved-bjekpek-pobedil-v-konkurse-blagodarja-svoemu-vesu-trendy_n3236803",
    "x": "У 2026 році один із найпопулярніших конкурсів в інтернеті знову довів, що для слави не обов'язково бути людиною. Головним героєм соцмереж став бурий ведмідь на прізвисько Бекпек (Backpack), який зібрав сотні тисяч…",
    "i": "https://24tv.ua/resources/photos/news/202612/3236796.jpg?v=1798728040000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T20:36:00+00:00",
@@ -2250,6 +2337,18 @@
   {
    "t": "\"Дитячий сміх, а не сирени\": Ярмоленко зворушливо привітав із Новим роком",
    "s": "24 Канал",
+   "u": "https://sportnews.24tv.ua/andriy-yarmolenko-kapitan-dinamo-pokazav-simeyni-foto-privitav_n3237348",
+   "x": "Гравець київського Динамо Андрій Ярмоленко привітав українців із настанням 2027 року. Футболіст показав зворушливі фото зі своєю родиною.",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237348.jpg?v=1798833353000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T20:30:00+00:00",
+   "c": [
+    "sport",
+    "holovne"
+   ]
+  },
+  {
+   "t": "\"Дитячий сміх, а не сирени\": Ярмоленко зворушливо привітав із Новим роком",
+   "s": "24 Канал",
    "u": "https://sportnews.24tv.ua/ru/andrej-jarmolenko-kapitan-dinamo-opublikoval-semejnye-foto-pozdravil_n3237361",
    "x": "Гравець київського Динамо Андрій Ярмоленко привітав українців із настанням 2027 року. Футболіст показав зворушливі фото зі своєю родиною.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237348.jpg?v=1798833353000&w=1200&h=675&fit=cover",
@@ -2260,34 +2359,22 @@
    ]
   },
   {
-   "t": "\"Дитячий сміх, а не сирени\": Ярмоленко зворушливо привітав із Новим роком",
+   "t": "\"Флеш\" розповів про нові \"Шахеди\" проти ЛЕП та плани Росії на 2027",
    "s": "24 Канал",
-   "u": "https://sportnews.24tv.ua/andriy-yarmolenko-kapitan-dinamo-pokazav-simeyni-foto-privitav_n3237348",
-   "x": "Гравець київського Динамо Андрій Ярмоленко привітав українців із настанням 2027 року. Футболіст показав зворушливі фото зі своєю родиною.",
-   "i": "https://24tv.ua/resources/photos/news/202701/3237348.jpg?v=1798833353000&w=1200&h=675&fit=cover",
-   "d": "2027-01-01T20:30:00+00:00",
+   "u": "https://24tv.ua/novi-shahedi-proti-lep-flesh-rozpoviv-detali_n3237355",
+   "x": "Російські окупанти модифікували бойову частину дронів-камікадзе для прицільних ударів по опорах ліній електропередач. До основного боєприпасу загарбники додали ще 4 боєприпаси у крилах.",
+   "i": "https://24tv.ua/resources/photos/news/202701/3237355.jpg?v=1798835335000&w=1200&h=675&fit=cover",
+   "d": "2027-01-01T20:29:00+00:00",
    "c": [
-    "holovne",
-    "sport"
+    "vazhlyve",
+    "viyna",
+    "holovne"
    ]
   },
   {
    "t": "\"Флеш\" розповів про нові \"Шахеди\" проти ЛЕП та плани Росії на 2027",
    "s": "24 Канал",
    "u": "https://24tv.ua/ru/novye-shahedy-protiv-ljep-fljesh-rasskazal-podrobnosti_n3237362",
-   "x": "Російські окупанти модифікували бойову частину дронів-камікадзе для прицільних ударів по опорах ліній електропередач. До основного боєприпасу загарбники додали ще 4 боєприпаси у крилах.",
-   "i": "https://24tv.ua/resources/photos/news/202701/3237355.jpg?v=1798835335000&w=1200&h=675&fit=cover",
-   "d": "2027-01-01T20:29:00+00:00",
-   "c": [
-    "holovne",
-    "vazhlyve",
-    "viyna"
-   ]
-  },
-  {
-   "t": "\"Флеш\" розповів про нові \"Шахеди\" проти ЛЕП та плани Росії на 2027",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/novi-shahedi-proti-lep-flesh-rozpoviv-detali_n3237355",
    "x": "Російські окупанти модифікували бойову частину дронів-камікадзе для прицільних ударів по опорах ліній електропередач. До основного боєприпасу загарбники додали ще 4 боєприпаси у крилах.",
    "i": "https://24tv.ua/resources/photos/news/202701/3237355.jpg?v=1798835335000&w=1200&h=675&fit=cover",
    "d": "2027-01-01T20:29:00+00:00",
@@ -2968,7 +3055,6 @@
    "t": "Зеленський поговорив з прем’єром Норвегії, яка почала головувати в ОБСЄ",
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2027/01/01/8070394/",
-   "i": "https://img.eurointegration.com.ua/images/doc/d/7/d71cd7c---.jpg",
    "d": "2027-01-01T18:53:00+00:00",
    "c": [
     "holovne",
@@ -6642,20 +6728,20 @@
    ]
   },
   {
-   "t": "Як світ обирає кіно на Різдво та Новий рік",
+   "t": "Як підготувати гостину і не втомитися: 8 порад для господарів і господинь",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/culture/yak-televizor-i-strimingi-formuyut-rizdvyani-kinotradiciji-u-sviti-320084/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/3/c/154794/3ccc9703f13e09b7f43c3472a384a7f9.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/food/yak-pidgotuvatisya-do-gostey-i-ne-vtomitisya-319906/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/e/2/153841/e2a84f5d265d40c5a8d03454a69781dd.jpeg?w=390&q=90&f=jpeg",
    "d": "2027-01-01T14:00:00+00:00",
    "c": [
     "zhyttia"
    ]
   },
   {
-   "t": "Як підготувати гостину і не втомитися: 8 порад для господарів і господинь",
+   "t": "Як світ обирає кіно на Різдво та Новий рік",
    "s": "Українська правда. Життя",
-   "u": "https://life.pravda.com.ua/food/yak-pidgotuvatisya-do-gostey-i-ne-vtomitisya-319906/",
-   "i": "https://imglife.pravda.com.ua/life/images/doc/e/2/153841/e2a84f5d265d40c5a8d03454a69781dd.jpeg?w=390&q=90&f=jpeg",
+   "u": "https://life.pravda.com.ua/culture/yak-televizor-i-strimingi-formuyut-rizdvyani-kinotradiciji-u-sviti-320084/",
+   "i": "https://imglife.pravda.com.ua/life/images/doc/3/c/154794/3ccc9703f13e09b7f43c3472a384a7f9.jpeg?w=390&q=90&f=jpeg",
    "d": "2027-01-01T14:00:00+00:00",
    "c": [
     "zhyttia"
@@ -14995,93 +15081,6 @@
     "video"
    ],
    "v": 1
-  },
-  {
-   "t": "Від \"невстановленої особи\" до \"української кісти\": зірки, які стали мемами у 2026 році",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/show24/zirki-yaki-stali-memami-2026-rotsi-naysmishnishi-momenti-roku_n3236951",
-   "x": "Кумедні кадри з ефірів, несподівані висловлювання та реакції, у яких українці впізнали себе. Згадуємо знаменитостей, які подарували соцмережам найгучніші меми 2026 року.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236951.jpg?v=1798747082000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T20:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Імперія іспанського мільярдера: хто стоїть за Bershka та заробляє мільярди на молодіжній моді",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/business/hto-vlasnik-bershka-istoriya-brendu-imperiyi-inditex-amansio_n3235430",
-   "x": "Мережа Bershka є частиною світового холдингу Inditex іспанського мільярдера Амансіо Ортеги, який починав кар'єру кур'єром у галантерейній крамниці. Сьогодні цей бізнес генерує понад 6 мільярдів євро чистого прибутку та…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235430.jpg?v=1798560668000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T20:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "🔥От і ВСЯ ПРАВДА від МАДЯРА! В Криму ПЕКЛО. ПЛАН Путіна з ТРІСКОМ ПРОВАЛИВСЯ. ВОЛОШИНА, РОМАНЕНКО",
-   "s": "24 Канал · відео",
-   "u": "https://www.youtube.com/watch?v=lomGp5H0bio",
-   "x": "Командувач СБС ЗСУ \"Мадяр\" заявив, що українські військові продовжують системно обмежувати логістичні можливості Росії на південному напрямку фронту та в окупованому Криму, у тому числі через \"сухопутний коридор\"…",
-   "i": "https://i1.ytimg.com/vi/lomGp5H0bio/hqdefault.jpg",
-   "d": "2026-12-31T20:00:00+00:00",
-   "c": [
-    "video"
-   ],
-   "v": 1,
-   "r": [
-    "crimea"
-   ]
-  },
-  {
-   "t": "Від \"невстановленої особи\" до \"української кісти\": зірки, які стали мемами у 2026 році",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/show24/",
-   "x": "Кумедні кадри з ефірів, несподівані висловлювання та реакції, у яких українці впізнали себе. Згадуємо знаменитостей, які подарували соцмережам найгучніші меми 2026 року.",
-   "i": "https://24tv.ua/resources/photos/news/202612/3236951.jpg?v=1798747082000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T20:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Імперія іспанського мільярдера: хто стоїть за Bershka та заробляє мільярди на молодіжній моді",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/business/ru/kto-javljaetsja-vladelcem-bershka-istorija-brenda-i-imperii-inditex-amansio-ortegi_n3235441",
-   "x": "Мережа Bershka є частиною світового холдингу Inditex іспанського мільярдера Амансіо Ортеги, який починав кар'єру кур'єром у галантерейній крамниці. Сьогодні цей бізнес генерує понад 6 мільярдів євро чистого прибутку та…",
-   "i": "https://24tv.ua/resources/photos/news/202612/3235430.jpg?v=1798560668000&w=1200&h=675&fit=cover",
-   "d": "2026-12-31T20:00:00+00:00",
-   "c": [
-    "holovne"
-   ]
-  },
-  {
-   "t": "Як на Харківщині 1 січня вимикатимуть світло: графік",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1450645-ak-na-harkivsini-15-grudna-vimikatimut-svitlo-grafik/",
-   "x": "1 січня на Харківщині діятимуть графіки погодинних відключень світла, повідомили в обленерго. Їх застосують через складну ситуацію в енергосистемі",
-   "i": "https://cdn4.suspilne.media/images/default.jpg",
-   "d": "2026-12-31T19:58:47+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kharkiv"
-   ]
-  },
-  {
-   "t": "Патрульна поліція Києва в новорічну ніч працюватиме в посиленому режимі",
-   "s": "Інтерфакс-Україна",
-   "u": "https://interfax.com.ua/news/general/1260664.html",
-   "x": "Київські патрульні несуть посилену службу під час новорічних свят, повідомляє патрульна поліція столиці.",
-   "i": "https://media.interfax.com.ua/media/thumbs/images/2018/06/hjzTXqK0mdo7.jpg",
-   "d": "2026-12-31T19:57:26+00:00",
-   "c": [
-    "holovne"
-   ],
-   "r": [
-    "kyiv"
-   ]
   }
  ]
 }
